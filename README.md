@@ -70,6 +70,7 @@ The subaruforester.org thread **[2009 - 6 Speed Transmission swap details](https
 
 **Start here:**
 - **[docs/CONCLUSIONS.md](docs/CONCLUSIONS.md):** what we figured out. How the TCM's CAN messages work, what each byte and fault code means, what the car does without the TCM, the gateway lessons and the hardware findings.
+- **[hardware/README.md](hardware/README.md):** our **Gen 1** and **Gen 2** gateway boards. KiCad sources, Gerbers, BOMs, renders and reviews.
 - **[docs/6MT-SWAP-GUIDE.md](docs/6MT-SWAP-GUIDE.md):** parts, ratios, a step-by-step SH swap, and our own notes.
 - **[docs/LINKS.md](docs/LINKS.md):** curated parts-catalog, wiring, vendor and forum links.
 - **[FOR-AI-ASSISTANTS.md](FOR-AI-ASSISTANTS.md):** hand this repo to an AI assistant and it'll know how to help you plan your own build.
