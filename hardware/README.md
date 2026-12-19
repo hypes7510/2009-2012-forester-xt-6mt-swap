@@ -1,4 +1,4 @@
-# Gateway hardware: Gen 1 and Gen 2 boards
+﻿# Gateway hardware: Gen 1 and Gen 2 boards
 
 The box this project is building sits in the CAN line between the car and the TCM. It does in hardware what the laptop gateway does today: pass frames through, mirror the TCM, or stand in for it. A relay bypass drops it back to stock wiring whenever it's off or faulty.
 
@@ -69,8 +69,12 @@ Both boards are **KiCad** projects. Every board is generated from Python scripts
 
 ## Wiring it into the car
 
-The TCM's CAN pair is cut at connector **B55** at the TCM: pin 18 is CAN-H (red), pin 17 is CAN-L (blue). It goes to a 4-pin Deutsch DT:
-- pins 1/2 = harness side H/L;
-- pins 3/4 = TCM side H/L.
+The TCM's CAN pair is cut at connector **B55** at the TCM: pin 18 is CAN-H (red), pin 17 is CAN-L (blue).
 
-A loop-back plug (1↔3, 2↔4) puts the car back to stock. See `gateway-pcb-v1/INSTALL-WIRING.md` and `../docs/wiring/TCM-CAN-tap-wiring.svg`.
+- **The laptop rig today:** the cut ends are joined with wire taps into a DPDT bypass switch.
+  - Harness ends go to STOCK.
+  - TCM ends go to COMMON.
+  - The LAPTOP side goes to the TCM-side CAN adapter's 3-pin terminal.
+- **For the box,** the same cut can optionally end in a Deutsch DT plug: 1/2 harness, 3/4 TCM, with a 1↔3 / 2↔4 loop-back plug.
+
+See `../docs/wiring/CONNECTORS-AND-PINOUTS.md` (with drawings) and `gateway-pcb-v1/INSTALL-WIRING.md`.

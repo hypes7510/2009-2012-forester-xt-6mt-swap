@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" fill="#111" text-anchor="start" font-weight="bold">Range-switch plug B12 (car, gray) / T3 (gearbox, black), 12-pin</text>
+<text x="30" y="64" font-size="13" fill="#b00" text-anchor="start">On top of the bell housing at the firewall; intercooler off to reach it. Meter on the black T3 half; faces are mirror images.</text>
+<text x="40" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Pins</text>
+<text x="150" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Wire</text>
+<text x="260" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Function</text>
+<text x="640" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Closed / state</text>
+<rect x="32" y="108" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="128" font-size="14" fill="#111" text-anchor="start" font-weight="bold">11 - 12</text>
+<rect x="150" y="117" width="26" height="10" rx="0" fill="#222222" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="118" width="7.8" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="184" y="117" width="26" height="10" rx="0" fill="#222222" stroke="#444" stroke-width="1"/>
+<rect x="193.1" y="118" width="7.8" height="8" rx="0" fill="#e6c700" stroke="none" stroke-width="0"/>
+<text x="218" y="128" font-size="11" fill="#444" text-anchor="start">BW-BY</text>
+<text x="260" y="128" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Starter interlock (inhibitor P/N contacts)</text>
+<text x="640" y="128" font-size="13" fill="#111" text-anchor="start">closed in P and N only</text>
+<rect x="32" y="138" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="158" font-size="14" fill="#111" text-anchor="start" font-weight="bold">9 - 10</text>
+<rect x="150" y="147" width="26" height="10" rx="0" fill="#1f5fd6" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="148" width="7.8" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="184" y="147" width="26" height="10" rx="0" fill="#1f5fd6" stroke="#444" stroke-width="1"/>
+<text x="218" y="158" font-size="11" fill="#444" text-anchor="start">LW-L</text>
+<text x="260" y="158" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Reverse lights</text>
+<text x="640" y="158" font-size="13" fill="#111" text-anchor="start">closed in R only</text>
+<rect x="32" y="168" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="188" font-size="14" fill="#111" text-anchor="start" font-weight="bold">4 - 3</text>
+<rect x="150" y="177" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="178" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<rect x="184" y="177" width="26" height="10" rx="0" fill="#2ca02c" stroke="#444" stroke-width="1"/>
+<rect x="193.1" y="178" width="7.8" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="218" y="188" font-size="11" fill="#444" text-anchor="start">YR-GW</text>
+<text x="260" y="188" font-size="13" fill="#111" text-anchor="start">TCM range input "P"</text>
+<text x="640" y="188" font-size="13" fill="#111" text-anchor="start">closed in P</text>
+<rect x="32" y="198" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="218" font-size="14" fill="#111" text-anchor="start" font-weight="bold">4 - 2</text>
+<rect x="150" y="207" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="208" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<rect x="184" y="207" width="26" height="10" rx="0" fill="#ffffff" stroke="#444" stroke-width="1"/>
+<rect x="193.1" y="208" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<text x="218" y="218" font-size="11" fill="#444" text-anchor="start">YR-WR</text>
+<text x="260" y="218" font-size="13" fill="#111" text-anchor="start">TCM range input "R"</text>
+<text x="640" y="218" font-size="13" fill="#111" text-anchor="start">closed in R</text>
+<rect x="32" y="228" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="248" font-size="14" fill="#111" text-anchor="start" font-weight="bold">4 - 1</text>
+<rect x="150" y="237" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="238" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<rect x="184" y="237" width="26" height="10" rx="0" fill="#ffffff" stroke="#444" stroke-width="1"/>
+<rect x="193.1" y="238" width="7.8" height="8" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<text x="218" y="248" font-size="11" fill="#444" text-anchor="start">YR-WL</text>
+<text x="260" y="248" font-size="13" fill="#111" text-anchor="start">TCM range input "N"</text>
+<text x="640" y="248" font-size="13" fill="#111" text-anchor="start">closed in N</text>
+<rect x="32" y="258" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="278" font-size="14" fill="#111" text-anchor="start" font-weight="bold">4 - 8</text>
+<rect x="150" y="267" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="268" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<rect x="184" y="267" width="26" height="10" rx="0" fill="#ffffff" stroke="#444" stroke-width="1"/>
+<text x="218" y="278" font-size="11" fill="#444" text-anchor="start">YR-W</text>
+<text x="260" y="278" font-size="13" fill="#111" text-anchor="start">TCM range input "D"</text>
+<text x="640" y="278" font-size="13" fill="#111" text-anchor="start">closed in D (+ sport, +/-)</text>
+<rect x="32" y="288" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="308" font-size="14" fill="#111" text-anchor="start" font-weight="bold">B12-9</text>
+<rect x="150" y="297" width="26" height="10" rx="0" fill="#2ca02c" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="298" width="7.8" height="8" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<text x="184" y="308" font-size="11" fill="#444" text-anchor="start">GL</text>
+<text x="260" y="308" font-size="13" fill="#111" text-anchor="start">Car side: fused ignition feed to reverse lamp circuit</text>
+<text x="640" y="308" font-size="13" fill="#111" text-anchor="start">IG on</text>
+<rect x="32" y="318" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="338" font-size="14" fill="#111" text-anchor="start" font-weight="bold">B12-10</text>
+<rect x="150" y="327" width="26" height="10" rx="0" fill="#8c564b" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="328" width="7.8" height="8" rx="0" fill="#e6c700" stroke="none" stroke-width="0"/>
+<text x="184" y="338" font-size="11" fill="#444" text-anchor="start">BrY</text>
+<text x="260" y="338" font-size="13" fill="#111" text-anchor="start">Car side: to the reverse lamps</text>
+<text x="640" y="338" font-size="13" fill="#111" text-anchor="start">+12 V in R</text>
+<rect x="32" y="348" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="368" font-size="14" fill="#111" text-anchor="start" font-weight="bold">B12-12</text>
+<rect x="150" y="357" width="26" height="10" rx="0" fill="#ffffff" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="358" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<text x="184" y="368" font-size="11" fill="#444" text-anchor="start">WR</text>
+<text x="260" y="368" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Car side: same wire as ECU neutral input B136-31</text>
+<text x="640" y="368" font-size="13" fill="#111" text-anchor="start">~0 V in P/N</text>
+<text x="40" y="408" font-size="12" fill="#333" text-anchor="start">6MT SWAP: cut T3 off the OLD gearbox cord with 15-20 cm of wire and plug it back into B12.</text>
+<text x="40" y="428" font-size="12" fill="#333" text-anchor="start">Wire the clutch-start switch across T3 pins 11/12 and the 6MT reverse switch across pins 9/10 - no cuts to the car harness.</text>
+<text x="30" y="456" font-size="11" fill="#666" text-anchor="start">Drawn for this repo from our own notes and photos. Prove every wire with a meter by cavity number.</text>
+</svg>

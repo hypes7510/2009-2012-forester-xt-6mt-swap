@@ -1,6 +1,10 @@
-# Connectors, pinouts and wire colours: 2009–2012 Forester XT (4EAT) and the 6MT swap
+﻿# Connectors, pinouts and wire colours: 2009–2012 Forester XT (4EAT) and the 6MT swap
 
 Every connector we worked with, with pin numbers and wire colours.
+
+## Harness map: what connects to what
+
+![Harness map](diagrams/harness-map.png)
 
 **Read this first**
 - **Colours** are factory colours at the module end. They can change further along the harness.
@@ -17,11 +21,13 @@ Every connector we worked with, with pin numbers and wire colours.
 
 ## TCM connector B55: sensors, CAN, range switch
 
+![B55](diagrams/B55-TCM-plug.png)
+
 35-way. It has 6 big cavities in one row (2 + gap + 4), which is how you tell it from B54.
 
 | Pin | Function | Colour | Source |
 |---|---|---|---|
-| **18** | **CAN-H (high-speed CAN +)** | **R red** | FSM WI-72, WI-169, 4AT(diag)-13. **In use:** our gateway cut |
+| **18** | **CAN-H (high-speed CAN +)** | **R red** | FSM WI-72, WI-169, 4AT(diag)-13. **In use:** cut + taps to our bypass switch |
 | **17** | **CAN-L (high-speed CAN −)** | **L blue** | Same. **In use** |
 | 1 | Turbine speed sensor signal | R red | FSM WI-74, 4AT(diag)-13 |
 | 2 | Turbine speed sensor return | **G green** | FSM WI-74, rechecked. An older note saying "blue" was **wrong** |
@@ -46,6 +52,8 @@ Every connector we worked with, with pin numbers and wire colours.
 - the rear sensor gives about 2 VAC or more at 12 mph (20 km/h).
 
 ## TCM connector B54: power, grounds, diagnostics
+
+![B54](diagrams/B54-TCM-plug.png)
 
 35-way. It has 7 big cavities in one row (5 + gap + 2).
 
@@ -74,14 +82,18 @@ Photos of both plugs, with notes on telling them apart: `photos/B54_B55_connecto
 
 ## OBD port (DLC) B40: where we tap the CAN bus
 
+![OBD](diagrams/B40-OBD-port.png)
+
 | Pin | Function | Colour | Source |
 |---|---|---|---|
-| **6** | **CAN-H** | R red | FSM WI-169. **In use:** car-side CAN adapter |
+| **6** | **CAN-H** | R red | FSM WI-169. **In use:** car-side CAN adapter's 3-pin terminal |
 | **14** | **CAN-L** | L blue | FSM WI-169. **In use** |
 
 The ECU, ABS/VDC and TCM are all on this same 500 kbit/s high-speed CAN bus.
 
 ## Range-switch plug B12 / T3, on top of the bell housing
+
+![B12/T3](diagrams/B12-T3-range-switch-plug.png)
 
 - **B12** is gray, 12-pin, on the car side.
 - **T3** is black, 12-pin, on the gearbox side. It sits next to the bigger 20-pin B11/T4.
@@ -107,6 +119,8 @@ without cutting the car's harness. Do the same with T4 (gray 20-pin) if you need
 
 ## Inhibitor switch's own plug T7 (side of the gearbox, the harder way in)
 
+![T7](diagrams/T7-inhibitor-switch-plug.png)
+
 | T7 pin | Function |
 |---|---|
 | 1 | Common (YR) |
@@ -119,6 +133,8 @@ without cutting the car's harness. Do the same with T4 (gray 20-pin) if you need
 
 ## ECU (ECM) neutral input: B136 pin 31
 
+![ECU neutral input](diagrams/ECU-neutral-input-B136.png)
+
 - **B136-31 is the WR (white/red) wire.**
 - It's the **same wire as B12-12**. The circuit runs: starter relay output → ECM C31, and → B12-12 → the inhibitor's P/N contacts → B12-11 (WB) → starter solenoid. Source: FSM WI-63.
 - **In P/N** it's pulled to ground through the starter solenoid, so about **0 V**.
@@ -129,12 +145,16 @@ without cutting the car's harness. Do the same with T4 (gray 20-pin) if you need
 
 ## Body module (BIU) and automatic shifter
 
+![BIU and shifter](diagrams/BIU-shifter-and-shift-lock.png)
+
 - The automatic shifter has a **10-pin plug**. It carries the key-release interlock and the BIU's own "P" signal.
 - **After removing the AT shifter:** in the shifter plug, **join red to red and black to blue** (per the swap notes). That keeps the BIU happy, so you don't get a "not in P" key interlock.
 - **Keep a load on the shift-lock solenoid wire**, using the old solenoid or a resistor. Otherwise the BIU sets **B1106** and the AT OIL TEMP light blinks.
 - **Keep the shifter plug pigtail** too, the same idea as T3.
 
 ## 2018 STI 6MT gearbox switches (T9 on the 2015 manual)
+
+![6MT switches](diagrams/6MT-gearbox-switches.png)
 
 | Pins (2015 manual) | Function | Check |
 |---|---|---|
@@ -144,44 +164,29 @@ without cutting the car's harness. Do the same with T4 (gray 20-pin) if you need
 
 **Meter the actual 2018 box before wiring.** Go by what it reads, not the older manual.
 
-## Our gateway joint: Deutsch DT in the TCM CAN line
+## Our rig: CAN wires cut at B55, taps, bypass switch
 
-**Where:** the two CAN wires at B55 (18 red CAN-H, 17 blue CAN-L) are cut, and both cut pairs end in a Deutsch DT plug.
+![Rig wiring](diagrams/rig-wiring-cut-taps-switch.png)
 
-| DT pin | Wire |
-|---|---|
-| 1 | CAN-H, **harness side** (toward ECU, VDC and OBD) |
-| 2 | CAN-L, harness side |
-| 3 | CAN-H, **B55 side** (toward the TCM) |
-| 4 | CAN-L, B55 side |
+- **The cut:** B55-18 (red, CAN-H) and B55-17 (blue, CAN-L) are cut near the TCM plug and joined with **wire taps / splices**. **There is no Deutsch connector on the car today.**
+- **Harness-side ends** go to the bypass switch's **STOCK** side.
+- **TCM-side ends** go to the switch's **COMMON (middle)** contacts.
+- **The switch's LAPTOP side** goes to the TCM-side CAN adapter's **3-pin terminal** (CAN-H, CAN-L, GND).
+- **The car-side adapter's 3-pin terminal** goes to OBD pin 6 (CAN-H), pin 14 (CAN-L) and ground.
+- **Before cutting:** key off. Prove B55-18 ↔ OBD 6 and B55-17 ↔ OBD 14 ≈ 0 Ω, and OBD 6–14 ≈ 60 Ω. **Cut one wire at a time.**
 
-**Parts**
-- **Car side:** DT04-4P receptacle + W4P wedgelock (pins).
-- **Box or switch side:** DT06-4S plug + W4S wedgelock (sockets).
-- **Contacts:** size 16 solid contacts sized for the thin CAN wire (about 0.35–0.5 mm²). Use the matching crimp tool, and seal plugs in any unused cavity.
-- **Loop-back "stock" plug:** a second DT06-4S + W4S with two short jumpers, **1↔3 and 2↔4**. Plugged in, the car is exactly stock.
-
-**Before cutting:** key off. Prove B55-18 ↔ OBD 6 and B55-17 ↔ OBD 14 ≈ 0 Ω, and OBD 6–14 ≈ 60 Ω. **Cut one wire at a time.**
-
-**Gateway box pins** (Gen 1/Gen 2 boards, connector J2) match the DT pins:
-
-| J2 | DT | Wire |
-|---|---|---|
-| J2-1 | 1 | Car-side CAN-H |
-| J2-2 | 2 | Car-side CAN-L |
-| J2-3 | 3 | TCM-side CAN-H |
-| J2-4 | 4 | TCM-side CAN-L |
-
-J2-5 is the shield drain: box end only, and only with shielded cable.
-
+**Future Pico box (optional):** the same cut can end in a Deutsch DT plug instead of loose taps:
+- DT04-4P + W4P on the car, DT06-4S + W4S on the box cable, size 16 solid contacts for 0.35–0.5 mm² wire;
+- pins 1/2 = harness H/L, 3/4 = TCM H/L. These match the box's J2-1…4 (J2-5 = shield drain, box end only);
+- a loop-back DT06-4S with jumpers **1↔3, 2↔4** puts the car back to stock.
 ## Laptop test rig: DPDT bypass switch
 
 The switch is a C&K 7201SYZGE, on-on.
 
-| Switch position | Middle contacts (DT 3/4, the TCM) connect to |
+| Switch position | Middle (COMMON) contacts, the TCM-side ends of the cut, connect to |
 |---|---|
-| **STOCK** | DT 1/2 (the car harness): the TCM is straight on the car, exactly stock |
-| **LAPTOP** | The TCM-side CAN adapter's H/L: the TCM only talks through the laptop |
+| **STOCK** | The harness-side ends (the car bus): the TCM is straight on the car, exactly stock |
+| **LAPTOP** | The TCM-side CAN adapter's 3-pin terminal (H, L, GND): the TCM only talks through the laptop |
 
 **CAN adapters on the rig**
 - **Car side:** at the OBD port, pins 6/14. Its built-in 120 Ω terminator is **OFF**, because the car bus already has both.

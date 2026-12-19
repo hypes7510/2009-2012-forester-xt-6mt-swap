@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1000" height="720" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" fill="#111" text-anchor="start" font-weight="bold">TCM connector B54: power, grounds, diagnostics (35-way, 7 big cavities)</text>
+<text x="30" y="64" font-size="13" fill="#b00" text-anchor="start">View: TCM connector MATING FACE, as the service manual draws it. The harness plug face is the MIRROR image.</text>
+<rect x="40" y="80" width="612" height="250" rx="10" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+<rect x="60" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="89.0" y="120" font-size="14" fill="#111" text-anchor="middle">7</text>
+<rect x="124" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="153.0" y="120" font-size="14" fill="#111" text-anchor="middle">6</text>
+<rect x="188" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="217.0" y="120" font-size="14" fill="#111" text-anchor="middle">5</text>
+<rect x="252" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="281.0" y="120" font-size="14" fill="#111" text-anchor="middle">4</text>
+<rect x="316" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="345.0" y="120" font-size="14" fill="#111" text-anchor="middle">3</text>
+<rect x="418.4" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="421.4" y="134" width="52" height="9" rx="0" fill="#2ca02c" stroke="#444" stroke-width="0.8"/>
+<rect x="439.59999999999997" y="135" width="15.6" height="7" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="418.4" y="100" width="58" height="46" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="447.4" y="120" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">2</text>
+<rect x="482.4" y="100" width="58" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="485.4" y="134" width="52" height="9" rx="0" fill="#2ca02c" stroke="#444" stroke-width="0.8"/>
+<rect x="503.59999999999997" y="135" width="15.6" height="7" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<rect x="482.4" y="100" width="58" height="46" rx="4" fill="none" stroke="#c00" stroke-width="3"/>
+<text x="511.4" y="120" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">1</text>
+<rect x="60" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="75.0" y="180" font-size="12" fill="#111" text-anchor="middle">19</text>
+<rect x="96" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="111.0" y="180" font-size="12" fill="#111" text-anchor="middle">18</text>
+<rect x="132" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="147.0" y="180" font-size="12" fill="#111" text-anchor="middle">17</text>
+<rect x="168" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="183.0" y="180" font-size="12" fill="#111" text-anchor="middle">16</text>
+<rect x="204" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="219.0" y="180" font-size="12" fill="#111" text-anchor="middle">15</text>
+<rect x="240" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="255.0" y="180" font-size="12" fill="#111" text-anchor="middle">14</text>
+<rect x="276" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="291.0" y="180" font-size="12" fill="#111" text-anchor="middle">13</text>
+<rect x="312" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="327.0" y="180" font-size="12" fill="#111" text-anchor="middle">12</text>
+<rect x="348" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="363.0" y="180" font-size="12" fill="#111" text-anchor="middle">11</text>
+<rect x="384" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="399.0" y="180" font-size="12" fill="#111" text-anchor="middle">10</text>
+<rect x="420" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="435.0" y="180" font-size="12" fill="#111" text-anchor="middle">9</text>
+<rect x="456" y="160" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="459" y="182" width="24" height="9" rx="0" fill="#8a2be2" stroke="#444" stroke-width="0.8"/>
+<rect x="467.4" y="183" width="7.199999999999999" height="7" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<rect x="456" y="160" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="471.0" y="180" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">8</text>
+<rect x="60" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="63" y="230" width="24" height="9" rx="0" fill="#e6c700" stroke="#444" stroke-width="0.8"/>
+<rect x="71.4" y="231" width="7.199999999999999" height="7" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="60" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="75.0" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">27</text>
+<rect x="96" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="99" y="230" width="24" height="9" rx="0" fill="#e6c700" stroke="#444" stroke-width="0.8"/>
+<rect x="107.4" y="231" width="7.199999999999999" height="7" rx="0" fill="#222222" stroke="none" stroke-width="0"/>
+<rect x="96" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="111.0" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">26</text>
+<rect x="153.6" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="156.6" y="230" width="24" height="9" rx="0" fill="#e6c700" stroke="#444" stroke-width="0.8"/>
+<rect x="165.0" y="231" width="7.199999999999999" height="7" rx="0" fill="#2ca02c" stroke="none" stroke-width="0"/>
+<rect x="153.6" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="168.6" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">25</text>
+<rect x="189.6" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="204.6" y="228" font-size="12" fill="#111" text-anchor="middle">24</text>
+<rect x="247.2" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="250.2" y="230" width="24" height="9" rx="0" fill="#ff7fbf" stroke="#444" stroke-width="0.8"/>
+<rect x="258.59999999999997" y="231" width="7.199999999999999" height="7" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<rect x="247.2" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="262.2" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">23</text>
+<rect x="283.2" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="286.2" y="230" width="24" height="9" rx="0" fill="#ff7fbf" stroke="#444" stroke-width="0.8"/>
+<rect x="294.59999999999997" y="231" width="7.199999999999999" height="7" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="283.2" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="298.2" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">22</text>
+<rect x="319.2" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="322.2" y="230" width="24" height="9" rx="0" fill="#ff8c1a" stroke="#444" stroke-width="0.8"/>
+<rect x="330.59999999999997" y="231" width="7.199999999999999" height="7" rx="0" fill="#2ca02c" stroke="none" stroke-width="0"/>
+<rect x="319.2" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="334.2" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">21</text>
+<rect x="355.2" y="208" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="358.2" y="230" width="24" height="9" rx="0" fill="#ff8c1a" stroke="#444" stroke-width="0.8"/>
+<rect x="355.2" y="208" width="30" height="34" rx="4" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="370.2" y="228" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">20</text>
+<rect x="60" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="75.0" y="276" font-size="12" fill="#111" text-anchor="middle">35</text>
+<rect x="96" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="111.0" y="276" font-size="12" fill="#111" text-anchor="middle">34</text>
+<rect x="153.6" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="168.6" y="276" font-size="12" fill="#111" text-anchor="middle">33</text>
+<rect x="189.6" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="204.6" y="276" font-size="12" fill="#111" text-anchor="middle">32</text>
+<rect x="247.2" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="262.2" y="276" font-size="12" fill="#111" text-anchor="middle">31</text>
+<rect x="283.2" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="298.2" y="276" font-size="12" fill="#111" text-anchor="middle">30</text>
+<rect x="319.2" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="334.2" y="276" font-size="12" fill="#111" text-anchor="middle">29</text>
+<rect x="355.2" y="256" width="30" height="34" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="370.2" y="276" font-size="12" fill="#111" text-anchor="middle">28</text>
+<text x="40" y="372" font-size="14" fill="#111" text-anchor="start" font-weight="bold">Pins we use or know (colour at the TCM end):</text>
+<rect x="40" y="387" width="26" height="10" rx="0" fill="#2ca02c" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="388" width="7.8" height="8" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<text x="74" y="396" font-size="12" fill="#b00" text-anchor="start" font-weight="bold"> 1  GL   IG supply, fuse 12 (gateway box power)</text>
+<rect x="40" y="411" width="26" height="10" rx="0" fill="#2ca02c" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="412" width="7.8" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="74" y="420" font-size="12" fill="#111" text-anchor="start"> 2  GW   IG supply</text>
+<rect x="40" y="435" width="26" height="10" rx="0" fill="#8a2be2" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="436" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<text x="74" y="444" font-size="12" fill="#111" text-anchor="start"> 8  VR   SSM K-line diagnostics (not CAN)</text>
+<rect x="40" y="459" width="26" height="10" rx="0" fill="#ff8c1a" stroke="#444" stroke-width="1"/>
+<text x="74" y="468" font-size="12" fill="#111" text-anchor="start">20  Or   Ground</text>
+<rect x="40" y="483" width="26" height="10" rx="0" fill="#ff8c1a" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="484" width="7.8" height="8" rx="0" fill="#2ca02c" stroke="none" stroke-width="0"/>
+<text x="74" y="492" font-size="12" fill="#111" text-anchor="start">21  OrG  Ground</text>
+<rect x="40" y="507" width="26" height="10" rx="0" fill="#ff7fbf" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="508" width="7.8" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="74" y="516" font-size="12" fill="#111" text-anchor="start">22  PW   Ground</text>
+<rect x="40" y="531" width="26" height="10" rx="0" fill="#ff7fbf" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="532" width="7.8" height="8" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<text x="74" y="540" font-size="12" fill="#111" text-anchor="start">23  PL   Ground</text>
+<rect x="40" y="555" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="49.1" y="556" width="7.8" height="8" rx="0" fill="#2ca02c" stroke="none" stroke-width="0"/>
+<text x="74" y="564" font-size="12" fill="#111" text-anchor="start">25  YG   Battery backup</text>
+<rect x="510" y="387" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="519.1" y="388" width="7.8" height="8" rx="0" fill="#222222" stroke="none" stroke-width="0"/>
+<text x="544" y="396" font-size="12" fill="#111" text-anchor="start">26  YB   Battery backup</text>
+<rect x="510" y="411" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="519.1" y="412" width="7.8" height="8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="544" y="420" font-size="12" fill="#111" text-anchor="start">27  YW   Battery backup</text>
+<text x="30" y="688" font-size="12" fill="#333" text-anchor="start">Tell them apart: B54 has 7 big cavities in its big row (5 + gap + 2); B55 has 6 (2 + gap + 4).</text>
+<text x="30" y="706" font-size="11" fill="#666" text-anchor="start">Drawn for this repo from our own notes and photos. Prove every wire with a meter by cavity number.</text>
+</svg>

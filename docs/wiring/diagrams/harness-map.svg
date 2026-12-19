@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1400" height="900" fill="#ffffff"/>
+<text x="30" y="40" font-size="20" fill="#111" text-anchor="start" font-weight="bold">Harness map: 2010 Forester XT, what connects to what (CAN, TCM, range switch, 6MT swap wiring)</text>
+<text x="30" y="64" font-size="13" fill="#b00" text-anchor="start">Solid = factory wiring today.  Dashed = planned for the 6MT swap.  Red/blue pair = high-speed CAN (500 kbit/s).</text>
+<line x1="80" y1="170" x2="1320" y2="170" stroke="#d62728" stroke-width="4"/>
+<line x1="80" y1="180" x2="1320" y2="180" stroke="#1f5fd6" stroke-width="4"/>
+<text x="1325" y="174" font-size="11" fill="#d62728" text-anchor="start">CAN-H</text>
+<text x="1325" y="188" font-size="11" fill="#1f5fd6" text-anchor="start">CAN-L</text>
+<rect x="90" y="200" width="210" height="86" rx="8" fill="#eef3ff" stroke="#335" stroke-width="2"/>
+<text x="100" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="bold">ECU (ECM)</text>
+<text x="100" y="242" font-size="11" fill="#111" text-anchor="start">B136: 0x410/411/412/600/601</text>
+<text x="100" y="259" font-size="11" fill="#111" text-anchor="start">B136-31 neutral input (WR)</text>
+<text x="100" y="276" font-size="11" fill="#111" text-anchor="start">B136-15 AT/MT ID - leave</text>
+<line x1="195" y1="180" x2="195" y2="200" stroke="#555" stroke-width="2"/>
+<rect x="330" y="200" width="210" height="86" rx="8" fill="#eef3ff" stroke="#335" stroke-width="2"/>
+<text x="340" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="bold">ABS / VDC</text>
+<text x="340" y="242" font-size="11" fill="#111" text-anchor="start">0x501/511/512/513</text>
+<text x="340" y="259" font-size="11" fill="#111" text-anchor="start">Needs TCM msgs, else C0044</text>
+<text x="340" y="276" font-size="11" fill="#111" text-anchor="start">ABS + VDC off</text>
+<line x1="435" y1="180" x2="435" y2="200" stroke="#555" stroke-width="2"/>
+<rect x="560" y="200" width="210" height="86" rx="8" fill="#eef3ff" stroke="#335" stroke-width="2"/>
+<text x="570" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="bold">BIU (body)</text>
+<text x="570" y="242" font-size="11" fill="#111" text-anchor="start">0x514 / 0x620</text>
+<text x="570" y="259" font-size="11" fill="#111" text-anchor="start">Own "P" wire from shifter</text>
+<text x="570" y="276" font-size="11" fill="#111" text-anchor="start">U1222 without TCM</text>
+<line x1="665" y1="180" x2="665" y2="200" stroke="#555" stroke-width="2"/>
+<rect x="790" y="200" width="210" height="86" rx="8" fill="#eef3ff" stroke="#335" stroke-width="2"/>
+<text x="800" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="bold">Cluster</text>
+<text x="800" y="242" font-size="11" fill="#111" text-anchor="start">Gear letter from TCM CAN</text>
+<text x="800" y="259" font-size="11" fill="#111" text-anchor="start">Blank without TCM</text>
+<text x="800" y="276" font-size="11" fill="#111" text-anchor="start"></text>
+<line x1="895" y1="180" x2="895" y2="200" stroke="#555" stroke-width="2"/>
+<rect x="1020" y="200" width="210" height="86" rx="8" fill="#eef3ff" stroke="#335" stroke-width="2"/>
+<text x="1030" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="bold">OBD port B40</text>
+<text x="1030" y="242" font-size="11" fill="#111" text-anchor="start">pin 6 CAN-H (red)</text>
+<text x="1030" y="259" font-size="11" fill="#111" text-anchor="start">pin 14 CAN-L (blue)</text>
+<text x="1030" y="276" font-size="11" fill="#111" text-anchor="start">car-side CAN adapter here</text>
+<line x1="1125" y1="180" x2="1125" y2="200" stroke="#555" stroke-width="2"/>
+<rect x="1060" y="330" width="300" height="120" rx="8" fill="#fff3e6" stroke="#335" stroke-width="2"/>
+<text x="1070" y="352" font-size="14" fill="#111" text-anchor="start" font-weight="bold">TCM (under dash)</text>
+<text x="1070" y="372" font-size="11" fill="#111" text-anchor="start">B55-18 CAN-H red, B55-17 CAN-L blue</text>
+<text x="1070" y="389" font-size="11" fill="#111" text-anchor="start">B55: speed sensors, ATF temp, range</text>
+<text x="1070" y="406" font-size="11" fill="#111" text-anchor="start">B54-1 IG (fuse 12), grounds, K-line</text>
+<text x="1070" y="423" font-size="11" fill="#111" text-anchor="start">Sends 0x420 / 0x421 / 0x422 every 10 ms</text>
+<rect x="1060" y="490" width="300" height="110" rx="8" fill="#fff9d6" stroke="#335" stroke-width="2"/>
+<text x="1070" y="512" font-size="14" fill="#111" text-anchor="start" font-weight="bold">CAN cut at B55-18/17 + bypass switch</text>
+<text x="1070" y="532" font-size="11" fill="#111" text-anchor="start">Harness ends -&gt; STOCK side</text>
+<text x="1070" y="549" font-size="11" fill="#111" text-anchor="start">TCM ends -&gt; switch COMMON</text>
+<text x="1070" y="566" font-size="11" fill="#111" text-anchor="start">LAPTOP side -&gt; TCM-side adapter</text>
+<text x="1070" y="583" font-size="11" fill="#111" text-anchor="start">(future Pico box: optional DT plug)</text>
+<line x1="1300" y1="180" x2="1300" y2="330" stroke="#555" stroke-width="2"/>
+<text x="1294" y="312" font-size="11" fill="#111" text-anchor="end">via the cut + switch</text>
+<line x1="1210" y1="450" x2="1210" y2="490" stroke="#555" stroke-width="2"/>
+<rect x="1060" y="640" width="300" height="100" rx="8" fill="#e9ffe9" stroke="#335" stroke-width="2"/>
+<text x="1070" y="662" font-size="14" fill="#111" text-anchor="start" font-weight="bold">Gateway (laptop rig / Pico box)</text>
+<text x="1070" y="682" font-size="11" fill="#111" text-anchor="start">Car side = OBD 6/14 adapter, term. OFF</text>
+<text x="1070" y="699" font-size="11" fill="#111" text-anchor="start">TCM side = switch LAPTOP, term. ON</text>
+<text x="1070" y="716" font-size="11" fill="#111" text-anchor="start">Forward / mirror / stand-in</text>
+<text x="1070" y="733" font-size="11" fill="#111" text-anchor="start">Switch on STOCK = car is stock</text>
+<line x1="1210" y1="600" x2="1210" y2="640" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<rect x="80" y="360" width="330" height="150" rx="8" fill="#f0f0f0" stroke="#335" stroke-width="2"/>
+<text x="90" y="382" font-size="14" fill="#111" text-anchor="start" font-weight="bold">Range-switch plug B12 / T3 (bell housing)</text>
+<text x="90" y="402" font-size="11" fill="#111" text-anchor="start">11-12 (BW-BY) starter interlock, P/N</text>
+<text x="90" y="419" font-size="11" fill="#111" text-anchor="start">9-10 (LW-L) reverse lights, R</text>
+<text x="90" y="436" font-size="11" fill="#111" text-anchor="start">4-3/2/1/8 (YR-..) TCM P/R/N/D</text>
+<text x="90" y="453" font-size="11" fill="#111" text-anchor="start">B12-12 = WR = ECU B136-31</text>
+<text x="90" y="470" font-size="11" fill="#111" text-anchor="start">T7 = the switch's own 9-pin plug</text>
+<rect x="80" y="560" width="330" height="100" rx="8" fill="#f0f0f0" stroke="#335" stroke-width="2"/>
+<text x="90" y="582" font-size="14" fill="#111" text-anchor="start" font-weight="bold">Starter relay / solenoid</text>
+<text x="90" y="602" font-size="11" fill="#111" text-anchor="start">WR wire: relay out -&gt; ECU C31 + B12-12</text>
+<text x="90" y="619" font-size="11" fill="#111" text-anchor="start">P/N contacts -&gt; B12-11 (WB) -&gt; solenoid</text>
+<text x="90" y="636" font-size="11" fill="#111" text-anchor="start">P/N = ~0 V on B136-31</text>
+<line x1="245" y1="510" x2="245" y2="560" stroke="#555" stroke-width="2"/>
+<line x1="195" y1="286" x2="195" y2="360" stroke="#555" stroke-width="2"/>
+<text x="200" y="330" font-size="11" fill="#111" text-anchor="start">B136-31 (WR)</text>
+<rect x="470" y="360" width="260" height="100" rx="8" fill="#f0f0f0" stroke="#335" stroke-width="2"/>
+<text x="480" y="382" font-size="14" fill="#111" text-anchor="start" font-weight="bold">Reverse lamps</text>
+<text x="480" y="402" font-size="11" fill="#111" text-anchor="start">B12-9 GL fused IG</text>
+<text x="480" y="419" font-size="11" fill="#111" text-anchor="start">B12-10 BrY to lamps</text>
+<text x="480" y="436" font-size="11" fill="#111" text-anchor="start">closed in R by the switch</text>
+<line x1="410" y1="400" x2="470" y2="400" stroke="#555" stroke-width="2"/>
+<rect x="470" y="500" width="260" height="110" rx="8" fill="#f0f0f0" stroke="#335" stroke-width="2"/>
+<text x="480" y="522" font-size="14" fill="#111" text-anchor="start" font-weight="bold">TCM range inputs</text>
+<text x="480" y="542" font-size="11" fill="#111" text-anchor="start">B55-14 RG  P</text>
+<text x="480" y="559" font-size="11" fill="#111" text-anchor="start">B55-13 WG  R</text>
+<text x="480" y="576" font-size="11" fill="#111" text-anchor="start">B55-11 BG  N</text>
+<text x="480" y="593" font-size="11" fill="#111" text-anchor="start">B55-10 LG  D</text>
+<line x1="410" y1="470" x2="470" y2="540" stroke="#555" stroke-width="2"/>
+<line x1="730" y1="555" x2="1060" y2="400" stroke="#555" stroke-width="2"/>
+<rect x="80" y="720" width="420" height="140" rx="8" fill="#fffbe6" stroke="#335" stroke-width="2"/>
+<text x="90" y="742" font-size="14" fill="#111" text-anchor="start" font-weight="bold">6MT swap: planned wiring (dashed)</text>
+<text x="90" y="762" font-size="11" fill="#111" text-anchor="start">Clutch-start switch -&gt; T3 pins 11/12 (old plug kept)</text>
+<text x="90" y="779" font-size="11" fill="#111" text-anchor="start">6MT reverse switch (T9 3-6) -&gt; T3 pins 9/10</text>
+<text x="90" y="796" font-size="11" fill="#111" text-anchor="start">6MT neutral switch (T9 2-5) -&gt; neutral logic / stand-in N</text>
+<text x="90" y="813" font-size="11" fill="#111" text-anchor="start">DCCD coil (T9 1-4) -&gt; standalone DCCD controller</text>
+<text x="90" y="830" font-size="11" fill="#111" text-anchor="start">Shift-lock wire: keep a load; shifter plug R-R, B-L</text>
+<line x1="290" y1="720" x2="290" y2="660" stroke="#a60" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="500" y1="790" x2="1060" y2="700" stroke="#a60" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="570" y="805" font-size="11" fill="#a60" text-anchor="start">stand-in reports N / R / gear from the 6MT switches</text>
+<rect x="560" y="650" width="260" height="70" rx="8" fill="#f0f0f0" stroke="#335" stroke-width="2"/>
+<text x="570" y="672" font-size="14" fill="#111" text-anchor="start" font-weight="bold">BIU / AT shifter 10-pin plug</text>
+<text x="570" y="692" font-size="11" fill="#111" text-anchor="start">Join red-red and black-blue after the</text>
+<text x="570" y="709" font-size="11" fill="#111" text-anchor="start">shifter comes out; load on shift lock</text>
+<line x1="750" y1="286" x2="750" y2="650" stroke="#555" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="30" y="886" font-size="11" fill="#666" text-anchor="start">Drawn for this repo from our own notes and photos. Prove every wire with a meter by cavity number.  Details and colours: docs/wiring/CONNECTORS-AND-PINOUTS.md</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="390" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" fill="#111" text-anchor="start" font-weight="bold">Inhibitor (range) switch plug T7, 9-pin, on the side of the 4EAT</text>
+<text x="30" y="64" font-size="13" fill="#b00" text-anchor="start">The harder way in (centre exhaust pipe off). Same signals as B12/T3.</text>
+<text x="40" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Pins</text>
+<text x="150" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Wire</text>
+<text x="260" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Function</text>
+<text x="640" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Closed / state</text>
+<rect x="32" y="108" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="128" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1</text>
+<rect x="150" y="117" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
+<rect x="159.1" y="118" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<text x="184" y="128" font-size="11" fill="#444" text-anchor="start">YR</text>
+<text x="260" y="128" font-size="13" fill="#111" text-anchor="start">Common for the range contacts</text>
+<text x="640" y="128" font-size="13" fill="#111" text-anchor="start">-</text>
+<rect x="32" y="138" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="158" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 2</text>
+<text x="260" y="158" font-size="13" fill="#111" text-anchor="start">P</text>
+<text x="640" y="158" font-size="13" fill="#111" text-anchor="start">closed in P</text>
+<rect x="32" y="168" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="188" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 5</text>
+<text x="260" y="188" font-size="13" fill="#111" text-anchor="start">R</text>
+<text x="640" y="188" font-size="13" fill="#111" text-anchor="start">closed in R</text>
+<rect x="32" y="198" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="218" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 3</text>
+<text x="260" y="218" font-size="13" fill="#111" text-anchor="start">N</text>
+<text x="640" y="218" font-size="13" fill="#111" text-anchor="start">closed in N</text>
+<rect x="32" y="228" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="248" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 4</text>
+<text x="260" y="248" font-size="13" fill="#111" text-anchor="start">D</text>
+<text x="640" y="248" font-size="13" fill="#111" text-anchor="start">closed in D</text>
+<rect x="32" y="258" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="278" font-size="14" fill="#111" text-anchor="start" font-weight="bold">9 - 6</text>
+<text x="260" y="278" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Starter interlock</text>
+<text x="640" y="278" font-size="13" fill="#111" text-anchor="start">closed in P/N</text>
+<rect x="32" y="288" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="308" font-size="14" fill="#111" text-anchor="start" font-weight="bold">8 - 7</text>
+<text x="260" y="308" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Reverse lights</text>
+<text x="640" y="308" font-size="13" fill="#111" text-anchor="start">closed in R</text>
+<text x="40" y="348" font-size="12" fill="#333" text-anchor="start">Pin numbers per the service manual switch test; check the numbers moulded on the housing.</text>
+<text x="30" y="376" font-size="11" fill="#666" text-anchor="start">Drawn for this repo from our own notes and photos. Prove every wire with a meter by cavity number.</text>
+</svg>
