@@ -149,6 +149,10 @@ The subaruforester.org thread **[2009 - 6 Speed Transmission swap details](https
 
 If you're doing a similar swap or want more information, **I'm happy to help.** Open an Issue or a Discussion on this repo and ask away: parts fitment, the CAN decoding, the gateway, logs, anything in here.
 
+## Licence
+
+Our own code, docs and data are **MIT** (see [LICENSE](LICENSE)). The modified RomRaider code stays **GPL v2**, like RomRaider; the Cobb Accessport maps belong to their authors.
+
 ## Credits
 
 - Built by the car's owner, with AI assistants: Claude (Anthropic) on the desktop and the laptop, and Codex (OpenAI).
