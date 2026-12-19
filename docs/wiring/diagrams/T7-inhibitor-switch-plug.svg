@@ -1,74 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="548" viewBox="0 0 900 548" font-family="Segoe UI, Arial, sans-serif">
-<rect width="900" height="548" fill="#ffffff"/>
-<text x="30" y="40" font-size="22" fill="#111" text-anchor="start" font-weight="bold">Inhibitor (range) switch plug T7, 9-pin, on the side of the 4EAT</text>
-<text x="30" y="64" font-size="13" fill="#b00" text-anchor="start">The harder way in (centre exhaust pipe off). Same signals as B12/T3.</text>
-<text x="40" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Pins</text>
-<text x="150" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Wire</text>
-<text x="260" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Function</text>
-<text x="640" y="100" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Closed / state</text>
-<rect x="32" y="108" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="128" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1</text>
-<rect x="150" y="117" width="26" height="10" rx="0" fill="#e6c700" stroke="#444" stroke-width="1"/>
-<rect x="159.1" y="118" width="7.8" height="8" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
-<text x="184" y="128" font-size="11" fill="#444" text-anchor="start">YR</text>
-<text x="260" y="128" font-size="13" fill="#111" text-anchor="start">Common for the range contacts</text>
-<text x="640" y="128" font-size="13" fill="#111" text-anchor="start">-</text>
-<rect x="32" y="138" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="158" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 2</text>
-<text x="260" y="158" font-size="13" fill="#111" text-anchor="start">P</text>
-<text x="640" y="158" font-size="13" fill="#111" text-anchor="start">closed in P</text>
-<rect x="32" y="168" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="188" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 5</text>
-<text x="260" y="188" font-size="13" fill="#111" text-anchor="start">R</text>
-<text x="640" y="188" font-size="13" fill="#111" text-anchor="start">closed in R</text>
-<rect x="32" y="198" width="836" height="26" rx="0" fill="#f7f7f7" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="218" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 3</text>
-<text x="260" y="218" font-size="13" fill="#111" text-anchor="start">N</text>
-<text x="640" y="218" font-size="13" fill="#111" text-anchor="start">closed in N</text>
-<rect x="32" y="228" width="836" height="26" rx="0" fill="#ffffff" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="248" font-size="14" fill="#111" text-anchor="start" font-weight="bold">1 - 4</text>
-<text x="260" y="248" font-size="13" fill="#111" text-anchor="start">D</text>
-<text x="640" y="248" font-size="13" fill="#111" text-anchor="start">closed in D</text>
-<rect x="32" y="258" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="278" font-size="14" fill="#111" text-anchor="start" font-weight="bold">9 - 6</text>
-<text x="260" y="278" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Starter interlock</text>
-<text x="640" y="278" font-size="13" fill="#111" text-anchor="start">closed in P/N</text>
-<rect x="32" y="288" width="836" height="26" rx="0" fill="#fff3f3" stroke="#ddd" stroke-width="1"/>
-<text x="40" y="308" font-size="14" fill="#111" text-anchor="start" font-weight="bold">8 - 7</text>
-<text x="260" y="308" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Reverse lights</text>
-<text x="640" y="308" font-size="13" fill="#111" text-anchor="start">closed in R</text>
-<text x="40" y="348" font-size="12" fill="#333" text-anchor="start">Pin numbers per the service manual switch test; check the numbers moulded on the housing.</text>
-<text x="40" y="388" font-size="14" fill="#111" text-anchor="start" font-weight="bold">T7 (black) face</text>
-<text x="40" y="406" font-size="11" fill="#b00" text-anchor="start">Mating face as the manual draws it. The mating half is the mirror image.</text>
-<rect x="32" y="416" width="216" height="100" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
-<rect x="40" y="424" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<rect x="43" y="449" width="28" height="7" rx="0" fill="#e6c700" stroke="#444" stroke-width="0.6"/>
-<rect x="52.8" y="450" width="8.4" height="5" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
-<text x="57.0" y="443" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">1</text>
-<rect x="80" y="424" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="97.0" y="443" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">2</text>
-<rect x="120" y="424" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="137.0" y="443" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">3</text>
-<rect x="160" y="424" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="177.0" y="443" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">4</text>
-<rect x="200" y="424" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="217.0" y="443" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">5</text>
-<rect x="40" y="468" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="57.0" y="487" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">6</text>
-<rect x="80" y="468" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="97.0" y="487" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">7</text>
-<rect x="120" y="468" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="137.0" y="487" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">8</text>
-<rect x="160" y="468" width="34" height="36" rx="3" fill="#fff" stroke="#c00" stroke-width="3"/>
-<text x="177.0" y="487" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">9</text>
-<text x="280" y="438" font-size="12" fill="#111" text-anchor="start"> 1  YR   common</text>
-<text x="280" y="456" font-size="12" fill="#111" text-anchor="start"> 2       P</text>
-<text x="280" y="474" font-size="12" fill="#111" text-anchor="start"> 3       N</text>
-<text x="280" y="492" font-size="12" fill="#111" text-anchor="start"> 4       D</text>
-<text x="280" y="510" font-size="12" fill="#111" text-anchor="start"> 5       R</text>
-<text x="280" y="528" font-size="12" fill="#111" text-anchor="start"> 6       starter</text>
-<text x="280" y="546" font-size="12" fill="#111" text-anchor="start"> 7       reverse lamps</text>
-<text x="280" y="564" font-size="12" fill="#111" text-anchor="start"> 8       reverse lamps</text>
-<text x="280" y="582" font-size="12" fill="#111" text-anchor="start"> 9       starter</text>
-<text x="30" y="534" font-size="11" fill="#666" text-anchor="start">Drawn for this repo from our own notes and photos. Prove every wire with a meter by cavity number.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="422" viewBox="0 0 1000 422" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1000" height="422" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" fill="#111" text-anchor="start" font-weight="bold">Inhibitor switch plug T7 (BLACK, 9-pin, side of the 4EAT): every pin</text>
+<text x="30" y="66" font-size="13" fill="#b00" text-anchor="start">View: T7 face as the wiring diagram draws it.</text>
+<rect x="40" y="95" width="170" height="76" rx="0" fill="#e3d2f5" stroke="#111" stroke-width="1.4"/>
+<text x="46" y="113" font-size="15" fill="#111" text-anchor="start" font-weight="bold">1</text>
+<rect x="176" y="101" width="28" height="11" rx="0" fill="#e6c700" stroke="#333" stroke-width="0.8"/>
+<rect x="186" y="102" width="8" height="9" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<text x="46" y="131" font-size="12" fill="#111" text-anchor="start" font-weight="bold">YR</text>
+<text x="46" y="147" font-size="11" fill="#222" text-anchor="start">common (ground)</text>
+<rect x="210" y="95" width="170" height="76" rx="0" fill="#cfe0ff" stroke="#111" stroke-width="1.4"/>
+<text x="216" y="113" font-size="15" fill="#111" text-anchor="start" font-weight="bold">2</text>
+<rect x="346" y="101" width="28" height="11" rx="0" fill="#2ca02c" stroke="#333" stroke-width="0.8"/>
+<rect x="356" y="102" width="8" height="9" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="216" y="131" font-size="12" fill="#111" text-anchor="start" font-weight="bold">GW</text>
+<text x="216" y="147" font-size="11" fill="#222" text-anchor="start">P</text>
+<rect x="380" y="95" width="170" height="76" rx="0" fill="#cfe0ff" stroke="#111" stroke-width="1.4"/>
+<text x="386" y="113" font-size="15" fill="#111" text-anchor="start" font-weight="bold">3</text>
+<rect x="516" y="101" width="28" height="11" rx="0" fill="#ffffff" stroke="#333" stroke-width="0.8"/>
+<rect x="526" y="102" width="8" height="9" rx="0" fill="#1f5fd6" stroke="none" stroke-width="0"/>
+<text x="386" y="131" font-size="12" fill="#111" text-anchor="start" font-weight="bold">WL</text>
+<text x="386" y="147" font-size="11" fill="#222" text-anchor="start">N</text>
+<rect x="550" y="95" width="170" height="76" rx="0" fill="#cfe0ff" stroke="#111" stroke-width="1.4"/>
+<text x="556" y="113" font-size="15" fill="#111" text-anchor="start" font-weight="bold">4</text>
+<rect x="686" y="101" width="28" height="11" rx="0" fill="#ffffff" stroke="#333" stroke-width="0.8"/>
+<text x="556" y="131" font-size="12" fill="#111" text-anchor="start" font-weight="bold">W</text>
+<text x="556" y="147" font-size="11" fill="#222" text-anchor="start">D</text>
+<rect x="720" y="95" width="170" height="76" rx="0" fill="#cfe0ff" stroke="#111" stroke-width="1.4"/>
+<text x="726" y="113" font-size="15" fill="#111" text-anchor="start" font-weight="bold">5</text>
+<rect x="856" y="101" width="28" height="11" rx="0" fill="#ffffff" stroke="#333" stroke-width="0.8"/>
+<rect x="866" y="102" width="8" height="9" rx="0" fill="#d62728" stroke="none" stroke-width="0"/>
+<text x="726" y="131" font-size="12" fill="#111" text-anchor="start" font-weight="bold">WR</text>
+<text x="726" y="147" font-size="11" fill="#222" text-anchor="start">R</text>
+<rect x="40" y="171" width="170" height="76" rx="0" fill="#ffd8a8" stroke="#111" stroke-width="1.4"/>
+<text x="46" y="189" font-size="15" fill="#111" text-anchor="start" font-weight="bold">6</text>
+<rect x="176" y="177" width="28" height="11" rx="0" fill="#222222" stroke="#333" stroke-width="0.8"/>
+<rect x="186" y="178" width="8" height="9" rx="0" fill="#e6c700" stroke="none" stroke-width="0"/>
+<text x="46" y="207" font-size="12" fill="#111" text-anchor="start" font-weight="bold">BY</text>
+<text x="46" y="223" font-size="11" fill="#222" text-anchor="start">starter interlock</text>
+<rect x="210" y="171" width="170" height="76" rx="0" fill="#c9f2d4" stroke="#111" stroke-width="1.4"/>
+<text x="216" y="189" font-size="15" fill="#111" text-anchor="start" font-weight="bold">7</text>
+<rect x="346" y="177" width="28" height="11" rx="0" fill="#1f5fd6" stroke="#333" stroke-width="0.8"/>
+<text x="216" y="207" font-size="12" fill="#111" text-anchor="start" font-weight="bold">L</text>
+<text x="216" y="223" font-size="11" fill="#222" text-anchor="start">reverse lights</text>
+<rect x="380" y="171" width="170" height="76" rx="0" fill="#c9f2d4" stroke="#111" stroke-width="1.4"/>
+<text x="386" y="189" font-size="15" fill="#111" text-anchor="start" font-weight="bold">8</text>
+<rect x="516" y="177" width="28" height="11" rx="0" fill="#1f5fd6" stroke="#333" stroke-width="0.8"/>
+<rect x="526" y="178" width="8" height="9" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="386" y="207" font-size="12" fill="#111" text-anchor="start" font-weight="bold">LW</text>
+<text x="386" y="223" font-size="11" fill="#222" text-anchor="start">reverse lights</text>
+<rect x="550" y="171" width="170" height="76" rx="0" fill="#ffd8a8" stroke="#111" stroke-width="1.4"/>
+<text x="556" y="189" font-size="15" fill="#111" text-anchor="start" font-weight="bold">9</text>
+<rect x="686" y="177" width="28" height="11" rx="0" fill="#222222" stroke="#333" stroke-width="0.8"/>
+<rect x="696" y="178" width="8" height="9" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="556" y="207" font-size="12" fill="#111" text-anchor="start" font-weight="bold">BW</text>
+<text x="556" y="223" font-size="11" fill="#222" text-anchor="start">starter interlock</text>
+<rect x="40" y="268" width="18" height="16" rx="0" fill="#e3d2f5" stroke="#333" stroke-width="1"/>
+<text x="64" y="281" font-size="12" fill="#111" text-anchor="start">ground</text>
+<rect x="215" y="268" width="18" height="16" rx="0" fill="#cfe0ff" stroke="#333" stroke-width="1"/>
+<text x="239" y="281" font-size="12" fill="#111" text-anchor="start">range / gear signal</text>
+<rect x="390" y="268" width="18" height="16" rx="0" fill="#c9f2d4" stroke="#333" stroke-width="1"/>
+<text x="414" y="281" font-size="12" fill="#111" text-anchor="start">reverse lights</text>
+<rect x="565" y="268" width="18" height="16" rx="0" fill="#ffd8a8" stroke="#333" stroke-width="1"/>
+<text x="589" y="281" font-size="12" fill="#111" text-anchor="start">starter / neutral</text>
+<rect x="740" y="268" width="18" height="16" rx="0" fill="#d9d9d9" stroke="#333" stroke-width="1"/>
+<text x="764" y="281" font-size="12" fill="#111" text-anchor="start">not used</text>
+<text x="40" y="335" font-size="12" fill="#333" text-anchor="start">Common is pin 1. Starter pair 6-9 (P/N), reverse pair 7-8 (R).</text>
+<text x="30" y="408" font-size="11" fill="#666" text-anchor="start">Drawn for this repo from our own notes and photos. Prove every wire with a meter by cavity number.</text>
 </svg>

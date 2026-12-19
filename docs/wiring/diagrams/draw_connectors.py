@@ -102,42 +102,53 @@ def legend(c, x, y, items):
         c.text(x + 34, y + i * 18, f'{code:<4} {label}', size=12)
 
 
+def manual_face(c, x0, y0, rows, marks, u=40, h=34):
+    """Draw a connector face in service-manual style: touching cells, wide cells where the manual has them.
+    rows: [(start, [(pin|None, width), ...]), ...] in cell units. marks: pin -> (colour code, label)."""
+    minx = min(r[0] for r in rows)
+    for ri, (start, cells) in enumerate(rows):
+        x = x0 + (start - minx) * u
+        y = y0 + ri * h
+        for pin, w in cells:
+            if pin is not None:
+                m = marks.get(pin)
+                fill = '#fff'
+                if m:
+                    base, stripe = split_code(m[0]) if m[0] else (None, None)
+                    fill = '#ffe9a8'
+                c.rect(x, y, w * u, h, fill=fill, stroke='#111', sw=1.3)
+                if m and m[0]:
+                    c.rect(x + 4, y + h - 9, w * u - 8, 6, fill=WIRE.get(base, '#ccc'), stroke='#444', sw=0.5)
+                    if stripe:
+                        c.rect(x + 4 + (w * u - 8) * 0.35, y + h - 8, (w * u - 8) * 0.3, 4, fill=WIRE.get(stripe, '#ccc'), stroke='none', sw=0)
+                c.text(x + w * u / 2, y + h / 2 + 3, str(pin), size=13, anchor='middle', bold=bool(m))
+            x += w * u
+    return y0 + len(rows) * h
+
+
+# Face shapes measured from the wiring-diagram connector drawings (harness plug face).
+SHAPE_35_B55 = [(0.5, [(1, 1.5), (2, 1.5), (3, 1.5), (4, 1.5), (None, 1.0), (5, 1.5), (6, 1.5)]),
+                (0.5, [(p, 1) for p in range(7, 17)]),
+                (-0.5, [(p, 1) for p in range(17, 28)]),
+                (-0.5, [(28, 1), (29, 1), (30, 1), (None, 3), (31, 1), (32, 1), (33, 1), (34, 1), (35, 1)])]
+SHAPE_35_B54 = [(-0.5, [(1, 1.5), (2, 1.5), (None, 1.5), (3, 1.5), (4, 1.5), (5, 1.5), (6, 1.5), (7, 1.5)]),
+                (-0.5, [(p, 1) for p in range(8, 20)]),
+                (-0.5, [(20, 1), (21, 1), (22, 1), (23, 1), (None, 2), (24, 1), (25, 1), (None, 2), (26, 1), (27, 1)]),
+                (-0.5, [(28, 1), (29, 1), (30, 1), (31, 1), (None, 2), (32, 1), (33, 1), (None, 2), (34, 1), (35, 1)])]
+SHAPE_B12 = [(0, [(1, 1), (2, 1), (3, 1), (4, 1)]), (0, [(5, 1), (6, 1), (7, 1), (8, 1)]), (0, [(9, 1), (10, 1), (11, 1), (12, 1)])]
+SHAPE_T7 = [(0, [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1)]), (0, [(6, 1), (7, 1), (8, 1), (9, 1)])]
+
+
 # ------------------------------------------------------------------ TCM plugs
-def tcm_plug(name, title, rows, known, note):
-    """rows: list of rows; each row a list of pin numbers or None (gap); first row = big cavities."""
-    W, H = 1000, 720
+def tcm_plug(name, title, shape, known, note):
+    W, H = 1000, 620
     c = Canvas(W, H)
     c.text(30, 40, title, size=22, bold=True)
-    c.text(30, 64, 'View: TCM connector MATING FACE, as the service manual draws it. The harness plug face is the MIRROR image.', size=13, fill='#b00')
-    x0, y0 = 60, 100
-    big, small = 64, 36
-    c.rect(x0 - 20, y0 - 20, 2 * 20 + max(len(r) for r in rows) * small + 140, 250, fill='#f4f4f4', stroke='#555', sw=2, rx=10)
-    y = y0
-    for ri, row in enumerate(rows):
-        size = big if ri == 0 else small
-        hgt = 52 if ri == 0 else 40
-        x = x0
-        for p in row:
-            if p is None:
-                x += size * 0.6; continue
-            k = known.get(p)
-            fill = '#fff'
-            c.rect(x, y, size - 6, hgt - 6, fill=fill, stroke='#333', sw=1.5, rx=4)
-            if k:
-                base, stripe = split_code(k[1])
-                c.rect(x + 3, y + hgt - 18, size - 12, 9, fill=WIRE.get(base, '#ccc'), stroke='#444', sw=0.8)
-                if stripe:
-                    c.rect(x + 3 + (size - 12) * 0.35, y + hgt - 17, (size - 12) * 0.3, 7, fill=WIRE.get(stripe, '#ccc'), stroke='none', sw=0)
-                c.rect(x, y, size - 6, hgt - 6, fill='none', stroke='#c00' if k[2] else '#333', sw=3 if k[2] else 1.5, rx=4)
-            c.text(x + (size - 6) / 2, y + 20, str(p), size=14 if ri == 0 else 12, anchor='middle', bold=bool(k))
-            x += size
-        y += hgt + 8
-    # table of known pins
-    tx, ty = 40, 380
+    c.text(30, 64, 'View: HARNESS PLUG face, as the wiring diagrams draw it. The TCM\'s own socket is the mirror image.', size=13, fill='#b00')
+    end = manual_face(c, 60, 100, shape, {p: (k[1], k[0]) for p, k in known.items()}, u=44, h=40)
+    tx, ty = 40, end + 50
     c.text(tx, ty - 8, 'Pins we use or know (colour at the TCM end):', size=14, bold=True)
-    items = sorted(known.items())
-    col = 0
-    for i, (p, (func, code, hot)) in enumerate(items):
+    for i, (p, (func, code, hot)) in enumerate(sorted(known.items())):
         cx = tx + (i // 8) * 470
         cy = ty + 16 + (i % 8) * 24
         c.wire_swatch(cx, cy - 9, code)
@@ -145,7 +156,6 @@ def tcm_plug(name, title, rows, known, note):
     c.text(30, H - 32, note, size=12, fill='#333')
     c.text(30, H - 14, FOOT, size=11, fill='#666')
     c.save(name)
-
 
 B55_ROWS = [[6, 5, None, 4, 3, 2, 1],
             list(range(16, 6, -1)),
@@ -156,10 +166,10 @@ B55_KNOWN = {18: ('CAN-H  (our gateway cut)', 'R', True), 17: ('CAN-L  (our gate
              27: ('Front speed signal', 'L', False), 16: ('Front speed return', 'R', False),
              26: ('Rear speed signal', 'Sb', False), 15: ('Rear speed return', 'Or', False),
              23: ('ATF temp sensor', 'Br', False), 12: ('ATF temp return', 'YW', False),
-             14: ('Range switch P', 'RG', False), 13: ('Range switch R', 'WG', False),
+             14: ('Range switch P', 'WG', False), 13: ('Range switch R', 'RG', False),
              11: ('Range switch N', 'BG', False), 10: ('Range switch D', 'LG', False)}
 tcm_plug('B55-TCM-plug', 'TCM connector B55: sensors, CAN, range switch (35-way, 6 big cavities)',
-         B55_ROWS, B55_KNOWN,
+         SHAPE_35_B55, B55_KNOWN,
          'CAN: B55-18 red = CAN-H, B55-17 blue = CAN-L. Prove with a meter: 18 to OBD 6 and 17 to OBD 14 about 0 ohm, OBD 6-14 about 60 ohm.')
 
 B54_ROWS = [[7, 6, 5, 4, 3, None, 2, 1],
@@ -171,8 +181,8 @@ B54_KNOWN = {1: ('IG supply, fuse 12 (gateway box power)', 'GL', True), 2: ('IG 
              20: ('Ground', 'Or', False), 21: ('Ground', 'OrG', False), 22: ('Ground', 'PW', False), 23: ('Ground', 'PL', False),
              8: ('SSM K-line diagnostics (not CAN)', 'VR', False)}
 tcm_plug('B54-TCM-plug', 'TCM connector B54: power, grounds, diagnostics (35-way, 7 big cavities)',
-         B54_ROWS, B54_KNOWN,
-         'Tell them apart: B54 has 7 big cavities in its big row (5 + gap + 2); B55 has 6 (2 + gap + 4).')
+         SHAPE_35_B54, B54_KNOWN,
+         'Tell them apart: B54 has 7 big cavities in its top row (2 + gap + 5); B55 has 6 (4 + gap + 2).')
 
 
 # ------------------------------------------------------------------ OBD

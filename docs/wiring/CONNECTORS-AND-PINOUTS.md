@@ -37,8 +37,8 @@ Every connector we worked with, with pin numbers and wire colours.
 | 15 | Rear speed sensor return | Or orange | FSM WI-74 |
 | 23 | ATF temperature sensor | Br brown | FSM WI-74 |
 | 12 | ATF temperature return | YW yellow/white | FSM WI-74 |
-| 14 | Range switch: P | RG red/green | FSM WI-73 |
-| 13 | Range switch: R | WG white/green | FSM WI-73 |
+| 14 | Range switch: P | **WG white/green** | FSM WI-73 (corrected: an older table said RG) |
+| 13 | Range switch: R | **RG red/green** | FSM WI-73 (corrected: an older table said WG) |
 | 11 | Range switch: N | BG black/green | FSM WI-73 |
 | 10 | Range switch: D | LG blue/green | FSM WI-73 |
 
@@ -196,3 +196,99 @@ The switch is a C&K 7201SYZGE, on-on.
 **Order of use:** key OFF → LAPTOP → start the gateway → key ON. To finish, key OFF first, then STOCK.
 
 Drawing: `docs/wiring/TCM-CAN-tap-wiring.svg` / `.png`.
+
+## Every pin on every plug: drawings
+
+These drawings show **every cavity** in the manual's face layout. Each cell gives the pin number, the wire colour (code and swatch) and the job; cell colour shows the type of circuit. Unused cavities are marked "not used". The functions come from the TCM and ECM I/O tables, and the colours from wiring pages WI-63/70/71/72/73/74.
+
+### TCM B55, all 35 pins
+![B55 every pin](diagrams/B55-TCM-plug.png)
+
+Every used pin:
+- **CAN:** 18 R CAN-H, 17 L CAN-L.
+- **Turbine speed sensor:** 1 R, return 2 G.
+- **Line pressure solenoid:** 4 LR (+), 3 RW (−).
+- **Solenoids:** 5 YG transfer (AWD) duty, 6 RY lock-up duty.
+- **Range switch:** 14 WG = P, 13 RG = R, 11 BG = N, 10 LG = D.
+- **ATF temperature sensor:** 23 Br, return 12 YW.
+- **Rear speed sensor:** 26 Sb, return 15 Or.
+- **Front speed sensor:** 27 L, return 16 R.
+
+Not used: 7, 8, 9, 19–22, 24, 25, 28–35.
+
+### TCM B54, all 35 pins
+![B54 every pin](diagrams/B54-TCM-plug.png)
+
+Every used pin:
+- **Ignition power:** 1 GL and 2 GW (fuse 12).
+- **Battery backup:** 25 YG, 26 YW, 27 YB.
+- **Grounds:** 20 Or, 21 OrG, 22 PW, 23 PL.
+- **Duty solenoids:** 4 WL 2-4 brake, 5 YL low & reverse, 6 BrY high clutch, 7 BW low clutch.
+- **Diagnostics:** 8 VR SSM K-line.
+- **FWD fuse switch:** 10 BG.
+- **Sport-shift switch:** 17 OrB sport mode, 18 Sb shift down (−), 19 W shift up (+).
+
+Not used: 3, 9, 11–16, 24, 28–35.
+
+### Range-switch plug B12 (car side) and T3 (gearbox side)
+![B12 every pin](diagrams/B12-T3-range-switch-plug.png)
+![T3 every pin](diagrams/T3-range-switch-plug-gearbox-side.png)
+
+**B12** (car side):
+- 1 BG → TCM N;
+- 2 RG → TCM R;
+- 3 WG → TCM P;
+- 4 B → ground;
+- 8 LG → TCM D;
+- 9 GL → reverse lamp feed;
+- 10 BrY → reverse lamps;
+- 11 WB → starter;
+- 12 WR → starter and ECU neutral input.
+
+Pins 5–7 aren't on the range-switch page.
+
+**T3** (gearbox side):
+- 1 WL = N;
+- 2 WR = R;
+- 3 GW = P;
+- 4 YR = common;
+- 8 W = D;
+- 9 LW / 10 L = reverse;
+- 11 BW / 12 BY = starter.
+
+### Inhibitor switch T7
+![T7 every pin](diagrams/T7-inhibitor-switch-plug.png)
+
+### Gearbox main plug B11 (car side) / T4 (gearbox side), 20-pin
+![B11 every pin](diagrams/B11-T4-gearbox-main-plug.png)
+
+It carries the 4EAT's solenoids and speed sensors (T4 gearbox-side colours are in the drawing). After the swap it isn't used.
+
+### Rear speed sensor AT4, and sport-shift switch B117
+![AT4](diagrams/AT4-rear-speed-sensor.png)
+![B117](diagrams/B117-sport-shift-switch.png)
+
+### ECU plug C (B136), all 35 pins
+![ECU plug C every pin](diagrams/ECU-plug-C-B136.png)
+
+**Pins that matter for the swap:**
+- **25:** clutch switch input (0 V with the pedal down).
+- **31 WR:** neutral input (0 V in P/N).
+- **15:** AT/MT identification. Leave it alone.
+- **27 R / 35 L:** the ECU's CAN-H / CAN-L.
+- **16 VR:** SSM K-line.
+- **20 BL:** starter relay drive.
+- **32 WB:** key START.
+
+The other pins (heaters, relays, immobilizer, the check engine light and so on) are labelled in the drawing. Colours for those are on the engine wiring pages and aren't shown here.
+
+### OBD port B40, every pin
+- 6 R CAN-H;
+- 14 L CAN-L;
+- 4 BW chassis ground;
+- 5 B signal ground;
+- 7 VR K-line;
+- 8 GY ignition (F/B fuse 4);
+- 16 W +12 V battery (M/B fuse 13).
+
+The others aren't used.
