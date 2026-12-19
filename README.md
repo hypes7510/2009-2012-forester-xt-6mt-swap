@@ -70,6 +70,7 @@ The subaruforester.org thread **[2009 - 6 Speed Transmission swap details](https
 
 **Start here:**
 - **[docs/CONCLUSIONS.md](docs/CONCLUSIONS.md):** what we figured out. How the TCM's CAN messages work, what each byte and fault code means, what the car does without the TCM, the gateway lessons and the hardware findings.
+- **[docs/wiring/CONNECTORS-AND-PINOUTS.md](docs/wiring/CONNECTORS-AND-PINOUTS.md):** every connector we worked with, with pins and wire colours. TCM B54/B55, OBD, B12/T3 inhibitor (starter and reverse pairs), ECU neutral input, BIU/shifter, 6MT switches, our Deutsch DT joint and the bypass switch.
 - **[hardware/README.md](hardware/README.md):** our **Gen 1** and **Gen 2** gateway boards. KiCad sources, Gerbers, BOMs, renders and reviews.
 - **[docs/6MT-SWAP-GUIDE.md](docs/6MT-SWAP-GUIDE.md):** parts, ratios, a step-by-step SH swap, and our own notes.
 - **[docs/LINKS.md](docs/LINKS.md):** curated parts-catalog, wiring, vendor and forum links.

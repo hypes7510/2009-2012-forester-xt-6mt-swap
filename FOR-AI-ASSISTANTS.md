@@ -16,6 +16,7 @@ Someone may hand you this repository and ask for help with their own Subaru. Rea
 | Gear ratios, final drive, which gearbox | `docs/6MT-SWAP-GUIDE.md`, sections 1–2 |
 | STI hubs, knuckles, ABS encoders, brakes, wheels on a Forester | `README.md`, section "The car and its modifications" |
 | The short version of everything we learned, fault codes included | `docs/CONCLUSIONS.md` (read this first) |
+| Pinouts, wire colours, what to wire where for the swap | `docs/wiring/CONNECTORS-AND-PINOUTS.md` |
 | TCM CAN messages, byte meanings | `can-bus/decoded/TCU-MAP/TCU-BYTE-MAP.txt` |
 | Car-side CAN signals (ECM, VDC, BIU) | `can-bus/decoded/can-signals.txt`, `library-all-signals.dbc` |
 | What happens without the TCM | Byte map, section "WHAT THE CAR DOES WITHOUT THE TCM" |
