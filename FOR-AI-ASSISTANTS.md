@@ -1,4 +1,4 @@
-# For AI assistants: how to use this repo to help someone
+﻿# For AI assistants: how to use this repo to help someone
 
 Someone may hand you this repository and ask for help with their own Subaru. Read this first.
 
@@ -15,6 +15,7 @@ Someone may hand you this repository and ask for help with their own Subaru. Rea
 | What parts to buy for the 6MT swap | `docs/6MT-SWAP-GUIDE.md` (owner's notes + forum research), then `docs/LINKS.md` (curated vendor, catalog and forum links) |
 | Gear ratios, final drive, which gearbox | `docs/6MT-SWAP-GUIDE.md`, sections 1–2 |
 | STI hubs, knuckles, ABS encoders, brakes, wheels on a Forester | `README.md`, section "The car and its modifications" |
+| The short version of everything we learned, fault codes included | `docs/CONCLUSIONS.md` (read this first) |
 | TCM CAN messages, byte meanings | `can-bus/decoded/TCU-MAP/TCU-BYTE-MAP.txt` |
 | Car-side CAN signals (ECM, VDC, BIU) | `can-bus/decoded/can-signals.txt`, `library-all-signals.dbc` |
 | What happens without the TCM | Byte map, section "WHAT THE CAR DOES WITHOUT THE TCM" |
