@@ -204,6 +204,27 @@ def all_pages():
                          '6MT: 25 = clutch switch input and 31 = neutral input. 15 = AT/MT identification - leave it alone.'], cw=110, sym=('B136', 'WI-71'))
     page('B40-OBD-port', 'OBD port B40 (16-pin): every pin', 'View: looking INTO the port. CAN adapter: H -> 6, L -> 14, GND -> 5.',
          S_B40, B40, ['Never touch 16 (+12 V battery) or 8 (ignition) with the adapter leads.'], cw=140, W=1300, sym=('B40', 'WI-71'))
+    # shifter plug, as the body-module (BIU) side sees it after the AT shifter comes out
+    page('BIU-shifter-and-shift-lock', 'Automatic shifter plug B117 (GRAY, 10-pin) and the body module (BIU)',
+         'View: B117 harness plug face as the wiring diagram draws it. Shift lock + P switch from WI-75, sport switch from WI-73.',
+         S_B117, B117,
+         ['The BIU drives the shift-lock solenoid (3 R from BIU D12, 4 B ground) and reads the P switch (1 LY to BIU C4, 2 BY ground).',
+          'After the AT shifter comes out (harness side): put a load across 3-4 in place of the solenoid, or the BIU sets B1106',
+          'and the AT OIL TEMP light blinks. Jumping 1 to 2 makes the BIU see P all the time (key always releases; DRL logic uses "left P").',
+          'Our earlier note "join red-red, black-blue" is about these two pairs. 5/7/9 (sport switch) only go to the TCM.'],
+         cw=150, W=1150, sym=('B117', 'WI-75'))
+    # 6MT gearbox harness plug, from the 2015 STI manual
+    T9 = {2: ('', 'NEUTRAL switch', 'mt'), 5: ('', 'NEUTRAL switch', 'mt'),
+          3: ('V', 'back-up light switch (IG, F/B fuse 18)', 'rev'), 6: ('Br', 'back-up light switch (to lamps)', 'rev'),
+          1: ('', 'DCCD coil', 'sol'), 4: ('', 'DCCD coil', 'sol')}
+    page('6MT-gearbox-switches', '2015-2018 STI 6MT: gearbox harness plug T9 / B128 (6-pin)',
+         'View: as the 2015 STI manual draws it for metering (MT-00947). METER YOUR 2018 BOX BEFORE WIRING.',
+         [(0, [(3, 1), (2, 1), (1, 1)]), (0, [(6, 1), (5, 1), (4, 1)])], T9,
+         ['2-5 neutral: < 1 ohm in neutral only. 3-6 reverse: closed in R (switch on the gray T1 plug, pins 1 G/W - 2 G). 1-4 DCCD coil ~1-3 ohm.',
+          'Colours V / Br are the STI car-side wires (B128). On THIS Forester: 6MT reverse switch -> T3 pins 9/10 (reverse lights);',
+          'clutch-start switch -> T3 pins 11/12 (STI uses B106 in the starter relay coil feed; ours sits in the solenoid feed instead),',
+          'so the ECU neutral input B136-31 reads "neutral" with the clutch down. The 6MT neutral switch is then free for the TCM stand-in.'],
+         cw=260, W=1150, sym=('T9', '2015 STI manual'))
 
 
 if __name__ == '__main__':
