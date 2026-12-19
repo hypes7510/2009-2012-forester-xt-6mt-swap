@@ -210,8 +210,9 @@ def obd():
 
 
 # ------------------------------------------------------------------ pin-list style connectors
-def pinlist(name, title, subtitle, rows, notes, W=900):
-    H = 120 + len(rows) * 30 + len(notes) * 20 + 40
+def pinlist(name, title, subtitle, rows, notes, W=900, face=None):
+    face_h = 0 if not face else 70 + len(face[1]) * 44
+    H = 120 + len(rows) * 30 + len(notes) * 20 + 40 + face_h
     c = Canvas(W, H)
     c.text(30, 40, title, size=22, bold=True)
     c.text(30, 64, subtitle, size=13, fill='#b00')
@@ -231,8 +232,38 @@ def pinlist(name, title, subtitle, rows, notes, W=900):
     yy = y + 28 + len(rows) * 30 + 10
     for n in notes:
         c.text(40, yy, n, size=12, fill='#333'); yy += 20
+    if face:
+        draw_face(c, 40, yy + 20, *face)
     c.text(30, H - 14, FOOT, size=11, fill='#666')
     c.save(name)
+
+
+def draw_face(c, x0, y0, label, rows, marks, view):
+    """Connector face as a grid. rows: lists of pin numbers / None (gap). marks: pin -> (colour code or '', short label)."""
+    c.text(x0, y0, label, size=14, bold=True)
+    c.text(x0, y0 + 18, view, size=11, fill='#b00')
+    cell = 40
+    width = max(len(r) for r in rows) * cell
+    c.rect(x0 - 8, y0 + 28, width + 16, len(rows) * 44 + 12, fill='#f4f4f4', stroke='#555', sw=2, rx=6)
+    for ri, row in enumerate(rows):
+        x = x0
+        for p in row:
+            if p is None:
+                x += cell; continue
+            y = y0 + 36 + ri * 44
+            m = marks.get(p)
+            c.rect(x, y, cell - 6, 36, fill='#fff', stroke='#c00' if m else '#333', sw=3 if m else 1.2, rx=3)
+            if m and m[0]:
+                base, stripe = split_code(m[0])
+                c.rect(x + 3, y + 25, cell - 12, 7, fill=WIRE.get(base, '#ccc'), stroke='#444', sw=0.6)
+                if stripe:
+                    c.rect(x + 3 + (cell - 12) * 0.35, y + 26, (cell - 12) * 0.3, 5, fill=WIRE.get(stripe, '#ccc'), stroke='none', sw=0)
+            c.text(x + (cell - 6) / 2, y + 19, str(p), size=12, anchor='middle', bold=bool(m))
+            x += cell
+    # legend of marks
+    lx = x0 + width + 40
+    for i, (p, (code, lab)) in enumerate(sorted(marks.items())):
+        c.text(lx, y0 + 50 + i * 18, f'{p:>2}  {code:<4} {lab}', size=12)
 
 
 pinlist('B12-T3-range-switch-plug', 'Range-switch plug B12 (car, gray) / T3 (gearbox, black), 12-pin',
@@ -247,7 +278,10 @@ pinlist('B12-T3-range-switch-plug', 'Range-switch plug B12 (car, gray) / T3 (gea
          ('B12-10', 'BrY', 'Car side: to the reverse lamps', '+12 V in R', False),
          ('B12-12', 'WR', 'Car side: same wire as ECU neutral input B136-31', '~0 V in P/N', True)],
         ['6MT SWAP: cut T3 off the OLD gearbox cord with 15-20 cm of wire and plug it back into B12.',
-         'Wire the clutch-start switch across T3 pins 11/12 and the 6MT reverse switch across pins 9/10 - no cuts to the car harness.'])
+         'Wire the clutch-start switch across T3 pins 11/12 and the 6MT reverse switch across pins 9/10 - no cuts to the car harness.'],
+        face=('B12 (gray, car side) face', [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]],
+              {9: ('GL', 'reverse lamp feed (IG)'), 10: ('BrY', 'to reverse lamps'), 11: ('WB', 'starter interlock'), 12: ('WR', 'starter interlock / ECU neutral')},
+              'Mating face as the manual draws it. T3 (black, gearbox side) is the mirror image.'))
 
 pinlist('T7-inhibitor-switch-plug', 'Inhibitor (range) switch plug T7, 9-pin, on the side of the 4EAT',
         'The harder way in (centre exhaust pipe off). Same signals as B12/T3.',
@@ -258,7 +292,10 @@ pinlist('T7-inhibitor-switch-plug', 'Inhibitor (range) switch plug T7, 9-pin, on
          ('1 - 4', '', 'D', 'closed in D', False),
          ('9 - 6', '', 'Starter interlock', 'closed in P/N', True),
          ('8 - 7', '', 'Reverse lights', 'closed in R', True)],
-        ['Pin numbers per the service manual switch test; check the numbers moulded on the housing.'])
+        ['Pin numbers per the service manual switch test; check the numbers moulded on the housing.'],
+        face=('T7 (black) face', [[1, 2, 3, 4, 5], [6, 7, 8, 9]],
+              {1: ('YR', 'common'), 2: ('', 'P'), 3: ('', 'N'), 4: ('', 'D'), 5: ('', 'R'), 6: ('', 'starter'), 9: ('', 'starter'), 7: ('', 'reverse lamps'), 8: ('', 'reverse lamps')},
+              'Mating face as the manual draws it. The mating half is the mirror image.'))
 
 pinlist('ECU-neutral-input-B136', 'ECU neutral input: B136 pin 31 (WR) and the starter interlock loop',
         'One wire: starter relay output -> ECM C31 (B136-31) and -> B12-12 -> inhibitor P/N contacts -> B12-11 (WB) -> starter solenoid.',
@@ -268,7 +305,10 @@ pinlist('ECU-neutral-input-B136', 'ECU neutral input: B136 pin 31 (WR) and the s
          ('B136-15', '', 'AT/MT identification pin - LEAVE ALONE', '-', True)],
         ['With a clutch-start switch across B12-11/12 the ECU sees "neutral" whenever the clutch is pressed;',
          'the TCM stand-in should then report N on CAN (keeps P0851/P0852 quiet).',
-         'Check without probing: log RomRaider S4 Neutral Position Switch, key on, engine off, P/R/N/D 5 s each.'])
+         'Check without probing: log RomRaider S4 Neutral Position Switch, key on, engine off, P/R/N/D 5 s each.'],
+        face=('ECU plug C (B136) face', [[None, 1, 2, 3, 4, None, None, None, None, 5, 6], [None, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27], [28, 29, 30, None, None, None, 31, 32, 33, 34, 35]],
+              {31: ('WR', 'neutral position input'), 15: ('', 'AT/MT ID - leave alone')},
+              'Mating face as the manual draws it. Back-probing from the wire side is the mirror image.'))
 
 pinlist('6MT-gearbox-switches', '2018 STI 6MT gearbox switches (T9 on the 2015 manual)',
         'METER THE ACTUAL 2018 BOX BEFORE WIRING - go by what it reads.',
