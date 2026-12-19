@@ -58,13 +58,38 @@ def legend(c, x, y, cats):
         c.text(x + (i % 6) * 175 + 24, y + (i // 6) * 22, name, size=12)
 
 
-def page(name, title, view, shape, pins, notes, cw=100, ch=76, W=1300):
+SYM_DIR = r'A:\AI-AppStorage-fredd\Temp\claude\s\760651468938\scratchpad\fsm'
+
+
+def add_symbol(c, key, wi, W):
+    """Small copy of the service manual's own connector symbol, top-right, for comparison."""
+    import base64, io
+    from PIL import Image
+    p = os.path.join(SYM_DIR, f'sym_{key}.png')
+    if not os.path.exists(p):
+        return
+    im = Image.open(p).convert('RGB')
+    h = 96
+    w = int(im.width * h / im.height)
+    x, y = W - w - 30, 8
+    small = im.resize((w * c.s, h * c.s), Image.LANCZOS)
+    c.img.paste(small, (x * c.s, y * c.s))
+    buf = io.BytesIO(); im.resize((w * 2, h * 2), Image.LANCZOS).save(buf, 'PNG')
+    c.svg.append(f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="data:image/png;base64,{base64.b64encode(buf.getvalue()).decode()}"/>')
+    c.rect(x - 2, y - 2, w + 4, h + 4, fill='none', stroke='#999', sw=1)
+    c.text(x + w, y + h + 14, f'Service manual symbol ({wi})', size=10, fill='#666', anchor='end')
+
+
+def page(name, title, view, shape, pins, notes, cw=100, ch=76, W=1300, sym=None):
     rows = len(shape)
-    H = 140 + rows * ch + 70 + len(notes) * 20 + 40
+    H = 170 + rows * ch + 70 + len(notes) * 20 + 40
     c = Canvas(W, H)
     c.text(30, 40, title, size=22, bold=True)
     c.text(30, 66, view, size=13, fill='#b00')
-    end = face(c, 40, 95, shape, pins, cw, ch)
+    if sym:
+        add_symbol(c, sym[0], sym[1], W)
+    top = 125 if sym else 95
+    end = face(c, 40, top, shape, pins, cw, ch)
     legend(c, 40, end + 34, {v[2] for v in pins.values()} | {'none'})
     y = end + 34 + 22 * 2 + 10
     for n in notes:
@@ -108,7 +133,7 @@ B54 = {1: ('GL', 'IG power (fuse 12)', 'power'), 2: ('GW', 'IG power (fuse 12)',
        8: ('VR', 'SSM K-line (diag)', 'sig'), 10: ('BG', 'FWD fuse switch', 'sig'),
        17: ('OrB', 'sport mode switch', 'sig'), 18: ('Sb', 'sport shift down (-)', 'sig'), 19: ('W', 'sport shift up (+)', 'sig'),
        20: ('Or', 'ground', 'gnd'), 21: ('OrG', 'ground', 'gnd'), 22: ('PW', 'ground', 'gnd'), 23: ('PL', 'ground', 'gnd'),
-       25: ('YG', 'battery backup (M/B 12)', 'power'), 26: ('YW', 'battery backup', 'power'), 27: ('YB', 'battery backup', 'power')}
+       25: ('YG', 'battery backup', 'power'), 26: ('YW', 'battery backup', 'power'), 27: ('YB', 'battery backup', 'power')}
 B12 = {1: ('BG', 'TCM N (B55-11)', 'range'), 2: ('RG', 'TCM R (B55-13)', 'range'), 3: ('WG', 'TCM P (B55-14)', 'range'),
        4: ('B', 'range switch ground', 'gnd'), 5: ('', 'not on range-switch page', 'none'), 6: ('', 'not on range-switch page', 'none'),
        7: ('', 'not on range-switch page', 'none'), 8: ('LG', 'TCM D (B55-10)', 'range'),
@@ -123,7 +148,8 @@ T7 = {1: ('YR', 'common (ground)', 'gnd'), 2: ('GW', 'P', 'range'), 3: ('WL', 'N
       8: ('LW', 'reverse lights', 'rev'), 9: ('BW', 'starter interlock', 'start')}
 B117 = {5: ('W', 'shift up (+) to B54-19', 'sig'), 7: ('OrB', 'sport mode to B54-17', 'sig'), 9: ('Sb', 'shift down (-) to B54-18', 'sig'),
         6: ('BY', 'ground', 'gnd'), 8: ('BY', 'ground', 'gnd'), 10: ('BY', 'ground', 'gnd'),
-        1: ('', 'not on this page', 'none'), 2: ('', 'not on this page', 'none'), 3: ('', 'not on this page', 'none'), 4: ('', 'not on this page', 'none')}
+        1: ('LY', 'P-range switch to BIU C4', 'mt'), 2: ('BY', 'P-range switch ground', 'gnd'),
+        3: ('R', 'shift-lock solenoid from BIU D12', 'mt'), 4: ('B', 'shift-lock solenoid ground', 'gnd')}
 AT4 = {1: ('B', 'rear speed ground (B55-15)', 'gnd'), 2: ('LB', 'rear speed signal (B55-26)', 'sensor'), 3: ('RB', 'IG power (10 V min)', 'power')}
 B11 = {1: ('LR', 'line pressure sol. + (T4 R)', 'sol'), 2: ('RW', 'line pressure sol. - (T4 G)', 'sol'),
        3: ('WL', '2-4 brake sol. (T4 Gr)', 'sol'), 4: ('BW', 'low clutch sol. (T4 L)', 'sol'),
@@ -135,16 +161,16 @@ B11 = {1: ('LR', 'line pressure sol. + (T4 R)', 'sol'), 2: ('RW', 'line pressure
        15: ('YW', 'ATF temp ground (T4 W)', 'gnd'), 16: ('', 'not used', 'none'),
        17: ('Or', 'rear speed ground (T4 B)', 'gnd'), 18: ('G', 'front speed ground (T4 W)', 'gnd'),
        19: ('PB', 'gearbox ground (T4 BW)', 'gnd'), 20: ('OrB', 'gearbox ground (T4 B)', 'gnd')}
-B136 = {1: ('', 'throttle motor power', 'power'), 2: ('', 'front A/F heater 2', 'sig'), 3: ('', 'front A/F heater 1', 'sig'),
-        4: ('', 'rear O2 heater', 'sig'), 6: ('', 'ground (body) / APP shield', 'gnd'), 7: ('', 'purge solenoid 2', 'sig'),
-        8: ('', 'sec. air pump relay', 'sig'), 9: ('', 'A/C relay', 'sig'), 11: ('', 'check engine light', 'sig'),
-        12: ('', 'diagnosis signal', 'sig'), 15: ('', 'AT/MT ID - LEAVE ALONE', 'power'), 16: ('VR', 'SSM K-line', 'sig'),
-        17: ('', 'drain valve', 'sig'), 18: ('', 'radiator fan relay 1', 'sig'), 20: ('BL', 'starter relay drive', 'start'),
-        21: ('', 'throttle motor relay', 'sig'), 22: ('', 'tach (engine speed out)', 'sig'), 23: ('', 'self-shutoff', 'sig'),
-        24: ('', 'A/C switch', 'sig'), 25: ('', 'CLUTCH SWITCH input (0 V pedal down)', 'mt'), 26: ('', 'immobilizer 1', 'sig'),
-        27: ('R', 'CAN-H', 'can'), 28: ('', 'pressure control sol.', 'sig'), 29: ('', 'radiator fan relay 2', 'sig'),
-        31: ('WR', 'NEUTRAL input (0 V in P/N)', 'mt'), 32: ('WB', 'starter (key START)', 'start'),
-        33: ('', 'A/C mid-pressure switch', 'sig'), 34: ('', 'immobilizer 2', 'sig'), 35: ('L', 'CAN-L', 'can')}
+B136 = {1: ('LR', 'throttle motor power', 'power'), 2: ('WR', 'front A/F heater 2', 'sig'), 3: ('WR', 'front A/F heater 1', 'sig'),
+        4: ('RW', 'rear O2 heater', 'sig'), 6: ('BL', 'ground (body) / APP shield', 'gnd'), 7: ('V', 'purge solenoid 2', 'sig'),
+        8: ('RG', 'sec. air pump relay', 'sig'), 9: ('LOr', 'A/C relay', 'sig'), 11: ('LgB', 'check engine light', 'sig'),
+        12: ('G', 'diagnosis signal', 'sig'), 15: ('', 'AT/MT ID - LEAVE ALONE', 'power'), 16: ('VR', 'SSM K-line', 'sig'),
+        17: ('LgB', 'drain valve', 'sig'), 18: ('RL', 'radiator fan relay 1', 'sig'), 20: ('BL', 'starter relay drive', 'start'),
+        21: ('RL', 'throttle motor relay', 'sig'), 22: ('GrR', 'tach (engine speed out)', 'sig'), 23: ('Lg', 'self-shutoff', 'sig'),
+        24: ('P', 'A/C switch', 'sig'), 25: ('GY', 'CLUTCH switch input', 'mt'), 26: ('WL', 'immobilizer 1', 'sig'),
+        27: ('R', 'CAN-H', 'can'), 28: ('R', 'pressure control sol.', 'sig'), 29: ('BR', 'radiator fan relay 2', 'sig'),
+        31: ('WR', 'NEUTRAL input', 'mt'), 32: ('WB', 'starter (key START)', 'start'),
+        33: ('YB', 'A/C mid-pressure switch', 'sig'), 34: ('BR', 'immobilizer 2', 'sig'), 35: ('L', 'CAN-L', 'can')}
 B40 = {4: ('BW', 'chassis ground', 'gnd'), 5: ('B', 'signal ground (adapter GND)', 'gnd'), 6: ('R', 'CAN-H', 'can'),
        7: ('VR', 'K-line (SSM)', 'sig'), 8: ('GY', 'IG (F/B fuse 4) - do not short', 'power'), 14: ('L', 'CAN-L', 'can'),
        16: ('W', '+12 V battery (M/B 13)', 'power')}
@@ -154,30 +180,30 @@ def all_pages():
     page('B55-TCM-plug', 'TCM connector B55 (35-way): every pin',
          'View: HARNESS PLUG face as the wiring diagrams draw it. The TCM\'s own socket is the mirror image.',
          S35_B55, B55, ['CAN: 18 red = CAN-H, 17 blue = CAN-L (cut + switched on our rig). Prove 18-OBD 6 and 17-OBD 14 about 0 ohm.',
-                        'Correction: P is WG (pin 14) and R is RG (pin 13) - an older table had these two colours swapped.'], cw=110)
+                        'Correction: P is WG (pin 14) and R is RG (pin 13) - an older table had these two colours swapped.'], cw=110, sym=('B55', 'WI-74'))
     page('B54-TCM-plug', 'TCM connector B54 (35-way): every pin',
          'View: HARNESS PLUG face as the wiring diagrams draw it. The TCM\'s own socket is the mirror image.',
-         S35_B54, B54, ['Gateway box key-on power: fuse 12 (add-a-fuse) or B54-1 GL with a 2 A fuse. 8 VR is the old K-line, not CAN.'], cw=100)
+         S35_B54, B54, ['Gateway box key-on power: fuse 12 (add-a-fuse) or B54-1 GL with a 2 A fuse. 8 VR is the old K-line, not CAN.'], cw=100, sym=('B54', 'WI-71'))
     page('B12-T3-range-switch-plug', 'Range-switch plug B12 (car, GRAY, 12-pin): every pin',
          'View: B12 face as the wiring diagram draws it (latch on top between 2 and 3). T3 is on the next drawing.',
-         S_B12, B12, ['6MT: keep the old T3 plug. Clutch-start switch across T3 11/12, 6MT reverse switch across T3 9/10.'], cw=200, W=1000)
+         S_B12, B12, ['6MT: keep the old T3 plug. Clutch-start switch across T3 11/12, 6MT reverse switch across T3 9/10.'], cw=200, W=1000, sym=('B12', 'WI-73'))
     page('T3-range-switch-plug-gearbox-side', 'Range-switch plug T3 (gearbox side, BLACK, 12-pin): every pin',
          'View: T3 drawn as the MIRROR of B12, for metering the gearbox-side half.',
          S_T3, T3, ['Closed in: 11-12 P/N only, 9-10 R only; 4 to 3 = P, 4 to 2 = R, 4 to 1 = N, 4 to 8 = D (sport and +/- read D).'], cw=200, W=1000)
     page('T7-inhibitor-switch-plug', 'Inhibitor switch plug T7 (BLACK, 9-pin, side of the 4EAT): every pin',
-         'View: T7 face as the wiring diagram draws it.', S_T7, T7, ['Common is pin 1. Starter pair 6-9 (P/N), reverse pair 7-8 (R).'], cw=170, W=1000)
+         'View: T7 face as the wiring diagram draws it.', S_T7, T7, ['Common is pin 1. Starter pair 6-9 (P/N), reverse pair 7-8 (R).'], cw=170, W=1000, sym=('T7', 'WI-73'))
     page('B11-T4-gearbox-main-plug', 'Gearbox main plug B11 (car, GRAY) / T4 (gearbox), 20-pin: every pin',
          'View: B11 face as the wiring diagram draws it. Colours: car side, (T4 gearbox-side colour in brackets).',
-         S_B11, B11, ['Carries the 4EAT solenoids and speed sensors. After the swap this plug and the TCM outputs are unused.'], cw=190, W=1300)
+         S_B11, B11, ['Carries the 4EAT solenoids and speed sensors. After the swap this plug and the TCM outputs are unused.'], cw=190, W=1300, sym=('B11', 'WI-74'))
     page('B117-sport-shift-switch', 'Select lever plug B117 (GRAY, 10-pin): sport-shift switch', 'View: B117 face as the wiring diagram draws it.',
-         S_B117, B117, ['Only the sport / +/- switch pins are on the AT wiring page; the other pins are on the shift-lock pages.'], cw=150, W=1000)
+         S_B117, B117, ['Sources: WI-73 (sport switch) and WI-75 (shift lock). After the AT shifter comes out, on the HARNESS side of B117:', 'keep a load across 3 (R) and 4 (B) in place of the shift-lock solenoid, and decide on 1 (LY) - 2 (BY): closed = the BIU sees P.'], cw=150, W=1100, sym=('B117', 'WI-73'))
     page('AT4-rear-speed-sensor', 'Rear vehicle speed sensor plug AT4 (BLACK, 3-pin)', 'View: AT4 face as the wiring diagram draws it.',
-         S_AT4, AT4, ['Inside the gearbox harness, through B11/T4 pins 9/13/17 to the TCM.'], cw=230, W=1000)
+         S_AT4, AT4, ['Inside the gearbox harness, through B11/T4 pins 9/13/17 to the TCM.'], cw=230, W=1000, sym=('AT4', 'WI-74'))
     page('ECU-plug-C-B136', 'ECU plug C (B136, 35-way): every pin', 'View: HARNESS PLUG face as the wiring diagrams draw it.',
-         S35_B55, B136, ['Colours shown only where the AT / starter / CAN pages give them; the rest are on the engine wiring pages.',
-                         '6MT: 25 = clutch switch input and 31 = neutral input. 15 = AT/MT identification - leave it alone.'], cw=110)
+         S35_B55, B136, ['Colours from the 2010 turbo engine wiring pages (WI-44 to WI-59), starter (WI-63), AT (WI-71/72). 5, 10, 13, 14, 15, 19, 30: no wire on those pages.',
+                         '6MT: 25 = clutch switch input and 31 = neutral input. 15 = AT/MT identification - leave it alone.'], cw=110, sym=('B136', 'WI-71'))
     page('B40-OBD-port', 'OBD port B40 (16-pin): every pin', 'View: looking INTO the port. CAN adapter: H -> 6, L -> 14, GND -> 5.',
-         S_B40, B40, ['Never touch 16 (+12 V battery) or 8 (ignition) with the adapter leads.'], cw=140, W=1300)
+         S_B40, B40, ['Never touch 16 (+12 V battery) or 8 (ignition) with the adapter leads.'], cw=140, W=1300, sym=('B40', 'WI-71'))
 
 
 if __name__ == '__main__':

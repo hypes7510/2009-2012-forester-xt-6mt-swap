@@ -264,7 +264,25 @@ Pins 5–7 aren't on the range-switch page.
 
 It carries the 4EAT's solenoids and speed sensors (T4 gearbox-side colours are in the drawing). After the swap it isn't used.
 
-### Rear speed sensor AT4, and sport-shift switch B117
+### Rear speed sensor AT4, and the automatic shifter plug B117
+
+**B117 is the AT shifter's 10-pin plug.**
+
+Shift lock and P switch, both to the body module (WI-75):
+- 3 R: shift-lock solenoid feed from BIU D12;
+- 4 B: solenoid ground;
+- 1 LY: P-range switch to BIU C4;
+- 2 BY: P switch ground.
+
+Sport-shift switch, to the TCM (WI-73):
+- 7 OrB: sport mode;
+- 5 W: shift up (+);
+- 9 Sb: shift down (−);
+- 6, 8, 10 BY: grounds.
+
+**After the shifter comes out**, on the harness side:
+- keep a load across **3–4** in place of the shift-lock solenoid;
+- **1–2** closed means the body module sees P.
 ![AT4](diagrams/AT4-rear-speed-sensor.png)
 ![B117](diagrams/B117-sport-shift-switch.png)
 
@@ -280,7 +298,7 @@ It carries the 4EAT's solenoids and speed sensors (T4 gearbox-side colours are i
 - **20 BL:** starter relay drive.
 - **32 WB:** key START.
 
-The other pins (heaters, relays, immobilizer, the check engine light and so on) are labelled in the drawing. Colours for those are on the engine wiring pages and aren't shown here.
+Colours for 28 of the 35 pins come from the turbo engine wiring pages (WI-44 to WI-59). They were matched by position and spot-checked by eye on WI-49. Pins 5, 10, 13, 14, 15, 19 and 30 have no wire on those pages.
 
 ### OBD port B40, every pin
 - 6 R CAN-H;
@@ -292,3 +310,14 @@ The other pins (heaters, relays, immobilizer, the check engine light and so on) 
 - 16 W +12 V battery (M/B fuse 13).
 
 The others aren't used.
+
+### How a factory manual car does it (2015 STI manual)
+
+![6MT switches](diagrams/6MT-gearbox-switches.png)
+
+**The 6MT gearbox plug T9 / B128:**
+- **2–5:** neutral switch, under 1 Ω in neutral only. It's the brown plug on the gearbox.
+- **3–6:** back-up light switch, through the gray T1 plug (pins 1 G/W and 2 G). Car side, pin 3 V is ignition from F/B fuse 18 and pin 6 Br goes to the lamps.
+- **1–4:** DCCD coil.
+
+**The STI clutch-start switch (B106)** breaks the starter relay coil feed. On our 2010 Forester the same job is done by a clutch switch across **T3 pins 11/12**, in the starter solenoid feed. Because that's the same WR wire as the ECU neutral input (B136-31), the ECU reads "neutral" whenever the clutch is pressed.

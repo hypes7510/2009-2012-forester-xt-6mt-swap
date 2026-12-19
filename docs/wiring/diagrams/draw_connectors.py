@@ -320,20 +320,30 @@ pinlist('ECU-neutral-input-B136', 'ECU neutral input: B136 pin 31 (WR) and the s
               {31: ('WR', 'neutral position input'), 15: ('', 'AT/MT ID - leave alone')},
               'Mating face as the manual draws it. Back-probing from the wire side is the mirror image.'))
 
-pinlist('6MT-gearbox-switches', '2018 STI 6MT gearbox switches (T9 on the 2015 manual)',
-        'METER THE ACTUAL 2018 BOX BEFORE WIRING - go by what it reads.',
-        [('2 - 5', '', 'Neutral switch', '< 1 ohm in neutral only', True),
-         ('3 - 6', '', 'Reverse switch', '< 1 ohm in reverse only', True),
-         ('1 - 4', '', 'DCCD centre-diff coil (to the standalone DCCD controller)', 'about 1-3 ohm', False)],
-        ['Reverse switch -> B12/T3 pins 9/10 (reverse lights). Neutral switch -> neutral/clutch logic (see ECU neutral input).'])
+pinlist('6MT-gearbox-switches', '2015-2018 STI 6MT: gearbox switches and how a factory MT car wires them',
+        'From the 2015 STI service manual (TY85 gearbox, EJ engine). METER YOUR 2018 BOX BEFORE WIRING.',
+        [('T9 2 - 5', '', 'Neutral position switch (brown plug on the box)', '< 1 ohm in neutral only, >= 1 Mohm otherwise', True),
+         ('T9 3 - 6', 'V-Br', 'Back-up light switch, via T1 (gray plug) pins 1 G/W - 2 G', 'closed in reverse', True),
+         ('T9 / B128 3', 'V', 'Car side: IG feed from F/B fuse 18 to the back-up light switch', 'IG on', False),
+         ('T9 / B128 6', 'Br', 'Car side: to the back-up lamps (and BIU B12)', '+12 V in reverse', False),
+         ('T9 1 - 4', '', 'DCCD centre-diff coil (to the standalone DCCD controller)', 'about 1-3 ohm', False),
+         ('B106 1 - 2', 'WL-Lg', 'STI clutch-start switch, in the starter relay coil feed', 'closed with pedal down', False)],
+        ['ON THIS 2010 FORESTER: the 6MT back-up switch goes across T3 pins 9/10 (old range-switch plug) -> reverse lights.',
+         'The clutch-start switch goes across T3 pins 11/12: it then does the job of the old P/N contacts in the starter feed,',
+         'and the ECU neutral input (B136-31, same WR wire) reads "neutral" whenever the clutch is pressed.',
+         'The 6MT neutral switch (T9 2-5) is then free for the TCM stand-in (report N on CAN when in neutral).'], W=1100)
 
-pinlist('BIU-shifter-and-shift-lock', 'Body module (BIU) side after removing the automatic shifter',
-        'The AT shifter has a 10-pin plug (key interlock, BIU "P" signal) and drives the shift-lock solenoid.',
-        [('10-pin plug', 'R-R', 'Join red to red in the removed shifter plug', 'BIU sees "P"', True),
-         ('10-pin plug', 'B-L', 'Join black to blue in the removed shifter plug', 'key interlock happy', True),
-         ('Shift-lock', '', 'Keep a load on the shift-lock solenoid wire (old solenoid or resistor)', 'else BIU B1106 + AT OIL TEMP blinks', True)],
-        ['Keep the old shifter plug pigtail, like the T3 plug, so nothing on the car side gets cut.'])
-
+pinlist('BIU-shifter-and-shift-lock', 'Automatic shifter plug B117 (gray, 10-pin) and the body module (BIU)',
+        'From WI-75 (AT shift lock) and WI-73 (sport switch). The BIU drives the shift-lock solenoid and reads the P switch.',
+        [('B117 3 - 4', 'R-B', 'Shift-lock solenoid: 3 R from BIU D12, 4 B ground', 'BIU watches this circuit', True),
+         ('B117 1 - 2', 'LY-BY', 'P-range switch: 1 LY to BIU C4, 2 BY ground', 'closed in P', True),
+         ('B117 5 / 9', 'W / Sb', 'Sport shift up (+) to B54-19 / down (-) to B54-18', 'TCM only', False),
+         ('B117 7', 'OrB', 'Sport mode switch to B54-17', 'TCM only', False),
+         ('B117 6, 8, 10', 'BY', 'Grounds', '-', False),
+         ('Key lock', 'BL', 'Key lock solenoid B350, driven by the BIU from the P switch', 'needs "P" to release the key', False)],
+        ['After the AT shifter comes out (harness side of B117): put a load across 3 (R) and 4 (B) in place of the solenoid,',
+         'or the BIU sets B1106 and the AT OIL TEMP light blinks. Jumping 1 (LY) to 2 (BY) makes the BIU see P permanently',
+         '(key always releases; note the DRL logic also uses "left P"). Our earlier note "join red-red, black-blue" refers to these pairs.'], W=1100)
 
 # ------------------------------------------------------------------ Deutsch DT joint + switch
 def rig_wiring():
