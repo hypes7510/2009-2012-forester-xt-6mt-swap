@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1080" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13">
+<style>
+ .t{fill:#111} .s{fill:#222;font-size:12.5px} .b{font-weight:700} .wt{fill:#fff}
+ .sec{font-weight:700;font-size:13px;fill:#475569;letter-spacing:1px}
+ .w{fill:none;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+ .H{stroke:#d97706} .L{stroke:#15803d} .P12{stroke:#7f1d1d} .P5{stroke:#ef4444} .G{stroke:#111} .C{stroke:#7c3aed}
+ .Bw{fill:none;stroke:#2563eb;stroke-width:2.6;stroke-linecap:round}
+ .lead{fill:none;stroke:#9ca3af;stroke-width:3}
+ .mid{text-anchor:middle} .end{text-anchor:end}
+ .tap{fill:#fff;stroke:#4338ca;stroke-width:2.5}
+ .tl{fill:#312e81;font-weight:700}
+</style>
+<defs>
+ <pattern id="p20" width="20" height="4" patternUnits="userSpaceOnUse"><rect x="5" y="0" width="10" height="4" fill="#d4af37"/></pattern>
+</defs>
+<rect width="1340" height="1080" fill="#fff"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#111">Gateway box: BACKUP Pico wiring (inside the same box; draft, nothing built)</text>
+<text x="20" y="60" class="s">Taps ① to ④ are marked on GATEWAY-WIRING-ALL-IN-ONE. While the automatic is fitted, the backup only listens. Leave fuse F2 out until its program is proven on the bench.</text>
+
+<!-- ================= CAN from taps 1 and 2 ================= -->
+<text class="sec" x="40" y="110">FROM THE MAIN BOX'S TAPS</text>
+<text x="62" y="190" class="tl">① TCM CAN-H</text><text x="160" y="190" class="s">(tee between X1 pin 3 and K1 COM)</text>
+<path class="w H" d="M40,200 H1245 V312 H1193"/>
+<text x="62" y="232" class="tl">② TCM CAN-L</text><text x="160" y="232" class="s">(tee between X1 pin 4 and K1 COM)</text>
+<path class="w L" d="M40,240 H1225 V288 H1193"/>
+<circle class="tap" cx="40" cy="200" r="8"/><circle class="tap" cx="40" cy="240" r="8"/>
+
+<!-- board C, drawn flipped above the Pico so its pins line up with the Pico pins they plug onto -->
+<rect x="760" y="260" width="410" height="80" rx="4" fill="#111827" stroke="#000" stroke-width="1.5"/>
+<rect x="760" y="263" width="400" height="4" fill="url(#p20)"/><rect x="760" y="333" width="400" height="4" fill="url(#p20)"/>
+<rect x="1160" y="274" width="40" height="52" fill="#2563eb" stroke="#1e3a8a"/>
+<circle cx="1186" cy="288" r="6.5" fill="#cbd5e1" stroke="#475569"/><circle cx="1186" cy="300" r="5" fill="#cbd5e1" stroke="#475569"/><circle cx="1186" cy="312" r="6.5" fill="#cbd5e1" stroke="#475569"/>
+<text x="1168" y="292" class="wt b" font-size="11">L</text><text x="1168" y="304" class="wt b" font-size="9">−</text><text x="1168" y="316" class="wt b" font-size="11">H</text>
+<text x="776" y="284" class="wt b" font-size="14">CAN board C (backup)</text>
+<text x="776" y="302" class="wt" font-size="11">drawn flipped: its pins line up with the</text>
+<text x="776" y="318" class="wt" font-size="11">Pico pins it plugs onto. TERM jumper: CUT</text>
+
+<!-- the 7 pins board C uses: straight through the stacking header -->
+<path class="Bw" d="M850,337 V385 M1030,337 V385 M1050,337 V385 M1070,337 V385 M1090,337 V385 M1110,337 V385 M1150,337 V385"/>
+<g fill="#2563eb">
+ <circle cx="850" cy="337" r="3.5"/><circle cx="1030" cy="337" r="3.5"/><circle cx="1050" cy="337" r="3.5"/><circle cx="1070" cy="337" r="3.5"/><circle cx="1090" cy="337" r="3.5"/><circle cx="1110" cy="337" r="3.5"/><circle cx="1150" cy="337" r="3.5"/>
+ <circle cx="850" cy="385" r="3.5"/><circle cx="1030" cy="385" r="3.5"/><circle cx="1050" cy="385" r="3.5"/><circle cx="1070" cy="385" r="3.5"/><circle cx="1090" cy="385" r="3.5"/><circle cx="1110" cy="385" r="3.5"/><circle cx="1150" cy="385" r="3.5"/>
+</g>
+<g font-size="9.5" fill="#1e3a8a" font-weight="700" text-anchor="end">
+ <text x="846" y="366">36 3V3</text>
+</g>
+<text x="1090" y="366" class="mid" font-size="9.5" fill="#1e3a8a" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">27 26 25 24 23 · 21</text>
+
+<!-- ================= POWER from tap 3, ground tap 4 ================= -->
+<text x="62" y="372" class="tl">③ +12 V key-on</text>
+<text x="62" y="388" class="s" font-size="11.5">(joined BEFORE fuse F1)</text>
+<path class="w P12" d="M40,420 H150 M250,420 H364"/>
+<circle class="tap" cx="40" cy="420" r="8"/>
+<rect x="150" y="404" width="100" height="32" rx="10" fill="#1f2937"/><text x="200" y="425" class="wt b mid">FUSE F2 1 A</text>
+<circle cx="305" cy="420" r="6" fill="#7f1d1d"/>
+<path class="lead" d="M305,420 V460 M305,510 V640" stroke-width="4"/>
+<rect x="291" y="460" width="28" height="50" rx="4" fill="#111827"/><rect x="291" y="464" width="28" height="9" fill="#d1d5db"/>
+<text x="283" y="483" class="s end">D4 TVS SMCJ24A</text><text x="283" y="499" class="s end">band toward +12 V</text>
+<rect x="364" y="375" width="100" height="96" rx="4" fill="#166534" stroke="#14532d" stroke-width="1.5"/>
+<rect x="394" y="387" width="40" height="38" rx="3" fill="#4b5563"/>
+<circle cx="374" cy="420" r="5" fill="#d4af37"/><circle cx="454" cy="420" r="5" fill="#d4af37"/><circle cx="414" cy="459" r="5" fill="#d4af37"/>
+<text x="372" y="443" class="wt" font-size="10.5">VIN</text><text x="456" y="443" class="wt end" font-size="10.5">VOUT</text><text x="424" y="463" class="wt" font-size="10.5">GND</text>
+<text x="414" y="367" class="t b mid">Regulator U2 (Pololu D36V28F5)</text>
+<path class="w G" d="M414,464 V640"/>
+<path class="w P5" d="M459,420 H560 M646,420 H700 V360 H790 V383"/>
+<text x="508" y="411" class="s mid">5 V</text>
+<rect x="560" y="410" width="86" height="20" rx="3" fill="#111827"/><rect x="630" y="410" width="9" height="20" fill="#d1d5db"/>
+<text x="603" y="450" class="s mid">D5 1N5817, band toward the Pico</text>
+<text x="704" y="352" class="s">VSYS (pin 39)</text>
+
+<!-- backup Pico -->
+<rect x="760" y="380" width="400" height="100" rx="5" fill="#2e7d32" stroke="#14532d" stroke-width="1.5"/>
+<rect x="760" y="383" width="400" height="4" fill="url(#p20)"/><rect x="760" y="473" width="400" height="4" fill="url(#p20)"/>
+<rect x="744" y="412" width="34" height="36" rx="3" fill="#cfd8dc" stroke="#607d8b"/>
+<text x="761" y="434" class="mid" font-size="9" fill="#37474f">USB</text>
+<rect x="980" y="410" width="40" height="40" fill="#1f2937"/>
+<text x="880" y="432" class="wt b mid" font-size="15">Backup Pico 2</text>
+<text x="880" y="451" class="wt mid" font-size="10.5">top edge: pins 40 → 21</text>
+<text x="880" y="466" class="wt mid" font-size="10.5">bottom edge: pins 1 → 20</text>
+<circle cx="790" cy="385" r="3.5" fill="#ef4444"/><circle cx="810" cy="475" r="3.5" fill="#111"/><circle cx="1150" cy="475" r="3.5" fill="#7c3aed"/>
+
+<!-- ground (tap 4) -->
+<text x="62" y="630" class="tl">④ ground</text><text x="140" y="630" class="s">(the main box's ground wire)</text>
+<path class="w G" d="M40,640 H950 M810,640 V477"/>
+<circle class="tap" cx="40" cy="640" r="8"/>
+<circle cx="305" cy="640" r="5" fill="#111"/><circle cx="414" cy="640" r="5" fill="#111"/><circle cx="810" cy="640" r="5" fill="#111"/><circle cx="950" cy="640" r="5" fill="#111"/>
+<text x="802" y="600" class="s end">GND (pin 3; any GND pin works)</text>
+
+<!-- LED 2 + R4 on GP15 -->
+<path class="w C" d="M1150,477 V540 H1070"/>
+<rect x="1000" y="531" width="70" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/>
+<rect x="1012" y="531.5" width="6" height="17" fill="#eab308"/><rect x="1023" y="531.5" width="6" height="17" fill="#7c3aed"/><rect x="1034" y="531.5" width="6" height="17" fill="#7c4a1e"/><rect x="1054" y="531.5" width="6" height="17" fill="#d4af37"/>
+<path class="lead" d="M1000,540 H976 M955,540 H950 V640" stroke-width="2.5"/>
+<circle cx="965" cy="540" r="10" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<text x="1142" y="506" class="s end">GP15 (pin 20)</text>
+<text x="1035" y="522" class="s mid">R4 470 Ω (yellow violet brown gold)</text>
+<text x="975" y="580" class="s b">LED 2 (green): lit = backup alive</text>
+<text x="975" y="596" class="s">long leg toward R4</text>
+
+<!-- ================= HOW BOARD C CONNECTS (side view) ================= -->
+<text class="sec" x="40" y="690">HOW BOARD C TALKS TO THE BACKUP PICO (side view)</text>
+<!-- side view drawing -->
+<rect x="60" y="782" width="360" height="12" rx="2" fill="#2e7d32" stroke="#14532d"/>
+<rect x="60" y="732" width="360" height="12" rx="2" fill="#111827"/>
+<g stroke="#d4af37" stroke-width="4">
+ <path d="M90,730 V794 M130,730 V794 M170,730 V794 M210,730 V794 M250,730 V794 M290,730 V794 M330,730 V794 M370,730 V794"/>
+</g>
+<g fill="#1f2937"><rect x="82" y="752" width="16" height="12"/><rect x="122" y="752" width="16" height="12"/><rect x="162" y="752" width="16" height="12"/><rect x="202" y="752" width="16" height="12"/><rect x="242" y="752" width="16" height="12"/><rect x="282" y="752" width="16" height="12"/><rect x="322" y="752" width="16" height="12"/><rect x="362" y="752" width="16" height="12"/></g>
+<text x="430" y="742" class="s b">board C (on top)</text>
+<text x="430" y="764" class="s">header pins + sockets</text>
+<text x="430" y="792" class="s b">backup Pico (underneath)</text>
+<!-- explanation -->
+<g class="s">
+<text x="640" y="716">Board C has no loose wires: it pushes onto the Pico's header pins, and every Pico pin</text>
+<text x="640" y="734">connects straight up to the same hole on board C. Board C uses 7 of them:</text>
+<text x="656" y="756" fill="#1e3a8a" class="b">pin 36 3V3 · pin 23 GND · pin 24 GP18 SCK · pin 25 GP19 MOSI · pin 21 GP16 MISO</text>
+<text x="656" y="774" fill="#1e3a8a" class="b">pin 26 GP20 CS · pin 27 GP21 INT   (CS / INT jumpers on board C: leave as supplied)</text>
+<text x="640" y="796">The blue lines between board C and the Pico above show exactly these 7 pins.</text>
+</g>
+
+<!-- ================= NOTES ================= -->
+<rect x="20" y="830" width="1300" height="190" rx="8" fill="#fffbeb" stroke="#111" stroke-width="1.2"/>
+<text x="40" y="856" class="t b">Notes</text>
+<g class="s">
+<text x="40" y="878">1. ① and ② tee onto the TCM CAN wires between X1 pins 3/4 and K1 COM (main drawing). Twist the pair; wire by the H / L printed on board C.</text>
+<text x="40" y="898">2. ③ joins the key-on +12 V wire BEFORE F1, so the backup has its own fuse F2. ④ is the same ground wire as the main Pico.</text>
+<text x="40" y="918">3. AUTOMATIC FITTED: the backup only listens (no transmit, no acknowledge). Leave F2 out until its program is proven on the bench.</text>
+<text x="40" y="938">4. AFTER THE SWAP: X1 pins 3/4 stay empty and both Picos are flashed. The backup always sends the stand-in messages.</text>
+<text x="58" y="956">Relay off (main Pico fault or S1 open) = the backup is joined straight to the car, already sending.</text>
+<text x="40" y="976">5. The main Pico forwards the car's messages to the backup through board B and checks the backup is alive. That heartbeat is NOT designed yet.</text>
+<text x="40" y="996">6. Not covered: both Picos dead at once, a broken CAN wire, the same bug in both programs. DRAFT for PiCowbell boards; the CAN board choice is still OPEN.</text>
+</g>
+<!-- legend -->
+<g class="s">
+<path class="w H" d="M40,1050 H70"/><text x="78" y="1054">CAN-H</text>
+<path class="w L" d="M150,1050 H180"/><text x="188" y="1054">CAN-L</text>
+<path class="w P12" d="M260,1050 H290"/><text x="298" y="1054">+12 V</text>
+<path class="w P5" d="M370,1050 H400"/><text x="408" y="1054">+5 V</text>
+<path class="w C" d="M470,1050 H500"/><text x="508" y="1054">GP15 to LED 2</text>
+<path class="w G" d="M630,1050 H660"/><text x="668" y="1054">ground</text>
+<path class="Bw" d="M740,1050 H770"/><text x="778" y="1054">Pico ↔ board C pins</text>
+<circle class="tap" cx="930" cy="1050" r="7"/><text x="944" y="1054">tap point on the main box (① to ④)</text>
+</g>
+</svg>

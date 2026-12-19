@@ -1,0 +1,68 @@
+SUBARU TCU PROJECT - ALL AVAILABLE DATA
+Packaged December 7, 2026 (America/Los_Angeles).
+
+START WITH THESE FILES
+1. project/outputs/tcu-sensor-plots-20261009/TC emulation.csv
+   Complete master: 5,409 records, 82 columns.
+2. project/outputs/tcu-sensor-plots-20261009/tcu_sensor_review.xlsx
+   Existing visual review: 4 sheets and 4 native scatter charts.
+   This workbook predates the final master merge. Use the master CSV for ALL rows.
+3. project/outputs/tcu-sensor-plots-20261009/qa_overview.png
+   Quick preview of the existing graphs.
+
+MASTER RECORD COUNTS
+{
+  "turbine_observation": 3,
+  "instrument_observation": 128,
+  "legacy_frame_overlap": 39,
+  "legacy_observation": 50,
+  "logger_context": 5189
+}
+
+5,189 rows are logger context, not 5,189 independent electrical measurements.
+The other 220 rows include legacy overlaps and uncertainty. These are not 220
+independent confirmed plot points. Blank readings remain unknown, not zero.
+The 39 legacy_frame_overlap rows are retained history, not additional tests.
+Front electrical observations have waveform voltage/frequency and Fluke AC fields
+where readable; metadata records their different probe references.
+Three turbine observations remain separate: 596 ohms key-off (isolation unknown);
+777.2 Hz / max 9 V / min -0.73 V / RMS 5.6 V at approximately 1,200 ENGINE RPM;
+and 2.4-2.7 VAC in Neutral. Actual turbine RPM for those observations is unknown.
+Rear speeds exist in logger data. No rear electrical waveform has been supplied
+and verified in the master. No finalized emulator calibration is established.
+
+WHAT IS INCLUDED
+- All five preserved Subaru evidence folders: both review folders and the three
+  older video-frame folders, including saved frames, transcripts/audio, tabular
+  records, QA views, original analysis scripts, and alignment records.
+- Project evidence/handoff/conversation records and Subaru analysis scripts.
+- Original long driving video and the full Forester and STI reference archives
+  where located, plus the separate full wiring-system archive.
+- manifest.json: original current paths, ZIP paths, byte sizes and SHA-256 hashes.
+- validation.json: master counts, ID/reference checks and workbook structure.
+
+OLDER ORIGINAL FILES NOT LOCATED IN THE CHECKED SOURCE LOCATIONS
+- IMG_5297.Mp4
+- IMG_5298.mp4
+- IMG_5306.Mp4
+- romraiderlog_20261002_193704.csv
+- romraiderlog_hhhh_20261005_060915.csv
+The saved frames, transcriptions and master logger records remain available.
+The master includes original logger fields in source_raw_json. A missing original
+CSV is not silently replaced by a file labeled as an original.
+
+HOW TO READ THE EVIDENCE
+- Preserve source_session and record_id when filtering or sharing records.
+- source_raw_json, measurement_raw and candidate fields preserve original claims.
+- Before/after speeds, timing windows and gap fields show alignment limitations.
+- Automatic scope readings can be stale; see notes and scope_statistics_may_be_stale.
+- Old frequency alternatives and conflicting voltage readings remain unresolved.
+- The new video's alignment is approximately +8.25 s with refresh uncertainty;
+  the old IMG_5306 session has its own logger and alignment. Do not mix sessions.
+- Older notes and protocols are historical documents and can contain superseded
+  pin-color or setup assumptions. Consult the preserved factory diagrams.
+- Historical absolute C-drive paths are unchanged in the records. Current source
+  files are on A: and L:. The manifest maps current sources to portable ZIP paths.
+- This package copies existing data without changing the measurements/workbook.
+
+No unrelated game, model-runtime or dependency directories are included.

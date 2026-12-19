@@ -1,0 +1,83 @@
+21:57:08 owner: engine idling, cold-coolant light; getting OUT of the car (door open/close) and coming back
+21:59:08 owner: back in the car
+22:01:47 owner: cold-coolant light off, driving off
+22:02:21 owner: at 30 mph, kick-down #1 (from 30)
+22:02:43 owner: 30 mph kick-downs done (several); heading to highway for cruise
+22:05:13 owner: almost at the freeway
+22:07:43 owner: CRUISE SET (on the phone with a friend meanwhile)
+--- Claude's first read of Session C (owner was on a phone call 22:06-22:23, few callouts) ---
+22:23:09 bus silent (key off) -> RomRaider auto-stopped 22:23:25.  ~5 min >=55 mph.
+Cruise (0x411 b6):
+  1) 22:07:36-22:09:49 (133 s), 62-81 mph, pedal used (override). Switch presses 22:09:05,:13,:23,:27,:31,:37. Ended E3->61 = disengaged WHILE a switch held -> likely CANCEL stalk (or COAST held).
+  2) 22:12:13-22:12:16 (3.5 s) ended C3->41 (cancel or brake; brake bit came after).
+  3) 22:12:41-22:13:59 (78 s), 69-87 mph, pedal used (override). Ended D3->51 = BRAKE cancel.
+Kick-downs from ~30: 100% pedal at 22:02:17, ~39 mph.
+Missing: kick-downs from 50 and 70; a long coast in 4th WITHOUT cruise; a clear +/- 5-tap pattern with holds; door-only wake.
+22:58:21 owner: KEY ON for short drive C1b
+23:02:38 owner: expressway, cruise at 45, + / - taps next
+23:04:15 owner: turning back for wallet; MANUAL mode, in gear 1
+23:04:23 owner: on throttle, manual GEAR 2
+23:04:27 owner: manual GEAR 3
+23:04:30 owner: manual GEAR 4
+23:04:38 owner: 'cruising in gear 4' (manual; steady or cruise control?)
+23:04:51 owner: still manual 4th, slowing for a light / turn / stop
+23:08:52 owner: heading back to expressway; stopping for gas first
+23:13:03 owner: HESITATION - pressed throttle, car went forward then paused for a second
+23:13:15 owner: HESITATION again (2nd)
+23:13:17 owner: a shift felt a little harder
+23:16:02 owner: A/C ON (was hot); window down
+23:16:40 owner: CRUISE + taps 1,2,3,4,5 and HOLD +
+23:16:51 owner: CRUISE - taps 1,2,3,4,5 and HOLD -
+23:16:56 owner: COAST foot off at ~40 mph until the light (cruise cancelled?)
+23:17:03 owner: cruise HOLD + (going higher) ... and LET GO
+23:17:08 owner: pressing CANCEL on the stalk
+23:17:12 owner: pressing BRAKE
+23:19:30 owner: at gas station; key off for fuel. Kick-downs 50/70 + clean coast on the NEXT log
+23:19:37 watcher: rpm dip 1749->1407 at pedal 20% (no shift)
+23:20:26 owner: key OFF at gas station
+23:20:50 profile: added engine set P10 timing, P12 MAF, P36 WGDC, E39 feedback knock, E41 fine knock, E57 target throttle, E56 requested torque (backup .bak-before-engine-20261217)
+23:25:18 owner: KEY ON after fuel (CAN plug reseated; owner has 1050cc Cobb injectors)
+23:26:17 log C1c started 23:26:01 (engine set added)
+23:32:00 owner: one gentle pull-away done, did NOT feel the pause; more lights ahead
+23:32:22 owner: NOW - felt the pause a second ago
+  -> 23:32:17.6 upshift at 35 mph (turbine 1792->1248), rpm 1810->1250, pedal ~19% steady.
+     After the shift: load 95-100%, timing 15 -> 5 deg (-2.5 at the shift itself), AFR 14.5 -> 11.1, MAP ~14 psi (no boost).
+     Engine lugs at 1250-1350 rpm for ~5 s. Same signature after the 23:32:09.8 shift (rpm 1977->1426, timing 22->8).
+23:32:58 owner: felt it again on an upshift
+23:33:59 owner: KICK-DOWN from 50
+23:33:46 watcher: rpm 2466->2202 at pedal 16% (likely lock-up engaging)
+23:35:47 profile: added P23 Knock Correction Advance + P91 Fine Learning Knock; restarting log mid-drive
+23:36:52 log C1d started 23:36:23 with knock readings
+23:36:59 owner: KICK-DOWN from 70
+23:37:58 owner: in SPORT mode; setting up for the coast
+23:39:21 owner: cut off on the freeway, couldn't do the coast
+23:39:44 owner: COASTING (manual 4th, from ~60)
+23:40:26 owner: coast DONE
+23:45:37 owner: 3-point turn - REVERSE
+23:45:41 owner: REVERSE going in
+23:45:46 owner: reversing
+23:46:12 owner: REVERSE again (extra data)
+23:46:21 owner: stopped (end of reverse)
+23:49:51 owner: switching off, end of session
+23:50:50 bus silent (key off). started listen-only candump candump-20261217-235048_doorwake.log for the DOOR-ONLY WAKE test; door ok after ~00:06
+23:51:20 owner: will return in 15-20 min for the door-only wake test
+00:25:34 owner: DRIVER DOOR OPEN (no key, no fob)
+00:25:56 owner: had to UNLOCK first (before the door opened)
+00:26:14 owner: door is open. RESULT so far: 0 CAN frames after unlock + door open (can0 UP, ERROR-ACTIVE, rx 0)
+00:26:39 owner: KEY ON (control check, engine off)
+DOOR-ONLY WAKE (C2) RESULT: car asleep 23:50 -> 00:26 (bus silent 36 min).
+  Unlock + driver door open at ~00:25-00:26: ZERO CAN frames on the OBD CAN.
+  Key ON at ~00:26:35: full traffic at once (0x514/0x620 first, then 0x410-412, 0x420-422, 0x601, 0x002).
+  => door/unlock do NOT wake this bus; adapter confirmed working. The 12-13 05:44:47 wake was a key-on/ACC, not a door.
+00:27:09.284 owner: DRIVER door OPEN (key on)
+00:27:29 owner: DRIVER door CLOSED
+DOOR SIGNALS (key on): 0x620 = 10 00 05 .. closed -> 30 00 07 .. driver open (00:27:04), back at close (00:27:25).
+  byte0 bit 0x20 and byte2 bit 0x02 both set. One may be "driver", the other "any door"; other doors still to test.
+  0x511 byte5 toggling 00/FF at 00:27:26 right after close (dome lamp fade?).
+00:27:49 owner: PASSENGER door OPEN
+00:28:43 owner: PASSENGER door CLOSED
+00:29:02 owner: driver door was ALSO open during the passenger test -> 00:27:46 event not clean; redo passenger alone
+00:29:11 owner: going to the hatch (passenger redo pending)
+00:29:36 owner: driver door opened + unlock, then HATCH OPEN
+00:31:40 owner: HATCH CLOSED, KEY OFF. End of door tests.
+DOOR SIGNAL CONCLUSION: 0x620 byte0 bit 0x20 + byte2 bit 0x02 = "any door/hatch open" (driver alone 00:27:04-25, hatch alone 00:29:32). Same bits for every opening; no per-door info on this bus. Unlock not visible on this bus. Bus stays asleep for unlock/door with key off. status=candidate (listen-only use).

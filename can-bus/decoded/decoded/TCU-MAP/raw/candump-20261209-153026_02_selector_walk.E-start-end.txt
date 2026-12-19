@@ -1,0 +1,69 @@
+E. START AND END OF THE CAPTURE - candump-20261209-153026_02_selector_walk
+   info: # CAN capture 2026-12-09 15:30:26 -0800 | file candump-20261209-153026_02_selector_walk.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: OFF
+   info: # session: 02_selector_walk
+   info: # Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+   info: (1796859081.593140) MARK P
+   info: (1796859125.808920) MARK R
+   info: (1796859171.846301) MARK N
+   info: (1796859223.202669) MARK D
+   info: (1796859254.255689) MARK manual
+   info: (1796859270.873652) MARK next: manual plus x3, pause, minus x3
+   info: (1796859301.007949) MARK sport: lever in side gate, no plus or minus pressed
+   info: (1796859344.156276) MARK manual mode 1st gear selected
+   info: (1796859358.988824) MARK taps start after this: plus x3, pause 5s, minus x3
+   info: (1796859445.120652) MARK done before this: plus x3 (went 1 to 2, refused 3 and 4), pause, plus x3 again (stayed 2). Now manual 2nd, minus taps come next
+   info: (1796859489.003013) MARK done before this: plus x3 a third time, stayed in 2nd. Minus taps still to come
+   info: (1796859519.837905) MARK done before this: minus x3, first tap went 2 to 1, then stayed 1. Now manual 1st
+   info: (1796859549.472513) MARK D
+   info: (1796859589.382782) MARK P
+   info: # end 2026-12-09 15:40:01 -0800 | frames 730708, error frames 0, overflows 0, marks 14 | SSM polling during capture: NO - CAN-only capture
+
+   First and last frame of every ID:
+   0x002  first 15:30:26.353 (+0.000 s)  0C80FB0000000001    last 15:40:01.655 (-0.000 s before the end)  0C80FB0000000001
+   0x070  first 15:30:26.366 (+0.013 s)  2B8000FFAF7E058D    last 15:40:01.648 (-0.008 s before the end)  2E8000FF9E7E0350
+   0x075  first 15:30:26.353 (+0.000 s)  0000000000040300    last 15:40:01.647 (-0.008 s before the end)  00000000000303F9
+   0x410  first 15:30:26.353 (+0.000 s)  16002C12000000E0    last 15:40:01.648 (-0.008 s before the end)  16002C12000000C0
+   0x411  first 15:30:26.353 (+0.000 s)  05FF7F0000001004    last 15:40:01.648 (-0.007 s before the end)  05FF3F0000000004
+   0x412  first 15:30:26.354 (+0.000 s)  00AF01AF01170D06    last 15:40:01.648 (-0.007 s before the end)  00AE01AE01170D06
+   0x420  first 15:30:26.354 (+0.001 s)  008801400040FA80    last 15:40:01.652 (-0.004 s before the end)  008841400040FA80
+   0x421  first 15:30:26.354 (+0.001 s)  FF00FFEB00800000    last 15:40:01.652 (-0.004 s before the end)  FF00FFAB00B00000
+   0x422  first 15:30:26.354 (+0.001 s)  450007FF7F3F007D    last 15:40:01.652 (-0.004 s before the end)  450007FF3F3F007D
+   0x501  first 15:30:26.367 (+0.014 s)  000000FF00F60000    last 15:40:01.649 (-0.007 s before the end)  000000FF00540000
+   0x511  first 15:30:26.367 (+0.013 s)  0000000002010000    last 15:40:01.648 (-0.007 s before the end)  0000000000010000
+   0x512  first 15:30:26.353 (+0.000 s)  80E0000080F34700    last 15:40:01.648 (-0.008 s before the end)  80E0000080534540
+   0x513  first 15:30:26.353 (+0.000 s)  0000000000000000    last 15:40:01.647 (-0.008 s before the end)  0000000000000000
+   0x514  first 15:30:26.360 (+0.007 s)  080073004A9C0B00    last 15:40:01.641 (-0.014 s before the end)  000073000A9D0F00
+   0x576  first 15:30:26.367 (+0.014 s)  000000001422155D    last 15:40:01.649 (-0.006 s before the end)  000000000E221304
+   0x600  first 15:30:26.355 (+0.001 s)  00000038950A0100    last 15:40:01.609 (-0.046 s before the end)  00000038870A0100
+   0x601  first 15:30:26.353 (+0.000 s)  08DE00E000640000    last 15:40:01.649 (-0.006 s before the end)  08DE00E000640000
+   0x620  first 15:30:26.361 (+0.007 s)  1800050000000000    last 15:40:01.641 (-0.014 s before the end)  1800050000000000
+
+   Every TCM payload change in the first 5 s:
+   0x420 starts 008801400040FA80 at 15:30:26.354
+      15:30:26.904  008801400040F980   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:30:28.064  008801400040FA80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:30:28.984  008801400040F980   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:30:29.504  008801400040F880   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:30:29.904  008801400040F980   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:30:30.664  008801400040FA80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:30:31.104  008801400040F980   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+   0x421 starts FF00FFEB00800000 at 15:30:26.354
+   0x422 starts 450007FF7F3F007D at 15:30:26.354
+
+   Every TCM payload change in the last 40 s (counter bytes hidden):
+   0x420 starts 001141320040FA80 at 15:39:21.646
+      15:39:37.394  000041320040FA80   rng M  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:37.414  000041400040FA80   rng N  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:39.054  007741400040FA80   rng M  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:39.074  007741320040FA80   rng R  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:40.674  008841320040FA80   rng M  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:40.694  008841400040FA80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+   0x421 starts FF00FF0A00B00000 at 15:39:21.646
+   0x422 starts 450004FF7F3F007D at 15:39:21.646
+      15:39:37.384  450008FF3F3F007D   rng M  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:37.394  450005FF7F3F007D   rng N  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:39.034  450008FF3F3F007D   rng M  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:39.054  450006FFBF3F007D   rng R  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:40.664  450008FF7F3F007D   rng M  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+      15:39:40.674  450007FFBF3F007D   rng P  g420 88    0.0 mph     0 rpm  pedal   0%  BRAKE
+

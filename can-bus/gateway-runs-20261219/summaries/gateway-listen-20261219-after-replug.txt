@@ -1,0 +1,113 @@
+Running in LISTEN-ONLY mode. Log: /home/<user>/car/tools/laptop_gateway_linux/logs/gw-20261219-063858-listen.log
+06:38:59  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:00  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:01  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:02  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:03  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:04  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:05  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:06  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:07  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:08  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:09  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:10  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:11  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:12  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:13  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:14  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0   [OK]
+06:39:15  CAR rx  447/s  TCM rx 1591/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:16  CAR rx  972/s  TCM rx 3711/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:17  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:18  CAR rx  971/s  TCM rx 3706/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:19  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:20  CAR rx  972/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:21  CAR rx  972/s  TCM rx 3712/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:22  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:23  CAR rx  970/s  TCM rx 3706/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:24  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:25  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:26  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:27  CAR rx  970/s  TCM rx 3707/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:28  CAR rx  970/s  TCM rx 3711/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:29  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:30  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:31  CAR rx  970/s  TCM rx 3706/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:32  CAR rx  970/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:33  CAR rx 1161/s  TCM rx 3705/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:34  CAR rx  381/s  TCM rx 3706/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:35  CAR rx    0/s  TCM rx 3712/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:36  CAR rx    0/s  TCM rx 3709/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:37  CAR rx    0/s  TCM rx 3709/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:38  CAR rx    0/s  TCM rx 3711/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:39  CAR rx    0/s  TCM rx 3707/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:40  CAR rx    0/s  TCM rx 3709/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:41  CAR rx    0/s  TCM rx 3708/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:42  CAR rx    0/s  TCM rx 3709/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:43  CAR rx    0/s  TCM rx 3707/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:44  CAR rx    0/s  TCM rx 3708/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:45  CAR rx    0/s  TCM rx 3706/s  errors car 0 tcm 15  overflow 0   [OK]
+06:39:46  CAR rx    0/s  TCM rx  724/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:47  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:48  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:49  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:50  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:51  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:52  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:53  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:54  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:55  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:56  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:57  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:58  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:39:59  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:00  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:01  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:02  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:03  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:04  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:05  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:06  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:07  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:08  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:09  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:10  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:11  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:12  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:13  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:14  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+06:40:15  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 22  overflow 0   [OK]
+
+Stopped with Ctrl+C.{
+  "car_rx": 18486,
+  "tcm_rx": 113530,
+  "into_tcm": 0,
+  "into_car": 0,
+  "lost": 0,
+  "overflows": 0,
+  "stale": 0,
+  "held": 0,
+  "flushes": 0,
+  "tx_queue_full_retries": 0,
+  "err_car": 0,
+  "err_tcm": 22,
+  "delay_avg_ms": null,
+  "delay_p99_ms": null,
+  "delay_max_ms": 0.0,
+  "fatal": null,
+  "alarms": 0,
+  "mode": "LISTEN"
+}
+Traceback (most recent call last):
+  File "/home/<user>/car/tools/laptop_gateway_linux/gateway.py", line 1469, in main
+    if ans.strip().lower() != "y":
+    ^^^^^^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/<user>/car/tools/laptop_gateway_linux/gateway.py", line 1504, in <module>
+  File "/home/<user>/car/tools/laptop_gateway_linux/gateway.py", line 1488, in main
+    return 0
+        ^^^^
+KeyboardInterrupt

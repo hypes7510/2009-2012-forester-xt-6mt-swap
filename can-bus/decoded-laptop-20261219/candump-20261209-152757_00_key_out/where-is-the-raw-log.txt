@@ -1,0 +1,2 @@
+Raw CAN log (not copied, it can be large):
+C:\Users\<user>\Desktop\car\logs\can\candump-20261209-152757_00_key_out.log

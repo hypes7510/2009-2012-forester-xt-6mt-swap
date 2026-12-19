@@ -1,0 +1,426 @@
+﻿Capture candump-20261210-164655_datalog; counter-like bytes left out: 18
+
+=== ?16:49:36.98 engine running (owner said 'Running', still in the seat)   (before 4.5 s, after 9.0 s)
+   0x600 b2  before   3.0 (03..03)  after   2.0 (02..02)  -1.0 bit0 clr
+   SSM CL/OL Fueling*                                before     7.000  after     7.333  +0.333
+   SSM Injector Duty Cycle                           before     3.350  after     2.468  -0.882
+   SSM A/F Correction #1                             before     0.000  after   -22.135  -22.135
+   SSM Ignition Total Timing                         before     9.000  after     6.167  -2.833
+   SSM A/F Sensor #1 Current                         before    -0.625  after    -0.542  +0.083
+   SSM Roughness Monitor Cylinder #2                 before     2.000  after     0.000  -2.000
+   SSM Roughness Monitor Cylinder #4                 before     1.000  after     0.000  -1.000
+   SSM Engine Speed Delta*                           before    10.062  after    -0.265  -10.327
+   SSM A/F Sensor #1 (2-byte)**                      before    12.500  after    13.104  +0.604
+   SSM Rear O2 Sensor                                before     0.000  after     0.187  +0.187
+   SSM Boost Error*                                  before    -3.350  after    -3.215  +0.135
+   SSM ATF Temperature                               before    73.400  after    78.200  +4.800
+   SSM Final Fueling Base (2-byte)*                  before     0.921  after     0.979  +0.057
+   SSM Fuel Injector #1 Pulse Width (4-byte)*        before     1.956  after     1.381  -0.575
+   SSM Final Fueling Base (4-byte)*                  before     0.926  after     0.979  +0.053
+   SSM Throttle Plate Opening Angle (4-byte)*        before     8.028  after     7.737  -0.291
+   SSM Engine Load (Relative)                        before    45.098  after    43.922  -1.176
+   SSM Manifold Absolute Pressure (2-byte)**         before     6.478  after     6.304  -0.174
+   SSM Throttle Plate Opening Angle (2-byte)**       before     8.029  after     7.738  -0.291
+   SSM Intake Air Temperature                        before    82.400  after    80.600  -1.800
+   SSM Fuel Temperature                              before    62.600  after    68.000  +5.400
+   SSM Fuel Injector #1 Pulse Width                  before     2.816  after     2.048  -0.768
+   SSM Mass Airflow                                  before    16.090  after    15.277  -0.813
+   SSM A/F Sensor #1 Resistance                      before   255.000  after    35.000  -220.000
+   SSM Engine Load (4-Byte)*                         before     0.669  after     0.643  -0.027
+   SSM A/F Sensor #1                                 before    11.140  after    13.437  +2.297
+   SSM A/F Correction #1 (4-byte)*                   before     0.000  after   -23.626  -23.626
+   SSM Manifold Relative Pressure (Corrected)        before    -8.125  after    -8.464  -0.339
+   SSM Throttle Motor Duty                           before    -5.469  after    -8.854  -3.385
+   SSM A/F Correction #1 (2-byte)**                  before    -0.000  after   -23.625  -23.625
+
+=== 16:50:25.439 driver door open, owner getting out (engine idling in P)   (before 4.5 s, after 9.0 s)
+   SSM A/F Correction #3 (16-bit ECU)                before   -50.000  after   -48.438  +1.562
+   SSM Rear O2 Sensor                                before     0.690  after     0.727  +0.037
+   SSM Throttle Opening Angle                        before     7.059  after     6.797  -0.261
+   SSM Engine Load (Relative)                        before    34.118  after    35.033  +0.915
+   SSM Throttle Motor Duty                           before   -14.453  after   -16.146  -1.693
+
+=== 16:50:56.738 owner says closing the driver door now (from inside? 'without moving')   (before 4.5 s, after 9.0 s)
+   0x600 b3  before  85.0 (55..55)  after  86.0 (56..56)  +1.0 bit1 SET bit0 clr
+   SSM A/F Correction #1                             before   -25.000  after   -24.023  +0.977
+   SSM A/F Sensor #1 Current                         before     0.000  after    -0.031  -0.031
+   SSM Throttle Plate Opening Angle (4-byte)*        before     6.139  after     5.994  -0.145
+   SSM Mass Airflow                                  before    10.880  after    10.588  -0.293
+
+=== 16:55:00.981 owner back in the seat, door shut (door opened and closed shortly before)   (before 4.5 s, after 9.0 s)
+   0x410 b0  before  11.0 (0B..0B)  after  14.6 (0B..13)  +3.6
+   0x410 b2  before  31.3 (1F..20)  after  36.4 (1F..2A)  +5.1 bit5 SET bit4 clr
+   0x410 b7  before 192.0 (C0..C0)  after 194.2 (C0..C4)  +2.2
+   0x412 b1  before 216.3 (D4..DE)  after 158.8 (0A..FE)  -57.5
+   0x412 b3  before 216.3 (D4..DE)  after 158.8 (0A..FE)  -57.5
+   0x601 b3  before  55.0 (37..38)  after  62.4 (37..47)  +7.4
+   0x620 b0  before  16.0 (10..10)  after  22.2 (10..1E)  +6.2
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -9.533  after    -9.275  +0.258
+   SSM Injector Duty Cycle                           before     1.187  after     1.273  +0.087
+   SSM Engine Load (Calculated)                      before     0.324  after     0.348  +0.024
+   SSM Manifold Absolute Pressure (4-byte)*          before     5.176  after     5.406  +0.231
+   SSM A/F Correction #1                             before     3.906  after     2.344  -1.563
+   SSM Manifold Relative Sea Level Pressure (4-byte)* before    -9.520  after    -9.290  +0.231
+   SSM A/F Correction #3 (16-bit ECU)                before   -50.781  after   -54.688  -3.906
+   SSM A/F Sensor #1 Current                         before     0.000  after    -0.042  -0.042
+   SSM Engine Speed Delta*                           before    -1.178  after     2.835  +4.013
+   SSM Manifold Absolute Pressure                    before     5.078  after     5.417  +0.339
+   SSM Rear O2 Sensor                                before     0.815  after     0.467  -0.348
+   SSM Boost Error*                                  before    -2.051  after    -2.316  -0.264
+   SSM Volumetric Efficiency 2.0L (Calculated)       before    79.118  after    82.847  +3.729
+   SSM Throttle Opening Angle                        before     3.922  after     4.183  +0.261
+   SSM Fuel Injector #1 Pulse Width (4-byte)*        before     0.842  after     0.893  +0.051
+   SSM Volumetric Efficiency 2.5L (Calculated)       before    63.040  after    66.061  +3.022
+   SSM Engine Load (1-byte)**                        before     0.328  after     0.349  +0.021
+   SSM A/F Correction #3 (32-bit ECU)                before     0.156  after    -0.130  -0.286
+   SSM Throttle Plate Opening Angle (4-byte)*        before     3.668  after     4.201  +0.533
+   SSM Manifold Relative Pressure (4-byte)*          before    -9.561  after    -9.330  +0.231
+   SSM Engine Load (Relative)                        before    28.235  after    29.935  +1.699
+   SSM Turbine Revolution Speed                      before   864.000  after   885.333  +21.333
+   SSM Manifold Absolute Pressure (2-byte)**         before     5.144  after     5.543  +0.400
+   SSM Throttle Plate Opening Angle (2-byte)**       before     3.669  after     4.251  +0.581
+   SSM Manifold Relative Pressure                    before    -9.576  after    -9.141  +0.435
+   SSM Mass Airflow Sensor Voltage                   before     1.380  after     1.433  +0.053
+   SSM Fuel Injector #1 Pulse Width                  before     1.536  after     1.707  +0.171
+   SSM Mass Airflow                                  before     4.970  after     6.093  +1.123
+   SSM Engine Load (4-Byte)*                         before     0.320  after     0.383  +0.062
+   SSM A/F Correction #1 (4-byte)*                   before     3.153  after     2.815  -0.339
+   SSM Manifold Relative Pressure (Corrected)        before    -9.576  after    -8.899  +0.677
+   SSM A/F Correction #1 (2-byte)**                  before     3.149  after     2.763  -0.387
+
+=== 16:55:14.977 A/C ON (owner said)   (before 4.5 s, after 6.0 s)
+   0x410 b0  before  18.2 (11..13)  after  20.1 (14..15)  +1.9 bit2 SET bit1 clr
+   0x410 b2  before  40.8 (27..2A)  after  43.0 (2B..2C)  +2.2 bit1 SET
+   0x412 b1  before 109.7 (53..85)  after 147.8 (8C..9C)  +38.1 bit7 SET bit6 clr bit5 clr
+   0x412 b3  before 109.7 (53..85)  after 147.8 (8C..9C)  +38.1 bit7 SET bit6 clr bit5 clr
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -8.798  after    -8.499  +0.300
+   SSM Injector Duty Cycle                           before     1.465  after     1.331  -0.133
+   SSM Engine Load (Calculated)                      before     0.393  after     0.432  +0.039
+   SSM Manifold Absolute Pressure (4-byte)*          before     5.856  after     6.220  +0.364
+   SSM A/F Correction #1                             before     3.906  after     1.172  -2.734
+   SSM Manifold Relative Sea Level Pressure (4-byte)* before    -8.840  after    -8.476  +0.364
+   SSM Ignition Total Timing                         before    16.500  after    17.000  +0.500
+   SSM A/F Sensor #1 (4-byte)*                       before    14.047  after    14.637  +0.589
+   SSM A/F Correction #3 (16-bit ECU)                before   -57.813  after   -53.516  +4.297
+   SSM A/F Sensor #1 Current                         before    -0.125  after     0.000  +0.125
+   SSM Engine Speed                                  before   931.250  after   895.125  -36.125
+   SSM Engine Speed Delta*                           before    -2.218  after     0.040  +2.258
+   SSM A/F Sensor #1 (2-byte)**                      before    14.214  after    14.661  +0.448
+   SSM Manifold Absolute Pressure                    before     5.804  after     6.239  +0.435
+   SSM Rear O2 Sensor                                before     0.900  after     0.715  -0.185
+   SSM Boost Error*                                  before    -2.740  after    -3.115  -0.374
+   SSM Volumetric Efficiency 2.0L (Calculated)       before    87.062  after    89.519  +2.456
+   SSM Fuel Injector #1 Pulse Width (4-byte)*        before     1.017  after     1.104  +0.087
+   SSM Engine Load (1-byte)**                        before     0.391  after     0.438  +0.047
+   SSM A/F Correction #3 (32-bit ECU)                before     0.234  after     0.352  +0.117
+   SSM Manifold Relative Pressure (4-byte)*          before    -8.905  after    -8.523  +0.382
+   SSM Engine Load (Relative)                        before    33.726  after    38.824  +5.098
+   SSM Turbine Revolution Speed                      before   864.000  after   832.000  -32.000
+   SSM Manifold Absolute Pressure (2-byte)**         before     5.859  after     6.168  +0.309
+   SSM Manifold Relative Pressure                    before    -8.851  after    -8.561  +0.290
+   SSM Engine Load (4-Byte)*                         before     0.408  after     0.432  +0.024
+   SSM A/F Correction #1 (4-byte)*                   before     1.158  after     1.506  +0.348
+   SSM Manifold Relative Pressure (Corrected)        before    -8.706  after    -8.488  +0.218
+   SSM Throttle Motor Duty                           before   -27.344  after   -14.844  +12.500
+   SSM A/F Correction #1 (2-byte)**                  before     1.147  after     1.489  +0.342
+
+=== 16:55:24.450 info from owner: blower fan at MAX, vents on DEFROST setting (was already like that during A/C on)   (before 4.5 s, after 9.0 s)
+   0x410 b0  before  20.1 (14..15)  after  21.8 (15..16)  +1.7 bit1 SET
+   0x410 b2  before  43.1 (2B..2C)  after  45.0 (2B..2E)  +2.0 bit2 SET bit1 clr
+   0x412 b1  before 148.8 (8C..9C)  after 179.2 (9B..C2)  +30.4 bit5 SET
+   0x412 b3  before 148.8 (8C..9C)  after 179.2 (9B..C2)  +30.4 bit5 SET
+   0x601 b3  before  73.6 (48..4B)  after  77.2 (4B..51)  +3.6 bit2 SET
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -8.499  after    -8.289  +0.209
+   SSM Manifold Absolute Pressure (4-byte)*          before     6.220  after     6.365  +0.146
+   SSM A/F Correction #1                             before     1.172  after    -2.344  -3.516
+   SSM Ignition Total Timing                         before    17.000  after    16.333  -0.667
+   SSM A/F Sensor #1 Current                         before     0.000  after    -0.042  -0.042
+   SSM Tip-in Throttle*                              before     0.000  after    -0.041  -0.041
+   SSM Throttle Opening Angle                        before     4.706  after     4.967  +0.261
+   SSM Throttle Plate Opening Angle (4-byte)*        before     4.395  after     4.637  +0.242
+   SSM Manifold Relative Pressure (4-byte)*          before    -8.523  after    -8.294  +0.229
+   SSM Engine Load (Relative)                        before    38.824  after    40.261  +1.438
+   SSM Manifold Absolute Pressure (2-byte)**         before     6.168  after     6.420  +0.251
+   SSM Throttle Plate Opening Angle (2-byte)**       before     4.396  after     4.590  +0.194
+   SSM Manifold Relative Pressure                    before    -8.561  after    -8.319  +0.242
+   SSM Mass Airflow                                  before     6.470  after     6.753  +0.283
+   SSM Engine Load (4-Byte)*                         before     0.432  after     0.454  +0.022
+   SSM A/F Correction #1 (4-byte)*                   before     1.506  after    -2.601  -4.107
+   SSM A/F Correction #1 (2-byte)**                  before     1.489  after    -2.612  -4.102
+
+=== 16:56:03.823 A/C OFF (owner said); fan still max, defrost setting still on   (before 4.5 s, after 9.0 s)
+   SSM A/F Correction #3 (16-bit ECU)                before   -52.344  after   -48.177  +4.167
+
+=== 16:56:22.330 headlights ON (owner's message read 'Why it's on', taken as 'Lights on')   (before 4.5 s, after 9.0 s)
+   SSM Manifold Absolute Pressure (4-byte)*          before     5.291  after     5.398  +0.107
+   SSM A/F Correction #1                             before     5.469  after     4.688  -0.781
+   SSM Engine Speed                                  before   868.750  after   845.167  -23.583
+   SSM Engine Speed Delta*                           before     2.369  after    -1.985  -4.354
+   SSM Volumetric Efficiency 2.5L (Calculated)       before    65.673  after    63.611  -2.062
+   SSM A/F Correction #3 (32-bit ECU)                before     0.273  after     0.000  -0.273
+   SSM Throttle Plate Opening Angle (4-byte)*        before     3.523  after     3.378  -0.145
+   SSM Engine Load (Relative)                        before    27.843  after    29.673  +1.830
+   SSM Turbine Revolution Speed                      before   800.000  after   768.000  -32.000
+   SSM Manifold Absolute Pressure (2-byte)**         before     5.279  after     5.427  +0.148
+   SSM Throttle Plate Opening Angle (2-byte)**       before     3.524  after     3.379  -0.145
+   SSM Mass Airflow                                  before     4.855  after     4.707  -0.148
+   SSM Throttle Motor Duty                           before   -20.703  after   -16.667  +4.036
+
+=== 16:57:00.518 headlights OFF (owner said)   (before 4.5 s, after 5.3 s)
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -9.262  after    -9.059  +0.203
+   SSM Injector Duty Cycle                           before     1.037  after     1.149  +0.112
+   SSM Manifold Absolute Pressure (4-byte)*          before     5.504  after     5.661  +0.158
+   SSM A/F Correction #1                             before     3.125  after     3.906  +0.781
+   SSM A/F Sensor #1 (4-byte)*                       before    14.341  after    14.763  +0.421
+   SSM A/F Correction #3 (16-bit ECU)                before   -46.875  after   -50.000  -3.125
+   SSM A/F Sensor #1 Current                         before    -0.125  after     0.000  +0.125
+   SSM Engine Speed Delta*                           before    -0.921  after     4.927  +5.848
+   SSM A/F Sensor #1 (2-byte)**                      before    14.469  after    14.774  +0.306
+   SSM Manifold Absolute Pressure                    before     5.659  after     5.514  -0.145
+   SSM Rear O2 Sensor                                before     0.905  after     0.683  -0.223
+   SSM Boost Error*                                  before    -2.438  after    -2.314  +0.124
+   SSM Volumetric Efficiency 2.0L (Calculated)       before    77.577  after    80.208  +2.631
+   SSM Volumetric Efficiency 2.5L (Calculated)       before    63.044  after    64.863  +1.820
+   SSM A/F Correction #3 (32-bit ECU)                before     0.000  after    -0.313  -0.313
+   SSM Throttle Plate Opening Angle (4-byte)*        before     3.378  after     3.450  +0.073
+   SSM Engine Load (Relative)                        before    27.843  after    28.824  +0.980
+   SSM Turbine Revolution Speed                      before   768.000  after   752.000  -16.000
+   SSM Throttle Plate Opening Angle (2-byte)**       before     3.233  after     3.451  +0.218
+   SSM Fuel Temperature                              before    71.600  after    73.400  +1.800
+   SSM Mass Airflow                                  before     4.620  after     4.745  +0.125
+   SSM A/F Correction #1 (4-byte)*                   before     2.815  after     4.799  +1.984
+   SSM Throttle Motor Duty                           before   -19.531  after   -11.719  +7.813
+   SSM A/F Correction #1 (2-byte)**                  before     2.783  after     4.803  +2.020
+
+=== 16:57:09.338 rear defrost ON (owner said)   (before 4.5 s, after 9.0 s)
+   SSM A/F Sensor #1 Current                         before     0.000  after    -0.042  -0.042
+   SSM Engine Speed                                  before   850.875  after   827.333  -23.542
+   SSM Engine Speed Delta*                           before     4.927  after     0.691  -4.237
+   SSM Boost Error*                                  before    -2.314  after    -2.428  -0.114
+   SSM A/F Correction #3 (32-bit ECU)                before    -0.313  after     0.000  +0.313
+   SSM Manifold Absolute Pressure (2-byte)**         before     5.395  after     5.556  +0.161
+   SSM A/F Correction #1 (4-byte)*                   before     4.799  after     2.852  -1.947
+   SSM A/F Correction #1 (2-byte)**                  before     4.803  after     2.832  -1.971
+
+=== 16:57:46.799 rear defrost OFF (owner said)   (before 4.5 s, after 8.6 s)
+   0x002 b0  before  12.0 (0C..0C)  after  38.0 (0C..FE)  +26.0
+   0x002 b1  before 128.0 (80..80)  after 102.2 (00..80)  -25.8
+   0x410 b7  before 192.0 (C0..C0)  after 193.6 (C0..C8)  +1.6
+   0x511 b0  before   0.0 (00..00)  after  27.1 (00..FF)  +27.1
+   0x511 b1  before   0.0 (00..00)  after  54.0 (00..FF)  +54.0
+   0x511 b7  before   0.0 (00..00)  after   1.7 (00..08)  +1.7
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -9.040  after    -9.243  -0.203
+   SSM Manifold Absolute Pressure (4-byte)*          before     5.686  after     5.463  -0.223
+   SSM Manifold Relative Sea Level Pressure (4-byte)* before    -9.010  after    -9.233  -0.223
+   SSM A/F Correction #3 (16-bit ECU)                before   -50.000  after   -51.042  -1.042
+   SSM Rear O2 Sensor                                before     0.783  after     0.422  -0.361
+   SSM A/F Learning #1                               before   -10.156  after    -9.635  +0.521
+   SSM Manifold Relative Pressure (Corrected)        before    -8.996  after    -9.190  -0.193
+
+=== 16:57:58.916 steering START (lock left 3 s, lock right 3 s, centre)   (before 4.5 s, after 6.5 s)
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -9.282  after    -8.344  +0.938
+   SSM A/F Learning #1 A (Stored)*                   before    -9.600  after    -9.100  +0.500
+   SSM Injector Duty Cycle                           before     1.060  after     1.165  +0.105
+   SSM Engine Load (Calculated)                      before     0.330  after     0.422  +0.092
+   SSM Manifold Absolute Pressure (4-byte)*          before     5.406  after     6.383  +0.977
+   SSM A/F Correction #1                             before     3.125  after     2.734  -0.391
+   SSM Manifold Relative Sea Level Pressure (4-byte)* before    -9.290  after    -8.312  +0.977
+   SSM A/F Correction #3 (16-bit ECU)                before   -53.125  after   -50.000  +3.125
+   SSM A/F Learning #1 (4-byte)*                     before    -9.600  after    -9.100  +0.500
+   SSM Engine Speed Delta*                           before    -7.390  after     1.676  +9.067
+   SSM Manifold Absolute Pressure                    before     5.369  after     6.384  +1.016
+   SSM Rear O2 Sensor                                before     0.210  after     0.810  +0.600
+   SSM Boost Error*                                  before    -2.229  after    -3.199  -0.970
+   SSM Volumetric Efficiency 2.0L (Calculated)       before    82.072  after    85.941  +3.870
+   SSM Throttle Opening Angle                        before     3.137  after     4.118  +0.980
+   SSM A/F Learning #1 (2-byte)**                    before    -9.619  after    -9.082  +0.537
+   SSM Fuel Injector #1 Pulse Width (4-byte)*        before     0.899  after     1.141  +0.242
+   SSM Volumetric Efficiency 2.5L (Calculated)       before    64.175  after    67.887  +3.713
+   SSM Engine Load (1-byte)**                        before     0.344  after     0.422  +0.078
+   SSM A/F Correction #3 (32-bit ECU)                before    -0.313  after    -0.469  -0.156
+   SSM Throttle Plate Opening Angle (4-byte)*        before     3.087  after     3.886  +0.799
+   SSM Manifold Relative Pressure (4-byte)*          before    -9.245  after    -8.329  +0.916
+   SSM Engine Load (Relative)                        before    30.588  after    37.451  +6.863
+   SSM Turbine Revolution Speed                      before   736.000  after   704.000  -32.000
+   SSM Manifold Absolute Pressure (2-byte)**         before     5.472  after     6.352  +0.880
+   SSM Throttle Plate Opening Angle (2-byte)**       before     3.088  after     3.960  +0.872
+   SSM Manifold Relative Pressure                    before    -9.286  after    -8.343  +0.943
+   SSM Mass Airflow Sensor Voltage                   before     1.340  after     1.400  +0.060
+   SSM A/F Learning #1                               before    -9.375  after    -8.984  +0.391
+   SSM Fuel Injector #1 Pulse Width                  before     1.536  after     1.792  +0.256
+   SSM Mass Airflow                                  before     4.440  after     5.425  +0.985
+   SSM Engine Load (4-Byte)*                         before     0.338  after     0.418  +0.079
+   SSM A/F Correction #1 (4-byte)*                   before     2.867  after     3.328  +0.461
+   SSM Manifold Relative Pressure (Corrected)        before    -9.141  after    -8.343  +0.798
+   SSM Throttle Motor Duty                           before   -22.656  after   -15.625  +7.031
+   SSM A/F Correction #1 (2-byte)**                  before     2.869  after     3.314  +0.446
+
+=== 16:58:08.965 steering DONE, wheel straight   (before 4.5 s, after 7.9 s)
+   0x002 b1  before  28.8 (10..1E)  after 255.0 (FF..FF)  +226.2 bit7 SET bit6 SET bit5 SET bit0 SET
+   0x410 b0  before  18.6 (0F..13)  after  11.9 (0B..0C)  -6.7 bit4 clr bit3 SET bit2 SET bit1 clr bit0 clr
+   0x410 b2  before  40.8 (24..2A)  after  32.2 (1F..21)  -8.5 bit3 clr
+   0x410 b7  before 199.7 (C0..C8)  after 192.0 (C0..C0)  -7.7 bit3 clr
+   0x412 b1  before 115.5 (26..81)  after 236.3 (DF..F8)  +120.8 bit7 SET
+   0x412 b2  before   1.0 (01..01)  after   0.0 (00..00)  -1.0 bit0 clr
+   0x412 b3  before 115.5 (26..81)  after 236.3 (DF..F8)  +120.8 bit7 SET
+   0x412 b4  before   1.0 (01..01)  after   0.0 (00..00)  -1.0 bit0 clr
+   0x511 b0  before  42.0 (17..EC)  after   1.0 (01..01)  -41.0 bit4 clr bit2 clr bit1 clr
+   0x511 b1  before 254.0 (FE..FE)  after   0.0 (00..00)  -254.0 bit7 clr bit6 clr bit5 clr bit4 clr bit3 clr bit2 clr bit1 clr
+   0x601 b3  before  76.0 (42..4E)  after  60.6 (3B..3E)  -15.4 bit6 clr bit5 SET bit4 SET
+   SSM Manifold Relative Sea Level Pressure (2-byte)** before    -8.344  after    -9.449  -1.105
+   SSM A/F Learning #1 A (Stored)*                   before    -9.100  after    -8.433  +0.667
+   SSM Injector Duty Cycle                           before     1.165  after     1.025  -0.140
+   SSM Engine Load (Calculated)                      before     0.422  after     0.320  -0.102
+   SSM Manifold Absolute Pressure (4-byte)*          before     6.383  after     5.281  -1.102
+   SSM Main Throttle Sensor                          before     0.700  after     0.660  -0.040
+   SSM Manifold Relative Sea Level Pressure (4-byte)* before    -8.312  after    -9.415  -1.102
+   SSM Ignition Total Timing                         before    17.000  after    18.167  +1.167
+   SSM A/F Sensor #1 Current                         before     0.000  after    -0.042  -0.042
+   SSM Sub Throttle Sensor                           before     1.560  after     1.527  -0.033
+   SSM Engine Speed                                  before   796.500  after   765.500  -31.000
+   SSM A/F Learning #1 (4-byte)*                     before    -9.100  after    -8.400  +0.700
+   SSM Manifold Absolute Pressure                    before     6.384  after     5.417  -0.967
+   SSM Boost Error*                                  before    -3.199  after    -2.208  +0.991
+   SSM Volumetric Efficiency 2.0L (Calculated)       before    85.941  after    80.137  -5.805
+   SSM Throttle Opening Angle                        before     4.118  after     3.007  -1.111
+   SSM A/F Learning #1 (2-byte)**                    before    -9.082  after    -8.366  +0.716
+   SSM Fuel Injector #1 Pulse Width (4-byte)*        before     1.141  after     0.884  -0.257
+   SSM Volumetric Efficiency 2.5L (Calculated)       before    67.887  after    64.054  -3.833
+   SSM Engine Load (1-byte)**                        before     0.422  after     0.333  -0.089
+   SSM A/F Correction #3 (32-bit ECU)                before    -0.469  after    -0.104  +0.365
+   SSM Throttle Plate Opening Angle (4-byte)*        before     3.886  after     2.893  -0.993
+   SSM Manifold Relative Pressure (4-byte)*          before    -8.329  after    -9.294  -0.965
+   SSM Engine Load (Relative)                        before    37.451  after    30.980  -6.471
+   SSM Manifold Absolute Pressure (2-byte)**         before     6.352  after     5.421  -0.931
+   SSM Throttle Plate Opening Angle (2-byte)**       before     3.960  after     2.894  -1.066
+   SSM Manifold Relative Pressure                    before    -8.343  after    -9.286  -0.943
+   SSM Mass Airflow Sensor Voltage                   before     1.400  after     1.313  -0.087
+   SSM Fuel Injector #1 Pulse Width                  before     1.792  after     1.536  -0.256
+   SSM Mass Airflow                                  before     5.425  after     4.277  -1.148
+   SSM Engine Load (4-Byte)*                         before     0.418  after     0.336  -0.082
+   SSM A/F Correction #1 (4-byte)*                   before     3.328  after     0.649  -2.679
+   SSM Manifold Relative Pressure (Corrected)        before    -8.343  after    -9.190  -0.846
+   SSM A/F Correction #1 (2-byte)**                  before     3.314  after     0.655  -2.659
+
+=== 16:58:20.369 CORRECTION: at 'steering done' (16:58:08.9) the wheel was still at full LEFT lock; it is straight only now   (before 4.5 s, after 9.0 s)
+   0x411 b6  before   0.0 (00..00)  after  12.6 (00..10)  +12.6 bit4 SET
+   0x412 b1  before 235.0 (E1..F4)  after 175.8 (05..FC)  -59.1
+   0x412 b3  before 235.0 (E1..F4)  after 175.8 (05..FC)  -59.1
+   0x420 b1  before 136.0 (88..88)  after  73.3 (00..88)  -62.7
+   0x420 b2  before  65.0 (41..41)  after 119.8 (41..C1)  +54.8
+   0x420 b3  before  64.0 (40..40)  after  58.9 (32..40)  -5.1
+   0x420 b4  before  89.7 (57..5C)  after  65.8 (00..5D)  -23.9
+   0x420 b6  before 250.0 (FA..FA)  after 247.2 (F6..FA)  -2.8 bit3 clr bit2 SET
+   0x511 b4  before   0.0 (00..00)  after  30.4 (00..2D)  +30.4 bit5 SET
+   0x512 b4  before 128.0 (80..80)  after 140.6 (80..90)  +12.6 bit4 SET
+   0x514 b0  before   0.0 (00..00)  after   6.3 (00..08)  +6.3 bit3 SET
+   0x601 b3  before  60.2 (3B..3D)  after  64.9 (39..4F)  +4.7
+   0x620 b2  before   5.0 (05..05)  after   2.8 (01..05)  -2.2
+   SSM Transfer Duty Ratio                           before     5.000  after    16.750  +11.750
+   SSM A/F Learning #1 A (Stored)*                   before    -8.300  after    -7.725  +0.575
+   SSM A/F Correction #1                             before     1.563  after     2.148  +0.586
+   SSM Ignition Total Timing                         before    17.000  after    17.875  +0.875
+   SSM A/F Correction #3 (16-bit ECU)                before   -53.125  after   -50.781  +2.344
+   SSM Engine Speed                                  before   757.000  after   728.813  -28.188
+   SSM A/F Learning #1 (4-byte)*                     before    -8.300  after    -7.650  +0.650
+   SSM Engine Speed Delta*                           before    -4.429  after    -2.790  +1.639
+   SSM Gear (Calculated)*                            before     0.000  after     0.250  +0.250
+   SSM D Range Signal                                before     0.000  after     0.500  +0.500
+   SSM Rear O2 Sensor                                before     0.615  after     0.731  +0.116
+   SSM Boost Error*                                  before    -2.228  after    -2.313  -0.085
+   SSM Volumetric Efficiency 2.0L (Calculated)       before    79.548  after    83.408  +3.860
+   SSM P Range                                       before     1.000  after     0.500  -0.500
+   SSM Throttle Opening Angle                        before     3.137  after     2.941  -0.196
+   SSM Low Clutch Duty                               before   100.000  after    65.875  -34.125
+   SSM A/F Learning #1 (2-byte)**                    before    -8.301  after    -7.666  +0.635
+   SSM Fuel Injector #1 Pulse Width (4-byte)*        before     0.887  after     0.940  +0.053
+   SSM Volumetric Efficiency 2.5L (Calculated)       before    64.394  after    67.031  +2.637
+   SSM Engine Load (1-byte)**                        before     0.328  after     0.352  +0.023
+   SSM A/F Correction #3 (32-bit ECU)                before    -0.313  after     0.117  +0.430
+   SSM Idle Speed Map Selection*                     before     1.000  after     2.500  +1.500
+   SSM Stop Light Switch                             before     0.000  after     0.750  +0.750
+   SSM Throttle Plate Opening Angle (4-byte)*        before     2.942  after     3.014  +0.073
+   SSM Manifold Relative Pressure (4-byte)*          before    -9.294  after    -9.105  +0.188
+   SSM Engine Load (Relative)                        before    31.373  after    33.824  +2.451
+   SSM Turbine Revolution Speed                      before   704.000  after   520.000  -184.000
+   SSM Manifold Absolute Pressure (2-byte)**         before     5.414  after     5.704  +0.290
+   SSM Throttle Plate Opening Angle (2-byte)**       before     2.943  after     2.870  -0.073
+   SSM Manifold Relative Pressure                    before    -9.286  after    -9.032  +0.254
+   SSM A/F Learning #1                               before    -8.594  after    -7.617  +0.977
+   SSM Fuel Injector #1 Pulse Width                  before     1.536  after     1.600  +0.064
+   SSM A/F Correction #1 (4-byte)*                   before     1.464  after     1.894  +0.430
+   SSM Manifold Relative Pressure (Corrected)        before    -9.141  after    -8.851  +0.290
+   SSM Throttle Motor Duty                           before   -16.406  after   -13.867  +2.539
+   SSM A/F Correction #1 (2-byte)**                  before     1.489  after     1.886  +0.397
+
+=== 16:58:37.731 lever to D, foot hard on brake, parking brake on (owner's message 'MND' = 'in D')   (before 4.5 s, after 9.0 s)
+   0x511 b4  before  34.5 (21..24)  after  32.0 (20..20)  -2.5 bit1 clr
+   SSM A/F Learning #1 A (Stored)*                   before    -7.300  after    -6.933  +0.367
+   SSM A/F Correction #1                             before     0.000  after     1.042  +1.042
+   SSM Ignition Total Timing                         before    20.000  after    17.167  -2.833
+   SSM A/F Correction #3 (16-bit ECU)                before   -46.875  after   -48.958  -2.083
+   SSM A/F Sensor #1 Current                         before    -0.125  after     0.000  +0.125
+   SSM A/F Learning #1 (4-byte)*                     before    -7.200  after    -6.933  +0.267
+   SSM Engine Speed Delta*                           before     2.576  after    -1.203  -3.779
+   SSM Rear O2 Sensor                                before     0.900  after     0.777  -0.123
+   SSM Boost Error*                                  before    -3.223  after    -3.138  +0.085
+   SSM A/F Learning #1 (2-byte)**                    before    -7.178  after    -6.885  +0.293
+   SSM A/F Correction #3 (32-bit ECU)                before     0.078  after    -0.052  -0.130
+   SSM A/F Correction #1 (4-byte)*                   before     0.091  after     0.981  +0.889
+   SSM Throttle Motor Duty                           before   -14.844  after   -16.927  -2.083
+   SSM A/F Correction #1 (2-byte)**                  before     0.085  after     0.977  +0.891
+
+=== 16:59:17.048 A/C ON in D (foot on brake)   (before 4.5 s, after 9.0 s)
+   SSM A/F Learning #1 A (Stored)*                   before    -7.500  after    -7.233  +0.267
+   SSM A/F Learning #1 (4-byte)*                     before    -7.500  after    -7.167  +0.333
+   SSM Rear O2 Sensor                                before     0.318  after     0.732  +0.414
+   SSM A/F Learning #1 (2-byte)**                    before    -7.520  after    -7.161  +0.358
+   SSM A/F Correction #3 (32-bit ECU)                before    -0.391  after     0.000  +0.391
+   SSM A/F Learning #1                               before    -7.813  after    -7.031  +0.781
+   SSM Throttle Motor Duty                           before   -15.234  after    -9.896  +5.339
+
+=== 16:59:50.414 A/C OFF in D (foot on brake)   (before 4.5 s, after 5.8 s)
+   0x410 b5  before 189.5 (A7..F2)  after  68.3 (02..FD)  -121.2 bit7 clr
+   0x420 b1  before  17.0 (11..11)  after 134.5 (00..88)  +117.5 bit7 SET bit4 clr bit3 SET bit0 clr
+   0x420 b2  before 193.0 (C1..C1)  after  67.8 (41..C1)  -125.2 bit7 clr
+   0x420 b3  before  50.0 (32..33)  after  63.2 (32..40)  +13.2 bit6 SET bit5 clr bit4 clr bit1 clr
+   0x420 b4  before   0.0 (00..00)  after  86.5 (00..63)  +86.5 bit6 SET
+   0x420 b6  before 246.0 (F6..F6)  after 247.0 (F7..F7)  +1.0 bit0 SET
+   0x422 b2  before   4.0 (04..04)  after   7.0 (05..08)  +3.0 bit1 SET bit0 SET
+   0x511 b4  before  32.0 (20..20)  after  29.4 (1D..1F)  -2.6 bit5 clr bit4 SET bit3 SET bit2 SET bit0 SET
+   0x620 b2  before   1.0 (01..01)  after   4.9 (01..05)  +3.9 bit2 SET
+   SSM Transfer Duty Ratio                           before    32.250  after    10.500  -21.750
+   SSM A/F Learning #1 A (Stored)*                   before    -7.000  after    -7.650  -0.650
+   SSM A/F Correction #1                             before    -6.641  after     0.000  +6.641
+   SSM Engine Speed                                  before   686.875  after   796.875  +110.000
+   SSM A/F Learning #1 (4-byte)*                     before    -7.100  after    -7.700  -0.600
+   SSM Engine Speed Delta*                           before    -4.540  after     0.937  +5.477
+   SSM Gear (Calculated)*                            before     1.000  after     0.500  -0.500
+   SSM D Range Signal                                before     1.000  after     0.000  -1.000
+   SSM Rear O2 Sensor                                before     0.740  after     0.238  -0.503
+   SSM P Range                                       before     0.000  after     1.000  +1.000
+   SSM Low Clutch Duty                               before     0.000  after   100.000  +100.000
+   SSM A/F Learning #1 (2-byte)**                    before    -7.080  after    -7.715  -0.635
+   SSM Turbine Revolution Speed                      before     0.000  after   752.000  +752.000
+   SSM A/F Learning #1                               before    -7.031  after    -7.813  -0.781
+   SSM Fuel Injector #1 Pulse Width                  before     1.792  after     1.664  -0.128
+   SSM A/F Correction #1 (4-byte)*                   before    -4.807  after     1.250  +6.057
+   SSM Manifold Relative Pressure (Corrected)        before    -7.980  after    -8.924  -0.943
+   SSM A/F Correction #1 (2-byte)**                  before    -4.761  after     1.263  +6.024
+
+=== 16:59:59.756 lever back to P (owner said)   (before 4.5 s, after 9.0 s)
+   0x410 b5  before  50.3 (10..4F)  after 191.1 (00..FC)  +140.8 bit7 SET
+   0x412 b5  before   8.2 (08..09)  after   6.5 (06..08)  -1.7 bit3 clr bit2 SET bit1 SET
+   0x420 b4  before  95.2 (5B..63)  after  83.9 (4D..5E)  -11.3
+   0x511 b4  before  29.0 (1D..1E)  after  27.8 (1B..1C)  -1.2 bit0 clr
+   0x620 b0  before  30.0 (1E..1E)  after  20.2 (10..1E)  -9.8 bit3 clr bit2 clr bit1 clr
+   SSM A/F Correction #3 (16-bit ECU)                before   -53.125  after   -50.195  +2.930
+   SSM Rear O2 Sensor                                before     0.238  after     0.775  +0.538
+   SSM Throttle Opening Angle                        before     3.529  after     2.647  -0.882
+   SSM A/F Correction #3 (32-bit ECU)                before    -0.313  after    -0.137  +0.176
+   SSM Throttle Plate Opening Angle (4-byte)*        before     3.378  after     2.615  -0.763
+   SSM Turbine Revolution Speed                      before   752.000  after   672.000  -80.000
+   SSM Mass Airflow Sensor Voltage                   before     1.350  after     1.280  -0.070
+   SSM Mass Airflow                                  before     4.465  after     3.965  -0.500
+
+=== 17:00:20.589 fan off, vents normal, KEY OFF (owner said)   (before 4.5 s, after 9.0 s)

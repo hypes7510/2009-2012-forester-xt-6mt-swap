@@ -1,0 +1,33 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Engine_Load_Relative : 23|16@0+ (0.003712,-0.48) [0|0] "%" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Battery_Voltage : 40|16@1+ (0.01033,-33.5) [0|0] "V" Vector__XXX
+ SG_ Manifold_Absolute_Pressure : 48|8@1+ (-9.125,173) [0|0] "psi" Vector__XXX
+ SG_ Throttle_Opening_Angle : 40|8@1+ (0.41,0) [0|0] "%" Vector__XXX
+
+BO_ 1056 ID_420: 8 Vector__XXX
+ SG_ Transfer_Duty_Ratio : 24|8@1+ (-1.75,117) [0|0] "%" Vector__XXX
+ SG_ Target_Boost_4_byte : 24|16@1+ (-0.000008,-11.25) [0|0] "psi relative sea level" Vector__XXX
+ SG_ D_Range_Signal : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ P_Range : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Selector_Range : 8|4@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1058 ID_422: 8 Vector__XXX
+ SG_ A_F_Learning_1_4_byte : 40|8@1+ (-2.25,176) [0|0] "%" Vector__XXX
+ SG_ A_F_Learning_1_A_Stored : 40|8@1+ (-2.25,176) [0|0] "%" Vector__XXX
+ SG_ A_F_Learning_1_2_byte : 40|8@1+ (-2.3,179) [0|0] "%" Vector__XXX
+ SG_ Neutral_Position_Switch : 16|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Coolant_Temperature : 24|8@1+ (1.8,-39.5) [0|0] "F" Vector__XXX
+
+VAL_ 1056 Selector_Range 0 "N" 1 "D" 7 "R" 8 "P" ;

@@ -1,0 +1,225 @@
+A. BYTE / BIT / COUNTER / CHECKSUM STATISTICS - candump-20261209-182021_datalog
+   101842 frames, 80.3 s, 18:20:21.699 .. 18:21:42.015, skipped lines 2
+
+ID 0x002  n=8011  dlc 8..8  100.02 Hz  period ms: min 0.15 p1 9.60 median 10.00 p99 10.39 max 28.64  first +0.001 s  last -0.219 s
+   distinct payloads: 16
+   byte 0:   1 values,      0 changes   0Cx8011
+   byte 1:   1 values,      0 changes   80x8011
+   byte 2:  16 values,   8010 changes   04x501 15x501 26x501 37x501 40x500 51x500 62x500 73x501 8Cx501 9Dx501 AEx500 BFx500 C8x501 D9x501 EAx501 FBx501  COUNTER bits 0-3 (+1 in 100.00% of frames)
+   byte 3:   1 values,      0 changes   00x8011
+   byte 4:   1 values,      0 changes   00x8011
+   byte 5:   1 values,      0 changes   00x8011
+   byte 6:   1 values,      0 changes   00x8011
+   byte 7:   1 values,      0 changes   01x8011
+
+ID 0x070  n=4006  dlc 8..8  50.02 Hz  period ms: min 7.19 p1 19.05 median 20.00 p99 20.97 max 32.56  first +0.003 s  last -0.217 s
+   distinct payloads: 3238
+   byte 0:  30 values,   3634 changes   range 19..3A
+   byte 1:   1 values,      0 changes   80x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   FFx4006
+   byte 4:  80 values,   3885 changes   range 7A..E1
+   byte 5:   1 values,      0 changes   7Ex4006
+   byte 6:  16 values,   4005 changes   00x251 01x251 02x251 03x251 04x251 05x250 06x250 07x250 08x250 09x250 0Ax250 0Bx250 0Cx250 0Dx250 0Ex250 0Fx251  COUNTER bits 0-3 (+1 in 100.00% of frames)
+   byte 7: 256 values,   3991 changes   range 00..FF
+
+ID 0x075  n=4006  dlc 8..8  50.02 Hz  period ms: min 8.09 p1 19.67 median 20.00 p99 20.32 max 31.91  first +0.002 s  last -0.218 s
+   distinct payloads: 176
+   byte 0:   1 values,      0 changes   00x4006
+   byte 1:   1 values,      0 changes   00x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   00x4006
+   byte 4:   1 values,      0 changes   00x4006
+   byte 5:  11 values,    484 changes   00x484 01x484 02x88 03x574 04x220 05x220 06x396 07x88 08x792 09x572 0Ax88
+   byte 6:  16 values,   4005 changes   00x251 01x251 02x251 03x251 04x251 05x250 06x250 07x250 08x250 09x250 0Ax250 0Bx250 0Cx250 0Dx250 0Ex250 0Fx251  COUNTER bits 0-3 (+1 in 100.00% of frames)
+   byte 7: 176 values,   4005 changes   range 00..FF
+
+ID 0x410  n=8034  dlc 8..8  100.03 Hz  period ms: min 0.24 p1 9.59 median 10.00 p99 10.41 max 23.71  first +0.000 s  last -0.000 s
+   distinct payloads: 2
+   byte 0:   2 values,      1 changes   09x1 0Ex8033
+   byte 1:   1 values,      0 changes   00x8034
+   byte 2:   2 values,      1 changes   1Dx1 24x8033
+   byte 3:   1 values,      0 changes   12x8034
+   byte 4:   1 values,      0 changes   00x8034
+   byte 5:   2 values,      1 changes   00x8033 E2x1
+   byte 6:   2 values,      1 changes   00x8033 02x1
+   byte 7:   1 values,      0 changes   C0x8034
+
+ID 0x411  n=8033  dlc 8..8  100.02 Hz  period ms: min 0.24 p1 9.69 median 10.00 p99 10.30 max 23.68  first +0.001 s  last -0.000 s
+   distinct payloads: 7
+   byte 0:   2 values,      1 changes   05x8015 85x18
+   byte 1:   1 values,      0 changes   FFx8033
+   byte 2:   4 values,    627 changes   3Fx2009 7Fx2008 BFx2006 FFx2010
+   byte 3:   1 values,      0 changes   00x8033
+   byte 4:   1 values,      0 changes   00x8033
+   byte 5:   1 values,      0 changes   00x8033
+   byte 6:   2 values,      1 changes   00x8014 10x19
+   byte 7:   1 values,      0 changes   04x8033
+
+ID 0x412  n=8033  dlc 8..8  100.02 Hz  period ms: min 0.23 p1 9.68 median 10.00 p99 10.31 max 23.57  first +0.002 s  last -0.000 s
+   distinct payloads: 13
+   byte 0:   1 values,      0 changes   00x8033
+   byte 1:   2 values,      1 changes   21x5885 22x2148
+   byte 2:   1 values,      0 changes   01x8033
+   byte 3:   2 values,      1 changes   21x5885 22x2148
+   byte 4:   1 values,      0 changes   01x8033
+   byte 5:  12 values,     11 changes   02x1 03x1 04x1 05x1 08x2 0Ax1 0Bx1 0Ex1 10x1 11x1 12x1 13x8021  CHECKSUM: byte = xor(other bytes) ^ 0x1A in 99.85%
+   byte 6:   1 values,      0 changes   0Ex8033
+   byte 7:   1 values,      0 changes   07x8033
+
+ID 0x420  n=8012  dlc 8..8  100.02 Hz  period ms: min 0.17 p1 9.55 median 10.00 p99 10.45 max 32.23  first +0.004 s  last -0.210 s
+   distinct payloads: 1
+   byte 0:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 1:   1 values,      0 changes   88x8012
+           bits 7..0  %set: 100.0   0.0   0.0   0.0 100.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 2:   1 values,      0 changes   41x8012
+           bits 7..0  %set:   0.0 100.0   0.0   0.0   0.0   0.0   0.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 3:   1 values,      0 changes   40x8012
+           bits 7..0  %set:   0.0 100.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 4:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 5:   1 values,      0 changes   40x8012
+           bits 7..0  %set:   0.0 100.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 6:   1 values,      0 changes   FAx8012
+           bits 7..0  %set: 100.0 100.0 100.0 100.0 100.0   0.0 100.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 7:   1 values,      0 changes   80x8012
+           bits 7..0  %set: 100.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+
+ID 0x421  n=8012  dlc 8..8  100.02 Hz  period ms: min 0.17 p1 9.37 median 10.00 p99 10.63 max 32.20  first +0.004 s  last -0.210 s
+   distinct payloads: 256
+   byte 0:   1 values,      0 changes   FFx8012
+           bits 7..0  %set: 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 1:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 2:   1 values,      0 changes   FFx8012
+           bits 7..0  %set: 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 3: 256 values,   8011 changes   range 00..FF  COUNTER bits 0-7 (+1 in 100.00% of frames)
+           bits 7..0  %set:  50.3  50.3  49.9  49.9  50.0  50.0  50.0  50.0   toggles: 63 125 250 500 1001 2002 4005 8011
+   byte 4:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 5:   1 values,      0 changes   B0x8012
+           bits 7..0  %set: 100.0   0.0 100.0 100.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 6:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 7:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+
+ID 0x422  n=8012  dlc 8..8  100.02 Hz  period ms: min 0.15 p1 9.45 median 10.00 p99 10.56 max 31.70  first +0.005 s  last -0.209 s
+   distinct payloads: 3
+   byte 0:   1 values,      0 changes   45x8012
+           bits 7..0  %set:   0.0 100.0   0.0   0.0   0.0 100.0   0.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 1:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 2:   1 values,      0 changes   07x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0 100.0 100.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 3:   1 values,      0 changes   FFx8012
+           bits 7..0  %set: 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 4:   3 values,   8011 changes   3Fx2671 7Fx2670 BFx2671
+           bits 7..0  %set:  33.3  33.3 100.0 100.0 100.0 100.0 100.0 100.0   toggles: 5341 5340 0 0 0 0 0 0
+   byte 5:   1 values,      0 changes   57x8012
+           bits 7..0  %set:   0.0 100.0   0.0 100.0   0.0 100.0 100.0 100.0   toggles: 0 0 0 0 0 0 0 0
+   byte 6:   1 values,      0 changes   00x8012
+           bits 7..0  %set:   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   toggles: 0 0 0 0 0 0 0 0
+   byte 7:   1 values,      0 changes   7Dx8012
+           bits 7..0  %set:   0.0 100.0 100.0 100.0 100.0 100.0   0.0 100.0   toggles: 0 0 0 0 0 0 0 0
+
+ID 0x501  n=4006  dlc 8..8  50.02 Hz  period ms: min 7.04 p1 19.44 median 20.00 p99 20.69 max 33.02  first +0.003 s  last -0.216 s
+   distinct payloads: 256
+   byte 0:   1 values,      0 changes   00x4006
+   byte 1:   1 values,      0 changes   00x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   FFx4006
+   byte 4:   1 values,      0 changes   00x4006
+   byte 5: 256 values,   4005 changes   range 00..FF  COUNTER bits 0-7 (+1 in 100.00% of frames)
+   byte 6:   1 values,      0 changes   00x4006
+   byte 7:   1 values,      0 changes   00x4006
+
+ID 0x511  n=4006  dlc 8..8  50.02 Hz  period ms: min 6.80 p1 19.57 median 20.00 p99 20.39 max 33.19  first +0.003 s  last -0.217 s
+   distinct payloads: 2
+   byte 0:   1 values,      0 changes   00x4006
+   byte 1:   1 values,      0 changes   00x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   00x4006
+   byte 4:   1 values,      0 changes   00x4006
+   byte 5:   2 values,     28 changes   00x15 01x3991
+   byte 6:   1 values,      0 changes   00x4006
+   byte 7:   1 values,      0 changes   00x4006
+
+ID 0x512  n=4006  dlc 8..8  50.02 Hz  period ms: min 6.76 p1 19.33 median 20.00 p99 20.68 max 33.24  first +0.003 s  last -0.217 s
+   distinct payloads: 768
+   byte 0:   1 values,      0 changes   80x4006
+   byte 1:   1 values,      0 changes   E0x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   00x4006
+   byte 4:   1 values,      0 changes   80x4006
+   byte 5: 256 values,   4005 changes   range 00..FF  COUNTER bits 0-7 (+1 in 100.00% of frames)
+   byte 6:   3 values,    400 changes   45x1330 47x1339 57x1337
+   byte 7:   3 values,    400 changes   00x1339 40x1330 80x1337
+
+ID 0x513  n=4006  dlc 8..8  50.02 Hz  period ms: min 6.31 p1 19.66 median 20.00 p99 20.33 max 33.68  first +0.002 s  last -0.218 s
+   distinct payloads: 1
+   byte 0:   1 values,      0 changes   00x4006
+   byte 1:   1 values,      0 changes   00x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   00x4006
+   byte 4:   1 values,      0 changes   00x4006
+   byte 5:   1 values,      0 changes   00x4006
+   byte 6:   1 values,      0 changes   00x4006
+   byte 7:   1 values,      0 changes   00x4006
+
+ID 0x514  n=4007  dlc 8..8  50.02 Hz  period ms: min 11.55 p1 19.59 median 20.00 p99 20.41 max 28.49  first +0.012 s  last -0.201 s
+   distinct payloads: 62
+   byte 0:   1 values,      0 changes   00x4007
+   byte 1:   1 values,      0 changes   00x4007
+   byte 2:   1 values,      0 changes   6Dx4007
+   byte 3:   1 values,      0 changes   00x4007
+   byte 4:   4 values,    458 changes   0Ax2 4Ax564 8Ax16 CAx3425
+   byte 5:   4 values,    278 changes   A3x70 A4x3721 A5x214 A6x2
+   byte 6:   8 values,   4006 changes   01x501 03x501 05x501 07x501 09x501 0Bx500 0Dx501 0Fx501  COUNTER bits 1-3 (+1 in 100.00% of frames)
+   byte 7:   1 values,      0 changes   00x4007
+
+ID 0x576  n=4006  dlc 8..8  50.02 Hz  period ms: min 7.38 p1 19.65 median 20.00 p99 20.35 max 32.51  first +0.004 s  last -0.216 s
+   distinct payloads: 1184
+   byte 0:   1 values,      0 changes   00x4006
+   byte 1:   1 values,      0 changes   00x4006
+   byte 2:   1 values,      0 changes   00x4006
+   byte 3:   1 values,      0 changes   00x4006
+   byte 4:  18 values,   4005 changes   02x484 04x484 06x352 08x352 0Ax352 0Cx264 0Ex264 10x264 12x264 14x220 16x221 18x133 1Ax132 1Cx44 1Ex44 20x44 22x44 24x44
+   byte 5:  24 values,   3697 changes   range 00..33
+   byte 6:  16 values,   4005 changes   10x251 11x251 12x251 13x251 14x251 15x250 16x250 17x250 18x250 19x250 1Ax250 1Bx250 1Cx250 1Dx250 1Ex250 1Fx251  COUNTER bits 0-3 (+1 in 100.00% of frames)
+   byte 7: 256 values,   4005 changes   range 00..FF
+
+ID 0x600  n=1606  dlc 8..8  20.01 Hz  period ms: min 36.86 p1 49.37 median 49.99 p99 50.61 max 62.88  first +0.042 s  last -0.030 s
+   distinct payloads: 256
+   byte 0:   1 values,      0 changes   00x1606
+   byte 1:   1 values,      0 changes   00x1606
+   byte 2:   1 values,      0 changes   00x1606
+   byte 3:   1 values,      0 changes   56x1606
+   byte 4: 256 values,   1605 changes   range 00..FF  COUNTER bits 0-7 (+1 in 100.00% of frames)
+   byte 5:   1 values,      0 changes   0Ax1606
+   byte 6:   1 values,      0 changes   01x1606
+   byte 7:   1 values,      0 changes   00x1606
+
+ID 0x601  n=8033  dlc 8..8  100.02 Hz  period ms: min 0.07 p1 8.73 median 10.00 p99 11.26 max 32.84  first +0.002 s  last -0.000 s
+   distinct payloads: 4
+   byte 0:   1 values,      0 changes   08x8033
+   byte 1:   2 values,      5 changes   DDx6980 DEx1053
+   byte 2:   1 values,      0 changes   00x8033
+   byte 3:   2 values,   1241 changes   DFx2608 E0x5425
+   byte 4:   1 values,      0 changes   00x8033
+   byte 5:   1 values,      0 changes   64x8033
+   byte 6:   1 values,      0 changes   00x8033
+   byte 7:   1 values,      0 changes   00x8033
+
+ID 0x620  n=4007  dlc 8..8  50.02 Hz  period ms: min 11.58 p1 19.53 median 20.00 p99 20.45 max 28.41  first +0.016 s  last -0.200 s
+   distinct payloads: 1
+   byte 0:   1 values,      0 changes   38x4007
+   byte 1:   1 values,      0 changes   00x4007
+   byte 2:   1 values,      0 changes   07x4007
+   byte 3:   1 values,      0 changes   00x4007
+   byte 4:   1 values,      0 changes   00x4007
+   byte 5:   1 values,      0 changes   00x4007
+   byte 6:   1 values,      0 changes   00x4007
+   byte 7:   1 values,      0 changes   00x4007
+

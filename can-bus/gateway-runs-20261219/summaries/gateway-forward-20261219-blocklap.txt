@@ -1,0 +1,102 @@
+
+FORWARD MODE - the laptop will SEND every frame it receives to the other side.
+Before typing FORWARD, check:
+  [ ] The bench test passed on these two adapters (python3 gateway.py bench ...).
+  [ ] Bypass switch is on STOCK right now (flip it to LAPTOP after this starts).
+  [ ] TCM-side adapter 120 ohm terminator ON; car-side adapter terminator OFF.
+  [ ] Laptop on mains or charged, lid open; RomRaider and candump closed (they would hold the adapters).
+  [ ] Key on, ENGINE OFF. Engine runs only with the owner's go-ahead and a hand on the switch.
+  [ ] Any beep: flip the switch to STOCK first, then stop the program.
+
+Type FORWARD to start: Running in FORWARD mode. Log: /home/<user>/car/tools/laptop_gateway_linux/logs/gw-20261219-045445-forward.log
+>>> Now flip the bypass switch to LAPTOP. <<<
+04:54:46  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:47  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:48  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:49  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:50  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:51  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:52  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:53  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:54  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:55  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:56  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:57  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:58  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:54:59  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:00  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:01  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:02  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:03  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:04  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:05  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:06  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:07  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:08  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:09  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:10  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:11  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:12  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:13  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:14  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:15  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:16  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:17  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+04:55:18  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0
+   !!! TCM adapter error-passive
+
+Stopped with Ctrl+C.
+!!! FORWARDING STOPPED - FLIP THE SWITCH TO STOCK NOW !!!
+{
+  "car_rx": 0,
+  "tcm_rx": 0,
+  "into_tcm": 0,
+  "into_car": 0,
+  "lost": 0,
+  "overflows": 0,
+  "stale": 0,
+  "held": 0,
+  "flushes": 0,
+  "tx_queue_full_retries": 0,
+  "err_car": 0,
+  "err_tcm": 1796,
+  "delay_avg_ms": null,
+  "delay_p99_ms": null,
+  "delay_max_ms": 0.0,
+  "fatal": null,
+  "alarms": 33
+}
+Forwarding stopped. The TCM only reaches the car with the switch on STOCK.
+Check the run:  python3 gateway.py check /home/<user>/car/tools/laptop_gateway_linux/logs/gw-20261219-045445-forward

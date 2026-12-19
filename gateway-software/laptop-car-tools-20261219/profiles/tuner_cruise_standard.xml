@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+    <parameters>
+        <parameter id="P8" livedata="selected" graph="selected" units="rpm"/>
+        <parameter id="P1" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P12" livedata="selected" graph="selected" units="g/s"/>
+        <parameter id="P18" livedata="selected" graph="selected" units="V"/>
+        <parameter id="P58" livedata="selected" graph="selected" units="AFR"/>
+        <parameter id="P3" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P4" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P10" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="P23" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="P91" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="P90" livedata="selected" graph="selected" units="multiplier"/>
+        <parameter id="P7" livedata="selected" graph="selected" units="psi"/>
+        <parameter id="P25" livedata="selected" graph="selected" units="psi"/>
+        <parameter id="P13" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P30" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P36" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P21" livedata="selected" graph="selected" units="ms"/>
+        <parameter id="P201" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P2" livedata="selected" graph="selected" units="F"/>
+        <parameter id="P11" livedata="selected" graph="selected" units="F"/>
+        <parameter id="P9" livedata="selected" graph="selected" units="mph"/>
+        <parameter id="P17" livedata="selected" graph="selected" units="V"/>
+        <parameter id="E39" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="E36" livedata="selected" graph="selected" units="psi relative sea level"/>
+        <parameter id="E35" livedata="selected" graph="selected" units="psi"/>
+        <parameter id="E43" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="E53" livedata="selected" graph="selected" units="degrees"/>
+    </parameters>
+    <switches/>
+</profile>

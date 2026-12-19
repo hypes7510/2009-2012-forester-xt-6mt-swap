@@ -1,0 +1,79 @@
+C. TIMELINES OF THE SLOW TCM BYTES - candump-20261210-001815_canlog
+   Each line: when the byte changed, old -> new, how long the old value lasted, and what the car was doing.
+
+0x420 byte 0: constant 00
+
+0x420 byte 1: constant 88
+
+0x420 byte 2: 2 changes, starts 41
+   00:19:25.992  41 -> 01  (01 = 00000001 after    0.02 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:21:28.987  01 -> 41  (41 = 01000001 after  123.00 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+0x420 byte 3: constant 40
+
+0x420 byte 4: 1346 changes (analog or counter, see sections A and B)
+
+0x420 byte 5: constant 40
+
+0x420 byte 6: 12 changes, starts 00
+   00:19:28.022  00 -> 01  (01 = 00000001 after    2.05 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:28.102  01 -> 02  (02 = 00000010 after    0.08 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:28.182  02 -> 03  (03 = 00000011 after    0.08 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:28.622  03 -> 02  (02 = 00000010 after    0.44 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:28.822  02 -> 01  (01 = 00000001 after    0.20 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:29.022  01 -> 00  (00 = 00000000 after    0.20 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:29.182  00 -> FF  (FF = 11111111 after    0.16 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:29.382  FF -> FE  (FE = 11111110 after    0.20 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:29.622  FE -> FD  (FD = 11111101 after    0.24 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:29.902  FD -> FC  (FC = 11111100 after    0.28 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:30.262  FC -> FB  (FB = 11111011 after    0.36 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:19:30.901  FB -> FA  (FA = 11111010 after    0.64 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+0x420 byte 7: constant 80
+
+0x421 byte 0: constant FF
+
+0x421 byte 1: constant 00
+
+0x421 byte 2: constant FF
+
+0x421 byte 3: 74363 changes (analog or counter, see sections A and B)
+
+0x421 byte 4: constant 00
+
+0x421 byte 5: 2 changes, starts B0
+   00:19:25.992  B0 -> 80  (80 = 10000000 after    0.02 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   00:21:28.988  80 -> B0  (B0 = 10110000 after  123.00 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+0x421 byte 6: constant 00
+
+0x421 byte 7: constant 00
+
+0x422 byte 0: 1 changes, starts 45
+   00:31:09.331  45 -> 00  (00 = 00000000 after  703.36 s)   rng P  g420 88    0.0 mph  1458 rpm  pedal   0%       
+
+0x422 byte 1: constant 00
+
+0x422 byte 2: constant 07
+
+0x422 byte 3: constant FF
+
+0x422 byte 4: 74363 changes (analog or counter, see sections A and B)
+
+0x422 byte 5: 7 changes, starts 45
+   00:31:09.821  45 -> 44  (44 = 01000100 after  703.85 s)   rng P  g420 88    0.0 mph  1439 rpm  pedal   0%       
+   00:31:15.180  44 -> 45  (45 = 01000101 after    5.36 s)   rng P  g420 88    0.0 mph  1465 rpm  pedal   0%       
+   00:31:15.260  45 -> 44  (44 = 01000100 after    0.08 s)   rng P  g420 88    0.0 mph  1433 rpm  pedal   0%       
+   00:31:15.300  44 -> 45  (45 = 01000101 after    0.04 s)   rng P  g420 88    0.0 mph  1445 rpm  pedal   0%       
+   00:31:41.058  45 -> 46  (46 = 01000110 after   25.76 s)   rng P  g420 88    0.0 mph  1632 rpm  pedal   0%       
+   00:31:41.098  46 -> 45  (45 = 01000101 after    0.04 s)   rng P  g420 88    0.0 mph  1635 rpm  pedal   0%       
+   00:31:41.138  45 -> 46  (46 = 01000110 after    0.04 s)   rng P  g420 88    0.0 mph  1626 rpm  pedal   0%       
+
+0x422 byte 6: constant 00
+
+0x422 byte 7: constant 7D
+
+G. GEAR: engine rpm per mph, grouped by the two halves of 0x420 byte 1 - candump-20261210-001815_canlog
+   engine rpm / mph (above 8 mph):
+   turbine rpm (read from the TCU) / mph:
+

@@ -1,0 +1,232 @@
+E. START AND END OF THE CAPTURE - candump-20261210-150324_canlog_cold_start
+   info: # CAN capture 2026-12-10 15:03:24 -0800 | file candump-20261210-150324_canlog_cold_start.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: OFF
+   info: # session: canlog_cold_start
+   info: # Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+   info: (1796943899.775466) MARK key on
+   info: (1796943972.034057) MARK AUTO range P
+   info: (1796944001.774255) MARK tactrix connected, file log started
+   info: (1796944056.856204) MARK AUTO range R (was P)
+   info: (1796944070.906863) MARK AUTO range N (was R)
+   info: (1796944071.169183) MARK AUTO range D (was N)
+   info: (1796944071.727001) MARK AUTO range N (was D)
+   info: (1796944080.113881) MARK R (owner)
+   info: (1796944092.042899) MARK N (owner; brief accidental D before this)
+   info: (1796944100.905992) MARK AUTO range D (was N)
+   info: (1796944115.519559) MARK D (owner, not sport)
+   info: (1796944139.647099) MARK manual/sport gate (owner)
+   info: (1796944151.576114) MARK AUTO range N (was D)
+   info: (1796944151.854620) MARK AUTO range P (was N)
+   info: (1796944166.242170) MARK back P (owner) - next: crank
+   info: (1796944196.827393) MARK running (owner) - 10 min idle in P starts
+   info: (1796944222.974576) MARK foot off brake, owner gets out (door opens) - idling in P
+   info: (1796944815.253207) MARK AUTO range N (was P)
+   info: (1796944822.636505) MARK owner back in car (door) - 10 min P done - N (2 min starts)
+   info: (1796944948.093892) MARK AUTO range P (was N)
+   info: (1796944954.785353) MARK 2 min N done - P (owner) - next: key off
+   info: (1796944965.763992) MARK key OFF, key out (owner) - doors shut, 5 min sleep
+   info: (1796944991.976883) MARK owner got out, driver door opened and shut (just before this mark)
+   info: (1796945015.453800) MARK owner going back in for the keys (door about to open)
+   info: (1796945027.681380) MARK keys taken, door shut - 5 min sleep starts now
+   info: (1796945059.603466) MARK car LOCKED with remote (just before this) - 5 min sleep restarts
+   info: # end 2026-12-10 15:29:27 -0800 | frames 1340333, error frames 2, overflows 0, marks 26 | SSM polling during capture: YES (364 on/off changes)
+
+   First and last frame of every ID:
+   0x002  first 15:05:04.582 (+0.011 s)  0C80400000000001    last 15:22:39.819 (-0.230 s before the end)  0C80D90000000001
+   0x070  first 15:05:04.617 (+0.047 s)  000040FF0000413D    last 15:22:39.823 (-0.226 s before the end)  2B8000FF8E7E0B94
+   0x075  first 15:05:04.656 (+0.086 s)  000001000000017D    last 15:22:39.822 (-0.227 s before the end)  0000000000080B9F
+   0x410  first 15:05:04.642 (+0.071 s)  16002E12000000E0    last 15:22:40.049 (-0.001 s before the end)  0C00001200D301C0
+   0x411  first 15:05:04.642 (+0.072 s)  0500001600000000    last 15:22:40.049 (-0.001 s before the end)  84FF7F0000001024
+   0x412  first 15:05:04.642 (+0.072 s)  00C101C101151108    last 15:22:40.049 (-0.000 s before the end)  00F800F800051209
+   0x420  first 15:05:04.625 (+0.055 s)  0088414000400080    last 15:22:39.826 (-0.224 s before the end)  008841404F40F780
+   0x421  first 15:05:04.625 (+0.055 s)  FF00FF0100B00000    last 15:22:39.826 (-0.224 s before the end)  FF00FF3C00B00000
+   0x422  first 15:05:04.626 (+0.055 s)  450007FF3F3E007D    last 15:22:39.826 (-0.224 s before the end)  000007FF3F52007D
+   0x501  first 15:05:04.657 (+0.087 s)  000000FF00020000    last 15:22:39.824 (-0.226 s before the end)  000000FF001C0000
+   0x511  first 15:05:04.657 (+0.087 s)  0000000000000000    last 15:22:39.823 (-0.226 s before the end)  000000001F010000
+   0x512  first 15:05:04.657 (+0.087 s)  F0F000008001FF3F    last 15:22:39.823 (-0.227 s before the end)  00F00000901B5780
+   0x513  first 15:05:04.657 (+0.086 s)  0000000000000000    last 15:22:39.823 (-0.227 s before the end)  0000000000000000
+   0x514  first 15:05:04.570 (+0.000 s)  0000FE0008800180    last 15:22:39.832 (-0.217 s before the end)  08006D0008800D80
+   0x576  first 15:05:04.618 (+0.047 s)  0000000002221134    last 15:22:39.824 (-0.226 s before the end)  000000000E331B14
+   0x600  first 15:05:04.682 (+0.112 s)  00000035010A0000    last 15:22:40.049 (-0.000 s before the end)  00000077760A0000
+   0x601  first 15:05:04.642 (+0.072 s)  08DD00DD00640000    last 15:22:40.050 (-0.000 s before the end)  08DC003D00640000
+   0x620  first 15:05:04.571 (+0.000 s)  1000050000000000    last 15:22:39.832 (-0.217 s before the end)  1000050000000000
+
+   Every TCM payload change in the first 5 s:
+   0x420 starts 0088414000400080 at 15:05:04.625
+      15:05:04.645  0088014000400080   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:06.675  0088014000400180   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:06.715  0088014000400280   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:06.795  0088014000400380   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:06.955  0088014000400480   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:07.195  0088014000400380   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:07.435  0088014000400280   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:07.595  0088014000400180   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:07.755  0088014000400080   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:07.955  008801400040FF80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:08.115  008801400040FE80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:08.355  008801400040FD80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:08.635  008801400040FC80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      15:05:08.995  008801400040FB80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   0x421 starts FF00FF0100B00000 at 15:05:04.625
+      15:05:04.646  FF00FF0300800000   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   0x422 starts 450007FF3F3E007D at 15:05:04.626
+
+   Every TCM payload change in the last 40 s (counter bytes hidden):
+   0x420 starts 000041404F40F680 at 15:22:00.049
+      15:22:00.149  000041405040F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:00.279  000041404F40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:00.370  000041404E40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:00.439  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:00.470  000041404E40F680   rng N  g420 00    0.0 mph   695 rpm  pedal   0%  BRAKE
+      15:22:00.479  000041404F40F680   rng N  g420 00    0.0 mph   695 rpm  pedal   0%  BRAKE
+      15:22:00.499  000041404E40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:00.629  000041404F40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:00.749  000041405040F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:00.759  000041404F40F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:00.769  000041405040F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:00.909  000041405140F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:00.929  000041405040F680   rng N  g420 00    0.0 mph   716 rpm  pedal   0%  BRAKE
+      15:22:00.949  000041405140F680   rng N  g420 00    0.0 mph   716 rpm  pedal   0%  BRAKE
+      15:22:00.979  000041405040F680   rng N  g420 00    0.0 mph   712 rpm  pedal   0%  BRAKE
+      15:22:00.989  000041405140F680   rng N  g420 00    0.0 mph   712 rpm  pedal   0%  BRAKE
+      15:22:01.039  000041405040F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:01.089  000041405140F680   rng N  g420 00    0.0 mph   715 rpm  pedal   0%  BRAKE
+      15:22:01.119  000041405040F680   rng N  g420 00    0.0 mph   715 rpm  pedal   0%  BRAKE
+      15:22:01.129  000041405140F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:01.149  000041405040F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:01.179  000041405140F680   rng N  g420 00    0.0 mph   711 rpm  pedal   0%  BRAKE
+      15:22:01.189  000041405040F680   rng N  g420 00    0.0 mph   711 rpm  pedal   0%  BRAKE
+      15:22:01.469  000041405140F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:01.479  000041405040F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:01.509  000041405140F680   rng N  g420 00    0.0 mph   713 rpm  pedal   0%  BRAKE
+      15:22:01.519  000041405040F680   rng N  g420 00    0.0 mph   713 rpm  pedal   0%  BRAKE
+      15:22:01.559  000041405140F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:01.679  000041405040F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:01.689  000041405140F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:01.699  000041405040F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:01.729  000041404F40F680   rng N  g420 00    0.0 mph   695 rpm  pedal   0%  BRAKE
+      15:22:02.099  000041404E40F680   rng N  g420 00    0.0 mph   694 rpm  pedal   0%  BRAKE
+      15:22:02.119  000041404F40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:02.139  000041404E40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:02.149  000041404F40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:02.159  000041404E40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:02.179  000041404F40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:02.189  000041404E40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:02.219  000041404F40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:02.229  000041404E40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:02.259  000041404F40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:02.289  000041404E40F680   rng N  g420 00    0.0 mph   701 rpm  pedal   0%  BRAKE
+      15:22:02.309  000041404F40F680   rng N  g420 00    0.0 mph   701 rpm  pedal   0%  BRAKE
+      15:22:02.539  000041405040F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:02.549  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:02.689  000041405040F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:02.709  000041404F40F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:02.729  000041405040F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:02.849  000041404F40F680   rng N  g420 00    0.0 mph   699 rpm  pedal   0%  BRAKE
+      15:22:02.869  000041405040F680   rng N  g420 00    0.0 mph   699 rpm  pedal   0%  BRAKE
+      15:22:02.889  000041404F40F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:02.919  000041405040F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:02.929  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:02.969  000041405040F680   rng N  g420 00    0.0 mph   709 rpm  pedal   0%  BRAKE
+      15:22:03.129  000041404F40F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:03.149  000041405040F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:03.169  000041404F40F680   rng N  g420 00    0.0 mph   699 rpm  pedal   0%  BRAKE
+      15:22:03.199  000041405040F680   rng N  g420 00    0.0 mph   699 rpm  pedal   0%  BRAKE
+      15:22:03.209  000041404F40F680   rng N  g420 00    0.0 mph   699 rpm  pedal   0%  BRAKE
+      15:22:03.219  000041405040F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:03.229  000041404F40F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:03.249  000041405040F680   rng N  g420 00    0.0 mph   708 rpm  pedal   0%  BRAKE
+      15:22:03.269  000041404F40F680   rng N  g420 00    0.0 mph   700 rpm  pedal   0%  BRAKE
+      15:22:03.519  000041405040F680   rng N  g420 00    0.0 mph   706 rpm  pedal   0%  BRAKE
+      15:22:03.669  000041405140F680   rng N  g420 00    0.0 mph   716 rpm  pedal   0%  BRAKE
+      15:22:03.769  000041405240F680   rng N  g420 00    0.0 mph   719 rpm  pedal   0%  BRAKE
+      15:22:03.779  000041405140F680   rng N  g420 00    0.0 mph   719 rpm  pedal   0%  BRAKE
+      15:22:03.799  000041405240F680   rng N  g420 00    0.0 mph   719 rpm  pedal   0%  BRAKE
+      15:22:03.879  000041405140F680   rng N  g420 00    0.0 mph   715 rpm  pedal   0%  BRAKE
+      15:22:03.889  000041405240F680   rng N  g420 00    0.0 mph   720 rpm  pedal   0%  BRAKE
+      15:22:03.919  000041405140F680   rng N  g420 00    0.0 mph   720 rpm  pedal   0%  BRAKE
+      15:22:03.979  000041405040F680   rng N  g420 00    0.0 mph   706 rpm  pedal   0%  BRAKE
+      15:22:04.059  000041404F40F680   rng N  g420 00    0.0 mph   705 rpm  pedal   0%  BRAKE
+      15:22:04.179  000041405040F680   rng N  g420 00    0.0 mph   707 rpm  pedal   0%  BRAKE
+      15:22:04.199  000041404F40F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:04.209  000041405040F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:04.249  000041404F40F680   rng N  g420 00    0.0 mph   709 rpm  pedal   0%  BRAKE
+      15:22:04.269  000041405040F680   rng N  g420 00    0.0 mph   709 rpm  pedal   0%  BRAKE
+      15:22:04.549  000041405140F680   rng N  g420 00    0.0 mph   709 rpm  pedal   0%  BRAKE
+      15:22:04.569  000041405040F680   rng N  g420 00    0.0 mph   714 rpm  pedal   0%  BRAKE
+      15:22:04.579  000041405140F680   rng N  g420 00    0.0 mph   714 rpm  pedal   0%  BRAKE
+      15:22:04.589  000041405040F680   rng N  g420 00    0.0 mph   714 rpm  pedal   0%  BRAKE
+      15:22:04.719  000041404F40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:04.999  000041404E40F680   rng N  g420 00    0.0 mph   697 rpm  pedal   0%  BRAKE
+      15:22:05.009  000041404F40F680   rng N  g420 00    0.0 mph   697 rpm  pedal   0%  BRAKE
+      15:22:05.129  000041405040F680   rng N  g420 00    0.0 mph   701 rpm  pedal   0%  BRAKE
+      15:22:05.139  000041404F40F680   rng N  g420 00    0.0 mph   701 rpm  pedal   0%  BRAKE
+      15:22:05.159  000041405040F680   rng N  g420 00    0.0 mph   701 rpm  pedal   0%  BRAKE
+      15:22:05.489  000041405140F680   rng N  g420 00    0.0 mph   711 rpm  pedal   0%  BRAKE
+      15:22:05.509  000041405040F680   rng N  g420 00    0.0 mph   713 rpm  pedal   0%  BRAKE
+      15:22:05.519  000041405140F680   rng N  g420 00    0.0 mph   713 rpm  pedal   0%  BRAKE
+      15:22:05.529  000041405040F680   rng N  g420 00    0.0 mph   713 rpm  pedal   0%  BRAKE
+      15:22:05.589  000041405140F680   rng N  g420 00    0.0 mph   716 rpm  pedal   0%  BRAKE
+      15:22:05.619  000041405040F680   rng N  g420 00    0.0 mph   716 rpm  pedal   0%  BRAKE
+      15:22:05.629  000041405140F680   rng N  g420 00    0.0 mph   712 rpm  pedal   0%  BRAKE
+      15:22:05.649  000041405040F680   rng N  g420 00    0.0 mph   712 rpm  pedal   0%  BRAKE
+      15:22:05.669  000041405140F680   rng N  g420 00    0.0 mph   712 rpm  pedal   0%  BRAKE
+      15:22:06.429  000041405040F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:06.439  000041405140F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:06.449  000041405040F680   rng N  g420 00    0.0 mph   710 rpm  pedal   0%  BRAKE
+      15:22:06.519  000041404F40F680   rng N  g420 00    0.0 mph   700 rpm  pedal   0%  BRAKE
+      15:22:06.619  000041404E40F680   rng N  g420 00    0.0 mph   697 rpm  pedal   0%  BRAKE
+      15:22:06.679  000041404D40F680   rng N  g420 00    0.0 mph   684 rpm  pedal   0%  BRAKE
+      15:22:06.689  000041404E40F680   rng N  g420 00    0.0 mph   685 rpm  pedal   0%  BRAKE
+      15:22:06.709  000041404D40F680   rng N  g420 00    0.0 mph   685 rpm  pedal   0%  BRAKE
+      15:22:06.889  000041404E40F680   rng N  g420 00    0.0 mph   693 rpm  pedal   0%  BRAKE
+      15:22:06.909  000041404D40F680   rng N  g420 00    0.0 mph   684 rpm  pedal   0%  BRAKE
+      15:22:06.929  000041404E40F680   rng N  g420 00    0.0 mph   684 rpm  pedal   0%  BRAKE
+      15:22:06.939  000041404D40F680   rng N  g420 00    0.0 mph   684 rpm  pedal   0%  BRAKE
+      15:22:07.058  000041404C40F680   rng N  g420 00    0.0 mph   681 rpm  pedal   0%  BRAKE
+      15:22:07.139  000041404B40F680   rng N  g420 00    0.0 mph   671 rpm  pedal   0%  BRAKE
+      15:22:07.279  000041404C40F680   rng N  g420 00    0.0 mph   672 rpm  pedal   0%  BRAKE
+      15:22:07.299  000041404B40F680   rng N  g420 00    0.0 mph   672 rpm  pedal   0%  BRAKE
+      15:22:07.309  000041404C40F680   rng N  g420 00    0.0 mph   675 rpm  pedal   0%  BRAKE
+      15:22:07.319  000041404B40F680   rng N  g420 00    0.0 mph   675 rpm  pedal   0%  BRAKE
+      15:22:07.339  000041404C40F680   rng N  g420 00    0.0 mph   675 rpm  pedal   0%  BRAKE
+      15:22:07.349  000041404B40F680   rng N  g420 00    0.0 mph   672 rpm  pedal   0%  BRAKE
+      15:22:07.369  000041404C40F680   rng N  g420 00    0.0 mph   672 rpm  pedal   0%  BRAKE
+      15:22:07.479  000041404D40F680   rng N  g420 00    0.0 mph   680 rpm  pedal   0%  BRAKE
+      15:22:07.539  000041404C40F680   rng N  g420 00    0.0 mph   671 rpm  pedal   0%  BRAKE
+      15:22:07.669  000041404D40F680   rng N  g420 00    0.0 mph   687 rpm  pedal   0%  BRAKE
+      15:22:07.679  000041404C40F680   rng N  g420 00    0.0 mph   687 rpm  pedal   0%  BRAKE
+      15:22:07.698  000041404D40F680   rng N  g420 00    0.0 mph   687 rpm  pedal   0%  BRAKE
+      15:22:07.709  000041404C40F680   rng N  g420 00    0.0 mph   678 rpm  pedal   0%  BRAKE
+      15:22:07.719  000041404D40F680   rng N  g420 00    0.0 mph   678 rpm  pedal   0%  BRAKE
+      15:22:07.739  000041404C40F680   rng N  g420 00    0.0 mph   678 rpm  pedal   0%  BRAKE
+      15:22:07.749  000041404D40F680   rng N  g420 00    0.0 mph   691 rpm  pedal   0%  BRAKE
+      15:22:07.859  000041404E40F680   rng N  g420 00    0.0 mph   696 rpm  pedal   0%  BRAKE
+      15:22:08.148  000041404F40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:08.209  000041405040F680   rng N  g420 00    0.0 mph   712 rpm  pedal   0%  BRAKE
+      15:22:08.289  000041405140F680   rng N  g420 00    0.0 mph   719 rpm  pedal   0%  BRAKE
+      15:22:08.298  000041405040F680   rng N  g420 00    0.0 mph   719 rpm  pedal   0%  BRAKE
+      15:22:08.369  000041404F40F680   rng N  g420 00    0.0 mph   698 rpm  pedal   0%  BRAKE
+      15:22:08.409  000041404E40F680   rng N  g420 00    0.0 mph   689 rpm  pedal   0%  BRAKE
+      15:22:08.429  000041404F40F680   rng N  g420 00    0.0 mph   689 rpm  pedal   0%  BRAKE
+      15:22:08.438  000041404E40F680   rng N  g420 00    0.0 mph   695 rpm  pedal   0%  BRAKE
+      15:22:08.529  000041404F40F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:08.539  000041404E40F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:08.549  000041404F40F680   rng N  g420 00    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:08.649  000041405040F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:08.659  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:08.669  000041405040F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:08.689  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:08.709  000041405040F680   rng N  g420 00    0.0 mph   706 rpm  pedal   0%  BRAKE
+      15:22:08.799  000041404F40F680   rng N  g420 00    0.0 mph   709 rpm  pedal   0%  BRAKE
+      15:22:08.808  000041405040F680   rng N  g420 00    0.0 mph   709 rpm  pedal   0%  BRAKE
+      15:22:08.839  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:08.849  000041405040F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      15:22:08.869  000041404F40F680   rng N  g420 00    0.0 mph   702 rpm  pedal   0%  BRAKE
+      ... more
+   0x421 starts FF00FFB200B00000 at 15:22:00.049
+   0x422 starts 000005FFBF52007D at 15:22:00.040
+      15:22:26.727  000008FF7F52007D   rng M  g420 00    0.0 mph   688 rpm  pedal   0%  BRAKE
+      15:22:26.737  000006FFBF52007D   rng R  g420 77    0.0 mph   688 rpm  pedal   0%  BRAKE
+      15:22:26.857  000008FFBF52007D   rng M  g420 77    0.0 mph   704 rpm  pedal   0%  BRAKE
+      15:22:26.867  000007FF3F52007D   rng P  g420 88    0.0 mph   704 rpm  pedal   0%  BRAKE
+

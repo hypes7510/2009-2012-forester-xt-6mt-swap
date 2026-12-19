@@ -1,0 +1,24 @@
+# Candidate CAN signals from candump-20261211-001502_datalog.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Final Fueling Base (4-byte)* 0x601,0x601,0,1,big,-0.122,0.98,lambda,status=candidate,note=numeric score 0.995 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Final Fueling Base (2-byte)* 0x410,0x410,3,1,big,0.97,-17.5,lambda,status=candidate,note=numeric score 0.995 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Target Boost Relative (4-byte)* 0x410,0x410,2,2,little,-0.000875,-7.5,psi relative,status=candidate,note=numeric score 0.993 lag 200 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Target Boost (4-byte)* 0x410,0x410,5,2,little,-0.000189,-11.5,psi relative sea level,status=candidate,note=numeric score 0.951 lag 200 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Target Boost (2-byte)** 0x410,0x410,5,2,little,-0.00019,-11.5,psi relative sea level,status=candidate,note=numeric score 0.974 lag 200 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Sea Level Pressure (4-byte)* 0x410,0x410,3,1,big,-9,162,psi relative sea level,status=candidate,note=numeric score 0.998 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Throttle Plate Opening Angle (2-byte)** 0x412,0x412,5,1,big,0.4,0,%,status=candidate,note=numeric score 0.980 lag -750 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Pressure (4-byte)* 0x411,0x411,7,1,big,-9,36,psi relative,status=candidate,note=numeric score 0.998 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Pressure 0x601,0x601,0,1,big,1.125,-9,psi,status=candidate,note=numeric score 0.998 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Boost Error* 0x601,0x601,0,1,big,-1.11,-2.2,psi,status=candidate,note=numeric score 1.000 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Volumetric Efficiency 2.5L (Calculated) 0x601,0x601,0,1,big,-10.5,84,%,status=candidate,note=numeric score 0.999 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Primary Wastegate Duty Maximum* (4-byte)* 0x412,0x412,5,1,big,0.186,42,%,status=candidate,note=numeric score 0.980 lag -750 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Engine Load (Relative) 0x410,0x410,3,1,big,36,-648,%,status=candidate,note=numeric score 0.996 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Battery Voltage 0x410,0x410,3,1,big,2.3,-30,V,status=candidate,note=numeric score 0.952 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Fuel Injector #1 Latency (4-byte)* 0x410,0x410,3,1,big,-0.196,4.5,ms,status=candidate,note=numeric score 0.997 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Engine Speed 0x410,0x410,3,1,big,1253,-22554,rpm,status=candidate,note=numeric score 0.989 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Sea Level Pressure (2-byte)** 0x601,0x601,3,1,big,0.058,-12.75,psi relative sea level,status=candidate,note=numeric score 1.000 lag -550 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure (4-byte)* 0x410,0x410,3,1,big,-9.125,182,psi absolute,status=candidate,note=numeric score 1.000 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure (2-byte)** 0x410,0x410,3,1,big,-9.25,185,psi absolute,status=candidate,note=numeric score 0.999 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Throttle Motor Voltage 0x410,0x410,3,1,big,2.25,-29,V,status=candidate,note=numeric score 0.957 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed
+Volumetric Efficiency 2.0L (Calculated) 0x410,0x410,3,1,big,104,-1872,%,status=candidate,note=numeric score 0.991 lag 0 ms from candump-20261211-001502_datalog.log - NOT for transmitting until confirmed

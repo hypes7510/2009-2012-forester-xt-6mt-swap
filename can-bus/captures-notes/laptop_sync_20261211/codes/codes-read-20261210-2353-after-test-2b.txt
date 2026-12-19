@@ -1,0 +1,3 @@
+﻿Codes read 2026-12-10 23:53 (key on, engine off), after test 2b (TCM unplugged key-on, then plugged back in):
+Engine computer: No diagnostic codes set.
+Read only - nothing cleared.

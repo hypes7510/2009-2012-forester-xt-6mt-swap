@@ -1,0 +1,49 @@
+﻿
+candump-20261209-152757_00_key_out  (36 s)
+   max rpm 0
+   15:28:49.306 +   0.06 s  b0=45  rpm    -1  lever 07  ATF 13 C
+
+candump-20261209-153026_02_selector_walk  (575 s)
+   max rpm 0
+   15:30:26.354 +   0.00 s  b0=45  rpm     0  lever 07  ATF 13 C
+
+candump-20261209-154324_datalog  (1651 s)
+   max rpm 6445
+   15:43:24.382 +   0.00 s  b0=45  rpm    -1  lever 07  ATF 13 C
+   15:49:15.624 + 351.24 s  b0=00  rpm  1438  lever 07  ATF 13 C
+   15:57:44.723 + 860.34 s  b0=01  rpm   777  lever 04  ATF 32 C
+   15:57:45.953 + 861.57 s  b0=00  rpm   885  lever 08  ATF 32 C
+   16:00:58.205 +1053.82 s  b0=01  rpm   641  lever 04  ATF 42 C
+   16:01:55.908 +1111.53 s  b0=00  rpm   688  lever 08  ATF 48 C
+   16:05:52.096 +1347.72 s  b0=01  rpm  2142  lever 04  ATF 58 C
+   16:06:32.342 +1387.96 s  b0=00  rpm  1079  lever 04  ATF 61 C
+
+candump-20261209-182021_datalog  (80 s)
+   max rpm 738
+   18:20:21.704 +   0.00 s  b0=45  rpm     0  lever 07  ATF 37 C
+
+candump-20261209-192901_datalog  (857 s)
+   max rpm 3892
+   19:29:01.286 +   0.00 s  b0=00  rpm  1489  lever 07  ATF 29 C
+   19:32:45.451 + 224.17 s  b0=01  rpm  1535  lever 04  ATF 37 C
+   19:32:48.141 + 226.86 s  b0=00  rpm  1595  lever 08  ATF 37 C
+   19:36:12.639 + 431.35 s  b0=01  rpm  1536  lever 04  ATF 49 C
+   19:36:12.919 + 431.63 s  b0=00  rpm  1388  lever 08  ATF 49 C
+   19:39:24.879 + 623.59 s  b0=01  rpm  1987  lever 04  ATF 52 C
+   19:39:25.649 + 624.36 s  b0=00  rpm  2167  lever 08  ATF 52 C
+   19:39:44.737 + 643.45 s  b0=01  rpm  2411  lever 04  ATF 54 C
+   19:39:52.377 + 651.09 s  b0=00  rpm  1804  lever 08  ATF 54 C
+
+candump-20261210-001815_canlog  (744 s)
+   max rpm 1703
+   00:19:25.972 +   0.05 s  b0=45  rpm    -1  lever 07  ATF 19 C
+   00:31:09.331 + 703.41 s  b0=00  rpm  1458  lever 07  ATF 19 C
+
+candump-20261210-010017_canlog  (198 s)
+   max rpm 1559
+   01:00:24.198 +   0.09 s  b0=45  rpm     0  lever 07  ATF 19 C
+   01:01:09.943 +  45.84 s  b0=00  rpm  1348  lever 07  ATF 19 C
+
+candump-20261210-012603_01_key_on_P  (206 s)
+   max rpm 0
+   01:26:14.272 +   0.06 s  b0=45  rpm    -1  lever 07  ATF 19 C

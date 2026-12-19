@@ -1,0 +1,65 @@
+CAN DECODER REPORT - candump-20261209-182021_datalog.log
+==========================================================================
+CAN data is not encrypted - this report works out which bytes mean what.
+Everything here is a CANDIDATE until a second capture agrees. Candidates must never feed
+anything that transmits on the car; only user-confirmed signals get promoted.
+
+Frames: 101842   IDs: 18   Duration: 80.3 s   MARKs: 2   SSM values: 145 parameters (candump .ssm.csv)
+
+1. IDs ON THE BUS
+----------------
+ID          Hz     DLC  changing bytes (C = rolling counter, X = checksum-like)   note
+0x002        100.0  8    ..C.....                                                     
+0x070         50.0  8    X...X.CX                                                     
+0x075         50.0  8    .....5CX                                                     
+0x410        100.0  8    0.2..56.                                                     hint: ECM
+0x411        100.0  8    0.2...6.                                                     hint: ECM
+0x412        100.0  8    .1.3.5..                                                     hint: ECM
+0x420        100.0  8    ........                                                     hint: TCM
+0x421        100.0  8    ...C....                                                     hint: TCM, counter byte 3, torque reduction
+0x422        100.0  8    ....4...                                                     hint: TCM, shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+0x501         50.0  8    .....C..                                                     hint: VDC
+0x511         50.0  8    .....5..                                                     hint: VDC
+0x512         50.0  8    .....C67                                                     hint: VDC
+0x513         50.0  8    ........                                                     hint: VDC
+0x514         50.0  8    ....456.                                                     hint: BIU
+0x576         50.0  8    ....XXCX                                                     
+0x600         20.0  8    ....C...                                                     hint: ECM, byte 5 bit 5 = MT/AT
+0x601        100.0  8    .1.3....                                                     hint: ECM
+0x620         50.0  8    ........                                                     
+
+2. MATCHES WITH SSM VALUES (numbers)  value = raw * scale + offset
+-----------------------------------
+Line Pressure Duty Ratio               0x411      byte 0                 r=1.000 lag  -900 ms  scale 0.34 offset 25 %  exact 95%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 95% of samples). It is imported by itself once another capture gives the same scale and offset
+Line Pressure Duty Ratio               0x411      byte 6                 r=1.000 lag  -900 ms  scale 2.7 offset 27 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Line Pressure Duty Ratio               0x412      byte 5                 r=1.000 lag  -900 ms  scale -2.55 offset 77 %  exact 5%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 5% of samples). It is imported by itself once another capture gives the same scale and offset
+Load and Reverse Brake (L and RB) Duty 0x411      byte 6                 r=1.000 lag    +0 ms  scale -6.25 offset 100 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Load and Reverse Brake (L and RB) Duty 0x411      byte 0                 r=1.000 lag    +0 ms  scale -0.78 offset 104 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Load and Reverse Brake (L and RB) Duty 0x412      byte 5                 r=1.000 lag    +0 ms  scale 5.875 offset -11.75 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+
+3. MATCHES WITH SSM SWITCHES (on/off bits)
+------------------------------------------
+(none)
+
+4. SELECTOR RANGE (from MARKs P R N D 3 2 1 / AUTO range)
+---------------------------------------------------------
+Community hint (UNCONFIRMED on an SH Forester): 0x422 shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+  0x422 in this capture: yes
+(needs at least 2 different range MARKs in the capture)
+
+5. WHAT CHANGED AT EACH MARK (steady before -> steady after, bytes only)
+------------------------------------------------------------------------
+MARK AUTO range P                 18:20:21.779  (no steady byte changed)
+MARK AUTO stop: key off (CAN bus silent for 15 s) 18:21:57.784  (no steady byte changed)
+
+6. BEST CANDIDATES (also in candump-20261209-182021_datalog.decode.signals.txt)
+-----------------------------------------------------------------
+(none yet)
+
+Open the .decode.dbc in SavvyCAN (File > Load DBC) to see these signals on the capture.

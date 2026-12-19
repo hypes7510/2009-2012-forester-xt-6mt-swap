@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 980" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14">
+<style>
+ .t{fill:#111}
+ .s{fill:#333;font-size:12.5px}
+ .b{font-weight:700}
+ .blk{fill:#f3f4f6;stroke:#111;stroke-width:1.5}
+ .wht{fill:#fff;stroke:#111;stroke-width:1.5}
+ .w{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ .H{stroke:#d97706} .L{stroke:#15803d} .P12{stroke:#7f1d1d} .P5{stroke:#ef4444}
+ .G{stroke:#111} .C{stroke:#7c3aed} .S{stroke:#2563eb;stroke-width:5}
+ .sym{fill:none;stroke:#111;stroke-width:2;stroke-linecap:round}
+ .mid{text-anchor:middle} .end{text-anchor:end}
+</style>
+<rect width="1360" height="980" fill="#ffffff"/>
+
+<text x="40" y="42" class="t b" font-size="22">Transmission computer gateway box: wiring, ONE Pico, no backup (draft 2 with the backup section removed)</text>
+<text x="40" y="66" class="s" font-size="14">Relay K1 is drawn with NO power: the transmission computer is joined straight to the car, exactly like stock.</text>
+
+<!-- left wires -->
+<text x="40" y="118" class="t b" font-size="12.5">TO THE CAR'S CAN BUS</text>
+<text x="40" y="142" class="s">Car CAN-H</text>
+<path class="w H" d="M40,150 H230"/>
+<text x="40" y="182" class="s">Car CAN-L</text>
+<path class="w L" d="M40,190 H230"/>
+<text x="40" y="246" class="t b" font-size="12.5">TO THE TRANSMISSION</text>
+<text x="40" y="261" class="t b" font-size="12.5">COMPUTER (TCM)</text>
+<text x="40" y="282" class="s">TCM CAN-H</text>
+<path class="w H" d="M40,290 H230"/>
+<text x="40" y="352" class="s">TCM CAN-L</text>
+<path class="w L" d="M40,360 H230"/>
+
+<!-- X1 connector -->
+<rect class="blk" x="230" y="120" width="70" height="270"/>
+<text x="265" y="110" class="t b mid">X1</text>
+<text x="265" y="155" class="t mid">1</text>
+<text x="265" y="195" class="t mid">2</text>
+<text x="265" y="295" class="t mid">3</text>
+<text x="265" y="365" class="t mid">4</text>
+<text x="90" y="410" class="s">4-pin connector, spliced into the</text>
+<text x="90" y="426" class="s">cut CAN wires at the plug.</text>
+<text x="90" y="442" class="s">Jumper plug 1↔3 and 2↔4 = stock.</text>
+
+<!-- car bus to board A -->
+<path class="w H" d="M300,150 H900"/>
+<path class="w L" d="M300,190 H900"/>
+<!-- TCM side to relay commons -->
+<path class="w H" d="M300,290 H500"/>
+<path class="w L" d="M300,360 H500"/>
+
+<!-- relay K1 -->
+<rect class="blk" x="460" y="250" width="220" height="220"/>
+<text x="570" y="240" class="t b mid">K1 bypass relay (TQ2-5V)</text>
+<path class="w H" d="M620,272 H680"/>
+<path class="w H" d="M620,308 H680"/>
+<path class="w L" d="M620,342 H680"/>
+<path class="w L" d="M620,378 H680"/>
+<line class="sym" x1="500" y1="290" x2="614" y2="274" stroke-width="3"/>
+<line class="sym" x1="500" y1="360" x2="614" y2="344" stroke-width="3"/>
+<circle cx="500" cy="290" r="5" fill="#111"/><circle cx="620" cy="272" r="5" fill="#111"/><circle cx="620" cy="308" r="5" fill="#111"/>
+<circle cx="500" cy="360" r="5" fill="#111"/><circle cx="620" cy="342" r="5" fill="#111"/><circle cx="620" cy="378" r="5" fill="#111"/>
+<text x="492" y="312" class="s">COM</text>
+<text x="492" y="382" class="s">COM</text>
+<text x="636" y="265" class="s">NC</text>
+<text x="636" y="325" class="s">NO</text>
+<text x="636" y="359" class="s">NC</text>
+<text x="636" y="395" class="s">NO</text>
+<rect class="wht" x="510" y="420" width="80" height="30"/>
+<text x="550" y="440" class="s mid">coil 5 V</text>
+<path class="sym" d="M500,470 V435 H510 M590,435 H600 V470"/>
+<text x="486" y="462" class="t b">+</text>
+<text x="608" y="462" class="t b">−</text>
+
+<!-- NC contacts up to the car bus (bypass path) -->
+<path class="w H" d="M680,272 H720 V197 a7,7 0 0 1 0,-14 V150"/>
+<circle cx="720" cy="150" r="5.5" fill="#d97706"/>
+<path class="w L" d="M680,342 H750 V315 a7,7 0 0 1 0,-14 V190"/>
+<circle cx="750" cy="190" r="5.5" fill="#15803d"/>
+<!-- NO contacts to board B -->
+<path class="w H" d="M680,308 H900"/>
+<path class="w L" d="M680,378 H790 V348 H900"/>
+
+<!-- CAN board A -->
+<rect class="blk" x="900" y="110" width="210" height="120"/>
+<text x="908" y="155" class="t b">H</text>
+<text x="908" y="195" class="t b">L</text>
+<text x="1015" y="134" class="t b mid">CAN board A (car side)</text>
+<text x="1015" y="160" class="s mid">CS → GP20, INT → GP21</text>
+<text x="1015" y="177" class="s mid">(as supplied)</text>
+<text x="1015" y="207" class="s mid">TERM jumper: see note 3</text>
+
+<!-- CAN board B -->
+<rect class="blk" x="900" y="270" width="210" height="120"/>
+<text x="908" y="313" class="t b">H</text>
+<text x="908" y="353" class="t b">L</text>
+<text x="1015" y="293" class="t b mid">CAN board B (TCM side)</text>
+<text x="1020" y="319" class="s mid">CS → GP17, INT → GP22</text>
+<text x="1020" y="336" class="s mid">(cut 2 jumpers, add 2 wires)</text>
+<text x="1020" y="368" class="s mid">TERM jumper: keep (note 3)</text>
+
+<!-- Pico 2 -->
+<rect class="blk" x="900" y="440" width="210" height="160"/>
+<text x="1030" y="464" class="t b mid">Main Pico 2</text>
+<text x="908" y="475" class="t b">GP15</text>
+<text x="908" y="525" class="t b">VSYS</text>
+<text x="1000" y="592" class="t b mid">GND</text>
+<text x="1035" y="494" class="s mid">watchdog on: if the</text>
+<text x="1035" y="510" class="s mid">program hangs,</text>
+<text x="1035" y="526" class="s mid">GP15 drops and the</text>
+<text x="1035" y="542" class="s mid">relay releases</text>
+<path class="sym" d="M1000,600 V610 M988,610 H1012 M992,615 H1008 M996,620 H1004"/>
+
+<!-- shared SPI wires -->
+<path class="w S" d="M1110,170 H1170 V520 H1110 M1110,330 H1170"/>
+<circle cx="1170" cy="330" r="6" fill="#2563eb"/>
+<text x="1186" y="300" class="t b">Shared wires</text>
+<text x="1186" y="319" class="s">SCK → GP18</text>
+<text x="1186" y="337" class="s">MOSI → GP19</text>
+<text x="1186" y="355" class="s">MISO → GP16</text>
+<text x="1186" y="373" class="s">3V3 and GND</text>
+
+<!-- relay drive -->
+<path class="w C" d="M900,470 H840 V590 H780"/>
+<rect class="wht" x="700" y="578" width="80" height="24"/>
+<text x="740" y="595" class="s mid">R1 680 Ω</text>
+<path class="w C" d="M700,590 H625"/>
+<circle cx="670" cy="590" r="5" fill="#7c3aed"/>
+<path class="sym" d="M670,590 V620"/>
+<rect class="wht" x="658" y="620" width="24" height="60"/>
+<text x="690" y="647" class="s">R2</text>
+<text x="690" y="663" class="s">2.2 kΩ</text>
+<path class="sym" d="M670,680 V700 M658,700 H682 M662,705 H678 M666,710 H674"/>
+
+<!-- Q1 -->
+<rect class="wht" x="575" y="565" width="50" height="50"/>
+<text x="600" y="587" class="t b mid">Q1</text>
+<text x="600" y="604" class="s mid">NPN</text>
+<text x="568" y="595" class="s end">2N3904</text>
+<path class="sym" d="M600,470 V565"/>
+<path class="sym" d="M600,615 V640 M588,640 H612 M592,645 H608 M596,650 H604"/>
+
+<!-- D2 flyback across the coil -->
+<path class="sym" d="M600,500 H565 M540,500 H500"/>
+<path d="M565,489 L565,511 L541,500 Z" fill="#111"/>
+<path class="sym" d="M540,488 V512"/>
+<circle cx="600" cy="500" r="4.5" fill="#111"/>
+<text x="490" y="504" class="s end">D2 1N4148</text>
+<!-- LED1 + R3 across the coil -->
+<path class="sym" d="M500,540 H512 M552,540 H566 M585,540 H600"/>
+<rect class="wht" x="512" y="532" width="40" height="16"/>
+<path d="M566,530 L566,550 L584,540 Z" fill="#16a34a"/>
+<path class="sym" d="M585,530 V550"/>
+<path class="sym" d="M572,527 l6,-8 M580,527 l6,-8" stroke="#16a34a" stroke-width="1.5"/>
+<circle cx="600" cy="540" r="4.5" fill="#111"/>
+<circle cx="500" cy="540" r="4.5" fill="#ef4444"/>
+<text x="490" y="538" class="s end">LED1 green + R3 1 kΩ</text>
+<text x="490" y="554" class="s end">lit = main Pico in charge</text>
+
+<!-- +5 V -->
+<path class="w P5" d="M480,760 H700 M780,760 H870 V520 H900"/>
+<path class="w P5" d="M500,760 V700 M500,650 V470"/>
+<circle cx="500" cy="760" r="5.5" fill="#ef4444"/>
+<circle cx="500" cy="500" r="5.5" fill="#ef4444"/>
+<!-- S1 -->
+<circle cx="500" cy="700" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<circle cx="500" cy="650" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line class="sym" x1="503" y1="696" x2="522" y2="656" stroke-width="3"/>
+<text x="486" y="664" class="t b end">S1 "FORCE BYPASS"</text>
+<text x="486" y="681" class="s end">switch open =</text>
+<text x="486" y="697" class="s end">relay can't pull in</text>
+<!-- D3 schottky -->
+<path class="sym" d="M700,760 H725 M751,760 H780"/>
+<path d="M725,748 L725,772 L750,760 Z" fill="#111"/>
+<path class="sym" d="M751,747 V773"/>
+<text x="740" y="794" class="s mid">D3 1N5817</text>
+
+<!-- +12 V in -->
+<text x="40" y="726" class="t b">+12 V, live only with the key on</text>
+<text x="40" y="743" class="s">(tap: transmission computer's ignition feed)</text>
+<path class="w P12" d="M40,760 H150 M220,760 H340"/>
+<rect class="wht" x="150" y="748" width="70" height="24"/>
+<text x="185" y="765" class="s mid">F1 1 A</text>
+<circle cx="290" cy="760" r="5.5" fill="#7f1d1d"/>
+<!-- D1 TVS -->
+<path class="sym" d="M290,760 V795 M278,795 H302 M290,820 V860"/>
+<path d="M278,820 L302,820 L290,797 Z" fill="#111"/>
+<text x="272" y="800" class="s end">D1 TVS</text>
+<text x="272" y="816" class="s end">1.5KE27A</text>
+<text x="272" y="832" class="s end">band up</text>
+<!-- U1 -->
+<rect class="blk" x="340" y="720" width="140" height="80"/>
+<text x="410" y="746" class="t b mid">U1 regulator</text>
+<text x="410" y="764" class="s mid">Pololu D36V28F5</text>
+<text x="410" y="782" class="s mid">12 V in → 5 V out</text>
+<path class="sym" d="M410,800 V860"/>
+<!-- ground wire -->
+<path class="w G" d="M40,860 H450"/>
+<circle cx="290" cy="860" r="5" fill="#111"/><circle cx="410" cy="860" r="5" fill="#111"/>
+<path class="sym" d="M450,860 V870 M438,870 H462 M442,875 H458 M446,880 H454"/>
+<text x="40" y="882" class="t b">Ground</text>
+<text x="96" y="882" class="s">(tap: transmission computer's ground wire)</text>
+
+<!-- notes -->
+<rect x="900" y="650" width="430" height="262" fill="#fffbeb" stroke="#111" stroke-width="1.2"/>
+<text x="914" y="672" class="t b">Notes</text>
+<g class="s">
+<text x="914" y="692">1. Relay off (key off, fault, S1 open): with the automatic,</text>
+<text x="932" y="708">the TCM is joined straight to the car = stock.</text>
+<text x="914" y="727">2. Relay on: car ↔ board A ↔ main Pico ↔ board B ↔ TCM</text>
+<text x="932" y="743">A only listens when the relay is off.</text>
+<text x="914" y="762">3. TERM jumpers (120 Ω): board B keeps its jumper. Board A</text>
+<text x="932" y="778">is decided by the multimeter check at the plug.</text>
+<text x="914" y="797">4. Every ground symbol joins the car ground wire.</text>
+<text x="914" y="816">5. Twist each CAN-H / CAN-L pair, and keep them short.</text>
+<text x="914" y="835">6. Relay pin numbers: take them from the datasheet, then</text>
+<text x="932" y="851">check with a multimeter (NC = joined to COM, no power).</text><text x="914" y="870">7. D3 lets USB be plugged in for flashing while fitted.</text>
+<text x="932" y="886">On USB power alone the relay stays off.</text>
+</g>
+
+
+<!-- legend -->
+<g class="s">
+<path class="w H" d="M40,946 H70"/><text x="78" y="950">CAN-H</text>
+<path class="w L" d="M140,946 H170"/><text x="178" y="950">CAN-L</text>
+<path class="w P12" d="M240,946 H270"/><text x="278" y="950">+12 V</text>
+<path class="w P5" d="M340,946 H370"/><text x="378" y="950">+5 V</text>
+<path class="w C" d="M430,946 H460"/><text x="468" y="950">relay control</text>
+<path class="w S" d="M570,946 H600"/><text x="608" y="950">shared SPI wires</text>
+<path class="w G" d="M730,946 H760"/><text x="768" y="950">ground</text>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+CAN DECODER REPORT - candump-20261210-012603_01_key_on_P.log
+==========================================================================
+CAN data is not encrypted - this report works out which bytes mean what.
+Everything here is a CANDIDATE until a second capture agrees. Candidates must never feed
+anything that transmits on the car; only user-confirmed signals get promoted.
+
+Frames: 191986   IDs: 18   Duration: 206.1 s   MARKs: 1   SSM values: 30 parameters (candump .ssm.csv)
+
+1. IDs ON THE BUS
+----------------
+ID          Hz     DLC  changing bytes (C = rolling counter, X = checksum-like)   note
+0x002         73.3  8    ..C.....                                                     
+0x070         36.7  8    012.X5CX                                                     
+0x075         36.6  8    ..2..5CX                                                     
+0x410         73.5  8    0.......                                                     hint: ECM
+0x411         73.5  8    0123..67                                                     hint: ECM
+0x412         73.5  8    .1.3.5..                                                     hint: ECM
+0x420         73.3  8    ......6.                                                     hint: TCM
+0x421         73.3  8    ...C....                                                     hint: TCM, counter byte 3, torque reduction
+0x422         73.3  8    ....4...                                                     hint: TCM, shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+0x501         36.6  8    .....C..                                                     hint: VDC
+0x511         36.6  8    .....5..                                                     hint: VDC
+0x512         36.6  8    01...C67                                                     hint: VDC
+0x513         36.6  8    ........                                                     hint: VDC
+0x514         36.7  8    ..2.456.                                                     hint: BIU
+0x576         36.7  8    0...XXCX                                                     
+0x600         14.7  8    ...3C.6.                                                     hint: ECM, byte 5 bit 5 = MT/AT
+0x601         73.5  8    .1.3....                                                     hint: ECM
+0x620         36.7  8    0.......                                                     
+
+2. MATCHES WITH SSM VALUES (numbers)  value = raw * scale + offset
+-----------------------------------
+Load and Reverse Brake (L and RB) Duty 0x411      bytes 0-1 little       r=1.000 lag  +200 ms  scale -0.78 offset 51022 %  exact 100%
+Load and Reverse Brake (L and RB) Duty 0x411      byte 0                 r=1.000 lag    +0 ms  scale -0.78 offset 104 %  exact 100%
+Load and Reverse Brake (L and RB) Duty 0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale -0.003052 offset 105 %  exact 100%
+Line Pressure Duty Ratio               0x411      bytes 0-1 little       r=0.998 lag  +200 ms  scale 0.38 offset -24782 %  exact 98%
+Line Pressure Duty Ratio               0x411      byte 0                 r=0.998 lag  +200 ms  scale 0.38 offset 24.5 %  exact 85%
+Line Pressure Duty Ratio               0x411      bytes 0-1 big          r=0.998 lag  +200 ms  scale 0.001499 offset 24 %  exact 85%
+
+3. MATCHES WITH SSM SWITCHES (on/off bits)
+------------------------------------------
+ATF Temperature Lamp                   0x411      byte 0 bit 7           agree 100.0% lag    +0 ms (inverted)
+ATF Temperature Lamp                   0x411      byte 6 bit 4           agree 100.0% lag    +0 ms (inverted)
+ATF Temperature Lamp                   0x412      byte 5 bit 4           agree 100.0% lag    +0 ms
+Diagnosis Lamp                         0x411      byte 0 bit 7           agree 100.0% lag    +0 ms (inverted)
+Diagnosis Lamp                         0x411      byte 6 bit 4           agree 100.0% lag    +0 ms (inverted)
+Diagnosis Lamp                         0x412      byte 5 bit 4           agree 100.0% lag    +0 ms
+
+4. SELECTOR RANGE (from MARKs P R N D 3 2 1 / AUTO range)
+---------------------------------------------------------
+Community hint (UNCONFIRMED on an SH Forester): 0x422 shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+  0x422 in this capture: yes
+(needs at least 2 different range MARKs in the capture)
+
+5. WHAT CHANGED AT EACH MARK (steady before -> steady after, bytes only)
+------------------------------------------------------------------------
+MARK AUTO range P                 01:26:16.258  4 byte(s) changed:
+      0x410 byte 0: 0x0F -> 0x0E
+      0x512 byte 0: 0xF0 -> 0x80
+      0x512 byte 1: 0xF0 -> 0xE0
+      0x514 byte 2: 0xFE -> 0x61
+
+6. BEST CANDIDATES (also in candump-20261210-012603_01_key_on_P.decode.signals.txt)
+-----------------------------------------------------------------
+Load and Reverse Brake (L and RB) Duty 0x411,0x411,0,2,little,-0.78,51022,%,status=candidate,note=numeric score 1.000 lag 200 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+Line Pressure Duty Ratio 0x411,0x411,0,2,little,0.38,-24782,%,status=candidate,note=numeric score 0.998 lag 200 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+ATF Temperature Lamp 0x411,0x411,0.7,1b,big,-1,1,,status=candidate,note=switch score 1.000 lag 0 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+Diagnosis Lamp 0x411,0x411,0.7,1b,big,-1,1,,status=candidate,note=switch score 1.000 lag 0 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+
+Open the .decode.dbc in SavvyCAN (File > Load DBC) to see these signals on the capture.

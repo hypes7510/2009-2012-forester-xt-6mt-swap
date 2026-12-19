@@ -1,0 +1,1 @@
+Changed/added files on top of RomRaider tag 1.1.0-NOV26-2025 (https://github.com/RomRaider/RomRaider). GPL v2. Build: javac -source 1.8 -target 1.8 against the stock RomRaider.jar + lib\common\*.jar (32-bit JDK 8), then jar uf RomRaider.jar.

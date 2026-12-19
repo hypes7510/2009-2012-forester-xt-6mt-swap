@@ -1,0 +1,25 @@
+Every value each TCM byte took, over all captures analysed:
+0x420 b0: 00 
+0x420 b1: 88 
+0x420 b2: 01 41 
+0x420 b3: 40 
+0x420 b4: 100 values 00..CE
+0x420 b5: 40 
+0x420 b6: 00 01 02 03 FA FB FC FD FE FF 
+0x420 b7: 80 
+0x421 b0: FF 
+0x421 b1: 00 
+0x421 b2: FF 
+0x421 b3: 256 values 00..FF
+0x421 b4: 00 
+0x421 b5: 80 B0 
+0x421 b6: 00 
+0x421 b7: 00 
+0x422 b0: 00 45 
+0x422 b1: 00 
+0x422 b2: 07 
+0x422 b3: FF 
+0x422 b4: 3F 7F BF 
+0x422 b5: 44 45 46 
+0x422 b6: 00 
+0x422 b7: 7D 

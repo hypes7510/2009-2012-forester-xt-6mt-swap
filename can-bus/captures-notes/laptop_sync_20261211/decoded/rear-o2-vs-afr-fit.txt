@@ -1,0 +1,19 @@
+﻿romraiderlog_20261209_154324.csv: 0 samples, delay NaN s, r NaN, curve crosses 0.45 V at AFR NaN
+candump-20261210-150324_canlog_cold_start.ssm.csv: 1801 samples, delay 0.3 s, r -0.31, curve crosses 0.45 V at AFR NaN
+candump-20261210-164655_datalog.ssm.csv: 6518 samples, delay 0.0 s, r 0.50, curve crosses 0.45 V at AFR NaN
+romraiderlog_20261209_182021.csv: 0 samples, delay 0.0 s, r NaN, curve crosses 0.45 V at AFR NaN
+
+All logs together: 8319 samples (0.1 s grid, engine running)
+ rear volts     n    AFR 10%   25%  median   75%   90%
+ 0.00-0.10    185    11.14  11.14  12.60  14.70  14.70
+ 0.10-0.15     15   (too few)
+ 0.15-0.20     26    13.27  13.37  13.55  14.79  14.81
+ 0.20-0.30    322    13.90  14.49  14.68  14.74  14.81
+ 0.30-0.40    438    13.99  14.48  14.59  14.69  14.75
+ 0.40-0.50    651    14.26  14.50  14.62  14.69  14.71
+ 0.50-0.60    969    14.48  14.57  14.63  14.70  14.70
+ 0.60-0.70   1453    14.53  14.59  14.63  14.70  14.72
+ 0.70-0.75   1166    14.58  14.59  14.63  14.70  14.74
+ 0.75-0.80   1251    14.59  14.59  14.65  14.70  14.75
+ 0.80-0.85   1357    14.59  14.60  14.68  14.70  14.75
+ 0.85-1.20    486    14.47  14.55  14.62  14.69  14.75

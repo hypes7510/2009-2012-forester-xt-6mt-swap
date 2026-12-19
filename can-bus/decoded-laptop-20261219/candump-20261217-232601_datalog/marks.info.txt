@@ -1,0 +1,9 @@
+# CAN capture 2026-12-17 23:26:01 +0000 | file candump-20261217-232601_datalog.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: ON (ECU+TCU)
+# session: datalog
+# Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+(1797549961.754008) SSM polling ON at start (ECU+TCU)
+(1797549961.974216) MARK AUTO range P
+(1797550266.395487) MARK AUTO range R (was P)
+(1797550266.718140) MARK AUTO range D (was R)
+(1797550547.663754) SSM polling still ON at end
+# end 2026-12-17 23:35:47 +0000 | frames 744146, error frames 0, overflows 0, marks 3 | SSM polling during capture: YES (0 on/off changes)

@@ -1,0 +1,83 @@
+B. WHAT EACH TCM FIELD MOVES WITH - candump-20261209-152757_00_key_out
+   r = correlation (-1..1). 'fit' turns the raw TCM value into the other signal: other = raw * a + b.
+   Sampled 10 times a second. Bits are numbered 0 = lowest (0x01) .. 7 = highest (0x80).
+
+   347 samples, 21 TCM fields that change, 194 fields from other modules
+
+0x420 byte 6   (mean 232.91, sd 63.17)
+      CAN      0x411 byte 6                           r=-0.931  fit a=-0.67437 b=168.69
+      CAN      0x620 byte 0                           r=+0.684  fit a=0.0060517 b=22.487
+      CAN      0x511 byte 5                           r=+0.667  fit a=0.0018500 b=0.53742
+      CAN      0x512 byte 0                           r=-0.667  fit a=-0.20720 b=179.81
+0x420 byte 6 bit 0   (mean 0.04, sd 0.20)
+      nothing above r=0.6
+0x420 byte 6 bit 1   (mean 0.93, sd 0.26)
+      CAN      0x511 byte 5 bit 0                     r=+0.649  fit a=0.44000 b=0.56000
+      CAN      0x512 byte 0 bit 4                     r=-0.649  fit a=-0.44000 b=0.44000
+      CAN      0x512 byte 0 bit 5                     r=-0.649  fit a=-0.44000 b=0.44000
+      CAN      0x512 byte 0 bit 6                     r=-0.649  fit a=-0.44000 b=0.44000
+0x420 byte 6 bit 2   (mean 0.04, sd 0.20)
+      nothing above r=0.6
+0x420 byte 6 bit 3   (mean 0.93, sd 0.25)
+      CAN      0x411 byte 6 bit 6                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x411 byte 6 bit 7                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x620 byte 0 bit 2                     r=-0.724  fit a=-0.54167 b=0.54167
+      CAN      0x620 byte 0 bit 3                     r=+0.724  fit a=0.54167 b=0.45833
+0x420 byte 6 bit 4   (mean 0.93, sd 0.25)
+      CAN      0x411 byte 6 bit 6                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x411 byte 6 bit 7                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x620 byte 0 bit 2                     r=-0.724  fit a=-0.54167 b=0.54167
+      CAN      0x620 byte 0 bit 3                     r=+0.724  fit a=0.54167 b=0.45833
+0x420 byte 6 bit 5   (mean 0.93, sd 0.25)
+      CAN      0x411 byte 6 bit 6                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x411 byte 6 bit 7                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x620 byte 0 bit 2                     r=-0.724  fit a=-0.54167 b=0.54167
+      CAN      0x620 byte 0 bit 3                     r=+0.724  fit a=0.54167 b=0.45833
+0x420 byte 6 bit 6   (mean 0.93, sd 0.25)
+      CAN      0x411 byte 6 bit 6                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x411 byte 6 bit 7                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x620 byte 0 bit 2                     r=-0.724  fit a=-0.54167 b=0.54167
+      CAN      0x620 byte 0 bit 3                     r=+0.724  fit a=0.54167 b=0.45833
+0x420 byte 6 bit 7   (mean 0.93, sd 0.25)
+      CAN      0x411 byte 6 bit 6                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x411 byte 6 bit 7                     r=-0.931  fit a=-0.87500 b=0.87500
+      CAN      0x620 byte 0 bit 2                     r=-0.724  fit a=-0.54167 b=0.54167
+      CAN      0x620 byte 0 bit 3                     r=+0.724  fit a=0.54167 b=0.45833
+0x421 byte 3   (mean 129.60, sd 73.13)
+      nothing above r=0.6
+0x421 byte 3 bit 0   (mean 0.95, sd 0.21)
+      CAN      0x411 byte 6 bit 6                     r=-0.636  fit a=-0.72281 b=0.75000
+      CAN      0x411 byte 6 bit 7                     r=-0.636  fit a=-0.72281 b=0.75000
+0x421 byte 3 bit 1   (mean 0.50, sd 0.50)
+      CAN      0x002 byte 2 bit 1                     r=+1.000  fit a=1.0000 b=-2.4634e-08
+      CAN      0x002 byte 2 bit 5                     r=+1.000  fit a=1.0000 b=-2.4634e-08
+      CAN      0x070 byte 6 bit 0                     r=-1.000  fit a=-1.0000 b=1.0000
+      CAN      0x075 byte 6 bit 0                     r=-1.000  fit a=-1.0000 b=1.0000
+0x421 byte 3 bit 2   (mean 0.50, sd 0.50)
+      CAN      0x002 byte 2 bit 2                     r=-1.000  fit a=-1.0000 b=1.0000
+      CAN      0x002 byte 2 bit 6                     r=+1.000  fit a=1.0000 b=-2.4493e-08
+      CAN      0x501 byte 5 bit 1                     r=+1.000  fit a=1.0000 b=-2.4493e-08
+      CAN      0x600 byte 4 bit 2                     r=-1.000  fit a=-1.0000 b=1.0000
+0x421 byte 3 bit 3   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 2                     r=+1.000  fit a=1.0000 b=-2.4634e-08
+0x421 byte 3 bit 4   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 3                     r=+1.000  fit a=1.0000 b=-2.4634e-08
+      CAN      0x070 byte 6 bit 3                     r=+0.752  fit a=0.75218 b=0.12139
+      CAN      0x075 byte 6 bit 3                     r=+0.752  fit a=0.75218 b=0.12139
+      CAN      0x512 byte 5 bit 3                     r=+0.752  fit a=0.75218 b=0.12139
+0x421 byte 3 bit 5   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 4                     r=+1.000  fit a=1.0000 b=-2.4634e-08
+      CAN      0x512 byte 5 bit 4                     r=+0.879  fit a=0.87898 b=0.057803
+0x421 byte 3 bit 6   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 5                     r=+1.000  fit a=1.0000 b=2.1397e-08
+      CAN      0x512 byte 5 bit 5                     r=+0.942  fit a=0.94236 b=0.029070
+0x421 byte 3 bit 7   (mean 0.51, sd 0.50)
+      CAN      0x501 byte 5 bit 6                     r=+1.000  fit a=1.0000 b=2.6724e-08
+      CAN      0x512 byte 5 bit 6                     r=+0.971  fit a=0.97129 b=0.011765
+0x422 byte 4   (mean 127.00, sd 52.10)
+      nothing above r=0.6
+0x422 byte 4 bit 6   (mean 0.34, sd 0.47)
+      nothing above r=0.6
+0x422 byte 4 bit 7   (mean 0.33, sd 0.47)
+      nothing above r=0.6
+

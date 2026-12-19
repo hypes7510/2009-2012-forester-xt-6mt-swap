@@ -1,0 +1,38 @@
+E. START AND END OF THE CAPTURE - candump-20261209-182021_datalog
+   info: # CAN capture 2026-12-09 18:20:21 -0800 | file candump-20261209-182021_datalog.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: ON (ECU+TCU)
+   info: # session: datalog
+   info: # Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+   info: (1796869221.779283) MARK AUTO range P
+   info: (1796869317.784674) MARK AUTO stop: key off (CAN bus silent for 15 s)
+   info: # end 2026-12-09 18:21:57 -0800 | frames 101844, error frames 2, overflows 0, marks 2 | SSM polling during capture: YES (43 on/off changes)
+
+   First and last frame of every ID:
+   0x002  first 18:20:21.700 (+0.001 s)  0C80730000000001    last 18:21:41.796 (-0.219 s before the end)  0C809D0000000001
+   0x070  first 18:20:21.703 (+0.003 s)  258000FFB47E0FC6    last 18:21:41.798 (-0.217 s before the end)  308000FFB07E0482
+   0x075  first 18:20:21.702 (+0.002 s)  0000000000030F65    last 18:21:41.797 (-0.218 s before the end)  00000000000304AA
+   0x410  first 18:20:21.699 (+0.000 s)  09001D1200E202C0    last 18:21:42.014 (-0.000 s before the end)  0E002412000000C0
+   0x411  first 18:20:21.701 (+0.001 s)  05FFBF0000000004    last 18:21:42.014 (-0.000 s before the end)  85FF7F0000001004
+   0x412  first 18:20:21.701 (+0.002 s)  0021012101130E07    last 18:21:42.015 (-0.000 s before the end)  0022012201020E07
+   0x420  first 18:20:21.703 (+0.004 s)  008841400040FA80    last 18:21:41.805 (-0.210 s before the end)  008841400040FA80
+   0x421  first 18:20:21.704 (+0.004 s)  FF00FFC000B00000    last 18:21:41.805 (-0.210 s before the end)  FF00FF0B00B00000
+   0x422  first 18:20:21.704 (+0.005 s)  450007FFBF57007D    last 18:21:41.805 (-0.209 s before the end)  450007FF3F57007D
+   0x501  first 18:20:21.703 (+0.003 s)  000000FF00600000    last 18:21:41.798 (-0.216 s before the end)  000000FF00050000
+   0x511  first 18:20:21.702 (+0.003 s)  0000000000010000    last 18:21:41.798 (-0.217 s before the end)  0000000000010000
+   0x512  first 18:20:21.702 (+0.003 s)  80E00000805F5780    last 18:21:41.797 (-0.217 s before the end)  80E0000080044700
+   0x513  first 18:20:21.702 (+0.002 s)  0000000000000000    last 18:21:41.797 (-0.218 s before the end)  0000000000000000
+   0x514  first 18:20:21.711 (+0.012 s)  00006D00CAA40D00    last 18:21:41.814 (-0.201 s before the end)  00006D00CAA40900
+   0x576  first 18:20:21.703 (+0.004 s)  0000000016201F14    last 18:21:41.798 (-0.216 s before the end)  00000000182414FF
+   0x600  first 18:20:21.741 (+0.042 s)  000000565A0A0100    last 18:21:41.985 (-0.030 s before the end)  000000569F0A0100
+   0x601  first 18:20:21.701 (+0.002 s)  08DD00DF00640000    last 18:21:42.015 (-0.000 s before the end)  08DE00E000640000
+   0x620  first 18:20:21.715 (+0.016 s)  3800070000000000    last 18:21:41.815 (-0.200 s before the end)  3800070000000000
+
+   Every TCM payload change in the first 5 s:
+   0x420 starts 008841400040FA80 at 18:20:21.703
+   0x421 starts FF00FFC000B00000 at 18:20:21.704
+   0x422 starts 450007FFBF57007D at 18:20:21.704
+
+   Every TCM payload change in the last 40 s (counter bytes hidden):
+   0x420 starts 008841400040FA80 at 18:21:02.009
+   0x421 starts FF00FF7F00B00000 at 18:21:02.009
+   0x422 starts 450007FF7F57007D at 18:21:02.009
+

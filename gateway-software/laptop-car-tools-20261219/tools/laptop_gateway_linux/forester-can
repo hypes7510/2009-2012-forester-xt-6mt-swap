@@ -1,0 +1,61 @@
+#!/bin/sh
+# forester-can: the ONLY thing the Forester gateway may run as root without a password.
+# Installed as /usr/local/sbin/forester-can (root-owned), allowed by /etc/sudoers.d/forester-can.
+#   forester-can mode IFACE listen|normal   500 kbit/s CAN, listen-only on/off, no auto-restart
+#   forester-can reset IFACE                down/up: empties the transmit queue, resets the adapter
+#   forester-can vcan                       create + bring up the test buses vcan0 and vcan1
+#   forester-can usbreset IFACE             USB-level reset of a gs_usb adapter (same as unplug/replug):
+#                                           the only way to drop a frame stuck in the adapter itself
+# IFACE must be can0-can9. Anything else is refused.
+set -eu
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+IP=/usr/sbin/ip
+die() { echo "forester-can: $*" >&2; exit 2; }
+check_iface() {
+    case "$1" in
+        can[0-9]) [ -e "/sys/class/net/$1" ] || die "no interface $1" ;;
+        vcan[01]) [ -e "/sys/class/net/$1" ] || die "no interface $1" ;;
+        *) die "refused interface '$1' (only can0-can9, vcan0, vcan1)" ;;
+    esac
+}
+[ $# -ge 1 ] || die "usage: mode IFACE listen|normal | reset IFACE | usbreset IFACE | vcan"
+case "$1" in
+    mode)
+        [ $# -eq 3 ] || die "usage: mode IFACE listen|normal"
+        check_iface "$2"
+        case "$2" in vcan*) $IP link set dev "$2" up; exit 0 ;; esac
+        case "$3" in listen) LO=on ;; normal) LO=off ;; *) die "mode must be listen or normal" ;; esac
+        $IP link set dev "$2" down
+        $IP link set dev "$2" type can bitrate 500000 listen-only "$LO" restart-ms 0 berr-reporting off
+        $IP link set dev "$2" txqueuelen 10
+        $IP link set dev "$2" up
+        ;;
+    reset)
+        [ $# -eq 2 ] || die "usage: reset IFACE"
+        check_iface "$2"
+        $IP link set dev "$2" down
+        $IP link set dev "$2" up
+        ;;
+    usbreset)
+        [ $# -eq 2 ] || die "usage: usbreset IFACE"
+        case "$2" in can[0-9]) ;; *) die "usbreset only for can0-can9" ;; esac
+        check_iface "$2"
+        DRV=$(basename "$(readlink -f "/sys/class/net/$2/device/driver")")
+        [ "$DRV" = "gs_usb" ] || die "$2 is not a gs_usb adapter ($DRV)"
+        DEV=$(dirname "$(readlink -f "/sys/class/net/$2/device")")
+        [ -w "$DEV/authorized" ] || die "no USB device found for $2"
+        echo 0 > "$DEV/authorized"
+        sleep 1
+        echo 1 > "$DEV/authorized"
+        ;;
+    vcan)
+        [ $# -eq 1 ] || die "usage: vcan"
+        modprobe vcan
+        for i in vcan0 vcan1; do
+            [ -e "/sys/class/net/$i" ] || $IP link add dev "$i" type vcan
+            $IP link set dev "$i" txqueuelen 1000
+            $IP link set dev "$i" up
+        done
+        ;;
+    *) die "unknown action '$1'" ;;
+esac

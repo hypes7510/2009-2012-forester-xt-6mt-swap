@@ -1,0 +1,55 @@
+C. TIMELINES OF THE SLOW TCM BYTES - candump-20261209-182021_datalog
+   Each line: when the byte changed, old -> new, how long the old value lasted, and what the car was doing.
+
+0x420 byte 0: constant 00
+
+0x420 byte 1: constant 88
+
+0x420 byte 2: constant 41
+
+0x420 byte 3: constant 40
+
+0x420 byte 4: constant 00
+
+0x420 byte 5: constant 40
+
+0x420 byte 6: constant FA
+
+0x420 byte 7: constant 80
+
+0x421 byte 0: constant FF
+
+0x421 byte 1: constant 00
+
+0x421 byte 2: constant FF
+
+0x421 byte 3: 8011 changes (analog or counter, see sections A and B)
+
+0x421 byte 4: constant 00
+
+0x421 byte 5: constant B0
+
+0x421 byte 6: constant 00
+
+0x421 byte 7: constant 00
+
+0x422 byte 0: constant 45
+
+0x422 byte 1: constant 00
+
+0x422 byte 2: constant 07
+
+0x422 byte 3: constant FF
+
+0x422 byte 4: 8011 changes (analog or counter, see sections A and B)
+
+0x422 byte 5: constant 57
+
+0x422 byte 6: constant 00
+
+0x422 byte 7: constant 7D
+
+G. GEAR: engine rpm per mph, grouped by the two halves of 0x420 byte 1 - candump-20261209-182021_datalog
+   engine rpm / mph (above 8 mph):
+   turbine rpm (read from the TCU) / mph:
+

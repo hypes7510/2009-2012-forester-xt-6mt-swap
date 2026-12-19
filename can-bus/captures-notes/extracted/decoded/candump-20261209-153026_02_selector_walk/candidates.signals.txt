@@ -1,0 +1,3 @@
+# Candidate CAN signals from candump-20261209-153026_02_selector_walk.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.

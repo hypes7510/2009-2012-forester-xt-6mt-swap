@@ -1,0 +1,29 @@
+Key on, engine off (rpm 0). 2026-12-19 07:04:52
+
+1) FREEZE FRAME (service 02, frame 0)
+   ECM  DTC that stored the freeze frame   P0304   (raw 03 04)
+   TCM  DTC that stored the freeze frame   P0000   (raw 00 00)
+   ECM  fuel system status                 02 00   (raw 02 00)
+   ECM  engine load %                      36.9   (raw 5e)
+   ECM  coolant C                          51   (raw 5b)
+   ECM  short fuel trim bank1 %            -25.0   (raw 60)
+   ECM  long fuel trim bank1 %             -0.8   (raw 7f)
+   ECM  manifold pressure kPa              40   (raw 28)
+   ECM  engine rpm                         1287   (raw 14 1d)
+   ECM  speed km/h                         0   (raw 00)
+   ECM  timing advance deg                 17.5   (raw a3)
+   ECM  intake air C                       30   (raw 46)
+   ECM  MAF g/s                            10.72   (raw 04 30)
+   ECM  throttle %                         15.3   (raw 27)
+
+2) CLEAR (service 04, broadcast)
+   ECM: CLEARED (44)
+   TCM: CLEARED (44)
+
+3) CODES NOW
+   stored    ECM: none
+   stored    TCM: none
+   pending   ECM: none
+   pending   TCM: none
+   permanent ECM: P0304
+   permanent TCM: none

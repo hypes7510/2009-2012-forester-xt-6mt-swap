@@ -1,0 +1,16 @@
+== A1 FORWARD start button locked until all ticked + FORWARD typed ==
+  untick:False ticked:False lowercase:False ok:True
+  RESULT: PASS
+== A2 BENCH button (30 s, wired vcan) ==
+  Idle - bench finished
+  RESULT: PASS
+== A3 FORWARD + STOP + automatic check ==
+  Last run: PASS  +  IDLE_READY | TCM sent 7500 -> car got 7500
+  RESULT: PASS
+== A4 LISTEN + STOP ==
+  LISTENING  CAR rx    0/s  TCM rx    0/s  errors car 0 tcm 0  overflow 0    -> Idle - listen finished
+  RESULT: PASS
+== A5 Check last run button ==
+  Last run: PASS  +  IDLE_READY
+  RESULT: PASS
+ALL PASS

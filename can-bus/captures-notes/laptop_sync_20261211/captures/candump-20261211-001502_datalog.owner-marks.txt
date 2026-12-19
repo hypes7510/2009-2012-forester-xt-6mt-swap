@@ -1,0 +1,4 @@
+﻿00:15:15.806  epoch 1796976915.806  ROUND 2: engine run with the TCM UNPLUGGED, 30 s, to check the noise (owner adjusted a possible rattle source since round 1). Key on 00:14:4x. P, parking brake, foot on brake.
+00:15:56.819  epoch 1796976956.819  owner: RUNNING (round 2)
+00:17:06.740  epoch 1796977026.74  owner: 'started to hear it a little, I think it's the auto itself' (noise again with the TCM unplugged)
+00:18:04.372  owner: KEY OFF, TCM PLUGGED BACK IN (end of round 2)

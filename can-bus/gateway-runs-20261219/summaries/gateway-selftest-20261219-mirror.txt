@@ -1,0 +1,19 @@
+=== test_gateway.py
+
+ALL PASS
+=== test_socketcan.py
+
+ALL PASS
+=== test_reset_race.py
+frames received on the bus: 5 of 5
+RESULT: PASS
+=== test_mirror.py
+
+ALL PASS
+=== test_cli.py
+
+ALL PASS
+=== test_app.py
+
+ALL PASS
+config.json restored: {"car":"0025001E4848570120353638","tcm":"0019002F5246570D20313833"}

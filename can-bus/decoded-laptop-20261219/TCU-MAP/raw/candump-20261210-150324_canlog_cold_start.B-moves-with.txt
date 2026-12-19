@@ -1,0 +1,457 @@
+B. WHAT EACH TCM FIELD MOVES WITH - candump-20261210-150324_canlog_cold_start
+   r = correlation (-1..1). 'fit' turns the raw TCM value into the other signal: other = raw * a + b.
+   Sampled 10 times a second. Bits are numbered 0 = lowest (0x01) .. 7 = highest (0x80).
+
+   10545 samples, 78 TCM fields that change, 355 fields from other modules
+
+0x420 byte 1   (mean 109.19, sd 52.93)
+      TCU-read P Range (On/Off)                       r=+0.959  fit a=0.0076061 b=-0.049516  (reading lags 200 ms, 9071 samples)
+      TCU-read N Range (On/Off)                       r=-0.828  fit a=-0.0053617 b=0.72254  (reading lags 200 ms, 9071 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.790  fit a=0.0010283 b=0.90374  (reading lags 0 ms, 1001 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.783  fit a=-0.00023371 b=-11.505  (reading lags 100 ms, 1002 samples)
+      CAN      0x620 byte 2                           r=+0.936  fit a=0.031027 b=0.85414
+      CAN      0x511 byte 4                           r=-0.794  fit a=-0.20680 b=30.936
+      CAN      0x511 bytes 4-5 BE                     r=-0.794  fit a=-52.941 b=7920.1
+      CAN      0x512 byte 4                           r=-0.751  fit a=-0.10521 b=144.49
+      TCM-own  0x420 bytes 1-2 BE                     r=+1.000
+      TCM-own  0x422 byte 2                           r=+0.958
+0x420 byte 2   (mean 56.29, sd 21.81)
+      CAN      0x410 byte 7                           r=-0.917  fit a=-0.43059 b=219.94
+      CAN      0x410 bytes 6-7 LE                     r=-0.917  fit a=-110.18 b=56306
+      CAN      0x412 bytes 6-7 BE                     r=+0.668  fit a=3.4629 b=4353.5
+      CAN      0x412 byte 6                           r=+0.668  fit a=0.013512 b=16.975
+      TCM-own  0x420 bytes 2-3 BE                     r=+1.000
+      TCM-own  0x420 bytes 1-2 LE                     r=+1.000
+0x420 byte 3   (mean 63.13, sd 3.38)
+      TCU-read Transfer Duty Ratio (%)                r=-0.997  fit a=-1.7465 b=116.78  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=+0.985  fit a=0.071075 b=-3.5507  (reading lags 400 ms, 9073 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.876  fit a=-0.055826 b=3.5730  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 bytes 2-3 LE                     r=+1.000
+      TCM-own  0x420 bytes 3-4 BE                     r=+0.997
+0x420 byte 4   (mean 99.14, sd 68.56)
+      TCU-read Turbine Revolution Speed (rpm)         r=+1.000  fit a=7.9340 b=-2.2260  (reading lags 200 ms, 9071 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.999  fit a=8.3245 b=13.174  (reading lags 300 ms, 9072 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.973  fit a=0.0098051 b=0.12306  (reading lags 400 ms, 1005 samples)
+      TCU-read Idle Speed Map Selection* (raw ecu value) r=-0.962  fit a=-0.15124 b=15.990  (reading lags 400 ms, 1005 samples)
+      CAN      0x410 bytes 5-6 LE                     r=+0.999  fit a=8.3328 b=13.675
+      CAN      0x410 byte 6                           r=+0.992  fit a=0.029108 b=-0.059447
+      CAN      0x410 bytes 6-7 BE                     r=+0.991  fit a=7.3736 b=188.24
+      CAN      0x412 bytes 5-6 LE                     r=+0.882  fit a=1.3999 b=4417.5
+      TCM-own  0x420 bytes 3-4 LE                     r=+1.000
+      TCM-own  0x422 byte 0                           r=-0.860
+0x420 byte 6   (mean 247.77, sd 17.86)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.899  fit a=0.14150 b=-32.040  (reading lags 400 ms, 1005 samples)
+      TCU-read Throttle Plate Opening Angle (2-byte)** (%) r=+0.886  fit a=0.13978 b=-31.617  (reading lags 400 ms, 1005 samples)
+      TCU-read Mass Airflow (g/s)                     r=+0.877  fit a=0.15195 b=-33.382  (reading lags 400 ms, 1005 samples)
+      TCU-read Idle Speed Map Selection* (raw ecu value) r=-0.875  fit a=-0.71922 b=180.82  (reading lags 400 ms, 1005 samples)
+0x420 bytes 1-2 LE   (mean 14519.60, sd 5580.61)
+      TCU-read Injector Duty Cycle (%)                r=+0.789  fit a=0.0010265 b=-16.177  (reading lags 200 ms, 1003 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.782  fit a=-0.00023347 b=-7.6205  (reading lags 200 ms, 1003 samples)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.774  fit a=0.0030065 b=-47.267  (reading lags 200 ms, 1003 samples)
+      TCU-read Sub Throttle Sensor (V)                r=+0.769  fit a=0.00010400 b=-0.21016  (reading lags 200 ms, 1003 samples)
+      CAN      0x410 byte 7                           r=-0.916  fit a=-0.0016808 b=220.11
+      CAN      0x410 bytes 6-7 LE                     r=-0.916  fit a=-0.43008 b=56348
+      CAN      0x412 byte 6                           r=+0.670  fit a=5.2930e-05 b=16.967
+      CAN      0x412 bytes 6-7 BE                     r=+0.670  fit a=0.013565 b=4351.5
+      TCM-own  0x420 byte 2                           r=+1.000
+0x420 bytes 1-2 BE   (mean 28008.55, sd 13548.35)
+      TCU-read P Range (On/Off)                       r=+0.959  fit a=2.9709e-05 b=-0.051211  (reading lags 200 ms, 9071 samples)
+      TCU-read N Range (On/Off)                       r=-0.828  fit a=-2.0936e-05 b=0.72355  (reading lags 200 ms, 9071 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.790  fit a=4.0167e-06 b=0.90348  (reading lags 0 ms, 1001 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.783  fit a=-9.1290e-07 b=-11.505  (reading lags 100 ms, 1002 samples)
+      CAN      0x620 byte 2                           r=+0.936  fit a=0.00012119 b=0.84745
+      CAN      0x511 byte 4                           r=-0.794  fit a=-0.00080773 b=30.979
+      CAN      0x511 bytes 4-5 BE                     r=-0.794  fit a=-0.20677 b=7931.1
+      CAN      0x512 byte 4                           r=-0.750  fit a=-0.00041095 b=144.52
+      TCM-own  0x420 byte 1                           r=+1.000
+      TCM-own  0x422 byte 2                           r=+0.958
+0x420 bytes 2-3 LE   (mean 16217.67, sd 868.53)
+      TCU-read Transfer Duty Ratio (%)                r=-0.997  fit a=-0.0067887 b=116.64  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=+0.985  fit a=0.00027624 b=-3.5446  (reading lags 300 ms, 9072 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.877  fit a=-0.00021735 b=3.5744  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 byte 3                           r=+1.000
+0x420 bytes 2-3 BE   (mean 14473.54, sd 5584.39)
+      CAN      0x410 byte 7                           r=-0.917  fit a=-0.0016816 b=220.04
+      CAN      0x410 bytes 6-7 LE                     r=-0.917  fit a=-0.43028 b=56331
+      CAN      0x412 bytes 6-7 BE                     r=+0.668  fit a=0.013530 b=4352.6
+      CAN      0x412 byte 6                           r=+0.668  fit a=5.2792e-05 b=16.971
+      TCM-own  0x420 byte 2                           r=+1.000
+0x420 bytes 3-4 LE   (mean 25443.89, sd 17551.40)
+      TCU-read Turbine Revolution Speed (rpm)         r=+1.000  fit a=0.030989 b=-4.0994  (reading lags 200 ms, 9071 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.999  fit a=0.032514 b=11.207  (reading lags 300 ms, 9072 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.973  fit a=3.8301e-05 b=0.12060  (reading lags 400 ms, 1005 samples)
+      TCU-read Idle Speed Map Selection* (raw ecu value) r=-0.962  fit a=-0.00059078 b=16.028  (reading lags 400 ms, 1005 samples)
+      CAN      0x410 bytes 5-6 LE                     r=+0.999  fit a=0.032548 b=11.678
+      CAN      0x410 byte 6                           r=+0.992  fit a=0.00011370 b=-0.066413
+      CAN      0x410 bytes 6-7 BE                     r=+0.991  fit a=0.028801 b=186.47
+      CAN      0x412 bytes 5-6 LE                     r=+0.882  fit a=0.0054680 b=4417.2
+      TCM-own  0x420 byte 4                           r=+1.000
+      TCM-own  0x422 byte 0                           r=-0.860
+0x420 bytes 3-4 BE   (mean 16260.52, sd 892.83)
+      TCU-read Transfer Duty Ratio (%)                r=-0.995  fit a=-0.0065814 b=113.60  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=+0.984  fit a=0.00026802 b=-3.4245  (reading lags 400 ms, 9073 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.973  fit a=0.0098051 b=-160.52  (reading lags 400 ms, 1005 samples)
+      TCU-read Sub Throttle Sensor (V)                r=+0.962  fit a=0.0010083 b=-15.079  (reading lags 400 ms, 1005 samples)
+      TCM-own  0x420 byte 3                           r=+0.997
+0x420 byte 1 bit 0   (mean 0.06, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=+0.996  fit a=24.413 b=5.0029  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=-0.985  fit a=-0.99505 b=0.99810  (reading lags 200 ms, 9071 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.876  fit a=0.78156 b=0.00011882  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x422 byte 2 bit 0                     r=-0.998
+      TCM-own  0x420 byte 3 bit 1                     r=+0.997
+      TCM-own  0x420 byte 3 bit 4                     r=+0.997
+0x420 byte 1 bit 1   (mean 0.01, sd 0.12)
+      TCU-read R Range Signal (On/Off)                r=+0.993  fit a=0.98601 b=-6.9512e-12  (reading lags 100 ms, 9070 samples)
+0x420 byte 1 bit 2   (mean 0.01, sd 0.12)
+      TCU-read R Range Signal (On/Off)                r=+0.993  fit a=0.98601 b=-6.9512e-12  (reading lags 100 ms, 9070 samples)
+0x420 byte 1 bit 3   (mean 0.78, sd 0.41)
+      TCU-read P Range (On/Off)                       r=+1.000  fit a=1.0000 b=7.7734e-09  (reading lags 200 ms, 9071 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.791  fit a=0.14017 b=0.90378  (reading lags 0 ms, 1001 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.784  fit a=-0.031871 b=-11.505  (reading lags 100 ms, 1002 samples)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.776  fit a=0.41044 b=2.7615  (reading lags 100 ms, 1002 samples)
+      CAN      0x620 byte 2 bit 2                     r=+0.999  fit a=0.99976 b=1.9898e-08
+      CAN      0x411 byte 6 bit 4                     r=-0.776  fit a=-0.87542 b=1.0000
+      CAN      0x512 byte 4 bit 4                     r=-0.776  fit a=-0.87542 b=1.0000
+      CAN      0x514 byte 0 bit 3                     r=-0.776  fit a=-0.87542 b=1.0000
+      TCM-own  0x422 byte 2 bit 1                     r=+0.959
+0x420 byte 1 bit 4   (mean 0.06, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=+0.996  fit a=24.413 b=5.0029  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=-0.985  fit a=-0.99505 b=0.99810  (reading lags 200 ms, 9071 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.876  fit a=0.78156 b=0.00011882  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x422 byte 2 bit 0                     r=-0.998
+      TCM-own  0x420 byte 3 bit 1                     r=+0.997
+      TCM-own  0x420 byte 3 bit 4                     r=+0.997
+0x420 byte 1 bit 5   (mean 0.01, sd 0.12)
+      TCU-read R Range Signal (On/Off)                r=+0.993  fit a=0.98601 b=-6.9512e-12  (reading lags 100 ms, 9070 samples)
+0x420 byte 1 bit 6   (mean 0.01, sd 0.12)
+      TCU-read R Range Signal (On/Off)                r=+0.993  fit a=0.98601 b=-6.9512e-12  (reading lags 100 ms, 9070 samples)
+0x420 byte 1 bit 7   (mean 0.78, sd 0.41)
+      TCU-read P Range (On/Off)                       r=+1.000  fit a=1.0000 b=7.7734e-09  (reading lags 200 ms, 9071 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.791  fit a=0.14017 b=0.90378  (reading lags 0 ms, 1001 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.784  fit a=-0.031871 b=-11.505  (reading lags 100 ms, 1002 samples)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.776  fit a=0.41044 b=2.7615  (reading lags 100 ms, 1002 samples)
+      CAN      0x620 byte 2 bit 2                     r=+0.999  fit a=0.99976 b=1.9898e-08
+      CAN      0x411 byte 6 bit 4                     r=-0.776  fit a=-0.87542 b=1.0000
+      CAN      0x512 byte 4 bit 4                     r=-0.776  fit a=-0.87542 b=1.0000
+      CAN      0x514 byte 0 bit 3                     r=-0.776  fit a=-0.87542 b=1.0000
+      TCM-own  0x422 byte 2 bit 1                     r=+0.959
+0x420 byte 2 bit 3   (mean 0.02, sd 0.15)
+      TCU-read D Range Signal (On/Off)                r=+0.685  fit a=0.96996 b=0.030035  (reading lags 200 ms, 9071 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.614  fit a=23.885 b=6.1154  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x421 byte 5 bit 7                     r=-0.996
+0x420 byte 2 bit 6   (mean 0.86, sd 0.35)
+      CAN      0x410 byte 7 bit 5                     r=-0.899  fit a=-0.83061 b=0.83061
+      CAN      0x601 byte 3 bit 7                     r=-0.672  fit a=-0.85510 b=1.0000
+      CAN      0x412 byte 6 bit 0                     r=-0.671  fit a=-0.85444 b=1.0000
+      CAN      0x412 byte 6 bit 1                     r=+0.671  fit a=0.85444 b=2.9365e-08
+      TCM-own  0x421 byte 5 bit 5                     r=+1.000
+      TCM-own  0x421 byte 5 bit 4                     r=+0.899
+0x420 byte 2 bit 7   (mean 0.00, sd 0.01)
+      nothing above r=0.6
+0x420 byte 3 bit 1   (mean 0.06, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=+0.997  fit a=24.451 b=5.0029  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=-0.985  fit a=-0.99505 b=0.99810  (reading lags 400 ms, 9073 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.876  fit a=0.78156 b=0.00011882  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 byte 1 bit 0                     r=+0.997
+      TCM-own  0x420 byte 1 bit 4                     r=+0.997
+      TCM-own  0x422 byte 2 bit 0                     r=-0.995
+0x420 byte 3 bit 4   (mean 0.06, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=+0.997  fit a=24.451 b=5.0029  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=-0.985  fit a=-0.99505 b=0.99810  (reading lags 400 ms, 9073 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.876  fit a=0.78156 b=0.00011882  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 byte 1 bit 0                     r=+0.997
+      TCM-own  0x420 byte 1 bit 4                     r=+0.997
+      TCM-own  0x422 byte 2 bit 0                     r=-0.995
+0x420 byte 3 bit 5   (mean 0.06, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=+0.997  fit a=24.451 b=5.0029  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=-0.985  fit a=-0.99505 b=0.99810  (reading lags 400 ms, 9073 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.876  fit a=0.78156 b=0.00011882  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 byte 1 bit 0                     r=+0.997
+      TCM-own  0x420 byte 1 bit 4                     r=+0.997
+      TCM-own  0x422 byte 2 bit 0                     r=-0.995
+0x420 byte 3 bit 6   (mean 0.94, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=-0.997  fit a=-24.451 b=29.453  (reading lags 100 ms, 9070 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=+0.985  fit a=0.99505 b=0.0030534  (reading lags 400 ms, 9073 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.876  fit a=-0.78156 b=0.78168  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 byte 1 bit 0                     r=-0.997
+      TCM-own  0x420 byte 1 bit 4                     r=-0.997
+      TCM-own  0x422 byte 2 bit 0                     r=+0.995
+0x420 byte 4 bit 0   (mean 0.37, sd 0.48)
+      nothing above r=0.6
+0x420 byte 4 bit 1   (mean 0.37, sd 0.48)
+      nothing above r=0.6
+0x420 byte 4 bit 2   (mean 0.40, sd 0.49)
+      CAN      0x410 byte 5 bit 5                     r=+0.654  fit a=0.63950 b=0.10127
+0x420 byte 4 bit 3   (mean 0.30, sd 0.46)
+      nothing above r=0.6
+0x420 byte 4 bit 4   (mean 0.43, sd 0.49)
+      TCU-read Turbine Revolution Speed (rpm)         r=+0.657  fit a=712.43 b=523.13  (reading lags 400 ms, 9073 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.653  fit a=743.18 b=566.30  (reading lags 400 ms, 9073 samples)
+      CAN      0x410 byte 3 bit 1                     r=-0.627  fit a=-0.54300 b=0.98893
+      CAN      0x410 byte 3 bit 2                     r=+0.627  fit a=0.54300 b=0.011073
+0x420 byte 4 bit 5   (mean 0.50, sd 0.50)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.951  fit a=0.56523 b=2.7626  (reading lags 300 ms, 1004 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.951  fit a=0.18924 b=0.90488  (reading lags 400 ms, 1005 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.948  fit a=-0.043264 b=-11.506  (reading lags 400 ms, 1005 samples)
+      TCU-read Idle Speed Map Selection* (raw ecu value) r=-0.946  fit a=-2.9336 b=3.9336  (reading lags 400 ms, 1005 samples)
+      CAN      0x410 byte 6 bit 0                     r=+0.806  fit a=0.79908 b=0.033410
+      CAN      0x412 byte 5 bit 2                     r=-0.767  fit a=-0.76645 b=0.86273
+      CAN      0x601 byte 3 bit 7                     r=-0.603  fit a=-0.53131 b=0.53150
+      CAN      0x411 byte 0 bit 0                     r=-0.601  fit a=-0.53192 b=0.53456
+0x420 byte 4 bit 6   (mean 0.36, sd 0.48)
+      TCU-read Coolant Temperature (F)                r=+0.825  fit a=76.802 b=80.090  (reading lags 0 ms, 9069 samples)
+      TCU-read Throttle Opening Angle (%)             r=-0.807  fit a=-4.4314 b=8.1613  (reading lags 0 ms, 9069 samples)
+      TCU-read ATF Temperature (F)                    r=+0.679  fit a=18.313 b=67.769  (reading lags 0 ms, 9069 samples)
+      CAN      0x411 byte 7 bit 5                     r=+0.908  fit a=0.92425 b=0.062370
+      CAN      0x410 byte 6 bit 1                     r=+0.822  fit a=0.83397 b=0.088358
+      CAN      0x412 byte 5 bit 4                     r=-0.808  fit a=-0.83723 b=0.85061
+      CAN      0x410 byte 0 bit 4                     r=-0.803  fit a=-0.83363 b=0.83546
+0x420 byte 4 bit 7   (mean 0.37, sd 0.48)
+      TCU-read Turbine Revolution Speed (rpm)         r=+0.810  fit a=883.29 b=468.22  (reading lags 200 ms, 9071 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.795  fit a=910.25 b=513.89  (reading lags 200 ms, 9071 samples)
+      CAN      0x410 byte 6 bit 2                     r=+0.943  fit a=0.95510 b=0.044896
+      CAN      0x410 byte 3 bit 1                     r=-0.731  fit a=-0.64701 b=1.0000
+      CAN      0x410 byte 3 bit 2                     r=+0.731  fit a=0.64701 b=7.7227e-09
+      CAN      0x412 byte 2 bit 1                     r=+0.676  fit a=0.58427 b=0.0075838
+      TCM-own  0x422 byte 5 bit 4                     r=-0.813
+0x420 byte 6 bit 0   (mean 0.03, sd 0.18)
+      nothing above r=0.6
+0x420 byte 6 bit 1   (mean 0.85, sd 0.36)
+      TCU-read Manifold Absolute Pressure (psi)       r=-0.695  fit a=-7.2156 b=13.712  (reading lags 0 ms, 9069 samples)
+      TCU-read Battery Voltage (V)                    r=+0.666  fit a=1.9008 b=12.143  (reading lags 0 ms, 9069 samples)
+      TCU-read ATF Temperature (F)                    r=+0.651  fit a=21.699 b=55.937  (reading lags 0 ms, 9069 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=+0.608  fit a=0.41715 b=0.58245  (reading lags 400 ms, 9073 samples)
+      CAN      0x411 byte 6 bit 4                     r=-0.609  fit a=-0.78259 b=0.97531
+      CAN      0x512 byte 4 bit 4                     r=-0.609  fit a=-0.78259 b=0.97531
+      CAN      0x514 byte 0 bit 3                     r=-0.609  fit a=-0.78259 b=0.97531
+0x420 byte 6 bit 2   (mean 0.16, sd 0.37)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=-0.904  fit a=-0.56195 b=3.3369  (reading lags 400 ms, 1005 samples)
+      TCU-read Throttle Plate Opening Angle (2-byte)** (%) r=-0.897  fit a=-0.55842 b=3.3328  (reading lags 400 ms, 1005 samples)
+      TCU-read Mass Airflow (g/s)                     r=-0.892  fit a=-0.60948 b=4.6137  (reading lags 400 ms, 1005 samples)
+      TCU-read Idle Speed Map Selection* (raw ecu value) r=+0.881  fit a=2.8597 b=1.0000  (reading lags 400 ms, 1005 samples)
+      CAN      0x511 byte 4 bit 5                     r=+0.893  fit a=0.82853 b=0.0010197
+      CAN      0x601 byte 1 bit 0                     r=-0.745  fit a=-0.80485 b=0.93225
+      CAN      0x412 byte 7 bit 0                     r=+0.718  fit a=0.79148 b=0.081124
+      CAN      0x411 byte 6 bit 4                     r=+0.646  fit a=0.81114 b=0.18072
+0x420 byte 6 bit 3   (mean 0.84, sd 0.37)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.904  fit a=0.56195 b=2.7749  (reading lags 400 ms, 1005 samples)
+      TCU-read Throttle Plate Opening Angle (2-byte)** (%) r=+0.897  fit a=0.55842 b=2.7743  (reading lags 400 ms, 1005 samples)
+      TCU-read Mass Airflow (g/s)                     r=+0.892  fit a=0.60948 b=4.0042  (reading lags 400 ms, 1005 samples)
+      TCU-read Idle Speed Map Selection* (raw ecu value) r=-0.881  fit a=-2.8597 b=3.8597  (reading lags 400 ms, 1005 samples)
+      CAN      0x511 byte 4 bit 5                     r=-0.890  fit a=-0.82421 b=0.82523
+      CAN      0x601 byte 1 bit 0                     r=+0.742  fit a=0.80023 b=0.13194
+      CAN      0x412 byte 7 bit 0                     r=-0.715  fit a=-0.78685 b=0.86806
+      CAN      0x411 byte 6 bit 4                     r=-0.643  fit a=-0.80510 b=0.98611
+0x420 byte 6 bit 4   (mean 1.00, sd 0.06)
+      CAN      0x411 byte 6 bit 6                     r=-0.706  fit a=-0.50000 b=0.50000
+      CAN      0x411 byte 6 bit 7                     r=-0.706  fit a=-0.50000 b=0.50000
+0x420 byte 6 bit 5   (mean 0.99, sd 0.07)
+      CAN      0x411 byte 6 bit 6                     r=-0.601  fit a=-0.36207 b=0.36207
+      CAN      0x411 byte 6 bit 7                     r=-0.601  fit a=-0.36207 b=0.36207
+0x420 byte 6 bit 6   (mean 0.99, sd 0.07)
+      CAN      0x411 byte 6 bit 6                     r=-0.601  fit a=-0.36207 b=0.36207
+      CAN      0x411 byte 6 bit 7                     r=-0.601  fit a=-0.36207 b=0.36207
+0x420 byte 6 bit 7   (mean 0.99, sd 0.07)
+      CAN      0x411 byte 6 bit 6                     r=-0.601  fit a=-0.36207 b=0.36207
+      CAN      0x411 byte 6 bit 7                     r=-0.601  fit a=-0.36207 b=0.36207
+0x421 byte 3   (mean 127.54, sd 73.90)
+      nothing above r=0.6
+0x421 byte 5   (mean 166.68, sd 27.97)
+      TCU-read D Range Signal (On/Off)                r=-0.611  fit a=-0.0050279 b=0.90470  (reading lags 0 ms, 9069 samples)
+0x421 byte 3 bit 0   (mean 0.51, sd 0.50)
+      TCU-read Engine Load (4-Byte)* (g/rev)          r=+0.647  fit a=0.012400 b=0.32856  (reading lags 0 ms, 1001 samples)
+      TCU-read Manifold Relative Sea Level Pressure (2-byte)** (psi relative sea level) r=+0.611  fit a=0.20183 b=-9.4192  (reading lags 0 ms, 1001 samples)
+0x421 byte 3 bit 1   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 2   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 3   (mean 0.50, sd 0.50)
+      CAN      0x002 byte 2 bit 3                     r=+0.635  fit a=0.63452 b=0.18266
+      CAN      0x002 byte 2 bit 7                     r=+0.635  fit a=0.63452 b=0.18266
+0x421 byte 3 bit 4   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 3                     r=+0.760  fit a=0.76008 b=0.12026
+0x421 byte 3 bit 5   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 4                     r=+0.880  fit a=0.87975 b=0.060163
+      CAN      0x512 byte 5 bit 4                     r=+0.762  fit a=0.76216 b=0.11881
+0x421 byte 3 bit 6   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 5                     r=+0.940  fit a=0.93988 b=0.030142
+      CAN      0x512 byte 5 bit 5                     r=+0.881  fit a=0.88127 b=0.059526
+0x421 byte 3 bit 7   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 6                     r=+0.970  fit a=0.96984 b=0.014801
+      CAN      0x512 byte 5 bit 6                     r=+0.940  fit a=0.94045 b=0.029602
+0x421 byte 5 bit 4   (mean 0.88, sd 0.32)
+      CAN      0x410 byte 7 bit 5                     r=-1.000  fit a=-1.0000 b=1.0000
+      CAN      0x601 byte 3 bit 7                     r=-0.604  fit a=-0.83226 b=1.0000
+      CAN      0x412 byte 6 bit 0                     r=-0.603  fit a=-0.83162 b=1.0000
+      CAN      0x412 byte 6 bit 1                     r=+0.603  fit a=0.83162 b=1.6076e-08
+      TCM-own  0x420 byte 2 bit 6                     r=+0.899
+0x421 byte 5 bit 5   (mean 0.86, sd 0.35)
+      CAN      0x410 byte 7 bit 5                     r=-0.899  fit a=-0.83061 b=0.83061
+      CAN      0x601 byte 3 bit 7                     r=-0.672  fit a=-0.85510 b=1.0000
+      CAN      0x412 byte 6 bit 0                     r=-0.671  fit a=-0.85444 b=1.0000
+      CAN      0x412 byte 6 bit 1                     r=+0.671  fit a=0.85444 b=2.9365e-08
+      TCM-own  0x420 byte 2 bit 6                     r=+1.000
+0x421 byte 5 bit 6   (mean 0.00, sd 0.01)
+      nothing above r=0.6
+0x421 byte 5 bit 7   (mean 0.98, sd 0.15)
+      TCU-read D Range Signal (On/Off)                r=-0.685  fit a=-0.96997 b=1.0000  (reading lags 300 ms, 9072 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.614  fit a=-23.885 b=30.000  (reading lags 300 ms, 9072 samples)
+      TCM-own  0x420 byte 2 bit 3                     r=-0.996
+0x422 byte 0   (mean 18.33, sd 30.47)
+      TCU-read Battery Voltage (V)                    r=-0.992  fit a=-0.036798 b=14.308  (reading lags 0 ms, 9069 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.982  fit a=0.13244 b=5.6111  (reading lags 0 ms, 9069 samples)
+      TCU-read Engine Speed (rpm)                     r=-0.880  fit a=-17.062 b=1187.8  (reading lags 0 ms, 9069 samples)
+      TCU-read Turbine Revolution Speed (rpm)         r=-0.865  fit a=-15.975 b=1112.7  (reading lags 0 ms, 9069 samples)
+      CAN      0x412 byte 6                           r=-0.998  fit a=-0.014441 b=18.000
+      CAN      0x412 bytes 6-7 BE                     r=-0.998  fit a=-3.7010 b=4616.3
+      CAN      0x412 bytes 5-6 LE                     r=-0.996  fit a=-3.5560 b=4621.5
+      CAN      0x512 byte 0                           r=+0.995  fit a=1.8583 b=0.21488
+      TCM-own  0x420 bytes 3-4 LE                     r=-0.860
+      TCM-own  0x420 byte 4                           r=-0.860
+0x422 byte 2   (mean 6.54, sd 0.92)
+      TCU-read P Range (On/Off)                       r=+0.959  fit a=0.41476 b=-1.9183  (reading lags 100 ms, 9070 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.791  fit a=0.070059 b=0.55343  (reading lags 0 ms, 1001 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.784  fit a=-0.015926 b=-11.426  (reading lags 100 ms, 1002 samples)
+      TCU-read Throttle Plate Opening Angle (4-byte)* (%) r=+0.775  fit a=0.20491 b=1.7370  (reading lags 100 ms, 1002 samples)
+      CAN      0x620 byte 2                           r=+0.934  fit a=1.7802 b=-7.3921
+      CAN      0x512 byte 4                           r=-0.749  fit a=-6.0364 b=172.46
+      CAN      0x514 byte 0                           r=-0.749  fit a=-3.0182 b=22.228
+      CAN      0x512 bytes 4-5 BE                     r=-0.748  fit a=-1545.3 b=44276
+      TCM-own  0x420 bytes 1-2 BE                     r=+0.958
+      TCM-own  0x420 byte 1                           r=+0.958
+0x422 byte 4   (mean 127.03, sd 52.27)
+      TCM-own  0x422 bytes 4-5 BE                     r=+1.000
+0x422 byte 5   (mean 72.38, sd 7.99)
+      TCU-read ATF Temperature (F)                    r=+0.993  fit a=1.6384 b=-44.701  (reading lags 0 ms, 9069 samples)
+      TCU-read A/F Learning #1 (%)                    r=-0.968  fit a=-2.1248 b=165.01  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 (2-byte)** (%)         r=-0.967  fit a=-2.2722 b=177.09  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 A (Stored)* (%)        r=-0.966  fit a=-2.2450 b=174.87  (reading lags 400 ms, 1005 samples)
+      CAN      0x600 bytes 2-3 LE                     r=+0.968  fit a=786.71 b=-36006
+      CAN      0x600 byte 3                           r=+0.968  fit a=3.0732 b=-140.66
+      CAN      0x600 bytes 3-4 BE                     r=+0.968  fit a=786.74 b=-35882
+      CAN      0x412 byte 5                           r=-0.960  fit a=-0.78186 b=72.680
+      TCM-own  0x422 bytes 4-5 LE                     r=+1.000
+0x422 bytes 4-5 LE   (mean 18656.70, sd 2045.90)
+      TCU-read ATF Temperature (F)                    r=+0.993  fit a=0.0063959 b=-45.434  (reading lags 0 ms, 9069 samples)
+      TCU-read Coolant Temperature (F)                r=+0.963  fit a=0.021424 b=-293.93  (reading lags 400 ms, 9073 samples)
+      TCU-read Throttle Opening Angle (%)             r=-0.951  fit a=-0.0012488 b=29.978  (reading lags 400 ms, 9073 samples)
+      TCU-read Low Clutch Duty (%)                    r=+0.897  fit a=0.021927 b=-345.31  (reading lags 100 ms, 9070 samples)
+      CAN      0x600 bytes 2-3 LE                     r=+0.967  fit a=3.0712 b=-36361
+      CAN      0x600 byte 3                           r=+0.967  fit a=0.011997 b=-142.05
+      CAN      0x600 bytes 3-4 BE                     r=+0.967  fit a=3.0713 b=-36237
+      CAN      0x412 byte 5                           r=-0.960  fit a=-0.0030522 b=73.032
+      TCM-own  0x422 byte 5                           r=+1.000
+0x422 bytes 4-5 BE   (mean 32592.15, sd 13382.23)
+      TCM-own  0x422 byte 4                           r=+1.000
+0x422 byte 0 bit 0   (mean 0.27, sd 0.44)
+      TCU-read Battery Voltage (V)                    r=-0.992  fit a=-2.5390 b=14.308  (reading lags 0 ms, 9069 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.982  fit a=9.1386 b=5.6111  (reading lags 0 ms, 9069 samples)
+      TCU-read Engine Speed (rpm)                     r=-0.880  fit a=-1177.3 b=1187.8  (reading lags 0 ms, 9069 samples)
+      TCU-read Turbine Revolution Speed (rpm)         r=-0.865  fit a=-1102.3 b=1112.7  (reading lags 0 ms, 9069 samples)
+      CAN      0x412 byte 6 bit 0                     r=+0.998  fit a=0.99643 b=8.7593e-09
+      CAN      0x412 byte 6 bit 1                     r=-0.998  fit a=-0.99643 b=1.0000
+      CAN      0x411 byte 0 bit 0                     r=+0.997  fit a=0.99832 b=0.0016787
+      CAN      0x512 byte 0 bit 7                     r=+0.997  fit a=0.99832 b=0.0016787
+      TCM-own  0x422 byte 5 bit 5                     r=+0.910
+      TCM-own  0x422 byte 5 bit 6                     r=-0.910
+0x422 byte 0 bit 2   (mean 0.27, sd 0.44)
+      TCU-read Battery Voltage (V)                    r=-0.992  fit a=-2.5390 b=14.308  (reading lags 0 ms, 9069 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.982  fit a=9.1386 b=5.6111  (reading lags 0 ms, 9069 samples)
+      TCU-read Engine Speed (rpm)                     r=-0.880  fit a=-1177.3 b=1187.8  (reading lags 0 ms, 9069 samples)
+      TCU-read Turbine Revolution Speed (rpm)         r=-0.865  fit a=-1102.3 b=1112.7  (reading lags 0 ms, 9069 samples)
+      CAN      0x412 byte 6 bit 0                     r=+0.998  fit a=0.99643 b=8.7593e-09
+      CAN      0x412 byte 6 bit 1                     r=-0.998  fit a=-0.99643 b=1.0000
+      CAN      0x411 byte 0 bit 0                     r=+0.997  fit a=0.99832 b=0.0016787
+      CAN      0x512 byte 0 bit 7                     r=+0.997  fit a=0.99832 b=0.0016787
+      TCM-own  0x422 byte 5 bit 5                     r=+0.910
+      TCM-own  0x422 byte 5 bit 6                     r=-0.910
+0x422 byte 0 bit 6   (mean 0.27, sd 0.44)
+      TCU-read Battery Voltage (V)                    r=-0.992  fit a=-2.5390 b=14.308  (reading lags 0 ms, 9069 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.982  fit a=9.1386 b=5.6111  (reading lags 0 ms, 9069 samples)
+      TCU-read Engine Speed (rpm)                     r=-0.880  fit a=-1177.3 b=1187.8  (reading lags 0 ms, 9069 samples)
+      TCU-read Turbine Revolution Speed (rpm)         r=-0.865  fit a=-1102.3 b=1112.7  (reading lags 0 ms, 9069 samples)
+      CAN      0x412 byte 6 bit 0                     r=+0.998  fit a=0.99643 b=8.7593e-09
+      CAN      0x412 byte 6 bit 1                     r=-0.998  fit a=-0.99643 b=1.0000
+      CAN      0x411 byte 0 bit 0                     r=+0.997  fit a=0.99832 b=0.0016787
+      CAN      0x512 byte 0 bit 7                     r=+0.997  fit a=0.99832 b=0.0016787
+      TCM-own  0x422 byte 5 bit 5                     r=+0.910
+      TCM-own  0x422 byte 5 bit 6                     r=-0.910
+0x422 byte 2 bit 0   (mean 0.94, sd 0.24)
+      TCU-read Transfer Duty Ratio (%)                r=-0.997  fit a=-24.416 b=29.416  (reading lags 200 ms, 9071 samples)
+      TCU-read Neutral Position Switch (On/Off)       r=+0.985  fit a=0.99365 b=0.0045662  (reading lags 200 ms, 9071 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.876  fit a=-0.78082 b=0.78082  (reading lags 200 ms, 9071 samples)
+      TCM-own  0x420 byte 1 bit 0                     r=-0.998
+      TCM-own  0x420 byte 1 bit 4                     r=-0.998
+      TCM-own  0x420 byte 3 bit 1                     r=-0.995
+0x422 byte 2 bit 1   (mean 0.80, sd 0.40)
+      TCU-read P Range (On/Off)                       r=+0.948  fit a=0.98114 b=1.1851e-08  (reading lags 200 ms, 9071 samples)
+      TCU-read Injector Duty Cycle (%)                r=+0.790  fit a=0.13971 b=0.90376  (reading lags 0 ms, 1001 samples)
+      TCU-read N Range (On/Off)                       r=-0.789  fit a=-0.66662 b=0.66688  (reading lags 200 ms, 9071 samples)
+      TCU-read Target Boost (4-byte)* (psi relative sea level) r=-0.782  fit a=-0.031752 b=-11.505  (reading lags 200 ms, 1003 samples)
+      CAN      0x620 byte 2 bit 2                     r=+0.959  fit a=0.98266 b=-4.3281e-08
+      CAN      0x411 byte 6 bit 4                     r=-0.744  fit a=-0.86045 b=1.0000
+      CAN      0x512 byte 4 bit 4                     r=-0.744  fit a=-0.86045 b=1.0000
+      CAN      0x514 byte 0 bit 3                     r=-0.744  fit a=-0.86045 b=1.0000
+      TCM-own  0x420 byte 1 bit 3                     r=+0.959
+      TCM-own  0x420 byte 1 bit 7                     r=+0.959
+0x422 byte 2 bit 2   (mean 1.00, sd 0.01)
+      nothing above r=0.6
+0x422 byte 2 bit 3   (mean 0.00, sd 0.01)
+      nothing above r=0.6
+0x422 byte 4 bit 6   (mean 0.33, sd 0.47)
+      nothing above r=0.6
+0x422 byte 4 bit 7   (mean 0.33, sd 0.47)
+      nothing above r=0.6
+0x422 byte 5 bit 0   (mean 0.35, sd 0.48)
+      TCU-read A/F Learning #1 (%)                    r=+0.968  fit a=2.1248 b=-9.2228  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 (2-byte)** (%)         r=+0.967  fit a=2.2722 b=-9.2366  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 A (Stored)* (%)        r=+0.966  fit a=2.2450 b=-9.2206  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 (4-byte)* (%)          r=+0.964  fit a=2.2236 b=-9.1992  (reading lags 400 ms, 1005 samples)
+0x422 byte 5 bit 1   (mean 0.63, sd 0.48)
+      TCU-read A/F Learning #1 (%)                    r=-0.968  fit a=-2.1248 b=-7.0979  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 (2-byte)** (%)         r=-0.967  fit a=-2.2722 b=-6.9644  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 A (Stored)* (%)        r=-0.966  fit a=-2.2450 b=-6.9756  (reading lags 400 ms, 1005 samples)
+      TCU-read A/F Learning #1 (4-byte)* (%)          r=-0.964  fit a=-2.2236 b=-6.9756  (reading lags 400 ms, 1005 samples)
+0x422 byte 5 bit 2   (mean 0.55, sd 0.50)
+      CAN      0x600 byte 1 bit 7                     r=-0.778  fit a=-0.78132 b=0.90797
+      CAN      0x412 byte 2 bit 0                     r=+0.710  fit a=0.71163 b=0.060716
+      CAN      0x412 byte 4 bit 0                     r=+0.710  fit a=0.71163 b=0.060716
+      CAN      0x412 byte 1 bit 6                     r=-0.687  fit a=-0.69082 b=0.89369
+0x422 byte 5 bit 3   (mean 0.57, sd 0.50)
+      CAN      0x410 byte 6 bit 1                     r=-0.721  fit a=-0.70994 b=0.79431
+      CAN      0x410 byte 0 bit 4                     r=+0.695  fit a=0.70066 b=0.13492
+      CAN      0x412 byte 2 bit 0                     r=+0.685  fit a=0.68921 b=0.062831
+      CAN      0x412 byte 4 bit 0                     r=+0.685  fit a=0.68921 b=0.062831
+0x422 byte 5 bit 4   (mean 0.61, sd 0.49)
+      TCU-read Turbine Revolution Speed (rpm)         r=-0.747  fit a=-811.43 b=1294.6  (reading lags 0 ms, 9069 samples)
+      TCU-read Engine Speed (rpm)                     r=-0.734  fit a=-836.97 b=1365.9  (reading lags 0 ms, 9069 samples)
+      CAN      0x410 byte 6 bit 2                     r=-0.854  fit a=-0.85785 b=0.92430
+      CAN      0x600 byte 2 bit 0                     r=-0.676  fit a=-0.64171 b=0.70302
+      CAN      0x412 byte 1 bit 7                     r=+0.666  fit a=0.62513 b=0.31995
+      CAN      0x412 byte 3 bit 7                     r=+0.666  fit a=0.62513 b=0.31995
+      TCM-own  0x420 byte 4 bit 7                     r=-0.813
+0x422 byte 5 bit 5   (mean 0.30, sd 0.46)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.928  fit a=8.1585 b=5.4758  (reading lags 0 ms, 9069 samples)
+      TCU-read ATF Temperature (F)                    r=-0.884  fit a=-24.973 b=80.844  (reading lags 400 ms, 9073 samples)
+      TCU-read Battery Voltage (V)                    r=-0.877  fit a=-2.1201 b=14.305  (reading lags 0 ms, 9069 samples)
+      TCU-read Low Clutch Duty (%)                    r=-0.770  fit a=-82.420 b=86.699  (reading lags 400 ms, 9073 samples)
+      CAN      0x411 byte 0 bit 0                     r=+0.912  fit a=0.87718 b=1.7840e-09
+      CAN      0x512 byte 0 bit 7                     r=+0.912  fit a=0.87718 b=1.7840e-09
+      CAN      0x512 byte 1 bit 4                     r=-0.910  fit a=-0.87375 b=1.0000
+      CAN      0x412 byte 6 bit 0                     r=+0.907  fit a=0.87001 b=1.5496e-08
+      TCM-own  0x422 byte 0 bit 0                     r=+0.910
+      TCM-own  0x422 byte 0 bit 2                     r=+0.910
+      TCM-own  0x422 byte 0 bit 6                     r=+0.910
+0x422 byte 5 bit 6   (mean 0.70, sd 0.46)
+      TCU-read Manifold Absolute Pressure (psi)       r=-0.928  fit a=-8.1585 b=13.634  (reading lags 0 ms, 9069 samples)
+      TCU-read ATF Temperature (F)                    r=+0.884  fit a=24.973 b=55.871  (reading lags 400 ms, 9073 samples)
+      TCU-read Battery Voltage (V)                    r=+0.877  fit a=2.1201 b=12.185  (reading lags 0 ms, 9069 samples)
+      TCU-read Low Clutch Duty (%)                    r=+0.770  fit a=82.420 b=4.2795  (reading lags 400 ms, 9073 samples)
+      CAN      0x411 byte 0 bit 0                     r=-0.912  fit a=-0.87718 b=0.87718
+      CAN      0x512 byte 0 bit 7                     r=-0.912  fit a=-0.87718 b=0.87718
+      CAN      0x512 byte 1 bit 4                     r=+0.910  fit a=0.87375 b=0.12625
+      CAN      0x412 byte 6 bit 0                     r=-0.907  fit a=-0.87001 b=0.87001
+      TCM-own  0x422 byte 0 bit 0                     r=-0.910
+      TCM-own  0x422 byte 0 bit 2                     r=-0.910
+      TCM-own  0x422 byte 0 bit 6                     r=-0.910
+

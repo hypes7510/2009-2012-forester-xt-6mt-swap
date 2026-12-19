@@ -1,0 +1,30 @@
+[
+  {
+    "recording": "IMG_5297.Mp4",
+    "saved_frame": "5297_000480.jpg",
+    "review_status": "Skipped scope review at user request",
+    "raw_user_instruction": "Scrap look at next frames",
+    "limits": "Existing visible Fluke and engine RPM observations are preserved. No unreadable scope data were added or inferred."
+  },
+  {
+    "recording": "IMG_5297.Mp4",
+    "saved_frames": [
+      "5297_000500.jpg",
+      "5297_000501.jpg",
+      "5297_000502.jpg"
+    ],
+    "review_status": "Inspected next frame group; scope and vehicle speed remain obscured",
+    "limits": "No scope or speed readings inferred from the visible Fluke values. Original frame-500 Fluke observation remains in the catalogue."
+  },
+  {
+    "review_id": "consolidation-20261003",
+    "review_status": "User requested autonomous consolidation of relevant readable data",
+    "reviewed_frame_records": 62,
+    "recordings": [
+      "IMG_5297.Mp4",
+      "IMG_5306.Mp4"
+    ],
+    "data_file": "additional_frame_readings.json",
+    "limits": "Selected-frame review, not exhaustive. Blurred/candidate/conflicting readings are retained as uncertain; original ledger unchanged. No calibrated output specification established."
+  }
+]

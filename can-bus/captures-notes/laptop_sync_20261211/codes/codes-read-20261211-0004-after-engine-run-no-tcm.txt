@@ -1,0 +1,5 @@
+﻿Codes read 2026-12-11 00:04 (key on, engine off), after the 89 s engine run with the TCM UNPLUGGED (TCM plugged back in before this read):
+Engine computer: U0101 CAN LOST COMMUNICATION WITH TCM - Memorized (stored), not Temporary (not current).
+Read only - nothing cleared. ABS/VDC not read (needs a scan tool).
+
+00:05 CLEARED at the owner's request (owner typed 'yes clear it'). Engine computer confirmed; stored codes now: none. Saved first to codes-before-clear-20261211-000455.txt.

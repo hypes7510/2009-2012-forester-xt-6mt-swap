@@ -1,0 +1,24 @@
+﻿=== candump-20261209-152757_00_key_out  first frame 15:28:49.245  last 15:29:24.889
+   bus up at 15:28:49.322 (start of capture): ECM 123 s flag at first frame = 1, clears after never (200 s);  TCM 0.2 s in: 0x420 b2=01 0x421 b5=80
+=== candump-20261209-153026_02_selector_walk  first frame 15:30:26.353  last 15:40:01.655
+   bus up at 15:30:26.353 (start of capture): ECM 123 s flag at first frame = 1, clears after 25.96 s;  TCM 0.2 s in: 0x420 b2=01 0x421 b5=80
+=== candump-20261209-154324_datalog  first frame 15:43:24.380  last 16:10:55.179
+   bus up at 15:43:24.382 (start of capture): ECM 123 s flag at first frame = 0, clears after 0.00 s;  TCM 0.2 s in: 0x420 b2=41 0x421 b5=B0
+=== candump-20261209-182021_datalog  first frame 18:20:21.699  last 18:21:42.015
+   bus up at 18:20:21.699 (start of capture): ECM 123 s flag at first frame = 0, clears after 0.00 s;  TCM 0.2 s in: 0x420 b2=41 0x421 b5=B0
+=== candump-20261209-192901_datalog  first frame 19:29:01.285  last 19:43:18.369
+   bus up at 19:29:01.285 (start of capture): ECM 123 s flag at first frame = 1, clears after 47.99 s;  TCM 0.2 s in: 0x420 b2=01 0x421 b5=80
+=== candump-20261210-001815_canlog  first frame 00:19:25.919  last 00:31:49.737
+   bus up at 00:19:25.988 (start of capture): ECM 123 s flag at first frame = 1, clears after 122.99 s;  TCM 0.2 s in: 0x420 b2=01 0x421 b5=80
+=== candump-20261210-003543_canlog  first frame 00:35:58.590  last 00:44:52.227
+   bus up at 00:35:58.666 (start of capture): ECM 123 s flag at first frame = 1, clears after 122.99 s;  TCM 0.2 s in: 0x420 b2=-- 0x421 b5=--
+=== candump-20261210-010017_canlog  first frame 01:00:24.103  last 01:03:42.465
+   bus up at 01:00:24.181 (start of capture): ECM 123 s flag at first frame = 1, clears after 122.99 s;  TCM 0.2 s in: 0x420 b2=01 0x421 b5=80
+=== candump-20261210-012603_01_key_on_P  first frame 01:26:14.213  last 01:29:40.345
+   bus silent 14.5 s: 01:27:00.945 -> 01:27:15.403
+   bus silent 40.3 s: 01:28:20.298 -> 01:29:00.553
+   bus up at 01:26:14.289 (start of capture): ECM 123 s flag at first frame = 0, clears after 0.00 s;  TCM 0.2 s in: 0x420 b2=41 0x421 b5=B0
+   bus up at 01:27:15.403 after 14.5 s off: ECM 123 s flag at first frame = 0, clears after 0.00 s;  TCM 0.2 s in: 0x420 b2=41 0x421 b5=B0
+   bus up at 01:29:00.553 after 40.3 s off: ECM 123 s flag at first frame = 0, clears after 0.00 s;  TCM 0.2 s in: 0x420 b2=41 0x421 b5=B0
+=== candump-20261210-150324_canlog_cold_start  first frame 15:05:04.570  last 15:22:40.050
+   bus up at 15:05:04.642 (start of capture): ECM 123 s flag at first frame = 1, clears after 122.99 s;  TCM 0.2 s in: 0x420 b2=01 0x421 b5=80

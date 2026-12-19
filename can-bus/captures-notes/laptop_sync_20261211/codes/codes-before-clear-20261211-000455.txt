@@ -1,0 +1,4 @@
+Read from the engine computer (OBD service 03 / 07) just before Clear codes
+ECU ID: 6C12506007
+Stored:  [U0101]
+Pending: [U0101]

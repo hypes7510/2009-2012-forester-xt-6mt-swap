@@ -1,0 +1,32 @@
+﻿candump-20261209-154324_datalog: 4295 samples (settled gear, > 8 mph)
+   fit: accel = 0.00159 * torque*ratio + -0.000131 * mph^2 + -1.61     r(fit, accel) = 0.889
+   b6 vs raw accel        r = -0.119
+   b6 vs torque*ratio     r = +0.170
+   b6 vs residual (slope?) lag  -2.0 s   r = -0.685
+   b6 vs residual (slope?) lag  -1.5 s   r = -0.711
+   b6 vs residual (slope?) lag  -1.0 s   r = -0.714
+   b6 vs residual (slope?) lag  -0.5 s   r = -0.682
+   b6 vs residual (slope?) lag  +0.0 s   r = -0.613
+   b6 vs residual (slope?) lag  +0.5 s   r = -0.565
+   b6 vs residual (slope?) lag  +1.0 s   r = -0.529
+   b6 vs residual (slope?) lag  +1.5 s   r = -0.502
+   b6 vs residual (slope?) lag  +2.0 s   r = -0.487
+   b6 vs residual averaged over the last 1 s   r = -0.688
+   b6 vs residual averaged over the last 2 s   r = -0.718
+   b6 vs residual averaged over the last 4 s   r = -0.711
+candump-20261209-192901_datalog: 2815 samples (settled gear, > 8 mph)
+   fit: accel = 0.00186 * torque*ratio + 0.000150 * mph^2 + -2.00     r(fit, accel) = 0.919
+   b6 vs raw accel        r = +0.270
+   b6 vs torque*ratio     r = +0.491
+   b6 vs residual (slope?) lag  -2.0 s   r = -0.485
+   b6 vs residual (slope?) lag  -1.5 s   r = -0.494
+   b6 vs residual (slope?) lag  -1.0 s   r = -0.494
+   b6 vs residual (slope?) lag  -0.5 s   r = -0.455
+   b6 vs residual (slope?) lag  +0.0 s   r = -0.370
+   b6 vs residual (slope?) lag  +0.5 s   r = -0.253
+   b6 vs residual (slope?) lag  +1.0 s   r = -0.166
+   b6 vs residual (slope?) lag  +1.5 s   r = -0.055
+   b6 vs residual (slope?) lag  +2.0 s   r = +0.024
+   b6 vs residual averaged over the last 1 s   r = -0.461
+   b6 vs residual averaged over the last 2 s   r = -0.506
+   b6 vs residual averaged over the last 4 s   r = -0.512

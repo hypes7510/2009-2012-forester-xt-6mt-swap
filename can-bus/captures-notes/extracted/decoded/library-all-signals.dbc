@@ -1,0 +1,47 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Turbine_Revolution_Speed_0x410 : 55|16@0+ (1.05,-271) [0|0] "rpm" Vector__XXX
+ SG_ Engine_Speed_0x410 : 40|16@1+ (1,0) [0|0] "rpm" Vector__XXX
+
+BO_ 1041 ID_411: 8 Vector__XXX
+ SG_ Cruise_Control_Signal_0x411 : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Load_and_Reverse_Brake_L_y_0x411 : 0|16@1+ (-0.78,51022) [0|0] "%" Vector__XXX
+ SG_ Line_Pressure_Duty_Ratio_0x411 : 0|16@1+ (0.38,-24782) [0|0] "%" Vector__XXX
+ SG_ ATF_Temperature_Lamp_0x411 : 7|1@1+ (-1,1) [0|0] "" Vector__XXX
+ SG_ Diagnosis_Lamp_0x411 : 7|1@1+ (-1,1) [0|0] "" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Accelerator_Pedal_Angle_0x412 : 7|8@0+ (0.39,0) [0|0] "%" Vector__XXX
+ SG_ Throttle_Opening_Angle_0x412 : 32|16@1+ (0.001537,0.33) [0|0] "%" Vector__XXX
+
+BO_ 1056 ID_420: 8 Vector__XXX
+ SG_ Turbine_Revolution_Speed_0x420 : 39|8@0+ (8.75,-70) [0|0] "rpm" Vector__XXX
+ SG_ P_Range_0x420 : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Selector_Range_0x420 : 8|4@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1057 ID_421: 8 Vector__XXX
+ SG_ Tiptronic_Mode_Switch_0x421 : 47|1@1+ (-1,1) [0|0] "" Vector__XXX
+
+BO_ 1058 ID_422: 8 Vector__XXX
+ SG_ D_Range_Signal_0x422 : 17|1@1+ (-1,1) [0|0] "" Vector__XXX
+
+BO_ 1298 ID_512: 8 Vector__XXX
+ SG_ Rear_Wheel_Speed_0x512 : 16|16@1+ (0.0336,0.0336) [0|0] "mph" Vector__XXX
+ SG_ Front_Wheel_Speed_0x512 : 16|16@1+ (0.03361,0.03361) [0|0] "mph" Vector__XXX
+ SG_ Vehicle_Speed_0x512 : 16|16@1+ (0.035,0) [0|0] "mph" Vector__XXX
+ SG_ Stop_Light_Switch_0x512 : 36|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Coolant_Temperature_0x600 : 31|8@0+ (1.8,-39.5) [0|0] "F" Vector__XXX
+
+BO_ 1537 ID_601: 8 Vector__XXX
+ SG_ Manifold_Absolute_Pressure_0x601 : 31|16@0+ (0.000252,1.48) [0|0] "psi" Vector__XXX
+
+VAL_ 1056 Selector_Range_0x420 0 "N" 1 "D" 7 "R" 8 "P" ;

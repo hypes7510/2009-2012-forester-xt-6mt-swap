@@ -1,0 +1,13 @@
+[Unit]
+Description=Car laptop first-boot setup (runs once)
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=!/opt/carbox/.firstboot-done
+
+[Service]
+Type=oneshot
+ExecStart=/opt/carbox/carbox-firstboot.sh
+TimeoutStartSec=0
+
+[Install]
+WantedBy=multi-user.target

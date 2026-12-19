@@ -1,0 +1,5 @@
+﻿Codes read 2026-12-11 00:18 (key on, engine off), after ROUND 2 (74 s engine run with the TCM unplugged; TCM plugged back in before this read):
+Engine computer: U0101 CAN LOST COMMUNICATION WITH TCM - Memorized.
+Read only - nothing cleared yet.
+
+00:18 CLEARED at the owner's request (owner typed 'clear'). Engine computer confirmed; stored codes now: none. Saved first to codes-before-clear-20261211-001838.txt.

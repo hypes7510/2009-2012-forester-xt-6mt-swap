@@ -1,0 +1,13 @@
+05:15:38 owner: small downhill
+05:18:55 owner: uphill
+05:20:29 owner: uphill
+05:20:40 owner: downhill
+05:32:18 owner: 1-2 hard pull (about now)
+05:33:45 owner: ending drive
+05:34:22 owner: start 5-min idle in D
+05:39:30 idle 5 min done
+05:42:12 owner: key off
+05:43:55 Session B recording started
+05:46:20 owner: engine running (hot restart)
+05:47:50 owner: key off, door closed, walked away
+05:48:08 Session B bus quiet, recording stopped

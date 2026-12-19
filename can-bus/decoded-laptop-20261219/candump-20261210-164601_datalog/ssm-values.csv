@@ -1,0 +1,1472 @@
+# SSM values read by RomRaider (K-line) during CAN capture candump-20261210-164601_datalog.log. epoch_s uses the same clock as the candump file.
+epoch_s,id,name,units,value
+1796949961.427354,S77,Cruise Control Signal,On/Off,0
+1796949961.427354,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949961.427354,P106,High Clutch Duty,%,0
+1796949961.427354,P17,Battery Voltage,V,12.0800
+1796949961.427354,P239,Global Timing User Adjustment Value,degrees,0
+1796949961.427354,P93,Front Wheel Speed,mph,0
+1796949961.427354,P97,Transfer Duty Ratio,%,5
+1796949961.427354,S78,ABS Signal,On/Off,0
+1796949961.427354,P8,Engine Speed,rpm,0
+1796949961.427354,P105,Low Clutch Duty,%,0
+1796949961.427354,S79,Downshift Switch,On/Off,0
+1796949961.427354,S80,Stop Light Switch,On/Off,0
+1796949961.427354,S104,Diagnosis Lamp,On/Off,1
+1796949961.427354,S81,Upshift Switch,On/Off,0
+1796949961.427354,S76,Tiptronic Mode Switch,On/Off,0
+1796949961.427354,S115,N Range,On/Off,0
+1796949961.427354,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949961.427354,P30,Accelerator Pedal Angle,%,0
+1796949961.427354,P99,Turbine Revolution Speed,rpm,0
+1796949961.427354,S106,ATF Temperature Lamp,On/Off,1
+1796949961.427354,S90,R Range Signal,On/Off,0
+1796949961.427354,P96,Lock Up Duty Ratio,%,0
+1796949961.427354,P101,Rear Wheel Speed,mph,0
+1796949961.427354,S89,D Range Signal,On/Off,0
+1796949961.427354,S110,P Range,On/Off,1
+1796949961.427354,P100,Brake Clutch Duty Ratio,%,0
+1796949961.427354,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949961.427354,P95,Line Pressure Duty Ratio,%,26
+1796949961.427354,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949961.427354,P104,ATF Temperature,F,75.2000
+1796949961.691419,S77,Cruise Control Signal,On/Off,0
+1796949961.691419,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949961.691419,P106,High Clutch Duty,%,0
+1796949961.691419,P17,Battery Voltage,V,12.0800
+1796949961.691419,P239,Global Timing User Adjustment Value,degrees,0
+1796949961.691419,P93,Front Wheel Speed,mph,0
+1796949961.691419,P97,Transfer Duty Ratio,%,5
+1796949961.691419,S78,ABS Signal,On/Off,0
+1796949961.691419,S110,P Range,On/Off,1
+1796949961.691419,P8,Engine Speed,rpm,0
+1796949961.691419,P105,Low Clutch Duty,%,0
+1796949961.691419,S79,Downshift Switch,On/Off,0
+1796949961.691419,S80,Stop Light Switch,On/Off,0
+1796949961.691419,S104,Diagnosis Lamp,On/Off,1
+1796949961.691419,S115,N Range,On/Off,0
+1796949961.691419,S81,Upshift Switch,On/Off,0
+1796949961.691419,S76,Tiptronic Mode Switch,On/Off,0
+1796949961.691419,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949961.691419,P30,Accelerator Pedal Angle,%,0
+1796949961.691419,S89,D Range Signal,On/Off,0
+1796949961.691419,P99,Turbine Revolution Speed,rpm,0
+1796949961.691419,S106,ATF Temperature Lamp,On/Off,1
+1796949961.691419,S90,R Range Signal,On/Off,0
+1796949961.691419,P96,Lock Up Duty Ratio,%,0
+1796949961.691419,P101,Rear Wheel Speed,mph,0
+1796949961.691419,P100,Brake Clutch Duty Ratio,%,0
+1796949961.691419,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949961.691419,P95,Line Pressure Duty Ratio,%,26
+1796949961.691419,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949961.691419,P104,ATF Temperature,F,75.2000
+1796949961.951442,S77,Cruise Control Signal,On/Off,0
+1796949961.951442,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949961.951442,P106,High Clutch Duty,%,0
+1796949961.951442,P17,Battery Voltage,V,12.0800
+1796949961.951442,P239,Global Timing User Adjustment Value,degrees,0
+1796949961.951442,P93,Front Wheel Speed,mph,0
+1796949961.951442,P97,Transfer Duty Ratio,%,5
+1796949961.951442,S78,ABS Signal,On/Off,0
+1796949961.951442,S110,P Range,On/Off,1
+1796949961.951442,P8,Engine Speed,rpm,0
+1796949961.951442,P105,Low Clutch Duty,%,0
+1796949961.951442,S79,Downshift Switch,On/Off,0
+1796949961.951442,S80,Stop Light Switch,On/Off,0
+1796949961.951442,S104,Diagnosis Lamp,On/Off,1
+1796949961.951442,S115,N Range,On/Off,0
+1796949961.951442,S81,Upshift Switch,On/Off,0
+1796949961.951442,S76,Tiptronic Mode Switch,On/Off,0
+1796949961.951442,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949961.951442,P30,Accelerator Pedal Angle,%,0
+1796949961.951442,S89,D Range Signal,On/Off,0
+1796949961.951442,P99,Turbine Revolution Speed,rpm,0
+1796949961.951442,S106,ATF Temperature Lamp,On/Off,1
+1796949961.951442,S90,R Range Signal,On/Off,0
+1796949961.951442,P96,Lock Up Duty Ratio,%,0
+1796949961.951442,P101,Rear Wheel Speed,mph,0
+1796949961.951442,P100,Brake Clutch Duty Ratio,%,0
+1796949961.951442,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949961.951442,P95,Line Pressure Duty Ratio,%,26
+1796949961.951442,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949961.951442,P104,ATF Temperature,F,75.2000
+1796949962.215469,S77,Cruise Control Signal,On/Off,0
+1796949962.215469,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949962.215469,P106,High Clutch Duty,%,0
+1796949962.215469,P17,Battery Voltage,V,12.0800
+1796949962.215469,P239,Global Timing User Adjustment Value,degrees,0
+1796949962.215469,P93,Front Wheel Speed,mph,0
+1796949962.215469,P97,Transfer Duty Ratio,%,5
+1796949962.215469,S78,ABS Signal,On/Off,0
+1796949962.215469,S110,P Range,On/Off,1
+1796949962.215469,P8,Engine Speed,rpm,0
+1796949962.215469,P105,Low Clutch Duty,%,0
+1796949962.215469,S79,Downshift Switch,On/Off,0
+1796949962.215469,S80,Stop Light Switch,On/Off,0
+1796949962.215469,S104,Diagnosis Lamp,On/Off,1
+1796949962.215469,S115,N Range,On/Off,0
+1796949962.215469,S81,Upshift Switch,On/Off,0
+1796949962.215469,S76,Tiptronic Mode Switch,On/Off,0
+1796949962.215469,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949962.215469,P30,Accelerator Pedal Angle,%,0
+1796949962.215469,S89,D Range Signal,On/Off,0
+1796949962.215469,P99,Turbine Revolution Speed,rpm,0
+1796949962.215469,S106,ATF Temperature Lamp,On/Off,1
+1796949962.215469,S90,R Range Signal,On/Off,0
+1796949962.215469,P96,Lock Up Duty Ratio,%,0
+1796949962.215469,P101,Rear Wheel Speed,mph,0
+1796949962.215469,P100,Brake Clutch Duty Ratio,%,0
+1796949962.215469,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949962.215469,P95,Line Pressure Duty Ratio,%,26
+1796949962.215469,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949962.215469,P104,ATF Temperature,F,75.2000
+1796949962.493251,S77,Cruise Control Signal,On/Off,0
+1796949962.493251,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949962.493251,P106,High Clutch Duty,%,0
+1796949962.493251,P17,Battery Voltage,V,12.0800
+1796949962.493251,P239,Global Timing User Adjustment Value,degrees,0
+1796949962.493251,P93,Front Wheel Speed,mph,0
+1796949962.493251,P97,Transfer Duty Ratio,%,5
+1796949962.493251,S78,ABS Signal,On/Off,0
+1796949962.493251,S110,P Range,On/Off,1
+1796949962.493251,P8,Engine Speed,rpm,0
+1796949962.493251,P105,Low Clutch Duty,%,0
+1796949962.493251,S79,Downshift Switch,On/Off,0
+1796949962.493251,S80,Stop Light Switch,On/Off,0
+1796949962.493251,S104,Diagnosis Lamp,On/Off,1
+1796949962.493251,S115,N Range,On/Off,0
+1796949962.493251,S81,Upshift Switch,On/Off,0
+1796949962.493251,S76,Tiptronic Mode Switch,On/Off,0
+1796949962.493251,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949962.493251,P30,Accelerator Pedal Angle,%,0
+1796949962.493251,S89,D Range Signal,On/Off,0
+1796949962.493251,P99,Turbine Revolution Speed,rpm,0
+1796949962.493251,S106,ATF Temperature Lamp,On/Off,1
+1796949962.493251,S90,R Range Signal,On/Off,0
+1796949962.493251,P96,Lock Up Duty Ratio,%,0
+1796949962.493251,P101,Rear Wheel Speed,mph,0
+1796949962.493251,P100,Brake Clutch Duty Ratio,%,0
+1796949962.493251,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949962.493251,P95,Line Pressure Duty Ratio,%,26
+1796949962.493251,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949962.493251,P104,ATF Temperature,F,75.2000
+1796949962.754802,S77,Cruise Control Signal,On/Off,0
+1796949962.754802,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949962.754802,P106,High Clutch Duty,%,0
+1796949962.754802,P17,Battery Voltage,V,12.0800
+1796949962.754802,P239,Global Timing User Adjustment Value,degrees,0
+1796949962.754802,P93,Front Wheel Speed,mph,0
+1796949962.754802,P97,Transfer Duty Ratio,%,5
+1796949962.754802,S78,ABS Signal,On/Off,0
+1796949962.754802,S110,P Range,On/Off,1
+1796949962.754802,P8,Engine Speed,rpm,0
+1796949962.754802,P105,Low Clutch Duty,%,0
+1796949962.754802,S79,Downshift Switch,On/Off,0
+1796949962.754802,S80,Stop Light Switch,On/Off,0
+1796949962.754802,S104,Diagnosis Lamp,On/Off,1
+1796949962.754802,S115,N Range,On/Off,0
+1796949962.754802,S81,Upshift Switch,On/Off,0
+1796949962.754802,S76,Tiptronic Mode Switch,On/Off,0
+1796949962.754802,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949962.754802,P30,Accelerator Pedal Angle,%,0
+1796949962.754802,S89,D Range Signal,On/Off,0
+1796949962.754802,P99,Turbine Revolution Speed,rpm,0
+1796949962.754802,S106,ATF Temperature Lamp,On/Off,1
+1796949962.754802,S90,R Range Signal,On/Off,0
+1796949962.754802,P96,Lock Up Duty Ratio,%,0
+1796949962.754802,P101,Rear Wheel Speed,mph,0
+1796949962.754802,P100,Brake Clutch Duty Ratio,%,0
+1796949962.754802,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949962.754802,P95,Line Pressure Duty Ratio,%,26
+1796949962.754802,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949962.754802,P104,ATF Temperature,F,75.2000
+1796949963.029994,S77,Cruise Control Signal,On/Off,0
+1796949963.029994,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949963.029994,P106,High Clutch Duty,%,0
+1796949963.029994,P17,Battery Voltage,V,12.0800
+1796949963.029994,P239,Global Timing User Adjustment Value,degrees,0
+1796949963.029994,P93,Front Wheel Speed,mph,0
+1796949963.029994,P97,Transfer Duty Ratio,%,5
+1796949963.029994,S78,ABS Signal,On/Off,0
+1796949963.029994,S110,P Range,On/Off,1
+1796949963.029994,P8,Engine Speed,rpm,0
+1796949963.029994,P105,Low Clutch Duty,%,0
+1796949963.029994,S79,Downshift Switch,On/Off,0
+1796949963.029994,S80,Stop Light Switch,On/Off,0
+1796949963.029994,S104,Diagnosis Lamp,On/Off,1
+1796949963.029994,S115,N Range,On/Off,0
+1796949963.029994,S81,Upshift Switch,On/Off,0
+1796949963.029994,S76,Tiptronic Mode Switch,On/Off,0
+1796949963.029994,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949963.029994,P30,Accelerator Pedal Angle,%,0
+1796949963.029994,S89,D Range Signal,On/Off,0
+1796949963.029994,P99,Turbine Revolution Speed,rpm,0
+1796949963.029994,S106,ATF Temperature Lamp,On/Off,1
+1796949963.029994,S90,R Range Signal,On/Off,0
+1796949963.029994,P96,Lock Up Duty Ratio,%,0
+1796949963.029994,P101,Rear Wheel Speed,mph,0
+1796949963.029994,P100,Brake Clutch Duty Ratio,%,0
+1796949963.029994,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949963.029994,P95,Line Pressure Duty Ratio,%,26
+1796949963.029994,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949963.029994,P104,ATF Temperature,F,75.2000
+1796949963.290983,S77,Cruise Control Signal,On/Off,0
+1796949963.290983,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949963.290983,P106,High Clutch Duty,%,0
+1796949963.290983,P17,Battery Voltage,V,12.0800
+1796949963.290983,P239,Global Timing User Adjustment Value,degrees,0
+1796949963.290983,P93,Front Wheel Speed,mph,0
+1796949963.290983,P97,Transfer Duty Ratio,%,5
+1796949963.290983,S78,ABS Signal,On/Off,0
+1796949963.290983,S110,P Range,On/Off,1
+1796949963.290983,P8,Engine Speed,rpm,0
+1796949963.290983,P105,Low Clutch Duty,%,0
+1796949963.290983,S79,Downshift Switch,On/Off,0
+1796949963.290983,S80,Stop Light Switch,On/Off,0
+1796949963.290983,S104,Diagnosis Lamp,On/Off,1
+1796949963.290983,S115,N Range,On/Off,0
+1796949963.290983,S81,Upshift Switch,On/Off,0
+1796949963.290983,S76,Tiptronic Mode Switch,On/Off,0
+1796949963.290983,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949963.290983,P30,Accelerator Pedal Angle,%,0
+1796949963.290983,S89,D Range Signal,On/Off,0
+1796949963.290983,P99,Turbine Revolution Speed,rpm,0
+1796949963.290983,S106,ATF Temperature Lamp,On/Off,1
+1796949963.290983,S90,R Range Signal,On/Off,0
+1796949963.290983,P96,Lock Up Duty Ratio,%,0
+1796949963.290983,P101,Rear Wheel Speed,mph,0
+1796949963.290983,P100,Brake Clutch Duty Ratio,%,0
+1796949963.290983,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949963.290983,P95,Line Pressure Duty Ratio,%,26
+1796949963.290983,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949963.290983,P104,ATF Temperature,F,75.2000
+1796949963.551027,S77,Cruise Control Signal,On/Off,0
+1796949963.551027,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949963.551027,P106,High Clutch Duty,%,0
+1796949963.551027,P17,Battery Voltage,V,12.0800
+1796949963.551027,P239,Global Timing User Adjustment Value,degrees,0
+1796949963.551027,P93,Front Wheel Speed,mph,0
+1796949963.551027,P97,Transfer Duty Ratio,%,5
+1796949963.551027,S78,ABS Signal,On/Off,0
+1796949963.551027,S110,P Range,On/Off,1
+1796949963.551027,P8,Engine Speed,rpm,0
+1796949963.551027,P105,Low Clutch Duty,%,0
+1796949963.551027,S79,Downshift Switch,On/Off,0
+1796949963.551027,S80,Stop Light Switch,On/Off,0
+1796949963.551027,S104,Diagnosis Lamp,On/Off,1
+1796949963.551027,S115,N Range,On/Off,0
+1796949963.551027,S81,Upshift Switch,On/Off,0
+1796949963.551027,S76,Tiptronic Mode Switch,On/Off,0
+1796949963.551027,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949963.551027,P30,Accelerator Pedal Angle,%,0
+1796949963.551027,S89,D Range Signal,On/Off,0
+1796949963.551027,P99,Turbine Revolution Speed,rpm,0
+1796949963.551027,S106,ATF Temperature Lamp,On/Off,1
+1796949963.551027,S90,R Range Signal,On/Off,0
+1796949963.551027,P96,Lock Up Duty Ratio,%,0
+1796949963.551027,P101,Rear Wheel Speed,mph,0
+1796949963.551027,P100,Brake Clutch Duty Ratio,%,0
+1796949963.551027,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949963.551027,P95,Line Pressure Duty Ratio,%,26
+1796949963.551027,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949963.551027,P104,ATF Temperature,F,75.2000
+1796949963.827778,S77,Cruise Control Signal,On/Off,0
+1796949963.827778,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949963.827778,P106,High Clutch Duty,%,0
+1796949963.827778,P17,Battery Voltage,V,12.0800
+1796949963.827778,P239,Global Timing User Adjustment Value,degrees,0
+1796949963.827778,P93,Front Wheel Speed,mph,0
+1796949963.827778,P97,Transfer Duty Ratio,%,5
+1796949963.827778,S78,ABS Signal,On/Off,0
+1796949963.827778,S110,P Range,On/Off,1
+1796949963.827778,P8,Engine Speed,rpm,0
+1796949963.827778,P105,Low Clutch Duty,%,0
+1796949963.827778,S79,Downshift Switch,On/Off,0
+1796949963.827778,S80,Stop Light Switch,On/Off,0
+1796949963.827778,S104,Diagnosis Lamp,On/Off,1
+1796949963.827778,S115,N Range,On/Off,0
+1796949963.827778,S81,Upshift Switch,On/Off,0
+1796949963.827778,S76,Tiptronic Mode Switch,On/Off,0
+1796949963.827778,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949963.827778,P30,Accelerator Pedal Angle,%,0
+1796949963.827778,S89,D Range Signal,On/Off,0
+1796949963.827778,P99,Turbine Revolution Speed,rpm,0
+1796949963.827778,S106,ATF Temperature Lamp,On/Off,1
+1796949963.827778,S90,R Range Signal,On/Off,0
+1796949963.827778,P96,Lock Up Duty Ratio,%,0
+1796949963.827778,P101,Rear Wheel Speed,mph,0
+1796949963.827778,P100,Brake Clutch Duty Ratio,%,0
+1796949963.827778,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949963.827778,P95,Line Pressure Duty Ratio,%,26
+1796949963.827778,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949963.827778,P104,ATF Temperature,F,75.2000
+1796949964.086399,S77,Cruise Control Signal,On/Off,0
+1796949964.086399,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949964.086399,P106,High Clutch Duty,%,0
+1796949964.086399,P17,Battery Voltage,V,12.0800
+1796949964.086399,P239,Global Timing User Adjustment Value,degrees,0
+1796949964.086399,P93,Front Wheel Speed,mph,0
+1796949964.086399,P97,Transfer Duty Ratio,%,5
+1796949964.086399,S78,ABS Signal,On/Off,0
+1796949964.086399,S110,P Range,On/Off,1
+1796949964.086399,P8,Engine Speed,rpm,0
+1796949964.086399,P105,Low Clutch Duty,%,0
+1796949964.086399,S79,Downshift Switch,On/Off,0
+1796949964.086399,S80,Stop Light Switch,On/Off,0
+1796949964.086399,S104,Diagnosis Lamp,On/Off,1
+1796949964.086399,S115,N Range,On/Off,0
+1796949964.086399,S81,Upshift Switch,On/Off,0
+1796949964.086399,S76,Tiptronic Mode Switch,On/Off,0
+1796949964.086399,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949964.086399,P30,Accelerator Pedal Angle,%,0
+1796949964.086399,S89,D Range Signal,On/Off,0
+1796949964.086399,P99,Turbine Revolution Speed,rpm,0
+1796949964.086399,S106,ATF Temperature Lamp,On/Off,1
+1796949964.086399,S90,R Range Signal,On/Off,0
+1796949964.086399,P96,Lock Up Duty Ratio,%,0
+1796949964.086399,P101,Rear Wheel Speed,mph,0
+1796949964.086399,P100,Brake Clutch Duty Ratio,%,0
+1796949964.086399,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949964.086399,P95,Line Pressure Duty Ratio,%,26
+1796949964.086399,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949964.086399,P104,ATF Temperature,F,75.2000
+1796949964.348214,S77,Cruise Control Signal,On/Off,0
+1796949964.348214,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949964.348214,P106,High Clutch Duty,%,0
+1796949964.348214,P17,Battery Voltage,V,12.0800
+1796949964.348214,P239,Global Timing User Adjustment Value,degrees,0
+1796949964.348214,P93,Front Wheel Speed,mph,0
+1796949964.348214,P97,Transfer Duty Ratio,%,5
+1796949964.348214,S78,ABS Signal,On/Off,0
+1796949964.348214,S110,P Range,On/Off,1
+1796949964.348214,P8,Engine Speed,rpm,0
+1796949964.348214,P105,Low Clutch Duty,%,0
+1796949964.348214,S79,Downshift Switch,On/Off,0
+1796949964.348214,S80,Stop Light Switch,On/Off,0
+1796949964.348214,S104,Diagnosis Lamp,On/Off,1
+1796949964.348214,S115,N Range,On/Off,0
+1796949964.348214,S81,Upshift Switch,On/Off,0
+1796949964.348214,S76,Tiptronic Mode Switch,On/Off,0
+1796949964.348214,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949964.348214,P30,Accelerator Pedal Angle,%,0
+1796949964.348214,S89,D Range Signal,On/Off,0
+1796949964.348214,P99,Turbine Revolution Speed,rpm,0
+1796949964.348214,S106,ATF Temperature Lamp,On/Off,1
+1796949964.348214,S90,R Range Signal,On/Off,0
+1796949964.348214,P96,Lock Up Duty Ratio,%,0
+1796949964.348214,P101,Rear Wheel Speed,mph,0
+1796949964.348214,P100,Brake Clutch Duty Ratio,%,0
+1796949964.348214,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949964.348214,P95,Line Pressure Duty Ratio,%,26
+1796949964.348214,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949964.348214,P104,ATF Temperature,F,75.2000
+1796949964.625304,S77,Cruise Control Signal,On/Off,0
+1796949964.625304,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949964.625304,P106,High Clutch Duty,%,0
+1796949964.625304,P17,Battery Voltage,V,12.0800
+1796949964.625304,P239,Global Timing User Adjustment Value,degrees,0
+1796949964.625304,P93,Front Wheel Speed,mph,0
+1796949964.625304,P97,Transfer Duty Ratio,%,5
+1796949964.625304,S78,ABS Signal,On/Off,0
+1796949964.625304,S110,P Range,On/Off,1
+1796949964.625304,P8,Engine Speed,rpm,0
+1796949964.625304,P105,Low Clutch Duty,%,0
+1796949964.625304,S79,Downshift Switch,On/Off,0
+1796949964.625304,S80,Stop Light Switch,On/Off,0
+1796949964.625304,S104,Diagnosis Lamp,On/Off,1
+1796949964.625304,S115,N Range,On/Off,0
+1796949964.625304,S81,Upshift Switch,On/Off,0
+1796949964.625304,S76,Tiptronic Mode Switch,On/Off,0
+1796949964.625304,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949964.625304,P30,Accelerator Pedal Angle,%,0
+1796949964.625304,S89,D Range Signal,On/Off,0
+1796949964.625304,P99,Turbine Revolution Speed,rpm,0
+1796949964.625304,S106,ATF Temperature Lamp,On/Off,1
+1796949964.625304,S90,R Range Signal,On/Off,0
+1796949964.625304,P96,Lock Up Duty Ratio,%,0
+1796949964.625304,P101,Rear Wheel Speed,mph,0
+1796949964.625304,P100,Brake Clutch Duty Ratio,%,0
+1796949964.625304,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949964.625304,P95,Line Pressure Duty Ratio,%,26
+1796949964.625304,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949964.625304,P104,ATF Temperature,F,75.2000
+1796949964.885815,S77,Cruise Control Signal,On/Off,0
+1796949964.885815,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949964.885815,P106,High Clutch Duty,%,0
+1796949964.885815,P17,Battery Voltage,V,12.0800
+1796949964.885815,P239,Global Timing User Adjustment Value,degrees,0
+1796949964.885815,P93,Front Wheel Speed,mph,0
+1796949964.885815,P97,Transfer Duty Ratio,%,5
+1796949964.885815,S78,ABS Signal,On/Off,0
+1796949964.885815,S110,P Range,On/Off,1
+1796949964.885815,P8,Engine Speed,rpm,0
+1796949964.885815,P105,Low Clutch Duty,%,0
+1796949964.885815,S79,Downshift Switch,On/Off,0
+1796949964.885815,S80,Stop Light Switch,On/Off,0
+1796949964.885815,S104,Diagnosis Lamp,On/Off,1
+1796949964.885815,S115,N Range,On/Off,0
+1796949964.885815,S81,Upshift Switch,On/Off,0
+1796949964.885815,S76,Tiptronic Mode Switch,On/Off,0
+1796949964.885815,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949964.885815,P30,Accelerator Pedal Angle,%,0
+1796949964.885815,S89,D Range Signal,On/Off,0
+1796949964.885815,P99,Turbine Revolution Speed,rpm,0
+1796949964.885815,S106,ATF Temperature Lamp,On/Off,1
+1796949964.885815,S90,R Range Signal,On/Off,0
+1796949964.885815,P96,Lock Up Duty Ratio,%,0
+1796949964.885815,P101,Rear Wheel Speed,mph,0
+1796949964.885815,P100,Brake Clutch Duty Ratio,%,0
+1796949964.885815,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949964.885815,P95,Line Pressure Duty Ratio,%,26
+1796949964.885815,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949964.885815,P104,ATF Temperature,F,75.2000
+1796949965.162531,S77,Cruise Control Signal,On/Off,0
+1796949965.162531,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949965.162531,P106,High Clutch Duty,%,0
+1796949965.162531,P17,Battery Voltage,V,12.0800
+1796949965.162531,P239,Global Timing User Adjustment Value,degrees,0
+1796949965.162531,P93,Front Wheel Speed,mph,0
+1796949965.162531,P97,Transfer Duty Ratio,%,5
+1796949965.162531,S78,ABS Signal,On/Off,0
+1796949965.162531,S110,P Range,On/Off,1
+1796949965.162531,P8,Engine Speed,rpm,0
+1796949965.162531,P105,Low Clutch Duty,%,0
+1796949965.162531,S79,Downshift Switch,On/Off,0
+1796949965.162531,S80,Stop Light Switch,On/Off,0
+1796949965.162531,S104,Diagnosis Lamp,On/Off,1
+1796949965.162531,S115,N Range,On/Off,0
+1796949965.162531,S81,Upshift Switch,On/Off,0
+1796949965.162531,S76,Tiptronic Mode Switch,On/Off,0
+1796949965.162531,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949965.162531,P30,Accelerator Pedal Angle,%,0
+1796949965.162531,S89,D Range Signal,On/Off,0
+1796949965.162531,P99,Turbine Revolution Speed,rpm,0
+1796949965.162531,S106,ATF Temperature Lamp,On/Off,1
+1796949965.162531,S90,R Range Signal,On/Off,0
+1796949965.162531,P96,Lock Up Duty Ratio,%,0
+1796949965.162531,P101,Rear Wheel Speed,mph,0
+1796949965.162531,P100,Brake Clutch Duty Ratio,%,0
+1796949965.162531,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949965.162531,P95,Line Pressure Duty Ratio,%,26
+1796949965.162531,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949965.162531,P104,ATF Temperature,F,75.2000
+1796949965.422901,S77,Cruise Control Signal,On/Off,0
+1796949965.422901,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949965.422901,P106,High Clutch Duty,%,0
+1796949965.422901,P17,Battery Voltage,V,12.0800
+1796949965.422901,P239,Global Timing User Adjustment Value,degrees,0
+1796949965.422901,P93,Front Wheel Speed,mph,0
+1796949965.422901,P97,Transfer Duty Ratio,%,5
+1796949965.422901,S78,ABS Signal,On/Off,0
+1796949965.422901,S110,P Range,On/Off,1
+1796949965.422901,P8,Engine Speed,rpm,0
+1796949965.422901,P105,Low Clutch Duty,%,0
+1796949965.422901,S79,Downshift Switch,On/Off,0
+1796949965.422901,S80,Stop Light Switch,On/Off,0
+1796949965.422901,S104,Diagnosis Lamp,On/Off,1
+1796949965.422901,S115,N Range,On/Off,0
+1796949965.422901,S81,Upshift Switch,On/Off,0
+1796949965.422901,S76,Tiptronic Mode Switch,On/Off,0
+1796949965.422901,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949965.422901,P30,Accelerator Pedal Angle,%,0
+1796949965.422901,S89,D Range Signal,On/Off,0
+1796949965.422901,P99,Turbine Revolution Speed,rpm,0
+1796949965.422901,S106,ATF Temperature Lamp,On/Off,1
+1796949965.422901,S90,R Range Signal,On/Off,0
+1796949965.422901,P96,Lock Up Duty Ratio,%,0
+1796949965.422901,P101,Rear Wheel Speed,mph,0
+1796949965.422901,P100,Brake Clutch Duty Ratio,%,0
+1796949965.422901,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949965.422901,P95,Line Pressure Duty Ratio,%,26
+1796949965.422901,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949965.422901,P104,ATF Temperature,F,75.2000
+1796949965.687786,S77,Cruise Control Signal,On/Off,0
+1796949965.687786,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949965.687786,P106,High Clutch Duty,%,0
+1796949965.687786,P17,Battery Voltage,V,12.0800
+1796949965.687786,P239,Global Timing User Adjustment Value,degrees,0
+1796949965.687786,P93,Front Wheel Speed,mph,0
+1796949965.687786,P97,Transfer Duty Ratio,%,5
+1796949965.687786,S78,ABS Signal,On/Off,0
+1796949965.687786,S110,P Range,On/Off,1
+1796949965.687786,P8,Engine Speed,rpm,0
+1796949965.687786,P105,Low Clutch Duty,%,0
+1796949965.687786,S79,Downshift Switch,On/Off,0
+1796949965.687786,S80,Stop Light Switch,On/Off,0
+1796949965.687786,S104,Diagnosis Lamp,On/Off,1
+1796949965.687786,S115,N Range,On/Off,0
+1796949965.687786,S81,Upshift Switch,On/Off,0
+1796949965.687786,S76,Tiptronic Mode Switch,On/Off,0
+1796949965.687786,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949965.687786,P30,Accelerator Pedal Angle,%,0
+1796949965.687786,S89,D Range Signal,On/Off,0
+1796949965.687786,P99,Turbine Revolution Speed,rpm,0
+1796949965.687786,S106,ATF Temperature Lamp,On/Off,1
+1796949965.687786,S90,R Range Signal,On/Off,0
+1796949965.687786,P96,Lock Up Duty Ratio,%,0
+1796949965.687786,P101,Rear Wheel Speed,mph,0
+1796949965.687786,P100,Brake Clutch Duty Ratio,%,0
+1796949965.687786,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949965.687786,P95,Line Pressure Duty Ratio,%,26
+1796949965.687786,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949965.687786,P104,ATF Temperature,F,75.2000
+1796949965.962102,S77,Cruise Control Signal,On/Off,0
+1796949965.962102,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949965.962102,P106,High Clutch Duty,%,0
+1796949965.962102,P17,Battery Voltage,V,12.0800
+1796949965.962102,P239,Global Timing User Adjustment Value,degrees,0
+1796949965.962102,P93,Front Wheel Speed,mph,0
+1796949965.962102,P97,Transfer Duty Ratio,%,5
+1796949965.962102,S78,ABS Signal,On/Off,0
+1796949965.962102,S110,P Range,On/Off,1
+1796949965.962102,P8,Engine Speed,rpm,0
+1796949965.962102,P105,Low Clutch Duty,%,0
+1796949965.962102,S79,Downshift Switch,On/Off,0
+1796949965.962102,S80,Stop Light Switch,On/Off,0
+1796949965.962102,S104,Diagnosis Lamp,On/Off,1
+1796949965.962102,S115,N Range,On/Off,0
+1796949965.962102,S81,Upshift Switch,On/Off,0
+1796949965.962102,S76,Tiptronic Mode Switch,On/Off,0
+1796949965.962102,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949965.962102,P30,Accelerator Pedal Angle,%,0
+1796949965.962102,S89,D Range Signal,On/Off,0
+1796949965.962102,P99,Turbine Revolution Speed,rpm,0
+1796949965.962102,S106,ATF Temperature Lamp,On/Off,1
+1796949965.962102,S90,R Range Signal,On/Off,0
+1796949965.962102,P96,Lock Up Duty Ratio,%,0
+1796949965.962102,P101,Rear Wheel Speed,mph,0
+1796949965.962102,P100,Brake Clutch Duty Ratio,%,0
+1796949965.962102,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949965.962102,P95,Line Pressure Duty Ratio,%,26
+1796949965.962102,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949965.962102,P104,ATF Temperature,F,75.2000
+1796949966.225311,S77,Cruise Control Signal,On/Off,0
+1796949966.225311,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949966.225311,P106,High Clutch Duty,%,0
+1796949966.225311,P17,Battery Voltage,V,12.0800
+1796949966.225311,P239,Global Timing User Adjustment Value,degrees,0
+1796949966.225311,P93,Front Wheel Speed,mph,0
+1796949966.225311,P97,Transfer Duty Ratio,%,5
+1796949966.225311,S78,ABS Signal,On/Off,0
+1796949966.225311,S110,P Range,On/Off,1
+1796949966.225311,P8,Engine Speed,rpm,0
+1796949966.225311,P105,Low Clutch Duty,%,0
+1796949966.225311,S79,Downshift Switch,On/Off,0
+1796949966.225311,S80,Stop Light Switch,On/Off,0
+1796949966.225311,S104,Diagnosis Lamp,On/Off,1
+1796949966.225311,S115,N Range,On/Off,0
+1796949966.225311,S81,Upshift Switch,On/Off,0
+1796949966.225311,S76,Tiptronic Mode Switch,On/Off,0
+1796949966.225311,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949966.225311,P30,Accelerator Pedal Angle,%,0
+1796949966.225311,S89,D Range Signal,On/Off,0
+1796949966.225311,P99,Turbine Revolution Speed,rpm,0
+1796949966.225311,S106,ATF Temperature Lamp,On/Off,1
+1796949966.225311,S90,R Range Signal,On/Off,0
+1796949966.225311,P96,Lock Up Duty Ratio,%,0
+1796949966.225311,P101,Rear Wheel Speed,mph,0
+1796949966.225311,P100,Brake Clutch Duty Ratio,%,0
+1796949966.225311,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949966.225311,P95,Line Pressure Duty Ratio,%,26
+1796949966.225311,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949966.225311,P104,ATF Temperature,F,75.2000
+1796949966.484680,S77,Cruise Control Signal,On/Off,0
+1796949966.484680,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949966.484680,P106,High Clutch Duty,%,0
+1796949966.484680,P17,Battery Voltage,V,12.0800
+1796949966.484680,P239,Global Timing User Adjustment Value,degrees,0
+1796949966.484680,P93,Front Wheel Speed,mph,0
+1796949966.484680,P97,Transfer Duty Ratio,%,5
+1796949966.484680,S78,ABS Signal,On/Off,0
+1796949966.484680,S110,P Range,On/Off,1
+1796949966.484680,P8,Engine Speed,rpm,0
+1796949966.484680,P105,Low Clutch Duty,%,0
+1796949966.484680,S79,Downshift Switch,On/Off,0
+1796949966.484680,S80,Stop Light Switch,On/Off,0
+1796949966.484680,S104,Diagnosis Lamp,On/Off,1
+1796949966.484680,S115,N Range,On/Off,0
+1796949966.484680,S81,Upshift Switch,On/Off,0
+1796949966.484680,S76,Tiptronic Mode Switch,On/Off,0
+1796949966.484680,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949966.484680,P30,Accelerator Pedal Angle,%,0
+1796949966.484680,S89,D Range Signal,On/Off,0
+1796949966.484680,P99,Turbine Revolution Speed,rpm,0
+1796949966.484680,S106,ATF Temperature Lamp,On/Off,1
+1796949966.484680,S90,R Range Signal,On/Off,0
+1796949966.484680,P96,Lock Up Duty Ratio,%,0
+1796949966.484680,P101,Rear Wheel Speed,mph,0
+1796949966.484680,P100,Brake Clutch Duty Ratio,%,0
+1796949966.484680,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949966.484680,P95,Line Pressure Duty Ratio,%,26.5000
+1796949966.484680,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949966.484680,P104,ATF Temperature,F,75.2000
+1796949966.763441,S77,Cruise Control Signal,On/Off,0
+1796949966.763441,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949966.763441,P106,High Clutch Duty,%,0
+1796949966.763441,P17,Battery Voltage,V,12.0800
+1796949966.763441,P239,Global Timing User Adjustment Value,degrees,0
+1796949966.763441,P93,Front Wheel Speed,mph,0
+1796949966.763441,P97,Transfer Duty Ratio,%,5
+1796949966.763441,S78,ABS Signal,On/Off,0
+1796949966.763441,S110,P Range,On/Off,1
+1796949966.763441,P8,Engine Speed,rpm,0
+1796949966.763441,P105,Low Clutch Duty,%,0
+1796949966.763441,S79,Downshift Switch,On/Off,0
+1796949966.763441,S80,Stop Light Switch,On/Off,0
+1796949966.763441,S104,Diagnosis Lamp,On/Off,1
+1796949966.763441,S115,N Range,On/Off,0
+1796949966.763441,S81,Upshift Switch,On/Off,0
+1796949966.763441,S76,Tiptronic Mode Switch,On/Off,0
+1796949966.763441,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949966.763441,P30,Accelerator Pedal Angle,%,0
+1796949966.763441,S89,D Range Signal,On/Off,0
+1796949966.763441,P99,Turbine Revolution Speed,rpm,0
+1796949966.763441,S106,ATF Temperature Lamp,On/Off,1
+1796949966.763441,S90,R Range Signal,On/Off,0
+1796949966.763441,P96,Lock Up Duty Ratio,%,0
+1796949966.763441,P101,Rear Wheel Speed,mph,0
+1796949966.763441,P100,Brake Clutch Duty Ratio,%,0
+1796949966.763441,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949966.763441,P95,Line Pressure Duty Ratio,%,26.5000
+1796949966.763441,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949966.763441,P104,ATF Temperature,F,75.2000
+1796949967.025886,S77,Cruise Control Signal,On/Off,0
+1796949967.025886,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949967.025886,P106,High Clutch Duty,%,0
+1796949967.025886,P17,Battery Voltage,V,12.0800
+1796949967.025886,P239,Global Timing User Adjustment Value,degrees,0
+1796949967.025886,P93,Front Wheel Speed,mph,0
+1796949967.025886,P97,Transfer Duty Ratio,%,5
+1796949967.025886,S78,ABS Signal,On/Off,0
+1796949967.025886,S110,P Range,On/Off,1
+1796949967.025886,P8,Engine Speed,rpm,0
+1796949967.025886,P105,Low Clutch Duty,%,0
+1796949967.025886,S79,Downshift Switch,On/Off,0
+1796949967.025886,S80,Stop Light Switch,On/Off,0
+1796949967.025886,S104,Diagnosis Lamp,On/Off,1
+1796949967.025886,S115,N Range,On/Off,0
+1796949967.025886,S81,Upshift Switch,On/Off,0
+1796949967.025886,S76,Tiptronic Mode Switch,On/Off,0
+1796949967.025886,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949967.025886,P30,Accelerator Pedal Angle,%,0
+1796949967.025886,S89,D Range Signal,On/Off,0
+1796949967.025886,P99,Turbine Revolution Speed,rpm,0
+1796949967.025886,S106,ATF Temperature Lamp,On/Off,1
+1796949967.025886,S90,R Range Signal,On/Off,0
+1796949967.025886,P96,Lock Up Duty Ratio,%,0
+1796949967.025886,P101,Rear Wheel Speed,mph,0
+1796949967.025886,P100,Brake Clutch Duty Ratio,%,0
+1796949967.025886,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949967.025886,P95,Line Pressure Duty Ratio,%,26.5000
+1796949967.025886,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949967.025886,P104,ATF Temperature,F,75.2000
+1796949967.285933,S77,Cruise Control Signal,On/Off,0
+1796949967.285933,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949967.285933,P106,High Clutch Duty,%,0
+1796949967.285933,P17,Battery Voltage,V,12.0800
+1796949967.285933,P239,Global Timing User Adjustment Value,degrees,0
+1796949967.285933,P93,Front Wheel Speed,mph,0
+1796949967.285933,P97,Transfer Duty Ratio,%,5
+1796949967.285933,S78,ABS Signal,On/Off,0
+1796949967.285933,S110,P Range,On/Off,1
+1796949967.285933,P8,Engine Speed,rpm,0
+1796949967.285933,P105,Low Clutch Duty,%,0
+1796949967.285933,S79,Downshift Switch,On/Off,0
+1796949967.285933,S80,Stop Light Switch,On/Off,0
+1796949967.285933,S104,Diagnosis Lamp,On/Off,1
+1796949967.285933,S115,N Range,On/Off,0
+1796949967.285933,S81,Upshift Switch,On/Off,0
+1796949967.285933,S76,Tiptronic Mode Switch,On/Off,0
+1796949967.285933,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949967.285933,P30,Accelerator Pedal Angle,%,0
+1796949967.285933,S89,D Range Signal,On/Off,0
+1796949967.285933,P99,Turbine Revolution Speed,rpm,0
+1796949967.285933,S106,ATF Temperature Lamp,On/Off,1
+1796949967.285933,S90,R Range Signal,On/Off,0
+1796949967.285933,P96,Lock Up Duty Ratio,%,0
+1796949967.285933,P101,Rear Wheel Speed,mph,0
+1796949967.285933,P100,Brake Clutch Duty Ratio,%,0
+1796949967.285933,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949967.285933,P95,Line Pressure Duty Ratio,%,26.5000
+1796949967.285933,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949967.285933,P104,ATF Temperature,F,75.2000
+1796949967.564403,S77,Cruise Control Signal,On/Off,0
+1796949967.564403,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949967.564403,P106,High Clutch Duty,%,0
+1796949967.564403,P17,Battery Voltage,V,12.0800
+1796949967.564403,P239,Global Timing User Adjustment Value,degrees,0
+1796949967.564403,P93,Front Wheel Speed,mph,0
+1796949967.564403,P97,Transfer Duty Ratio,%,5
+1796949967.564403,S78,ABS Signal,On/Off,0
+1796949967.564403,S110,P Range,On/Off,1
+1796949967.564403,P8,Engine Speed,rpm,0
+1796949967.564403,P105,Low Clutch Duty,%,0
+1796949967.564403,S79,Downshift Switch,On/Off,0
+1796949967.564403,S80,Stop Light Switch,On/Off,0
+1796949967.564403,S104,Diagnosis Lamp,On/Off,1
+1796949967.564403,S115,N Range,On/Off,0
+1796949967.564403,S81,Upshift Switch,On/Off,0
+1796949967.564403,S76,Tiptronic Mode Switch,On/Off,0
+1796949967.564403,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949967.564403,P30,Accelerator Pedal Angle,%,0
+1796949967.564403,S89,D Range Signal,On/Off,0
+1796949967.564403,P99,Turbine Revolution Speed,rpm,0
+1796949967.564403,S106,ATF Temperature Lamp,On/Off,1
+1796949967.564403,S90,R Range Signal,On/Off,0
+1796949967.564403,P96,Lock Up Duty Ratio,%,0
+1796949967.564403,P101,Rear Wheel Speed,mph,0
+1796949967.564403,P100,Brake Clutch Duty Ratio,%,0
+1796949967.564403,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949967.564403,P95,Line Pressure Duty Ratio,%,26.5000
+1796949967.564403,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949967.564403,P104,ATF Temperature,F,75.2000
+1796949967.825999,S77,Cruise Control Signal,On/Off,0
+1796949967.825999,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949967.825999,P106,High Clutch Duty,%,0
+1796949967.825999,P17,Battery Voltage,V,12.0800
+1796949967.825999,P239,Global Timing User Adjustment Value,degrees,0
+1796949967.825999,P93,Front Wheel Speed,mph,0
+1796949967.825999,P97,Transfer Duty Ratio,%,5
+1796949967.825999,S78,ABS Signal,On/Off,0
+1796949967.825999,S110,P Range,On/Off,1
+1796949967.825999,P8,Engine Speed,rpm,0
+1796949967.825999,P105,Low Clutch Duty,%,0
+1796949967.825999,S79,Downshift Switch,On/Off,0
+1796949967.825999,S80,Stop Light Switch,On/Off,0
+1796949967.825999,S104,Diagnosis Lamp,On/Off,1
+1796949967.825999,S115,N Range,On/Off,0
+1796949967.825999,S81,Upshift Switch,On/Off,0
+1796949967.825999,S76,Tiptronic Mode Switch,On/Off,0
+1796949967.825999,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949967.825999,P30,Accelerator Pedal Angle,%,0
+1796949967.825999,S89,D Range Signal,On/Off,0
+1796949967.825999,P99,Turbine Revolution Speed,rpm,0
+1796949967.825999,S106,ATF Temperature Lamp,On/Off,1
+1796949967.825999,S90,R Range Signal,On/Off,0
+1796949967.825999,P96,Lock Up Duty Ratio,%,0
+1796949967.825999,P101,Rear Wheel Speed,mph,0
+1796949967.825999,P100,Brake Clutch Duty Ratio,%,0
+1796949967.825999,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949967.825999,P95,Line Pressure Duty Ratio,%,26.5000
+1796949967.825999,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949967.825999,P104,ATF Temperature,F,75.2000
+1796949968.085834,S77,Cruise Control Signal,On/Off,0
+1796949968.085834,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949968.085834,P106,High Clutch Duty,%,0
+1796949968.085834,P17,Battery Voltage,V,12.0800
+1796949968.085834,P239,Global Timing User Adjustment Value,degrees,0
+1796949968.085834,P93,Front Wheel Speed,mph,0
+1796949968.085834,P97,Transfer Duty Ratio,%,5
+1796949968.085834,S78,ABS Signal,On/Off,0
+1796949968.085834,S110,P Range,On/Off,1
+1796949968.085834,P8,Engine Speed,rpm,0
+1796949968.085834,P105,Low Clutch Duty,%,0
+1796949968.085834,S79,Downshift Switch,On/Off,0
+1796949968.085834,S80,Stop Light Switch,On/Off,0
+1796949968.085834,S104,Diagnosis Lamp,On/Off,1
+1796949968.085834,S115,N Range,On/Off,0
+1796949968.085834,S81,Upshift Switch,On/Off,0
+1796949968.085834,S76,Tiptronic Mode Switch,On/Off,0
+1796949968.085834,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949968.085834,P30,Accelerator Pedal Angle,%,0
+1796949968.085834,S89,D Range Signal,On/Off,0
+1796949968.085834,P99,Turbine Revolution Speed,rpm,0
+1796949968.085834,S106,ATF Temperature Lamp,On/Off,1
+1796949968.085834,S90,R Range Signal,On/Off,0
+1796949968.085834,P96,Lock Up Duty Ratio,%,0
+1796949968.085834,P101,Rear Wheel Speed,mph,0
+1796949968.085834,P100,Brake Clutch Duty Ratio,%,0
+1796949968.085834,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949968.085834,P95,Line Pressure Duty Ratio,%,26.5000
+1796949968.085834,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949968.085834,P104,ATF Temperature,F,75.2000
+1796949968.363059,S77,Cruise Control Signal,On/Off,0
+1796949968.363059,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949968.363059,P106,High Clutch Duty,%,0
+1796949968.363059,P17,Battery Voltage,V,12.0800
+1796949968.363059,P239,Global Timing User Adjustment Value,degrees,0
+1796949968.363059,P93,Front Wheel Speed,mph,0
+1796949968.363059,P97,Transfer Duty Ratio,%,5
+1796949968.363059,S78,ABS Signal,On/Off,0
+1796949968.363059,S110,P Range,On/Off,1
+1796949968.363059,P8,Engine Speed,rpm,0
+1796949968.363059,P105,Low Clutch Duty,%,0
+1796949968.363059,S79,Downshift Switch,On/Off,0
+1796949968.363059,S80,Stop Light Switch,On/Off,0
+1796949968.363059,S104,Diagnosis Lamp,On/Off,1
+1796949968.363059,S115,N Range,On/Off,0
+1796949968.363059,S81,Upshift Switch,On/Off,0
+1796949968.363059,S76,Tiptronic Mode Switch,On/Off,0
+1796949968.363059,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949968.363059,P30,Accelerator Pedal Angle,%,0
+1796949968.363059,S89,D Range Signal,On/Off,0
+1796949968.363059,P99,Turbine Revolution Speed,rpm,0
+1796949968.363059,S106,ATF Temperature Lamp,On/Off,1
+1796949968.363059,S90,R Range Signal,On/Off,0
+1796949968.363059,P96,Lock Up Duty Ratio,%,0
+1796949968.363059,P101,Rear Wheel Speed,mph,0
+1796949968.363059,P100,Brake Clutch Duty Ratio,%,0
+1796949968.363059,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949968.363059,P95,Line Pressure Duty Ratio,%,26.5000
+1796949968.363059,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949968.363059,P104,ATF Temperature,F,75.2000
+1796949968.623810,S77,Cruise Control Signal,On/Off,0
+1796949968.623810,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949968.623810,P106,High Clutch Duty,%,0
+1796949968.623810,P17,Battery Voltage,V,12.0800
+1796949968.623810,P239,Global Timing User Adjustment Value,degrees,0
+1796949968.623810,P93,Front Wheel Speed,mph,0
+1796949968.623810,P97,Transfer Duty Ratio,%,5
+1796949968.623810,S78,ABS Signal,On/Off,0
+1796949968.623810,S110,P Range,On/Off,1
+1796949968.623810,P8,Engine Speed,rpm,0
+1796949968.623810,P105,Low Clutch Duty,%,0
+1796949968.623810,S79,Downshift Switch,On/Off,0
+1796949968.623810,S80,Stop Light Switch,On/Off,0
+1796949968.623810,S104,Diagnosis Lamp,On/Off,1
+1796949968.623810,S115,N Range,On/Off,0
+1796949968.623810,S81,Upshift Switch,On/Off,0
+1796949968.623810,S76,Tiptronic Mode Switch,On/Off,0
+1796949968.623810,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949968.623810,P30,Accelerator Pedal Angle,%,0
+1796949968.623810,S89,D Range Signal,On/Off,0
+1796949968.623810,P99,Turbine Revolution Speed,rpm,0
+1796949968.623810,S106,ATF Temperature Lamp,On/Off,1
+1796949968.623810,S90,R Range Signal,On/Off,0
+1796949968.623810,P96,Lock Up Duty Ratio,%,0
+1796949968.623810,P101,Rear Wheel Speed,mph,0
+1796949968.623810,P100,Brake Clutch Duty Ratio,%,0
+1796949968.623810,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949968.623810,P95,Line Pressure Duty Ratio,%,26.5000
+1796949968.623810,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949968.623810,P104,ATF Temperature,F,75.2000
+1796949968.900053,S77,Cruise Control Signal,On/Off,0
+1796949968.900053,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949968.900053,P106,High Clutch Duty,%,0
+1796949968.900053,P17,Battery Voltage,V,12.0800
+1796949968.900053,P239,Global Timing User Adjustment Value,degrees,0
+1796949968.900053,P93,Front Wheel Speed,mph,0
+1796949968.900053,P97,Transfer Duty Ratio,%,5
+1796949968.900053,S78,ABS Signal,On/Off,0
+1796949968.900053,S110,P Range,On/Off,1
+1796949968.900053,P8,Engine Speed,rpm,0
+1796949968.900053,P105,Low Clutch Duty,%,0
+1796949968.900053,S79,Downshift Switch,On/Off,0
+1796949968.900053,S80,Stop Light Switch,On/Off,0
+1796949968.900053,S104,Diagnosis Lamp,On/Off,1
+1796949968.900053,S115,N Range,On/Off,0
+1796949968.900053,S81,Upshift Switch,On/Off,0
+1796949968.900053,S76,Tiptronic Mode Switch,On/Off,0
+1796949968.900053,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949968.900053,P30,Accelerator Pedal Angle,%,0
+1796949968.900053,S89,D Range Signal,On/Off,0
+1796949968.900053,P99,Turbine Revolution Speed,rpm,0
+1796949968.900053,S106,ATF Temperature Lamp,On/Off,1
+1796949968.900053,S90,R Range Signal,On/Off,0
+1796949968.900053,P96,Lock Up Duty Ratio,%,0
+1796949968.900053,P101,Rear Wheel Speed,mph,0
+1796949968.900053,P100,Brake Clutch Duty Ratio,%,0
+1796949968.900053,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949968.900053,P95,Line Pressure Duty Ratio,%,26.5000
+1796949968.900053,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949968.900053,P104,ATF Temperature,F,75.2000
+1796949969.159553,S77,Cruise Control Signal,On/Off,0
+1796949969.159553,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949969.159553,P106,High Clutch Duty,%,0
+1796949969.159553,P17,Battery Voltage,V,12.0800
+1796949969.159553,P239,Global Timing User Adjustment Value,degrees,0
+1796949969.159553,P93,Front Wheel Speed,mph,0
+1796949969.159553,P97,Transfer Duty Ratio,%,5
+1796949969.159553,S78,ABS Signal,On/Off,0
+1796949969.159553,S110,P Range,On/Off,1
+1796949969.159553,P8,Engine Speed,rpm,0
+1796949969.159553,P105,Low Clutch Duty,%,0
+1796949969.159553,S79,Downshift Switch,On/Off,0
+1796949969.159553,S80,Stop Light Switch,On/Off,0
+1796949969.159553,S104,Diagnosis Lamp,On/Off,1
+1796949969.159553,S115,N Range,On/Off,0
+1796949969.159553,S81,Upshift Switch,On/Off,0
+1796949969.159553,S76,Tiptronic Mode Switch,On/Off,0
+1796949969.159553,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949969.159553,P30,Accelerator Pedal Angle,%,0
+1796949969.159553,S89,D Range Signal,On/Off,0
+1796949969.159553,P99,Turbine Revolution Speed,rpm,0
+1796949969.159553,S106,ATF Temperature Lamp,On/Off,1
+1796949969.159553,S90,R Range Signal,On/Off,0
+1796949969.159553,P96,Lock Up Duty Ratio,%,0
+1796949969.159553,P101,Rear Wheel Speed,mph,0
+1796949969.159553,P100,Brake Clutch Duty Ratio,%,0
+1796949969.159553,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949969.159553,P95,Line Pressure Duty Ratio,%,26.5000
+1796949969.159553,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949969.159553,P104,ATF Temperature,F,75.2000
+1796949969.435445,S77,Cruise Control Signal,On/Off,0
+1796949969.435445,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949969.435445,P106,High Clutch Duty,%,0
+1796949969.435445,P17,Battery Voltage,V,12.0800
+1796949969.435445,P239,Global Timing User Adjustment Value,degrees,0
+1796949969.435445,P93,Front Wheel Speed,mph,0
+1796949969.435445,P97,Transfer Duty Ratio,%,5
+1796949969.435445,S78,ABS Signal,On/Off,0
+1796949969.435445,S110,P Range,On/Off,1
+1796949969.435445,P8,Engine Speed,rpm,0
+1796949969.435445,P105,Low Clutch Duty,%,0
+1796949969.435445,S79,Downshift Switch,On/Off,0
+1796949969.435445,S80,Stop Light Switch,On/Off,0
+1796949969.435445,S104,Diagnosis Lamp,On/Off,1
+1796949969.435445,S115,N Range,On/Off,0
+1796949969.435445,S81,Upshift Switch,On/Off,0
+1796949969.435445,S76,Tiptronic Mode Switch,On/Off,0
+1796949969.435445,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949969.435445,P30,Accelerator Pedal Angle,%,0
+1796949969.435445,S89,D Range Signal,On/Off,0
+1796949969.435445,P99,Turbine Revolution Speed,rpm,0
+1796949969.435445,S106,ATF Temperature Lamp,On/Off,1
+1796949969.435445,S90,R Range Signal,On/Off,0
+1796949969.435445,P96,Lock Up Duty Ratio,%,0
+1796949969.435445,P101,Rear Wheel Speed,mph,0
+1796949969.435445,P100,Brake Clutch Duty Ratio,%,0
+1796949969.435445,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949969.435445,P95,Line Pressure Duty Ratio,%,26.5000
+1796949969.435445,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949969.435445,P104,ATF Temperature,F,75.2000
+1796949969.697832,S77,Cruise Control Signal,On/Off,0
+1796949969.697832,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949969.697832,P106,High Clutch Duty,%,0
+1796949969.697832,P17,Battery Voltage,V,12.0800
+1796949969.697832,P239,Global Timing User Adjustment Value,degrees,0
+1796949969.697832,P93,Front Wheel Speed,mph,0
+1796949969.697832,P97,Transfer Duty Ratio,%,5
+1796949969.697832,S78,ABS Signal,On/Off,0
+1796949969.697832,S110,P Range,On/Off,1
+1796949969.697832,P8,Engine Speed,rpm,0
+1796949969.697832,P105,Low Clutch Duty,%,0
+1796949969.697832,S79,Downshift Switch,On/Off,0
+1796949969.697832,S80,Stop Light Switch,On/Off,0
+1796949969.697832,S104,Diagnosis Lamp,On/Off,1
+1796949969.697832,S115,N Range,On/Off,0
+1796949969.697832,S81,Upshift Switch,On/Off,0
+1796949969.697832,S76,Tiptronic Mode Switch,On/Off,0
+1796949969.697832,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949969.697832,P30,Accelerator Pedal Angle,%,0
+1796949969.697832,S89,D Range Signal,On/Off,0
+1796949969.697832,P99,Turbine Revolution Speed,rpm,0
+1796949969.697832,S106,ATF Temperature Lamp,On/Off,1
+1796949969.697832,S90,R Range Signal,On/Off,0
+1796949969.697832,P96,Lock Up Duty Ratio,%,0
+1796949969.697832,P101,Rear Wheel Speed,mph,0
+1796949969.697832,P100,Brake Clutch Duty Ratio,%,0
+1796949969.697832,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949969.697832,P95,Line Pressure Duty Ratio,%,26.5000
+1796949969.697832,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949969.697832,P104,ATF Temperature,F,75.2000
+1796949969.958413,S77,Cruise Control Signal,On/Off,0
+1796949969.958413,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949969.958413,P106,High Clutch Duty,%,0
+1796949969.958413,P17,Battery Voltage,V,12.0800
+1796949969.958413,P239,Global Timing User Adjustment Value,degrees,0
+1796949969.958413,P93,Front Wheel Speed,mph,0
+1796949969.958413,P97,Transfer Duty Ratio,%,5
+1796949969.958413,S78,ABS Signal,On/Off,0
+1796949969.958413,S110,P Range,On/Off,1
+1796949969.958413,P8,Engine Speed,rpm,0
+1796949969.958413,P105,Low Clutch Duty,%,0
+1796949969.958413,S79,Downshift Switch,On/Off,0
+1796949969.958413,S80,Stop Light Switch,On/Off,0
+1796949969.958413,S104,Diagnosis Lamp,On/Off,1
+1796949969.958413,S115,N Range,On/Off,0
+1796949969.958413,S81,Upshift Switch,On/Off,0
+1796949969.958413,S76,Tiptronic Mode Switch,On/Off,0
+1796949969.958413,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949969.958413,P30,Accelerator Pedal Angle,%,0
+1796949969.958413,S89,D Range Signal,On/Off,0
+1796949969.958413,P99,Turbine Revolution Speed,rpm,0
+1796949969.958413,S106,ATF Temperature Lamp,On/Off,1
+1796949969.958413,S90,R Range Signal,On/Off,0
+1796949969.958413,P96,Lock Up Duty Ratio,%,0
+1796949969.958413,P101,Rear Wheel Speed,mph,0
+1796949969.958413,P100,Brake Clutch Duty Ratio,%,0
+1796949969.958413,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949969.958413,P95,Line Pressure Duty Ratio,%,26.5000
+1796949969.958413,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949969.958413,P104,ATF Temperature,F,75.2000
+1796949970.235446,S77,Cruise Control Signal,On/Off,0
+1796949970.235446,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949970.235446,P106,High Clutch Duty,%,0
+1796949970.235446,P17,Battery Voltage,V,12.0800
+1796949970.235446,P239,Global Timing User Adjustment Value,degrees,0
+1796949970.235446,P93,Front Wheel Speed,mph,0
+1796949970.235446,P97,Transfer Duty Ratio,%,5
+1796949970.235446,S78,ABS Signal,On/Off,0
+1796949970.235446,S110,P Range,On/Off,1
+1796949970.235446,P8,Engine Speed,rpm,0
+1796949970.235446,P105,Low Clutch Duty,%,0
+1796949970.235446,S79,Downshift Switch,On/Off,0
+1796949970.235446,S80,Stop Light Switch,On/Off,0
+1796949970.235446,S104,Diagnosis Lamp,On/Off,1
+1796949970.235446,S115,N Range,On/Off,0
+1796949970.235446,S81,Upshift Switch,On/Off,0
+1796949970.235446,S76,Tiptronic Mode Switch,On/Off,0
+1796949970.235446,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949970.235446,P30,Accelerator Pedal Angle,%,0
+1796949970.235446,S89,D Range Signal,On/Off,0
+1796949970.235446,P99,Turbine Revolution Speed,rpm,0
+1796949970.235446,S106,ATF Temperature Lamp,On/Off,1
+1796949970.235446,S90,R Range Signal,On/Off,0
+1796949970.235446,P96,Lock Up Duty Ratio,%,0
+1796949970.235446,P101,Rear Wheel Speed,mph,0
+1796949970.235446,P100,Brake Clutch Duty Ratio,%,0
+1796949970.235446,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949970.235446,P95,Line Pressure Duty Ratio,%,26.5000
+1796949970.235446,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949970.235446,P104,ATF Temperature,F,75.2000
+1796949970.494294,S77,Cruise Control Signal,On/Off,0
+1796949970.494294,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949970.494294,P106,High Clutch Duty,%,0
+1796949970.494294,P17,Battery Voltage,V,12.0800
+1796949970.494294,P239,Global Timing User Adjustment Value,degrees,0
+1796949970.494294,P93,Front Wheel Speed,mph,0
+1796949970.494294,P97,Transfer Duty Ratio,%,5
+1796949970.494294,S78,ABS Signal,On/Off,0
+1796949970.494294,S110,P Range,On/Off,1
+1796949970.494294,P8,Engine Speed,rpm,0
+1796949970.494294,P105,Low Clutch Duty,%,0
+1796949970.494294,S79,Downshift Switch,On/Off,0
+1796949970.494294,S80,Stop Light Switch,On/Off,0
+1796949970.494294,S104,Diagnosis Lamp,On/Off,1
+1796949970.494294,S115,N Range,On/Off,0
+1796949970.494294,S81,Upshift Switch,On/Off,0
+1796949970.494294,S76,Tiptronic Mode Switch,On/Off,0
+1796949970.494294,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949970.494294,P30,Accelerator Pedal Angle,%,0
+1796949970.494294,S89,D Range Signal,On/Off,0
+1796949970.494294,P99,Turbine Revolution Speed,rpm,0
+1796949970.494294,S106,ATF Temperature Lamp,On/Off,1
+1796949970.494294,S90,R Range Signal,On/Off,0
+1796949970.494294,P96,Lock Up Duty Ratio,%,0
+1796949970.494294,P101,Rear Wheel Speed,mph,0
+1796949970.494294,P100,Brake Clutch Duty Ratio,%,0
+1796949970.494294,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949970.494294,P95,Line Pressure Duty Ratio,%,26.5000
+1796949970.494294,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949970.494294,P104,ATF Temperature,F,75.2000
+1796949970.757113,S77,Cruise Control Signal,On/Off,0
+1796949970.757113,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949970.757113,P106,High Clutch Duty,%,0
+1796949970.757113,P17,Battery Voltage,V,12.0800
+1796949970.757113,P239,Global Timing User Adjustment Value,degrees,0
+1796949970.757113,P93,Front Wheel Speed,mph,0
+1796949970.757113,P97,Transfer Duty Ratio,%,5
+1796949970.757113,S78,ABS Signal,On/Off,0
+1796949970.757113,S110,P Range,On/Off,1
+1796949970.757113,P8,Engine Speed,rpm,0
+1796949970.757113,P105,Low Clutch Duty,%,0
+1796949970.757113,S79,Downshift Switch,On/Off,0
+1796949970.757113,S80,Stop Light Switch,On/Off,0
+1796949970.757113,S104,Diagnosis Lamp,On/Off,1
+1796949970.757113,S115,N Range,On/Off,0
+1796949970.757113,S81,Upshift Switch,On/Off,0
+1796949970.757113,S76,Tiptronic Mode Switch,On/Off,0
+1796949970.757113,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949970.757113,P30,Accelerator Pedal Angle,%,0
+1796949970.757113,S89,D Range Signal,On/Off,0
+1796949970.757113,P99,Turbine Revolution Speed,rpm,0
+1796949970.757113,S106,ATF Temperature Lamp,On/Off,1
+1796949970.757113,S90,R Range Signal,On/Off,0
+1796949970.757113,P96,Lock Up Duty Ratio,%,0
+1796949970.757113,P101,Rear Wheel Speed,mph,0
+1796949970.757113,P100,Brake Clutch Duty Ratio,%,0
+1796949970.757113,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949970.757113,P95,Line Pressure Duty Ratio,%,26.5000
+1796949970.757113,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949970.757113,P104,ATF Temperature,F,75.2000
+1796949971.032817,S77,Cruise Control Signal,On/Off,0
+1796949971.032817,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949971.032817,P106,High Clutch Duty,%,0
+1796949971.032817,P17,Battery Voltage,V,12.0800
+1796949971.032817,P239,Global Timing User Adjustment Value,degrees,0
+1796949971.032817,P93,Front Wheel Speed,mph,0
+1796949971.032817,P97,Transfer Duty Ratio,%,5
+1796949971.032817,S78,ABS Signal,On/Off,0
+1796949971.032817,S110,P Range,On/Off,1
+1796949971.032817,P8,Engine Speed,rpm,0
+1796949971.032817,P105,Low Clutch Duty,%,0
+1796949971.032817,S79,Downshift Switch,On/Off,0
+1796949971.032817,S80,Stop Light Switch,On/Off,0
+1796949971.032817,S104,Diagnosis Lamp,On/Off,1
+1796949971.032817,S115,N Range,On/Off,0
+1796949971.032817,S81,Upshift Switch,On/Off,0
+1796949971.032817,S76,Tiptronic Mode Switch,On/Off,0
+1796949971.032817,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949971.032817,P30,Accelerator Pedal Angle,%,0
+1796949971.032817,S89,D Range Signal,On/Off,0
+1796949971.032817,P99,Turbine Revolution Speed,rpm,0
+1796949971.032817,S106,ATF Temperature Lamp,On/Off,1
+1796949971.032817,S90,R Range Signal,On/Off,0
+1796949971.032817,P96,Lock Up Duty Ratio,%,0
+1796949971.032817,P101,Rear Wheel Speed,mph,0
+1796949971.032817,P100,Brake Clutch Duty Ratio,%,0
+1796949971.032817,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949971.032817,P95,Line Pressure Duty Ratio,%,26.5000
+1796949971.032817,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949971.032817,P104,ATF Temperature,F,75.2000
+1796949971.294141,S77,Cruise Control Signal,On/Off,0
+1796949971.294141,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949971.294141,P106,High Clutch Duty,%,0
+1796949971.294141,P17,Battery Voltage,V,12.0800
+1796949971.294141,P239,Global Timing User Adjustment Value,degrees,0
+1796949971.294141,P93,Front Wheel Speed,mph,0
+1796949971.294141,P97,Transfer Duty Ratio,%,5
+1796949971.294141,S78,ABS Signal,On/Off,0
+1796949971.294141,S110,P Range,On/Off,1
+1796949971.294141,P8,Engine Speed,rpm,0
+1796949971.294141,P105,Low Clutch Duty,%,0
+1796949971.294141,S79,Downshift Switch,On/Off,0
+1796949971.294141,S80,Stop Light Switch,On/Off,0
+1796949971.294141,S104,Diagnosis Lamp,On/Off,1
+1796949971.294141,S115,N Range,On/Off,0
+1796949971.294141,S81,Upshift Switch,On/Off,0
+1796949971.294141,S76,Tiptronic Mode Switch,On/Off,0
+1796949971.294141,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949971.294141,P30,Accelerator Pedal Angle,%,0
+1796949971.294141,S89,D Range Signal,On/Off,0
+1796949971.294141,P99,Turbine Revolution Speed,rpm,0
+1796949971.294141,S106,ATF Temperature Lamp,On/Off,1
+1796949971.294141,S90,R Range Signal,On/Off,0
+1796949971.294141,P96,Lock Up Duty Ratio,%,0
+1796949971.294141,P101,Rear Wheel Speed,mph,0
+1796949971.294141,P100,Brake Clutch Duty Ratio,%,0
+1796949971.294141,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949971.294141,P95,Line Pressure Duty Ratio,%,26.5000
+1796949971.294141,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949971.294141,P104,ATF Temperature,F,75.2000
+1796949971.571414,S77,Cruise Control Signal,On/Off,0
+1796949971.571414,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949971.571414,P106,High Clutch Duty,%,0
+1796949971.571414,P17,Battery Voltage,V,12.0800
+1796949971.571414,P239,Global Timing User Adjustment Value,degrees,0
+1796949971.571414,P93,Front Wheel Speed,mph,0
+1796949971.571414,P97,Transfer Duty Ratio,%,5
+1796949971.571414,S78,ABS Signal,On/Off,0
+1796949971.571414,S110,P Range,On/Off,1
+1796949971.571414,P8,Engine Speed,rpm,0
+1796949971.571414,P105,Low Clutch Duty,%,0
+1796949971.571414,S79,Downshift Switch,On/Off,0
+1796949971.571414,S80,Stop Light Switch,On/Off,0
+1796949971.571414,S104,Diagnosis Lamp,On/Off,1
+1796949971.571414,S115,N Range,On/Off,0
+1796949971.571414,S81,Upshift Switch,On/Off,0
+1796949971.571414,S76,Tiptronic Mode Switch,On/Off,0
+1796949971.571414,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949971.571414,P30,Accelerator Pedal Angle,%,0
+1796949971.571414,S89,D Range Signal,On/Off,0
+1796949971.571414,P99,Turbine Revolution Speed,rpm,0
+1796949971.571414,S106,ATF Temperature Lamp,On/Off,1
+1796949971.571414,S90,R Range Signal,On/Off,0
+1796949971.571414,P96,Lock Up Duty Ratio,%,0
+1796949971.571414,P101,Rear Wheel Speed,mph,0
+1796949971.571414,P100,Brake Clutch Duty Ratio,%,0
+1796949971.571414,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949971.571414,P95,Line Pressure Duty Ratio,%,26.5000
+1796949971.571414,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949971.571414,P104,ATF Temperature,F,75.2000
+1796949971.833938,S77,Cruise Control Signal,On/Off,0
+1796949971.833938,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949971.833938,P106,High Clutch Duty,%,0
+1796949971.833938,P17,Battery Voltage,V,12.0800
+1796949971.833938,P239,Global Timing User Adjustment Value,degrees,0
+1796949971.833938,P93,Front Wheel Speed,mph,0
+1796949971.833938,P97,Transfer Duty Ratio,%,5
+1796949971.833938,S78,ABS Signal,On/Off,0
+1796949971.833938,S110,P Range,On/Off,1
+1796949971.833938,P8,Engine Speed,rpm,0
+1796949971.833938,P105,Low Clutch Duty,%,0
+1796949971.833938,S79,Downshift Switch,On/Off,0
+1796949971.833938,S80,Stop Light Switch,On/Off,0
+1796949971.833938,S104,Diagnosis Lamp,On/Off,1
+1796949971.833938,S115,N Range,On/Off,0
+1796949971.833938,S81,Upshift Switch,On/Off,0
+1796949971.833938,S76,Tiptronic Mode Switch,On/Off,0
+1796949971.833938,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949971.833938,P30,Accelerator Pedal Angle,%,0
+1796949971.833938,S89,D Range Signal,On/Off,0
+1796949971.833938,P99,Turbine Revolution Speed,rpm,0
+1796949971.833938,S106,ATF Temperature Lamp,On/Off,1
+1796949971.833938,S90,R Range Signal,On/Off,0
+1796949971.833938,P96,Lock Up Duty Ratio,%,0
+1796949971.833938,P101,Rear Wheel Speed,mph,0
+1796949971.833938,P100,Brake Clutch Duty Ratio,%,0
+1796949971.833938,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949971.833938,P95,Line Pressure Duty Ratio,%,26.5000
+1796949971.833938,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949971.833938,P104,ATF Temperature,F,75.2000
+1796949972.094403,S77,Cruise Control Signal,On/Off,0
+1796949972.094403,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949972.094403,P106,High Clutch Duty,%,0
+1796949972.094403,P17,Battery Voltage,V,12.0800
+1796949972.094403,P239,Global Timing User Adjustment Value,degrees,0
+1796949972.094403,P93,Front Wheel Speed,mph,0
+1796949972.094403,P97,Transfer Duty Ratio,%,5
+1796949972.094403,S78,ABS Signal,On/Off,0
+1796949972.094403,S110,P Range,On/Off,1
+1796949972.094403,P8,Engine Speed,rpm,0
+1796949972.094403,P105,Low Clutch Duty,%,0
+1796949972.094403,S79,Downshift Switch,On/Off,0
+1796949972.094403,S80,Stop Light Switch,On/Off,0
+1796949972.094403,S104,Diagnosis Lamp,On/Off,1
+1796949972.094403,S115,N Range,On/Off,0
+1796949972.094403,S81,Upshift Switch,On/Off,0
+1796949972.094403,S76,Tiptronic Mode Switch,On/Off,0
+1796949972.094403,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949972.094403,P30,Accelerator Pedal Angle,%,0
+1796949972.094403,S89,D Range Signal,On/Off,0
+1796949972.094403,P99,Turbine Revolution Speed,rpm,0
+1796949972.094403,S106,ATF Temperature Lamp,On/Off,1
+1796949972.094403,S90,R Range Signal,On/Off,0
+1796949972.094403,P96,Lock Up Duty Ratio,%,0
+1796949972.094403,P101,Rear Wheel Speed,mph,0
+1796949972.094403,P100,Brake Clutch Duty Ratio,%,0
+1796949972.094403,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949972.094403,P95,Line Pressure Duty Ratio,%,26.5000
+1796949972.094403,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949972.094403,P104,ATF Temperature,F,75.2000
+1796949972.369915,S77,Cruise Control Signal,On/Off,0
+1796949972.369915,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949972.369915,P106,High Clutch Duty,%,0
+1796949972.369915,P17,Battery Voltage,V,12.0800
+1796949972.369915,P239,Global Timing User Adjustment Value,degrees,0
+1796949972.369915,P93,Front Wheel Speed,mph,0
+1796949972.369915,P97,Transfer Duty Ratio,%,5
+1796949972.369915,S78,ABS Signal,On/Off,0
+1796949972.369915,S110,P Range,On/Off,1
+1796949972.369915,P8,Engine Speed,rpm,0
+1796949972.369915,P105,Low Clutch Duty,%,0
+1796949972.369915,S79,Downshift Switch,On/Off,0
+1796949972.369915,S80,Stop Light Switch,On/Off,0
+1796949972.369915,S104,Diagnosis Lamp,On/Off,1
+1796949972.369915,S115,N Range,On/Off,0
+1796949972.369915,S81,Upshift Switch,On/Off,0
+1796949972.369915,S76,Tiptronic Mode Switch,On/Off,0
+1796949972.369915,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949972.369915,P30,Accelerator Pedal Angle,%,0
+1796949972.369915,S89,D Range Signal,On/Off,0
+1796949972.369915,P99,Turbine Revolution Speed,rpm,0
+1796949972.369915,S106,ATF Temperature Lamp,On/Off,1
+1796949972.369915,S90,R Range Signal,On/Off,0
+1796949972.369915,P96,Lock Up Duty Ratio,%,0
+1796949972.369915,P101,Rear Wheel Speed,mph,0
+1796949972.369915,P100,Brake Clutch Duty Ratio,%,0
+1796949972.369915,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949972.369915,P95,Line Pressure Duty Ratio,%,26.5000
+1796949972.369915,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949972.369915,P104,ATF Temperature,F,75.2000
+1796949972.630093,S77,Cruise Control Signal,On/Off,0
+1796949972.630093,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949972.630093,P106,High Clutch Duty,%,0
+1796949972.630093,P17,Battery Voltage,V,12.0800
+1796949972.630093,P239,Global Timing User Adjustment Value,degrees,0
+1796949972.630093,P93,Front Wheel Speed,mph,0
+1796949972.630093,P97,Transfer Duty Ratio,%,5
+1796949972.630093,S78,ABS Signal,On/Off,0
+1796949972.630093,S110,P Range,On/Off,1
+1796949972.630093,P8,Engine Speed,rpm,0
+1796949972.630093,P105,Low Clutch Duty,%,0
+1796949972.630093,S79,Downshift Switch,On/Off,0
+1796949972.630093,S80,Stop Light Switch,On/Off,0
+1796949972.630093,S104,Diagnosis Lamp,On/Off,1
+1796949972.630093,S115,N Range,On/Off,0
+1796949972.630093,S81,Upshift Switch,On/Off,0
+1796949972.630093,S76,Tiptronic Mode Switch,On/Off,0
+1796949972.630093,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949972.630093,P30,Accelerator Pedal Angle,%,0
+1796949972.630093,S89,D Range Signal,On/Off,0
+1796949972.630093,P99,Turbine Revolution Speed,rpm,0
+1796949972.630093,S106,ATF Temperature Lamp,On/Off,1
+1796949972.630093,S90,R Range Signal,On/Off,0
+1796949972.630093,P96,Lock Up Duty Ratio,%,0
+1796949972.630093,P101,Rear Wheel Speed,mph,0
+1796949972.630093,P100,Brake Clutch Duty Ratio,%,0
+1796949972.630093,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949972.630093,P95,Line Pressure Duty Ratio,%,26.5000
+1796949972.630093,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949972.630093,P104,ATF Temperature,F,75.2000
+1796949972.905726,S77,Cruise Control Signal,On/Off,0
+1796949972.905726,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949972.905726,P106,High Clutch Duty,%,0
+1796949972.905726,P17,Battery Voltage,V,12.0800
+1796949972.905726,P239,Global Timing User Adjustment Value,degrees,0
+1796949972.905726,P93,Front Wheel Speed,mph,0
+1796949972.905726,P97,Transfer Duty Ratio,%,5
+1796949972.905726,S78,ABS Signal,On/Off,0
+1796949972.905726,S110,P Range,On/Off,1
+1796949972.905726,P8,Engine Speed,rpm,0
+1796949972.905726,P105,Low Clutch Duty,%,0
+1796949972.905726,S79,Downshift Switch,On/Off,0
+1796949972.905726,S80,Stop Light Switch,On/Off,0
+1796949972.905726,S104,Diagnosis Lamp,On/Off,1
+1796949972.905726,S115,N Range,On/Off,0
+1796949972.905726,S81,Upshift Switch,On/Off,0
+1796949972.905726,S76,Tiptronic Mode Switch,On/Off,0
+1796949972.905726,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949972.905726,P30,Accelerator Pedal Angle,%,0
+1796949972.905726,S89,D Range Signal,On/Off,0
+1796949972.905726,P99,Turbine Revolution Speed,rpm,0
+1796949972.905726,S106,ATF Temperature Lamp,On/Off,1
+1796949972.905726,S90,R Range Signal,On/Off,0
+1796949972.905726,P96,Lock Up Duty Ratio,%,0
+1796949972.905726,P101,Rear Wheel Speed,mph,0
+1796949972.905726,P100,Brake Clutch Duty Ratio,%,0
+1796949972.905726,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949972.905726,P95,Line Pressure Duty Ratio,%,26.5000
+1796949972.905726,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949972.905726,P104,ATF Temperature,F,75.2000
+1796949973.166984,S77,Cruise Control Signal,On/Off,0
+1796949973.166984,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949973.166984,P106,High Clutch Duty,%,0
+1796949973.166984,P17,Battery Voltage,V,12.0800
+1796949973.166984,P239,Global Timing User Adjustment Value,degrees,0
+1796949973.166984,P93,Front Wheel Speed,mph,0
+1796949973.166984,P97,Transfer Duty Ratio,%,5
+1796949973.166984,S78,ABS Signal,On/Off,0
+1796949973.166984,S110,P Range,On/Off,1
+1796949973.166984,P8,Engine Speed,rpm,0
+1796949973.166984,P105,Low Clutch Duty,%,0
+1796949973.166984,S79,Downshift Switch,On/Off,0
+1796949973.166984,S80,Stop Light Switch,On/Off,0
+1796949973.166984,S104,Diagnosis Lamp,On/Off,1
+1796949973.166984,S115,N Range,On/Off,0
+1796949973.166984,S81,Upshift Switch,On/Off,0
+1796949973.166984,S76,Tiptronic Mode Switch,On/Off,0
+1796949973.166984,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949973.166984,P30,Accelerator Pedal Angle,%,0
+1796949973.166984,S89,D Range Signal,On/Off,0
+1796949973.166984,P99,Turbine Revolution Speed,rpm,0
+1796949973.166984,S106,ATF Temperature Lamp,On/Off,1
+1796949973.166984,S90,R Range Signal,On/Off,0
+1796949973.166984,P96,Lock Up Duty Ratio,%,0
+1796949973.166984,P101,Rear Wheel Speed,mph,0
+1796949973.166984,P100,Brake Clutch Duty Ratio,%,0
+1796949973.166984,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949973.166984,P95,Line Pressure Duty Ratio,%,26.5000
+1796949973.166984,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949973.166984,P104,ATF Temperature,F,75.2000
+1796949973.426557,S77,Cruise Control Signal,On/Off,0
+1796949973.426557,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949973.426557,P106,High Clutch Duty,%,0
+1796949973.426557,P17,Battery Voltage,V,12.0800
+1796949973.426557,P239,Global Timing User Adjustment Value,degrees,0
+1796949973.426557,P93,Front Wheel Speed,mph,0
+1796949973.426557,P97,Transfer Duty Ratio,%,5
+1796949973.426557,S78,ABS Signal,On/Off,0
+1796949973.426557,S110,P Range,On/Off,1
+1796949973.426557,P8,Engine Speed,rpm,0
+1796949973.426557,P105,Low Clutch Duty,%,0
+1796949973.426557,S79,Downshift Switch,On/Off,0
+1796949973.426557,S80,Stop Light Switch,On/Off,0
+1796949973.426557,S104,Diagnosis Lamp,On/Off,1
+1796949973.426557,S115,N Range,On/Off,0
+1796949973.426557,S81,Upshift Switch,On/Off,0
+1796949973.426557,S76,Tiptronic Mode Switch,On/Off,0
+1796949973.426557,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949973.426557,P30,Accelerator Pedal Angle,%,0
+1796949973.426557,S89,D Range Signal,On/Off,0
+1796949973.426557,P99,Turbine Revolution Speed,rpm,0
+1796949973.426557,S106,ATF Temperature Lamp,On/Off,1
+1796949973.426557,S90,R Range Signal,On/Off,0
+1796949973.426557,P96,Lock Up Duty Ratio,%,0
+1796949973.426557,P101,Rear Wheel Speed,mph,0
+1796949973.426557,P100,Brake Clutch Duty Ratio,%,0
+1796949973.426557,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949973.426557,P95,Line Pressure Duty Ratio,%,26.5000
+1796949973.426557,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949973.426557,P104,ATF Temperature,F,75.2000
+1796949973.704970,S77,Cruise Control Signal,On/Off,0
+1796949973.704970,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949973.704970,P106,High Clutch Duty,%,0
+1796949973.704970,P17,Battery Voltage,V,12.0800
+1796949973.704970,P239,Global Timing User Adjustment Value,degrees,0
+1796949973.704970,P93,Front Wheel Speed,mph,0
+1796949973.704970,P97,Transfer Duty Ratio,%,5
+1796949973.704970,S78,ABS Signal,On/Off,0
+1796949973.704970,S110,P Range,On/Off,1
+1796949973.704970,P8,Engine Speed,rpm,0
+1796949973.704970,P105,Low Clutch Duty,%,0
+1796949973.704970,S79,Downshift Switch,On/Off,0
+1796949973.704970,S80,Stop Light Switch,On/Off,0
+1796949973.704970,S104,Diagnosis Lamp,On/Off,1
+1796949973.704970,S115,N Range,On/Off,0
+1796949973.704970,S81,Upshift Switch,On/Off,0
+1796949973.704970,S76,Tiptronic Mode Switch,On/Off,0
+1796949973.704970,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949973.704970,P30,Accelerator Pedal Angle,%,0
+1796949973.704970,S89,D Range Signal,On/Off,0
+1796949973.704970,P99,Turbine Revolution Speed,rpm,0
+1796949973.704970,S106,ATF Temperature Lamp,On/Off,1
+1796949973.704970,S90,R Range Signal,On/Off,0
+1796949973.704970,P96,Lock Up Duty Ratio,%,0
+1796949973.704970,P101,Rear Wheel Speed,mph,0
+1796949973.704970,P100,Brake Clutch Duty Ratio,%,0
+1796949973.704970,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949973.704970,P95,Line Pressure Duty Ratio,%,26.5000
+1796949973.704970,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949973.704970,P104,ATF Temperature,F,75.2000
+1796949973.964434,S77,Cruise Control Signal,On/Off,0
+1796949973.964434,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949973.964434,P106,High Clutch Duty,%,0
+1796949973.964434,P17,Battery Voltage,V,12.0800
+1796949973.964434,P239,Global Timing User Adjustment Value,degrees,0
+1796949973.964434,P93,Front Wheel Speed,mph,0
+1796949973.964434,P97,Transfer Duty Ratio,%,5
+1796949973.964434,S78,ABS Signal,On/Off,0
+1796949973.964434,S110,P Range,On/Off,1
+1796949973.964434,P8,Engine Speed,rpm,0
+1796949973.964434,P105,Low Clutch Duty,%,0
+1796949973.964434,S79,Downshift Switch,On/Off,0
+1796949973.964434,S80,Stop Light Switch,On/Off,0
+1796949973.964434,S104,Diagnosis Lamp,On/Off,1
+1796949973.964434,S115,N Range,On/Off,0
+1796949973.964434,S81,Upshift Switch,On/Off,0
+1796949973.964434,S76,Tiptronic Mode Switch,On/Off,0
+1796949973.964434,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949973.964434,P30,Accelerator Pedal Angle,%,0
+1796949973.964434,S89,D Range Signal,On/Off,0
+1796949973.964434,P99,Turbine Revolution Speed,rpm,0
+1796949973.964434,S106,ATF Temperature Lamp,On/Off,1
+1796949973.964434,S90,R Range Signal,On/Off,0
+1796949973.964434,P96,Lock Up Duty Ratio,%,0
+1796949973.964434,P101,Rear Wheel Speed,mph,0
+1796949973.964434,P100,Brake Clutch Duty Ratio,%,0
+1796949973.964434,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949973.964434,P95,Line Pressure Duty Ratio,%,26.5000
+1796949973.964434,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949973.964434,P104,ATF Temperature,F,75.2000
+1796949974.241316,S77,Cruise Control Signal,On/Off,0
+1796949974.241316,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796949974.241316,P106,High Clutch Duty,%,0
+1796949974.241316,P17,Battery Voltage,V,12.0800
+1796949974.241316,P239,Global Timing User Adjustment Value,degrees,0
+1796949974.241316,P93,Front Wheel Speed,mph,0
+1796949974.241316,P97,Transfer Duty Ratio,%,5
+1796949974.241316,S78,ABS Signal,On/Off,0
+1796949974.241316,S110,P Range,On/Off,1
+1796949974.241316,P8,Engine Speed,rpm,0
+1796949974.241316,P105,Low Clutch Duty,%,0
+1796949974.241316,S79,Downshift Switch,On/Off,0
+1796949974.241316,S80,Stop Light Switch,On/Off,0
+1796949974.241316,S104,Diagnosis Lamp,On/Off,1
+1796949974.241316,S115,N Range,On/Off,0
+1796949974.241316,S81,Upshift Switch,On/Off,0
+1796949974.241316,S76,Tiptronic Mode Switch,On/Off,0
+1796949974.241316,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796949974.241316,P30,Accelerator Pedal Angle,%,0
+1796949974.241316,S89,D Range Signal,On/Off,0
+1796949974.241316,P99,Turbine Revolution Speed,rpm,0
+1796949974.241316,S106,ATF Temperature Lamp,On/Off,1
+1796949974.241316,S90,R Range Signal,On/Off,0
+1796949974.241316,P96,Lock Up Duty Ratio,%,0
+1796949974.241316,P101,Rear Wheel Speed,mph,0
+1796949974.241316,P100,Brake Clutch Duty Ratio,%,0
+1796949974.241316,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796949974.241316,P95,Line Pressure Duty Ratio,%,26.5000
+1796949974.241316,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796949974.241316,P104,ATF Temperature,F,75.2000

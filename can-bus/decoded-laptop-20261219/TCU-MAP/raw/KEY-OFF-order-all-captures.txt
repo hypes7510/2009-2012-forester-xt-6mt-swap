@@ -1,0 +1,22 @@
+﻿=== candump-20261209-152757_00_key_out  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 15:29:24.889:  0x600 -30 ms  0x075 -19 ms  0x513 -19 ms  0x512 -18 ms  0x511 -18 ms  0x070 -18 ms  0x501 -17 ms  0x576 -17 ms  0x514 -15 ms  0x620 -15 ms  0x411 -10 ms  0x412 -10 ms  0x601 -10 ms  0x002 -9 ms  0x420 -8 ms  0x421 -8 ms  0x422 -7 ms  0x410 +0 ms  
+=== candump-20261209-153026_02_selector_walk  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 15:40:01.655:  0x600 -46 ms  0x514 -14 ms  0x620 -14 ms  0x075 -8 ms  0x513 -8 ms  0x070 -8 ms  0x512 -8 ms  0x410 -8 ms  0x411 -7 ms  0x412 -7 ms  0x511 -7 ms  0x501 -7 ms  0x576 -6 ms  0x601 -6 ms  0x420 -4 ms  0x421 -4 ms  0x422 -4 ms  0x002 +0 ms  
+=== candump-20261209-154324_datalog  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 16:10:55.179:  0x514 -18 ms  0x620 -17 ms  0x410 -8 ms  0x411 -8 ms  0x412 -8 ms  0x600 -8 ms  0x601 -7 ms  0x075 -7 ms  0x513 -7 ms  0x512 -6 ms  0x511 -6 ms  0x501 -6 ms  0x070 -6 ms  0x576 -5 ms  0x420 -4 ms  0x421 -4 ms  0x422 -4 ms  0x002 +0 ms  
+=== candump-20261209-182021_datalog  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 18:21:42.015:  0x002 -219 ms  0x075 -218 ms  0x513 -218 ms  0x512 -217 ms  0x511 -217 ms  0x070 -217 ms  0x501 -216 ms  0x576 -216 ms  0x420 -210 ms  0x421 -210 ms  0x422 -209 ms  0x514 -201 ms  0x620 -200 ms  0x600 -30 ms  0x410 -0 ms  0x411 -0 ms  0x412 -0 ms  0x601 +0 ms  
+=== candump-20261209-192901_datalog  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 19:43:18.369:  0x075 -192 ms  0x513 -192 ms  0x512 -192 ms  0x070 -191 ms  0x511 -191 ms  0x501 -191 ms  0x576 -190 ms  0x002 -188 ms  0x420 -184 ms  0x421 -184 ms  0x422 -184 ms  0x514 -175 ms  0x620 -175 ms  0x600 -20 ms  0x410 -1 ms  0x411 -0 ms  0x412 -0 ms  0x601 +0 ms  
+=== candump-20261210-001815_canlog  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 00:31:49.737:  0x075 -227 ms  0x513 -227 ms  0x512 -227 ms  0x070 -226 ms  0x511 -226 ms  0x501 -226 ms  0x576 -226 ms  0x002 -223 ms  0x420 -221 ms  0x421 -220 ms  0x422 -220 ms  0x514 -197 ms  0x620 -197 ms  0x600 -20 ms  0x410 -0 ms  0x411 -0 ms  0x412 -0 ms  0x601 +0 ms  
+=== candump-20261210-003543_canlog  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 00:44:52.227:  0x600 -213 ms  0x075 -206 ms  0x513 -206 ms  0x512 -206 ms  0x511 -206 ms  0x501 -205 ms  0x070 -205 ms  0x576 -205 ms  0x002 -192 ms  0x411 -174 ms  0x412 -174 ms  0x514 -174 ms  0x601 -174 ms  0x620 -173 ms  0x410 +0 ms  
+=== candump-20261210-010017_canlog  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 01:03:42.465:  0x075 -187 ms  0x513 -187 ms  0x002 -186 ms  0x512 -186 ms  0x511 -186 ms  0x501 -186 ms  0x070 -186 ms  0x576 -185 ms  0x420 -180 ms  0x421 -180 ms  0x422 -179 ms  0x514 -168 ms  0x620 -168 ms  0x600 -10 ms  0x410 -0 ms  0x411 -0 ms  0x412 -0 ms  0x601 +0 ms  
+=== candump-20261210-012603_01_key_on_P  (3 stop(s); the last one may just be the capture being stopped)
+   bus stop at 01:27:00.945:  0x075 -229 ms  0x513 -229 ms  0x070 -228 ms  0x512 -228 ms  0x511 -228 ms  0x501 -227 ms  0x576 -227 ms  0x002 -220 ms  0x420 -209 ms  0x421 -209 ms  0x422 -209 ms  0x514 -205 ms  0x620 -205 ms  0x600 -20 ms  0x410 -0 ms  0x411 -0 ms  0x412 -0 ms  0x601 +0 ms  
+   bus stop at 01:28:20.298:  0x002 -203 ms  0x075 -203 ms  0x513 -203 ms  0x512 -202 ms  0x511 -202 ms  0x501 -202 ms  0x070 -201 ms  0x576 -201 ms  0x420 -193 ms  0x421 -193 ms  0x422 -193 ms  0x514 -176 ms  0x620 -176 ms  0x600 -10 ms  0x410 -0 ms  0x411 -0 ms  0x412 -0 ms  0x601 +0 ms  
+   bus stop at 01:29:40.345:  0x620 -20 ms  0x002 -6 ms  0x410 -6 ms  0x411 -5 ms  0x412 -5 ms  0x600 -5 ms  0x075 -5 ms  0x513 -4 ms  0x420 -4 ms  0x070 -4 ms  0x421 -4 ms  0x422 -4 ms  0x512 -3 ms  0x511 -3 ms  0x501 -3 ms  0x576 -3 ms  0x601 -2 ms  0x514 +0 ms  
+=== candump-20261210-150324_canlog_cold_start  (1 stop(s); the last one may just be the capture being stopped)
+   bus stop at 15:22:40.050:  0x002 -230 ms  0x075 -227 ms  0x513 -227 ms  0x512 -227 ms  0x511 -226 ms  0x070 -226 ms  0x501 -226 ms  0x576 -226 ms  0x420 -224 ms  0x421 -224 ms  0x422 -224 ms  0x514 -217 ms  0x620 -217 ms  0x410 -1 ms  0x411 -1 ms  0x412 -0 ms  0x600 -0 ms  0x601 +0 ms  

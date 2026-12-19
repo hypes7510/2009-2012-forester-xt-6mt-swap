@@ -1,0 +1,23 @@
+﻿Quiet bus confirmed (both adapters listen-only, 2 s, nothing heard). Replaying 582064 car + 180023 TCM frames for 600 s ...
+{
+  "car_sent": 582064,
+  "tcm_received": 582064,
+  "car_to_tcm_exact": true,
+  "tcm_sent": 180023,
+  "car_received": 180023,
+  "tcm_to_car_exact": true,
+  "echoes": {
+    "car": 582064,
+    "tcm": 180023
+  },
+  "slot_waits": {
+    "car": 155,
+    "tcm": 0
+  },
+  "sender_late_max_ms": {
+    "car": 21.21,
+    "tcm": 15.5
+  },
+  "errors": [],
+  "PASS": true
+}

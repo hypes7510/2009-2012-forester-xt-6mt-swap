@@ -1,0 +1,70 @@
+
+== 1 key-on + lever walk (181920), real speed ==
+  car sent 19405 -> arrived at TCM 19400 | TCM sent 6002 -> arrived at car 6002
+  lost 0  overflows 0  stale 0  held 5  flushes 2  txbusy 0  delay avg 0.041 p99 0.092 max 0.435 ms
+  alarms: none
+  RESULT: PASS
+
+== 2 engine running (000703), real speed + check_run ==
+  car sent 19404 -> arrived at TCM 19394 | TCM sent 6000 -> arrived at car 6000
+  lost 0  overflows 0  stale 0  held 10  flushes 2  txbusy 0  delay avg 0.063 p99 0.126 max 1.298 ms
+  check_run: {'ECM_0x411_TCM_missing_flag': '0 of 2001 frames', 'ECM_0x601_TCM_missing_flag': '0 of 2001 frames', '0x420': 'TCM sent 2000, delivered to car 2000, max gap 18.5 ms', '0x421': 'TCM sent 2000, delivered to car 2000, max gap 17.8 ms', '0x422': 'TCM sent 2000, delivered to car 2000, max gap 18.0 ms', 'lost_frames': 0, 'stale': 0, 'delay_p99_ms': 0.126, 'delay_max_ms': 1.298, 'PASS': True, 'IDLE_READY': True}
+  alarms: none
+  RESULT: PASS
+
+== 3 parked loads (164655) at 4x speed ==
+  car sent 14557 -> arrived at TCM 14547 | TCM sent 4500 -> arrived at car 4500
+  lost 0  overflows 0  stale 0  held 10  flushes 2  txbusy 0  delay avg 0.1 p99 1.372 max 4.066 ms
+  alarms: none
+  RESULT: PASS
+
+== 4 switch flip: TCM appears after 1 s ==
+  car sent 3882 -> arrived at TCM 2907 | TCM sent 900 -> arrived at car 900
+  lost 0  overflows 0  stale 0  held 975  flushes 2  txbusy 0  delay avg 0.063 p99 0.097 max 4.985 ms
+  early: 0
+  alarms: ['TCM side silent']
+  RESULT: PASS
+
+== 5 TCM goes quiet at 1.5 s ==
+  car sent 3882 -> arrived at TCM 1547 | TCM sent 450 -> arrived at car 450
+  lost 0  overflows 0  stale 0  held 2335  flushes 2  txbusy 0  delay avg 0.049 p99 0.106 max 1.457 ms
+  after: 0
+  alarms: ['TCM side silent']
+  RESULT: PASS
+
+== 6 error frames: not forwarded, overflow alarm ==
+  car sent 2912 -> arrived at TCM 2907 | TCM sent 900 -> arrived at car 900
+  lost 0  overflows 1  stale 0  held 5  flushes 2  txbusy 0  delay avg 0.045 p99 0.1 max 1.27 ms
+  alarms: ['CAR adapter reported overflow']
+  RESULT: PASS
+
+== 7 TCM side never acknowledges ==
+  car sent 2912 -> arrived at TCM 60 | TCM sent 900 -> arrived at car 900
+  lost 1047  overflows 0  stale 60  held 5  flushes 8  txbusy 0  delay avg 0.044 p99 0.094 max 0.116 ms
+  alarms: ['172 frames LOST into TCM', '175 frames LOST into TCM', 'TCM side did not acknowledge 10 frames']
+  RESULT: PASS
+
+== 8 listen sends nothing ==
+  car sent 2912 -> arrived at TCM 0 | TCM sent 900 -> arrived at car 0
+  lost 0  overflows 0  stale 0  held 0  flushes 0  txbusy 0  delay avg None p99 None max 0.0 ms
+  alarms: none
+  RESULT: PASS
+
+== 9 bench mode (virtual) 15 s of 000703 ==
+   {'car_sent': 14554, 'tcm_received': 14554, 'car_to_tcm_exact': True, 'tcm_sent': 4500, 'car_received': 4500, 'tcm_to_car_exact': True, 'echoes': {'car': 14554, 'tcm': 4500}, 'slot_waits': {'car': 1, 'tcm': 0}, 'tx_queue_full_retries': {'car': 0, 'tcm': 0}, 'sender_late_max_ms': {'car': 0.87, 'tcm': 0.32}, 'errors': [], 'PASS': True}
+  RESULT: PASS
+
+== 10 drive 2026-12-13 05:31-05:33 (1-2 pull), 120 s real speed + check_run ==
+  car sent 116406 -> arrived at TCM 116399 | TCM sent 36000 -> arrived at car 36000
+  lost 0  overflows 0  stale 0  held 7  flushes 2  txbusy 0  delay avg 0.073 p99 0.336 max 3.446 ms
+  check_run: {'ECM_0x411_TCM_missing_flag': '0 of 12001 frames', 'ECM_0x601_TCM_missing_flag': '0 of 12001 frames', '0x420': 'TCM sent 12000, delivered to car 12000, max gap 49.2 ms', '0x421': 'TCM sent 12000, delivered to car 12000, max gap 48.6 ms', '0x422': 'TCM sent 12000, delivered to car 12000, max gap 47.7 ms', 'WARN': 'a TCM frame reached the car 49.2 ms after the previous one (normal is 10 ms)', 'lost_frames': 0, 'stale': 0, 'delay_p99_ms': 0.336, 'delay_max_ms': 3.446, 'PASS': True, 'IDLE_READY': True}
+  alarms: none
+  RESULT: PASS
+
+== 11 TCM transmit queue full now and then (TxBusy) ==
+  car sent 9704 -> arrived at TCM 9694 | TCM sent 3000 -> arrived at car 3000
+  lost 0  overflows 0  stale 0  held 10  flushes 2  txbusy 197  delay avg 0.06 p99 0.151 max 20.395 ms
+  alarms: ['delay spike 20.4 ms']
+  RESULT: PASS
+
+ALL PASS

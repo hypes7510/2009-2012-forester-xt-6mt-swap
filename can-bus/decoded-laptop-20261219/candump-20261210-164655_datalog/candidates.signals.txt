@@ -1,0 +1,33 @@
+# Candidate CAN signals from candump-20261210-164655_datalog.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Manifold Relative Sea Level Pressure (2-byte)** 0x601,0x601,3,1,big,0.058,-12.75,psi relative sea level,status=candidate,note=numeric score 0.996 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Transfer Duty Ratio 0x420,0x420,3,1,big,-2,134,%,status=candidate,note=numeric score 0.993 lag 100 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Battery Voltage 0x412,0x412,5,2,little,0.008579,-27.5,V,status=candidate,note=numeric score 0.989 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+A/F Learning #1 A (Stored)* 0x420,0x420,6,1,big,-0.69,163,%,status=candidate,note=numeric score 0.965 lag 0 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Coolant Temperature 0x600,0x600,3,1,big,1.8,-39.5,F,status=candidate,note=numeric score 1.000 lag -950 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure (4-byte)* 0x601,0x601,3,1,big,0.058,1.97,psi absolute,status=candidate,note=numeric score 0.996 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Sea Level Pressure (4-byte)* 0x601,0x601,3,1,big,0.058,-12.75,psi relative sea level,status=candidate,note=numeric score 0.996 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Ignition Total Timing 0x412,0x412,6,2,big,0.066,-305,degrees,status=candidate,note=numeric score 0.957 lag -400 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Engine Speed 0x410,0x410,5,2,little,1,1,rpm,status=candidate,note=numeric score 1.000 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure 0x601,0x601,3,1,big,0.058,1.97,psi,status=candidate,note=numeric score 0.997 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Boost Error* 0x601,0x601,3,1,big,-0.057,1.08,psi,status=candidate,note=numeric score 0.997 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Volumetric Efficiency 2.0L (Calculated) 0x412,0x412,5,2,little,0.37,-1713,%,status=candidate,note=numeric score 0.953 lag 150 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Fuel Injector #1 Latency (4-byte)* 0x412,0x412,5,2,little,-0.000795,4.625,ms,status=candidate,note=numeric score 0.977 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Throttle Opening Angle 0x412,0x412,4,2,little,0.001617,-0.057,%,status=candidate,note=numeric score 0.994 lag -950 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Final Fueling Base (2-byte)* 0x412,0x412,6,1,big,1,-18,lambda,status=candidate,note=numeric score 0.998 lag 0 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Line Pressure Duty Ratio 0x412,0x412,6,1,big,13.5,-216,%,status=candidate,note=numeric score 0.982 lag 0 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Final Fueling Base (4-byte)* 0x412,0x412,6,1,big,1,-18,lambda,status=candidate,note=numeric score 0.999 lag 0 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Volumetric Efficiency 2.5L (Calculated) 0x412,0x412,5,2,little,0.29,-1342,%,status=candidate,note=numeric score 0.951 lag 150 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Engine Load (1-byte)** 0x412,0x412,1,2,little,0.00054,0.21,g/rev,status=candidate,note=numeric score 0.991 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Throttle Plate Opening Angle (4-byte)* 0x412,0x412,5,1,big,0.4,0,%,status=candidate,note=numeric score 0.996 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Pressure (4-byte)* 0x601,0x601,3,1,big,0.057,-12.75,psi relative,status=candidate,note=numeric score 1.000 lag -1000 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Throttle Motor Voltage 0x412,0x412,5,2,little,0.008558,-27.5,V,status=candidate,note=numeric score 0.994 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure (2-byte)** 0x601,0x601,3,1,big,0.058,1.97,psi absolute,status=candidate,note=numeric score 0.999 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Throttle Plate Opening Angle (2-byte)** 0x412,0x412,5,1,big,0.4,0,%,status=candidate,note=numeric score 0.997 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Pressure 0x601,0x601,3,1,big,0.058,-12.75,psi,status=candidate,note=numeric score 0.999 lag -350 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Mass Airflow Sensor Voltage 0x410,0x410,5,2,little,0.000572,0.86,V,status=candidate,note=numeric score 0.976 lag 150 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Fuel Injector #1 Pulse Width 0x412,0x412,5,2,little,0.006864,-32,ms,status=candidate,note=numeric score 0.956 lag 150 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Engine Load (4-Byte)* 0x412,0x412,1,2,little,0.000546,0.206,g/rev,status=candidate,note=numeric score 0.995 lag -450 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Manifold Relative Pressure (Corrected) 0x601,0x601,3,1,big,0.058,-12.75,psi,status=candidate,note=numeric score 1.000 lag -300 ms from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed
+Selector Range 0x420,0x420,1.0,1b,big,1,0,,enum=0:P|1:D,status=candidate,note=range score 1.000 from candump-20261210-164655_datalog.log - NOT for transmitting until confirmed

@@ -1,0 +1,387 @@
+CAN DECODER REPORT - candump-20261210-150324_canlog_cold_start.log
+==========================================================================
+CAN data is not encrypted - this report works out which bytes mean what.
+Everything here is a CANDIDATE until a second capture agrees. Candidates must never feed
+anything that transmits on the car; only user-confirmed signals get promoted.
+
+Frames: 1340331   IDs: 18   Duration: 1055.5 s   MARKs: 26   SSM values: 145 parameters (candump .ssm.csv)
+
+1. IDs ON THE BUS
+----------------
+ID          Hz     DLC  changing bytes (C = rolling counter, X = checksum-like)   note
+0x002        100.0  8    ..C.....                                                     
+0x070         50.0  8    X12.X5CX                                                     
+0x075         50.0  8    ..2..5CX                                                     
+0x410        100.0  8    0.23.567                                                     hint: ECM
+0x411        100.0  8    0123..67                                                     hint: ECM
+0x412        100.0  8    .1234567                                                     hint: ECM
+0x420        100.0  8    .1234.6.                                                     hint: TCM
+0x421        100.0  8    ...C.5..                                                     hint: TCM, counter byte 3, torque reduction
+0x422        100.0  8    0.2.45..                                                     hint: TCM, shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+0x501         50.0  8    .....C..                                                     hint: VDC
+0x511         50.0  8    ..2.45..                                                     hint: VDC
+0x512         50.0  8    01..4C67                                                     hint: VDC
+0x513         50.0  8    ........                                                     hint: VDC
+0x514         50.0  8    0.2.456.                                                     hint: BIU
+0x576         50.0  8    0...XXCX                                                     
+0x600         20.0  8    .123C...                                                     hint: ECM, byte 5 bit 5 = MT/AT
+0x601        100.0  8    .1.3....                                                     hint: ECM
+0x620         50.0  8    0.2.....                                                     
+
+2. MATCHES WITH SSM VALUES (numbers)  value = raw * scale + offset
+-----------------------------------
+Engine Speed                           0x410      bytes 5-6 little       r=1.000 lag  -200 ms  scale 1 offset 0 rpm  exact 44%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 44% of samples). It is imported by itself once another capture gives the same scale and offset
+Engine Speed                           0x420      bytes 3-4 little       r=1.000 lag  -150 ms  scale 0.03258 offset 6.5 rpm  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Engine Speed                           0x420      byte 4                 r=1.000 lag  -150 ms  scale 8.375 offset 8.375 rpm  exact 11%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 11% of samples). It is imported by itself once another capture gives the same scale and offset
+Transfer Duty Ratio                    0x420      byte 3                 r=0.999 lag    +0 ms  scale -1.75 offset 117 %  exact 98%
+Transfer Duty Ratio                    0x420      bytes 2-3 little       r=0.999 lag    +0 ms  scale -0.006811 offset 117 %  exact 88%
+Transfer Duty Ratio                    0x420      bytes 3-4 big          r=0.997 lag    +0 ms  scale -0.006597 offset 114 %  exact 68%
+Battery Voltage                        0x412      bytes 5-6 little       r=0.996 lag  +200 ms  scale 0.01033 offset -33.5 V  exact 23%
+Battery Voltage                        0x412      byte 6                 r=0.995 lag   +50 ms  scale 2.55 offset -30.5 V  exact 100%
+Battery Voltage                        0x412      bytes 6-7 big          r=0.995 lag   +50 ms  scale 0.01 offset -32 V  exact 7%
+Low Clutch Duty                        0x422      byte 5                 r=0.897 lag  +200 ms  scale 5.875 offset -358 %  exact 99%
+Low Clutch Duty                        0x422      bytes 4-5 little       r=0.896 lag  +200 ms  scale 0.023 offset -364 %  exact 99%
+ATF Temperature                        0x422      byte 5                 r=0.992 lag  +200 ms  scale 1.65 offset -46 F  exact 77%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 77% of samples). It is imported by itself once another capture gives the same scale and offset
+ATF Temperature                        0x422      bytes 4-5 little       r=0.992 lag  +200 ms  scale 0.006408 offset -46 F  exact 57%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 57% of samples). It is imported by itself once another capture gives the same scale and offset
+ATF Temperature                        0x600      bytes 2-3 little       r=0.931 lag  +200 ms  scale 0.001972 offset 33 F  exact 10%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 10% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Absolute Pressure             0x601      byte 3                 r=1.000 lag  -150 ms  scale 0.058 offset 1.9 psi  exact 85%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 85% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Absolute Pressure             0x412      bytes 6-7 big          r=0.983 lag   +50 ms  scale -0.036 offset 172 psi  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Absolute Pressure             0x412      byte 6                 r=0.983 lag   +50 ms  scale -9.125 offset 173 psi  exact 100%
+Coolant Temperature                    0x600      byte 3                 r=1.000 lag  -150 ms  scale 1.8 offset -39.5 F  exact 100%
+Coolant Temperature                    0x600      bytes 2-3 little       r=1.000 lag  -150 ms  scale 0.007 offset -39 F  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Coolant Temperature                    0x422      byte 5                 r=0.961 lag -1000 ms  scale 5.25 offset -273 F  exact 6%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 6% of samples). It is imported by itself once another capture gives the same scale and offset
+Turbine Revolution Speed               0x420      byte 4                 r=1.000 lag   -50 ms  scale 8 offset -8 rpm  exact 99%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 99% of samples). It is imported by itself once another capture gives the same scale and offset
+Turbine Revolution Speed               0x420      bytes 3-4 little       r=1.000 lag   -50 ms  scale 0.031 offset -4.1 rpm  exact 98%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 98% of samples). It is imported by itself once another capture gives the same scale and offset
+Turbine Revolution Speed               0x410      bytes 5-6 little       r=0.999 lag  -150 ms  scale 0.95 offset -8.5 rpm  exact 73%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 73% of samples). It is imported by itself once another capture gives the same scale and offset
+Load and Reverse Brake (L and RB) Duty 0x411      byte 0                 r=0.983 lag  +100 ms  scale -0.75 offset 104 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Load and Reverse Brake (L and RB) Duty 0x411      bytes 0-1 big          r=0.983 lag  +100 ms  scale -0.002954 offset 104 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Load and Reverse Brake (L and RB) Duty 0x411      bytes 0-1 little       r=0.983 lag  +100 ms  scale -0.75 offset 49064 %  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Opening Angle                 0x412      bytes 4-5 little       r=0.998 lag  -200 ms  scale 0.001611 offset -0.048 %  exact 86%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 86% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Opening Angle                 0x412      bytes 5-6 big          r=0.998 lag  -200 ms  scale 0.001613 offset -0.084 %  exact 86%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 86% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Opening Angle                 0x412      byte 5                 r=0.998 lag  -200 ms  scale 0.41 offset 0 %  exact 91%
+Throttle Plate Opening Angle (4-byte)* 0x420      byte 4                 r=0.963 lag -1000 ms  scale 0.02746 offset 0.58 %  exact 90%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 90% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Plate Opening Angle (4-byte)* 0x420      bytes 3-4 little       r=0.963 lag -1000 ms  scale 0.000107 offset 0.57 %  exact 90%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 90% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Plate Opening Angle (4-byte)* 0x420      bytes 3-4 big          r=0.963 lag -1000 ms  scale 0.02746 offset -449 %  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Target Boost Relative (4-byte)*        0x420      byte 4                 r=0.944 lag    +0 ms  scale -0.002 offset -11.25 psi relative  exact 0%
+Target Boost Relative (4-byte)*        0x420      bytes 3-4 little       r=0.944 lag    +0 ms  scale -0.000008 offset -11.25 psi relative  exact 0%
+Target Boost Relative (4-byte)*        0x420      bytes 3-4 big          r=0.944 lag    +0 ms  scale -0.002 offset 21.5 psi relative  exact 0%
+Manifold Relative Sea Level Pressure (2-byte)** 0x410      bytes 5-6 big          r=0.858 lag  -850 ms  scale 0.000012 offset -9.75 psi relative sea level  exact 3%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 3% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Sea Level Pressure (2-byte)** 0x410      byte 5                 r=0.858 lag  -850 ms  scale 0.003051 offset -9.75 psi relative sea level  exact 3%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 3% of samples). It is imported by itself once another capture gives the same scale and offset
+Sub Throttle Sensor                    0x420      bytes 3-4 big          r=0.975 lag  -250 ms  scale 0.001 offset -15 V  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Sub Throttle Sensor                    0x420      byte 4                 r=0.975 lag  -250 ms  scale 0.001 offset 1.45 V  exact 94%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 94% of samples). It is imported by itself once another capture gives the same scale and offset
+Sub Throttle Sensor                    0x420      bytes 3-4 little       r=0.975 lag  -250 ms  scale 0.000004 offset 1.45 V  exact 94%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 94% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1 (4-byte)*              0x422      byte 5                 r=0.965 lag  +200 ms  scale -2.25 offset 176 %  exact 97%
+A/F Learning #1 (4-byte)*              0x600      byte 3                 r=0.924 lag  -900 ms  scale -0.51 offset 51 %  exact 62%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 62% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1 (4-byte)*              0x600      bytes 2-3 big          r=0.924 lag  -900 ms  scale -0.51 offset 51 %  exact 62%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 62% of samples). It is imported by itself once another capture gives the same scale and offset
+Main Throttle Sensor                   0x410      bytes 5-6 little       r=0.904 lag -1000 ms  scale 0.000119 offset 0.56 V  exact 96%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 96% of samples). It is imported by itself once another capture gives the same scale and offset
+Main Throttle Sensor                   0x410      bytes 6-7 big          r=0.895 lag    +0 ms  scale 0.000075 offset 0.59 V  exact 96%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 96% of samples). It is imported by itself once another capture gives the same scale and offset
+Main Throttle Sensor                   0x410      byte 6                 r=0.895 lag    +0 ms  scale 0.019 offset 0.61 V  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1 A (Stored)*            0x422      byte 5                 r=0.967 lag  +200 ms  scale -2.25 offset 176 %  exact 97%
+A/F Learning #1 A (Stored)*            0x600      byte 3                 r=0.923 lag  -900 ms  scale -0.51 offset 51 %  exact 60%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 60% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1 A (Stored)*            0x600      bytes 2-3 big          r=0.923 lag  -900 ms  scale -0.51 offset 51 %  exact 60%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 60% of samples). It is imported by itself once another capture gives the same scale and offset
+Final Fueling Base (4-byte)*           0x514      byte 5                 r=0.873 lag  -150 ms  scale 0.000796 offset 0.85 lambda  exact 3%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 3% of samples). It is imported by itself once another capture gives the same scale and offset
+Final Fueling Base (4-byte)*           0x514      bytes 5-6 big          r=0.873 lag  -150 ms  scale 0.000003 offset 0.85 lambda  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Final Fueling Base (4-byte)*           0x411      bytes 0-1 little       r=0.871 lag    +0 ms  scale -0.000306 offset 21 lambda  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Fuel Injector #1 Pulse Width           0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale -0.000047 offset 1.6 ms  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Fuel Injector #1 Pulse Width           0x411      byte 0                 r=1.000 lag    +0 ms  scale -0.012 offset 1.58 ms  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Fuel Injector #1 Pulse Width           0x411      bytes 0-1 little       r=1.000 lag    +0 ms  scale -0.012 offset 785 ms  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake VVT Advance Angle Right         0x411      byte 0                 r=1.000 lag    +0 ms  scale 0.047 offset -0.188 degrees  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake VVT Advance Angle Right         0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale 0.000183 offset -0.234 degrees  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake VVT Advance Angle Right         0x411      bytes 0-1 little       r=1.000 lag    +0 ms  scale 0.047 offset -3068 degrees  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure (Corrected) 0x601      byte 3                 r=0.900 lag -1000 ms  scale 0.054 offset -12.5 psi  exact 79%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 79% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure (Corrected) 0x412      bytes 1-2 little       r=0.879 lag -1000 ms  scale 0.0101 offset -11.75 psi  exact 43%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 43% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure (Corrected) 0x412      bytes 2-3 big          r=0.879 lag -1000 ms  scale 0.0101 offset -11.75 psi  exact 43%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 43% of samples). It is imported by itself once another capture gives the same scale and offset
+Mass Airflow Sensor Voltage            0x410      bytes 5-6 little       r=0.913 lag  -350 ms  scale 0.00048 offset 0.95 V  exact 41%
+Mass Airflow Sensor Voltage            0x412      byte 5                 r=0.887 lag  -750 ms  scale 0.039 offset 1.01 V  exact 96%
+Mass Airflow Sensor Voltage            0x412      bytes 5-6 big          r=0.887 lag  -750 ms  scale 0.000152 offset 1 V  exact 47%
+CL/OL Fueling*                         0x411      byte 0                 r=1.000 lag    +0 ms  scale 0.01562 offset 8 status  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+CL/OL Fueling*                         0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale 0.000061 offset 8 status  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+CL/OL Fueling*                         0x411      bytes 0-1 little       r=1.000 lag    +0 ms  scale 0.01562 offset -1012 status  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Mass Airflow                           0x410      bytes 5-6 little       r=0.978 lag    +0 ms  scale 0.004244 offset 0.98 g/s  exact 16%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 16% of samples). It is imported by itself once another capture gives the same scale and offset
+Mass Airflow                           0x412      bytes 4-5 little       r=0.963 lag  -750 ms  scale 0.001317 offset 1.6 g/s  exact 41%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 41% of samples). It is imported by itself once another capture gives the same scale and offset
+Mass Airflow                           0x412      bytes 5-6 big          r=0.963 lag  -750 ms  scale 0.001317 offset 1.58 g/s  exact 32%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 32% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1 (2-byte)**             0x422      byte 5                 r=0.967 lag  +200 ms  scale -2.3 offset 179 %  exact 100%
+A/F Learning #1 (2-byte)**             0x600      byte 3                 r=0.925 lag  -900 ms  scale -0.52 offset 52 %  exact 47%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 47% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1 (2-byte)**             0x600      bytes 2-3 big          r=0.925 lag  -900 ms  scale -0.52 offset 52 %  exact 47%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 47% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure (4-byte)*   0x600      byte 1                 r=0.950 lag -1000 ms  scale -0.009 offset -7.625 psi relative  exact 7%
+Manifold Relative Pressure (4-byte)*   0x600      bytes 1-2 big          r=0.950 lag -1000 ms  scale -0.000035 offset -7.625 psi relative  exact 0%
+Manifold Relative Pressure (4-byte)*   0x600      bytes 1-2 little       r=0.950 lag -1000 ms  scale -0.009 offset -7.625 psi relative  exact 7%
+Engine Speed Delta*                    0x411      byte 0                 r=0.981 lag    +0 ms  scale -0.99 offset 3.95 rpm  exact 22%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 22% of samples). It is imported by itself once another capture gives the same scale and offset
+Engine Speed Delta*                    0x411      bytes 0-1 big          r=0.981 lag    +0 ms  scale -0.003865 offset 4.75 rpm  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Engine Speed Delta*                    0x411      bytes 0-1 little       r=0.981 lag    +0 ms  scale -0.99 offset 64631 rpm  exact 16%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 16% of samples). It is imported by itself once another capture gives the same scale and offset
+Primary Wastegate Duty Maximum* (4-byte)* 0x600      byte 3                 r=0.906 lag    +0 ms  scale 0.049 offset 41 %  exact 41%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 41% of samples). It is imported by itself once another capture gives the same scale and offset
+Primary Wastegate Duty Maximum* (4-byte)* 0x600      bytes 2-3 big          r=0.906 lag    +0 ms  scale 0.049 offset 41 %  exact 41%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 41% of samples). It is imported by itself once another capture gives the same scale and offset
+Primary Wastegate Duty Maximum* (4-byte)* 0x600      bytes 2-3 little       r=0.906 lag    +0 ms  scale 0.000192 offset 41 %  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Target Boost (2-byte)**                0x420      bytes 3-4 little       r=0.931 lag  -700 ms  scale -0.000008 offset -11.25 psi relative sea level  exact 0%
+Target Boost (2-byte)**                0x420      byte 4                 r=0.931 lag  -700 ms  scale -0.002048 offset -11.25 psi relative sea level  exact 0%
+Target Boost (2-byte)**                0x420      bytes 3-4 big          r=0.931 lag  -700 ms  scale -0.002048 offset 22 psi relative sea level  exact 0%
+Idle Speed Map Selection*              0x420      byte 4                 r=0.966 lag  +200 ms  scale -0.152 offset 16 raw ecu value  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Idle Speed Map Selection*              0x420      bytes 3-4 little       r=0.966 lag  +200 ms  scale -0.000594 offset 16 raw ecu value  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Idle Speed Map Selection*              0x420      bytes 3-4 big          r=0.966 lag  +200 ms  scale -0.152 offset 2506 raw ecu value  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1                        0x422      byte 5                 r=0.971 lag  +200 ms  scale -2.125 offset 166 %  exact 94%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 94% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1                        0x600      byte 3                 r=0.917 lag  -900 ms  scale -0.49 offset 48.5 %  exact 65%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 65% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Learning #1                        0x600      bytes 2-3 big          r=0.917 lag  -900 ms  scale -0.49 offset 48.5 %  exact 65%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 65% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Sea Level Pressure (4-byte)* 0x514      byte 5                 r=0.971 lag  +100 ms  scale -0.1 offset 8.375 psi relative sea level  exact 31%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 31% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Sea Level Pressure (4-byte)* 0x514      bytes 5-6 big          r=0.971 lag  +100 ms  scale -0.000393 offset 8.5 psi relative sea level  exact 9%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 9% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Sea Level Pressure (4-byte)* 0x514      bytes 4-5 little       r=0.970 lag  -350 ms  scale -0.000391 offset 8.375 psi relative sea level  exact 4%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 4% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure             0x514      byte 5                 r=0.977 lag  -200 ms  scale -0.125 offset 12.75 psi  exact 16%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 16% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure             0x514      bytes 5-6 big          r=0.977 lag  -200 ms  scale -0.000486 offset 12.75 psi  exact 44%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 44% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Relative Pressure             0x411      byte 0                 r=0.977 lag    +0 ms  scale 0.048 offset -9.5 psi  exact 50%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 50% of samples). It is imported by itself once another capture gives the same scale and offset
+Engine Load (Relative)                 0x410      bytes 2-3 big          r=0.954 lag    +0 ms  scale 0.003712 offset -0.48 %  exact 7%
+Engine Load (Relative)                 0x410      byte 2                 r=0.954 lag    +0 ms  scale 0.95 offset 0 %  exact 29%
+Engine Load (Relative)                 0x410      bytes 2-3 little       r=0.954 lag    +0 ms  scale 0.95 offset -4378 %  exact 29%
+Intake OCV Current Right               0x411      byte 0                 r=1.000 lag    +0 ms  scale -0.5 offset 66 mA  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake OCV Current Right               0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale -0.001953 offset 66 mA  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake OCV Current Right               0x411      bytes 0-1 little       r=1.000 lag    +0 ms  scale -0.5 offset 32706 mA  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake Air Temperature                 0x600      byte 3                 r=0.880 lag    +0 ms  scale 0.76 offset 9.125 F  exact 87%
+Intake Air Temperature                 0x600      bytes 2-3 big          r=0.880 lag    +0 ms  scale 0.76 offset 9.125 F  exact 87%
+Intake Air Temperature                 0x600      bytes 2-3 little       r=0.880 lag    +0 ms  scale 0.003 offset 8.5 F  exact 84%
+Manifold Absolute Pressure (2-byte)**  0x411      byte 0                 r=0.978 lag    +0 ms  scale 0.048 offset 5.2 psi absolute  exact 19%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 19% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Absolute Pressure (2-byte)**  0x411      bytes 0-1 big          r=0.978 lag    +0 ms  scale 0.000188 offset 5.125 psi absolute  exact 6%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 6% of samples). It is imported by itself once another capture gives the same scale and offset
+Manifold Absolute Pressure (2-byte)**  0x411      bytes 0-1 little       r=0.978 lag    +0 ms  scale 0.048 offset -3128 psi absolute  exact 4%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 4% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Motor Voltage                 0x411      bytes 0-1 big          r=0.976 lag    +0 ms  scale -0.000051 offset 14.5 V  exact 6%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 6% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Motor Voltage                 0x411      byte 0                 r=0.976 lag    +0 ms  scale -0.013 offset 14.25 V  exact 32%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 32% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Motor Voltage                 0x411      bytes 0-1 little       r=0.976 lag    +0 ms  scale -0.013 offset 863 V  exact 62%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 62% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Motor Duty                    0x410      bytes 2-3 little       r=0.931 lag  -900 ms  scale 2.625 offset -12196 %  exact 38%
+Throttle Motor Duty                    0x410      byte 2                 r=0.931 lag  -900 ms  scale 2.625 offset -100 %  exact 38%
+Throttle Motor Duty                    0x410      bytes 2-3 big          r=0.931 lag  -900 ms  scale 0.01025 offset -99 %  exact 4%
+Throttle Plate Opening Angle (2-byte)** 0x600      byte 1                 r=0.989 lag   +50 ms  scale 0.01429 offset 0.129 %  exact 88%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 88% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Plate Opening Angle (2-byte)** 0x600      bytes 1-2 big          r=0.989 lag   +50 ms  scale 0.000056 offset 0.125 %  exact 88%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 88% of samples). It is imported by itself once another capture gives the same scale and offset
+Throttle Plate Opening Angle (2-byte)** 0x600      bytes 1-2 little       r=0.989 lag   +50 ms  scale 0.01429 offset 0.129 %  exact 88%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 88% of samples). It is imported by itself once another capture gives the same scale and offset
+Target Boost (4-byte)*                 0x420      bytes 3-4 little       r=0.956 lag  -350 ms  scale -0.000008 offset -11.25 psi relative sea level  exact 0%
+Target Boost (4-byte)*                 0x420      byte 4                 r=0.956 lag  -350 ms  scale -0.002116 offset -11.25 psi relative sea level  exact 0%
+Target Boost (4-byte)*                 0x420      bytes 3-4 big          r=0.956 lag  -350 ms  scale -0.002116 offset 23.5 psi relative sea level  exact 0%
+Final Fueling Base (2-byte)*           0x411      byte 0                 r=0.990 lag    +0 ms  scale -0.003086 offset 1 lambda  exact 1%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 1% of samples). It is imported by itself once another capture gives the same scale and offset
+Final Fueling Base (2-byte)*           0x411      bytes 0-1 big          r=0.990 lag    +0 ms  scale -0.000012 offset 1.01 lambda  exact 1%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 1% of samples). It is imported by itself once another capture gives the same scale and offset
+Final Fueling Base (2-byte)*           0x411      bytes 0-1 little       r=0.990 lag    +0 ms  scale -0.003086 offset 202 lambda  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Volumetric Efficiency 2.5L (Calculated) 0x411      byte 0                 r=0.989 lag    +0 ms  scale -0.5 offset 66 %  exact 35%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 35% of samples). It is imported by itself once another capture gives the same scale and offset
+Volumetric Efficiency 2.5L (Calculated) 0x411      bytes 0-1 big          r=0.989 lag    +0 ms  scale -0.001955 offset 67 %  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Volumetric Efficiency 2.5L (Calculated) 0x411      bytes 0-1 little       r=0.989 lag    +0 ms  scale -0.5 offset 32706 %  exact 35%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 35% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Sensor #1 Resistance               0x411      byte 0                 r=1.000 lag    +0 ms  scale 0.007812 offset 31 ohm  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Sensor #1 Resistance               0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale 0.000031 offset 31 ohm  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+A/F Sensor #1 Resistance               0x411      bytes 0-1 little       r=1.000 lag    +0 ms  scale 0.007812 offset -479 ohm  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Injector Duty Cycle                    0x600      byte 1                 r=0.996 lag  -450 ms  scale 0.004824 offset 0.01447 %  exact 18%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 18% of samples). It is imported by itself once another capture gives the same scale and offset
+Injector Duty Cycle                    0x600      bytes 1-2 big          r=0.996 lag  -450 ms  scale 0.000019 offset 0.01415 %  exact 0%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 0% of samples). It is imported by itself once another capture gives the same scale and offset
+Injector Duty Cycle                    0x600      bytes 1-2 little       r=0.996 lag  -450 ms  scale 0.004824 offset 0.01447 %  exact 18%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 18% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake OCV Current Left                0x411      byte 0                 r=1.000 lag    +0 ms  scale -0.5 offset 66 mA  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake OCV Current Left                0x411      bytes 0-1 big          r=1.000 lag    +0 ms  scale -0.001953 offset 66 mA  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+Intake OCV Current Left                0x411      bytes 0-1 little       r=1.000 lag    +0 ms  scale -0.5 offset 32706 mA  exact 100%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 100% of samples). It is imported by itself once another capture gives the same scale and offset
+
+3. MATCHES WITH SSM SWITCHES (on/off bits)
+------------------------------------------
+D Range Signal                         0x420      byte 1 bit 0           agree 99.1% lag   -50 ms
+D Range Signal                         0x420      byte 1 bit 4           agree 99.1% lag   -50 ms
+D Range Signal                         0x420      byte 3 bit 1           agree 99.1% lag    +0 ms
+Neutral Position Switch                0x422      byte 2 bit 0           agree 99.2% lag  -200 ms
+Neutral Position Switch                0x420      byte 1 bit 0           agree 99.0% lag   +50 ms (inverted)
+Neutral Position Switch                0x420      byte 1 bit 4           agree 99.0% lag   +50 ms (inverted)
+R Range Signal                         0x420      byte 1 bit 1           agree 100.0% lag   -50 ms
+      ! NOT imported: the switch changed only 2 time(s) in this capture, so this could be coincidence. It is imported by itself once another capture shows the same bit
+R Range Signal                         0x420      byte 1 bit 2           agree 100.0% lag   -50 ms
+      ! NOT imported: the switch changed only 2 time(s) in this capture, so this could be coincidence. It is imported by itself once another capture shows the same bit
+R Range Signal                         0x420      byte 1 bit 5           agree 100.0% lag   -50 ms
+      ! NOT imported: the switch changed only 2 time(s) in this capture, so this could be coincidence. It is imported by itself once another capture shows the same bit
+N Range                                0x422      byte 2 bit 1           agree 96.7% lag   -50 ms (inverted)
+N Range                                0x420      byte 1 bit 3           agree 95.8% lag   -50 ms (inverted)
+N Range                                0x420      byte 1 bit 7           agree 95.8% lag   -50 ms (inverted)
+P Range                                0x420      byte 1 bit 3           agree 100.0% lag   -50 ms
+P Range                                0x420      byte 1 bit 7           agree 100.0% lag   -50 ms
+P Range                                0x620      byte 2 bit 2           agree 100.0% lag    +0 ms
+
+4. SELECTOR RANGE (from MARKs P R N D 3 2 1 / AUTO range)
+---------------------------------------------------------
+Community hint (UNCONFIRMED on an SH Forester): 0x422 shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+  0x422 in this capture: yes
+0x420      byte 1 bits 0-3        score 0.88   0:N|1:D|7:R|8:P   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bits 4-7        score 0.88   0:N|1:D|7:R|8:P   differs from the 0x422 hint (0/4 values)
+0x422      byte 2 bits 0-3        score 0.88   4:D|5:N|6:R|7:P   MATCHES the 0x422 hint
+0x420      byte 1                 score 0.88   0:N|17:D|119:R|136:P   differs from the 0x422 hint (0/4 values)
+0x422      byte 2                 score 0.88   4:D|5:N|6:R|7:P   MATCHES the 0x422 hint
+0x420      byte 1 bit 1           score 0.50   0:D/N/P|1:R   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bit 2           score 0.50   0:D/N/P|1:R   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bit 3           score 0.50   0:D/N/R|1:P   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bit 5           score 0.50   0:D/N/P|1:R   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bit 6           score 0.50   0:D/N/P|1:R   differs from the 0x422 hint (0/4 values)
+
+5. WHAT CHANGED AT EACH MARK (steady before -> steady after, bytes only)
+------------------------------------------------------------------------
+MARK key on                       15:04:59.775  (no steady byte changed)
+MARK AUTO range P                 15:06:12.034  (no steady byte changed)
+MARK tactrix connected, file log started 15:06:41.774  (no steady byte changed)
+MARK AUTO range R (was P)         15:07:36.856  5 byte(s) changed:
+      0x412 byte 5: 0x17 -> 0x18
+      0x420 byte 1: 0x88 -> 0x77
+      0x420 byte 3: 0x40 -> 0x32
+      0x422 byte 2: 0x07 -> 0x06
+      0x620 byte 2: 0x05 -> 0x01
+MARK AUTO range N (was R)         15:07:50.906  (no steady byte changed)
+MARK AUTO range D (was N)         15:07:51.169  4 byte(s) changed:
+      0x412 byte 5: 0x18 -> 0x17
+      0x420 byte 1: 0x77 -> 0x00
+      0x420 byte 3: 0x32 -> 0x40
+      0x422 byte 2: 0x06 -> 0x05
+MARK AUTO range N (was D)         15:07:51.727  2 byte(s) changed:
+      0x412 byte 5: 0x18 -> 0x17
+      0x420 byte 3: 0x32 -> 0x40
+MARK R (owner)                    15:08:00.113  (no steady byte changed)
+MARK N (owner; brief accidental D before this) 15:08:12.042  (no steady byte changed)
+MARK AUTO range D (was N)         15:08:20.905  4 byte(s) changed:
+      0x412 byte 5: 0x17 -> 0x18
+      0x420 byte 1: 0x00 -> 0x11
+      0x420 byte 3: 0x40 -> 0x32
+      0x422 byte 2: 0x05 -> 0x04
+MARK D (owner, not sport)         15:08:35.519  1 byte(s) changed:
+      0x511 byte 4: 0x10 -> 0x0F
+MARK manual/sport gate (owner)    15:08:59.647  (no steady byte changed)
+MARK AUTO range N (was D)         15:09:11.576  7 byte(s) changed:
+      0x412 byte 5: 0x18 -> 0x17
+      0x420 byte 1: 0x11 -> 0x88
+      0x420 byte 2: 0x09 -> 0x41
+      0x420 byte 3: 0x32 -> 0x40
+      0x421 byte 5: 0x10 -> 0xB0
+      0x422 byte 2: 0x04 -> 0x07
+      0x620 byte 2: 0x01 -> 0x05
+MARK AUTO range P (was N)         15:09:11.854  7 byte(s) changed:
+      0x412 byte 5: 0x18 -> 0x17
+      0x420 byte 1: 0x11 -> 0x88
+      0x420 byte 2: 0x09 -> 0x41
+      0x420 byte 3: 0x32 -> 0x40
+      0x421 byte 5: 0x10 -> 0xB0
+      0x422 byte 2: 0x04 -> 0x07
+      0x620 byte 2: 0x01 -> 0x05
+MARK back P (owner) - next: crank 15:09:26.242  (no steady byte changed)
+MARK running (owner) - 10 min idle in P starts 15:09:56.827  1 byte(s) changed:
+      0x410 byte 6: 0x04 -> 0x05
+MARK foot off brake, owner gets out (door opens) - idling in P 15:10:22.974  (no steady byte changed)
+MARK AUTO range N (was P)         15:20:15.253  5 byte(s) changed:
+      0x410 byte 6: 0x03 -> 0x02
+      0x412 byte 5: 0x08 -> 0x07
+      0x420 byte 1: 0x88 -> 0x00
+      0x422 byte 2: 0x07 -> 0x05
+      0x620 byte 2: 0x05 -> 0x01
+MARK owner back in car (door) - 10 min P done - N (2 min starts) 15:20:22.636  (no steady byte changed)
+MARK AUTO range P (was N)         15:22:28.093  (no steady byte changed)
+MARK 2 min N done - P (owner) - next: key off 15:22:34.785  1 byte(s) changed:
+      0x600 byte 3: 0x76 -> 0x77
+MARK key OFF, key out (owner) - doors shut, 5 min sleep 15:22:45.763  (no steady byte changed)
+MARK owner got out, driver door opened and shut (just before this mark) 15:23:11.976  (no steady byte changed)
+MARK owner going back in for the keys (door about to open) 15:23:35.453  (no steady byte changed)
+MARK keys taken, door shut - 5 min sleep starts now 15:23:47.681  (no steady byte changed)
+MARK car LOCKED with remote (just before this) - 5 min sleep restarts 15:24:19.603  (no steady byte changed)
+
+6. BEST CANDIDATES (also in candump-20261210-150324_canlog_cold_start.decode.signals.txt)
+-----------------------------------------------------------------
+Transfer Duty Ratio 0x420,0x420,3,1,big,-1.75,117,%,status=candidate,note=numeric score 0.999 lag 0 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Battery Voltage 0x412,0x412,5,2,little,0.01033,-33.5,V,status=candidate,note=numeric score 0.996 lag 200 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure 0x412,0x412,6,1,big,-9.125,173,psi,status=candidate,note=numeric score 0.983 lag 50 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Coolant Temperature 0x600,0x600,3,1,big,1.8,-39.5,F,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Throttle Opening Angle 0x412,0x412,5,1,big,0.41,0,%,status=candidate,note=numeric score 0.998 lag -200 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+A/F Learning #1 (4-byte)* 0x422,0x422,5,1,big,-2.25,176,%,status=candidate,note=numeric score 0.965 lag 200 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+A/F Learning #1 A (Stored)* 0x422,0x422,5,1,big,-2.25,176,%,status=candidate,note=numeric score 0.967 lag 200 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+A/F Learning #1 (2-byte)** 0x422,0x422,5,1,big,-2.3,179,%,status=candidate,note=numeric score 0.967 lag 200 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Engine Load (Relative) 0x410,0x410,2,2,big,0.003712,-0.48,%,status=candidate,note=numeric score 0.954 lag 0 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Target Boost (4-byte)* 0x420,0x420,3,2,little,-0.000008,-11.25,psi relative sea level,status=candidate,note=numeric score 0.956 lag -350 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+D Range Signal 0x420,0x420,1.0,1b,big,1,0,,status=candidate,note=switch score 0.991 lag -50 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Neutral Position Switch 0x422,0x422,2.0,1b,big,1,0,,status=candidate,note=switch score 0.992 lag -200 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+P Range 0x420,0x420,1.3,1b,big,1,0,,status=candidate,note=switch score 1.000 lag -50 ms from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+Selector Range 0x420,0x420,1.0,4b,big,1,0,,enum=0:N|1:D|7:R|8:P,status=candidate,note=range score 0.875 from candump-20261210-150324_canlog_cold_start.log - NOT for transmitting until confirmed
+
+Open the .decode.dbc in SavvyCAN (File > Load DBC) to see these signals on the capture.

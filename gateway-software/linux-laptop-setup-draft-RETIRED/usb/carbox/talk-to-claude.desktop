@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Talk to Claude
+Comment=Start Claude (with Remote Control) in the shared car folder
+Exec=sh -c 'if command -v ptyxis >/dev/null; then ptyxis --new-window -x /opt/carbox/talk-to-claude.sh; else gnome-terminal --maximize -- /opt/carbox/talk-to-claude.sh; fi'
+Icon=utilities-terminal
+Terminal=false
+X-GNOME-Autostart-enabled=true

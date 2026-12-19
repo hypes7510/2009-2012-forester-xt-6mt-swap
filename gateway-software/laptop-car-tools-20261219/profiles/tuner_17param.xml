@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- the tuner (the tuner) datalog list, 17 params, as read from the 2010 Forester XT chat 2026-12-18 -->
+<profile>
+    <parameters>
+        <parameter id="P3" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P4" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P58" livedata="selected" graph="selected" units="AFR"/>
+        <parameter id="E32" livedata="selected" graph="selected" units="g/rev"/>
+        <parameter id="P8" livedata="selected" graph="selected" units="rpm"/>
+        <parameter id="E39" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="P91" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="P90" livedata="selected" graph="selected" units="multiplier"/>
+        <parameter id="P10" livedata="selected" graph="selected" units="degrees"/>
+        <parameter id="P201" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P11" livedata="selected" graph="selected" units="F"/>
+        <parameter id="P7" livedata="selected" graph="selected" units="psi"/>
+        <parameter id="P202" livedata="selected" graph="selected" units="psi"/>
+        <parameter id="P12" livedata="selected" graph="selected" units="g/s"/>
+        <parameter id="P18" livedata="selected" graph="selected" units="V"/>
+        <parameter id="P13" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P9" livedata="selected" graph="selected" units="mph"/>
+    </parameters>
+    <switches/>
+</profile>

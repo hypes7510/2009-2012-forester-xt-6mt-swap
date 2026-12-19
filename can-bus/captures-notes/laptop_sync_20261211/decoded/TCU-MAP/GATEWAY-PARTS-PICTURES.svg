@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1320 1420" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13">
+<style>
+ .card{fill:#f8fafc;stroke:#334155;stroke-width:1.2}
+ .n{font-weight:700;font-size:15px;fill:#111}
+ .q{fill:#b45309;font-weight:700;font-size:12.5px}
+ .d{fill:#222;font-size:12.5px}
+ .mid{text-anchor:middle}
+</style>
+<defs>
+ <pattern id="pads" width="8" height="4" patternUnits="userSpaceOnUse"><rect x="2" y="0" width="4" height="4" fill="#d4af37"/></pattern>
+ <pattern id="holes" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.8" fill="#5b4424"/></pattern>
+ <g id="pico">
+  <rect width="160" height="64" rx="3" fill="#2e7d32" stroke="#14532d" stroke-width="1.5"/>
+  <rect x="0" y="2" width="160" height="5" fill="url(#pads)"/><rect x="0" y="57" width="160" height="5" fill="url(#pads)"/>
+  <rect x="-7" y="21" width="20" height="22" rx="2" fill="#cfd8dc" stroke="#607d8b"/>
+  <rect x="74" y="20" width="24" height="24" fill="#1f2937"/>
+  <rect x="34" y="26" width="11" height="11" fill="#f1f5f9" stroke="#94a3b8"/>
+ </g>
+ <g id="cow">
+  <rect width="160" height="64" rx="3" fill="#111827" stroke="#000" stroke-width="1.5"/>
+  <rect x="0" y="2" width="136" height="5" fill="url(#pads)"/><rect x="0" y="57" width="136" height="5" fill="url(#pads)"/>
+  <rect x="140" y="10" width="28" height="44" fill="#2563eb" stroke="#1e3a8a"/>
+  <circle cx="154" cy="18" r="4.5" fill="#cbd5e1"/><circle cx="154" cy="32" r="4.5" fill="#cbd5e1"/><circle cx="154" cy="46" r="4.5" fill="#cbd5e1"/>
+  <rect x="52" y="22" width="24" height="20" fill="#374151"/><rect x="90" y="26" width="14" height="12" fill="#374151"/>
+  <text x="130" y="22" fill="#fff" font-size="9" text-anchor="end">L</text><text x="130" y="36" fill="#fff" font-size="9" text-anchor="end">−</text><text x="130" y="50" fill="#fff" font-size="9" text-anchor="end">H</text>
+ </g>
+ <g id="reg">
+  <rect width="66" height="74" rx="3" fill="#166534" stroke="#14532d" stroke-width="1.5"/>
+  <rect x="18" y="14" width="30" height="30" rx="3" fill="#4b5563"/>
+  <circle cx="8" cy="8" r="3.5" fill="#fff" stroke="#888"/><circle cx="58" cy="8" r="3.5" fill="#fff" stroke="#888"/>
+  <circle cx="9" cy="64" r="4" fill="#d4af37"/><circle cx="21" cy="64" r="4" fill="#d4af37"/><circle cx="33" cy="64" r="4" fill="#d4af37"/><circle cx="45" cy="64" r="4" fill="#d4af37"/><circle cx="57" cy="64" r="4" fill="#d4af37"/>
+ </g>
+ <g id="relay">
+  <path d="M12,-7 V65 M28,-7 V65 M44,-7 V65 M60,-7 V65 M76,-7 V65" stroke="#9ca3af" stroke-width="3"/>
+  <rect width="90" height="58" rx="3" fill="#f5f0dc" stroke="#8a8468" stroke-width="1.5"/>
+  <path d="M7,6 V52" stroke="#8a8468" stroke-width="3"/>
+  <text x="48" y="34" font-size="13" font-weight="700" text-anchor="middle" fill="#333">TQ2-5V</text>
+ </g>
+ <g id="npn">
+  <path d="M9,34 V80 M22,34 V80 M35,34 V80" stroke="#9ca3af" stroke-width="3"/>
+  <path d="M4,0 H40 a4,4 0 0 1 4,4 V36 H0 V4 a4,4 0 0 1 4,-4 Z" fill="#111827"/>
+  <text x="22" y="16" fill="#e5e7eb" font-size="9" text-anchor="middle">2N</text><text x="22" y="28" fill="#e5e7eb" font-size="9" text-anchor="middle">3904</text>
+ </g>
+ <g id="res680"><path d="M0,9 H120" stroke="#9ca3af" stroke-width="3"/><rect x="30" y="0" width="60" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/><rect x="40" y="0.5" width="5" height="17" fill="#1d4ed8"/><rect x="50" y="0.5" width="5" height="17" fill="#6b7280"/><rect x="60" y="0.5" width="5" height="17" fill="#7c4a1e"/><rect x="76" y="0.5" width="5" height="17" fill="#d4af37"/></g>
+ <g id="res2k2"><path d="M0,9 H120" stroke="#9ca3af" stroke-width="3"/><rect x="30" y="0" width="60" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/><rect x="40" y="0.5" width="5" height="17" fill="#dc2626"/><rect x="50" y="0.5" width="5" height="17" fill="#dc2626"/><rect x="60" y="0.5" width="5" height="17" fill="#dc2626"/><rect x="76" y="0.5" width="5" height="17" fill="#d4af37"/></g>
+ <g id="d4148"><path d="M0,6 H100" stroke="#9ca3af" stroke-width="2.5"/><rect x="35" y="0" width="30" height="12" rx="5" fill="#f59e0b" stroke="#b45309"/><rect x="39" y="0" width="5" height="12" fill="#111"/></g>
+ <g id="d5817"><path d="M0,9 H110" stroke="#9ca3af" stroke-width="3"/><rect x="32" y="0" width="46" height="18" rx="3" fill="#111827"/><rect x="36" y="0" width="7" height="18" fill="#d1d5db"/></g>
+ <g id="tvs"><path d="M0,15 H130" stroke="#9ca3af" stroke-width="4"/><rect x="35" y="0" width="60" height="30" rx="4" fill="#111827"/><rect x="40" y="0" width="9" height="30" fill="#d1d5db"/></g>
+ <g id="sw"><rect x="5" y="46" width="50" height="36" rx="3" fill="#cbd5e1" stroke="#64748b"/><rect x="21" y="28" width="18" height="18" fill="#e2e8f0" stroke="#64748b"/><path d="M21,34 H39 M21,40 H39" stroke="#64748b"/><path d="M30,28 L44,4" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/><rect x="14" y="82" width="6" height="14" fill="#d4af37"/><rect x="40" y="82" width="6" height="14" fill="#d4af37"/></g>
+ <g id="fh"><path d="M0,18 H40 M110,18 H150" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/><rect x="38" y="2" width="74" height="32" rx="10" fill="#1f2937"/></g>
+ <g id="bf"><rect width="30" height="20" rx="3" fill="#374151"/><rect x="5" y="20" width="5" height="18" fill="#cbd5e1"/><rect x="20" y="20" width="5" height="18" fill="#cbd5e1"/><text x="15" y="15" fill="#fff" font-size="12" text-anchor="middle" font-weight="700">1</text></g>
+ <g id="dt">
+  <rect x="0" y="10" width="62" height="50" rx="6" fill="#9ca3af" stroke="#4b5563"/>
+  <circle cx="18" cy="24" r="6" fill="#374151"/><circle cx="44" cy="24" r="6" fill="#374151"/><circle cx="18" cy="46" r="6" fill="#374151"/><circle cx="44" cy="46" r="6" fill="#374151"/>
+  <rect x="27" y="29" width="8" height="12" fill="#f97316"/>
+  <rect x="86" y="6" width="64" height="58" rx="6" fill="#9ca3af" stroke="#4b5563"/><rect x="94" y="14" width="48" height="42" fill="#6b7280"/>
+  <circle cx="108" cy="27" r="4" fill="#e5e7eb"/><circle cx="128" cy="27" r="4" fill="#e5e7eb"/><circle cx="108" cy="43" r="4" fill="#e5e7eb"/><circle cx="128" cy="43" r="4" fill="#e5e7eb"/>
+ </g>
+ <g id="led"><path d="M10,60 V96 M26,60 V84" stroke="#9ca3af" stroke-width="3"/><path d="M2,60 V22 a16,16 0 0 1 32,0 V60 Z" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/><rect x="-2" y="56" width="40" height="7" rx="2" fill="#16a34a"/></g>
+ <g id="res470"><path d="M0,9 H120" stroke="#9ca3af" stroke-width="3"/><rect x="30" y="0" width="60" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/><rect x="40" y="0.5" width="5" height="17" fill="#eab308"/><rect x="50" y="0.5" width="5" height="17" fill="#7c3aed"/><rect x="60" y="0.5" width="5" height="17" fill="#7c4a1e"/><rect x="76" y="0.5" width="5" height="17" fill="#d4af37"/></g>
+ <g id="res1k"><path d="M0,9 H120" stroke="#9ca3af" stroke-width="3"/><rect x="30" y="0" width="60" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/><rect x="40" y="0.5" width="5" height="17" fill="#7c4a1e"/><rect x="50" y="0.5" width="5" height="17" fill="#111"/><rect x="60" y="0.5" width="5" height="17" fill="#dc2626"/><rect x="76" y="0.5" width="5" height="17" fill="#d4af37"/></g>
+ <g id="perf"><rect width="150" height="90" fill="#c8a165" stroke="#8d6e3f"/><rect width="150" height="90" fill="url(#holes)"/></g>
+ <g id="box"><path d="M0,14 L12,0 H150 L140,14 Z" fill="#4b5563"/><path d="M140,14 L150,0 V76 L140,90 Z" fill="#111827"/><rect x="0" y="14" width="140" height="76" rx="3" fill="#1f2937"/></g>
+</defs>
+<rect width="1320" height="1420" fill="#fff"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#111">Gateway box: what the parts look like (draft 2: backup Pico added)</text>
+<text x="20" y="58" class="d">Drawings, not photos: they show the shape and the markings to look for. The shop pages have real photos.</text>
+
+<g transform="translate(20,75)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#pico" href="#pico" x="20" y="72"/>
+<text class="n" x="198" y="34">Raspberry Pi Pico 2</text><text class="q" x="198" y="54">2: you have 1, buy 1</text>
+<text class="d" x="198" y="80">Green board about 21 × 51 mm.</text><text class="d" x="198" y="97">USB socket at one end.</text><text class="d" x="198" y="114">20 gold pads down each long side.</text><text class="d" x="198" y="131">One is the main, one the backup.</text></g>
+
+<g transform="translate(453,75)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#cow" href="#cow" x="12" y="72"/>
+<text class="n" x="198" y="34">CAN board</text><text class="q" x="198" y="54">3, Adafruit PiCowbell CAN</text>
+<text class="d" x="198" y="80">Same shape as the Pico.</text><text class="d" x="198" y="97">Screw block with 3 screws marked</text><text class="d" x="198" y="114">L, − and H (the CAN wires).</text><text class="d" x="198" y="131">Small "Term" jumper next to it.</text><text class="d" x="198" y="148">CS and INT jumpers on the back.</text></g>
+
+<g transform="translate(886,75)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#reg" href="#reg" x="62" y="64"/>
+<text class="n" x="198" y="34">5 V regulator</text><text class="q" x="198" y="54">2, Pololu D36V28F5</text>
+<text class="d" x="198" y="80">Small board about 18 × 20 mm.</text><text class="d" x="198" y="97">Pads printed VIN, GND and VOUT.</text><text class="d" x="198" y="114">Two more, EN and PG: leave</text><text class="d" x="198" y="131">those empty.</text><text class="d" x="198" y="148">Turns the car's 12 V into 5 V.</text></g>
+
+<g transform="translate(20,295)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#relay" href="#relay" x="52" y="74"/>
+<text class="n" x="198" y="34">Bypass relay</text><text class="q" x="198" y="54">2 (one spare), Panasonic TQ2-5V</text>
+<text class="d" x="198" y="80">Small box about 14 × 9 mm.</text><text class="d" x="198" y="97">10 legs in two rows of 5.</text><text class="d" x="198" y="114">Printed TQ2-5V.</text><text class="d" x="198" y="131">Not TQ2SA / TQ2SS (no legs) and</text><text class="d" x="198" y="148">not an "L" type (latching).</text></g>
+
+<g transform="translate(453,295)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#npn" href="#npn" x="72" y="58"/>
+<text x="81" y="156" class="d mid" font-weight="700">E</text><text x="94" y="156" class="d mid" font-weight="700">B</text><text x="107" y="156" class="d mid" font-weight="700">C</text>
+<text class="n" x="198" y="34">Transistor</text><text class="q" x="198" y="54">1 (buy 5), 2N3904</text>
+<text class="d" x="198" y="80">Black half-round with one flat side,</text><text class="d" x="198" y="97">printed 2N3904. Three legs.</text><text class="d" x="198" y="114">Flat side facing you, legs down:</text><text class="d" x="198" y="131">E, B, C from left to right.</text><text class="d" x="198" y="148">Switches the relay coil.</text></g>
+
+<g transform="translate(886,295)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#res680" href="#res680" x="36" y="92"/>
+<text class="n" x="198" y="34">Resistor 680 Ω</text><text class="q" x="198" y="54">1 (buy 5)</text>
+<text class="d" x="198" y="80">Bands: blue, grey, brown, gold.</text><text class="d" x="198" y="97">(With 5 bands: blue, grey, black,</text><text class="d" x="198" y="114">black, brown.)</text><text class="d" x="198" y="131">Fits either way round.</text></g>
+
+<g transform="translate(20,515)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#res2k2" href="#res2k2" x="36" y="92"/>
+<text class="n" x="198" y="34">Resistor 2.2 kΩ</text><text class="q" x="198" y="54">1 (buy 5)</text>
+<text class="d" x="198" y="80">Bands: red, red, red, gold.</text><text class="d" x="198" y="97">(With 5 bands: red, red, black,</text><text class="d" x="198" y="114">brown, brown.)</text><text class="d" x="198" y="131">Fits either way round.</text></g>
+
+<g transform="translate(453,515)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#d4148" href="#d4148" x="46" y="95"/>
+<text class="n" x="198" y="34">Diode 1N4148</text><text class="q" x="198" y="54">1 (buy 5)</text>
+<text class="d" x="198" y="80">Tiny glass bead, orange-red,</text><text class="d" x="198" y="97">with a black band at one end.</text><text class="d" x="198" y="114">Direction matters: the band goes</text><text class="d" x="198" y="131">where the diagram shows it.</text><text class="d" x="198" y="148">Goes across the relay coil.</text></g>
+
+<g transform="translate(886,515)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#d5817" href="#d5817" x="40" y="92"/>
+<text class="n" x="198" y="34">Diode 1N5817</text><text class="q" x="198" y="54">2 (buy 4)</text>
+<text class="d" x="198" y="80">Black cylinder with a silver band</text><text class="d" x="198" y="97">at one end.</text><text class="d" x="198" y="114">Direction matters.</text><text class="d" x="198" y="131">Sits between the regulator and</text><text class="d" x="198" y="148">each Pico.</text></g>
+
+<g transform="translate(20,735)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#tvs" href="#tvs" x="30" y="86"/>
+<text class="n" x="198" y="34">Spike protector (TVS)</text><text class="q" x="198" y="54">2 (buy 3), 1.5KE27A</text>
+<text class="d" x="198" y="80">Looks like a fat black diode with</text><text class="d" x="198" y="97">thick legs and a band at one end.</text><text class="d" x="198" y="114">Direction matters: band toward</text><text class="d" x="198" y="131">+12 V.</text><text class="d" x="198" y="148">Absorbs voltage spikes.</text></g>
+
+<g transform="translate(453,735)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#sw" href="#sw" x="66" y="56"/>
+<text class="n" x="198" y="34">Toggle switch</text><text class="q" x="198" y="54">1, plain on/off</text>
+<text class="d" x="198" y="80">Metal lever, threaded neck with a</text><text class="d" x="198" y="97">nut, 2 or 3 solder lugs.</text><text class="d" x="198" y="114">The FORCE BYPASS switch.</text></g>
+
+<g transform="translate(886,735)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#fh" href="#fh" x="22" y="62"/><use xlink:href="#bf" href="#bf" x="82" y="122"/>
+<text class="n" x="198" y="34">Fuse holder and fuse</text><text class="q" x="198" y="54">2 holders, a few 1 A blade fuses</text>
+<text class="d" x="198" y="80">Inline holder with two wire tails.</text><text class="d" x="198" y="97">Blade fuse marked 1.</text><text class="d" x="198" y="114">Match the fuse size to the holder</text><text class="d" x="198" y="131">(standard or mini).</text></g>
+
+<g transform="translate(20,955)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#dt" href="#dt" x="22" y="70"/>
+<text class="n" x="198" y="34">4-pin connector</text><text class="q" x="198" y="54">2 pairs, Deutsch DT 4-pin</text>
+<text class="d" x="198" y="80">Grey plug and socket, 4 holes each,</text><text class="d" x="198" y="97">coloured wedge in the middle.</text><text class="d" x="198" y="114">Pins are crimped on (needs the</text><text class="d" x="198" y="131">crimp tool).</text><text class="d" x="198" y="148">Second pair = the jumper plug.</text></g>
+
+<g transform="translate(453,955)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#perf" href="#perf" x="24" y="62"/>
+<text class="n" x="198" y="34">Perfboard</text><text class="q" x="198" y="54">1, small</text>
+<text class="d" x="198" y="80">Board full of holes.</text><text class="d" x="198" y="97">The relay, transistor, resistors</text><text class="d" x="198" y="114">and diodes get soldered to it.</text></g>
+
+<g transform="translate(886,955)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#box" href="#box" x="22" y="64"/>
+<text class="n" x="198" y="34">Project box</text><text class="q" x="198" y="54">1</text>
+<text class="d" x="198" y="80">Any small plastic box that fits</text><text class="d" x="198" y="97">two Picos, three CAN boards and</text><text class="d" x="198" y="114">the perfboard.</text><text class="d" x="198" y="131">Also: wire, heat-shrink, solder,</text><text class="d" x="198" y="148">and header pins for both Picos.</text></g>
+
+<g transform="translate(20,1175)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#led" href="#led" x="70" y="56"/>
+<text class="n" x="198" y="34">Light (LED)</text><text class="q" x="198" y="54">2 (buy 5), green, 5 mm</text>
+<text class="d" x="198" y="80">Coloured dome with two legs.</text><text class="d" x="198" y="97">Direction matters: long leg = +,</text><text class="d" x="198" y="114">flat spot on the rim = −.</text><text class="d" x="198" y="131">One shows the main Pico is in</text><text class="d" x="198" y="148">charge, one that the backup is alive.</text></g>
+
+<g transform="translate(453,1175)"><rect class="card" width="414" height="205" rx="6"/><use xlink:href="#res470" href="#res470" x="36" y="76"/><use xlink:href="#res1k" href="#res1k" x="36" y="122"/>
+<text x="96" y="112" class="d mid">470 Ω</text><text x="96" y="158" class="d mid">1 kΩ</text>
+<text class="n" x="198" y="34">Resistors 470 Ω and 1 kΩ</text><text class="q" x="198" y="54">1 of each (buy 5 of each)</text>
+<text class="d" x="198" y="80">470 Ω: yellow, violet, brown, gold.</text><text class="d" x="198" y="97">1 kΩ: brown, black, red, gold.</text><text class="d" x="198" y="114">One for each light.</text><text class="d" x="198" y="131">They fit either way round.</text></g>
+
+<g transform="translate(886,1175)"><rect class="card" width="414" height="205" rx="6" style="fill:#fffbeb;stroke:#b45309"/>
+<text class="n" x="24" y="34">Changed for the backup Pico</text>
+<text class="d" x="24" y="64">Pico 2: now 2 (you have 1).</text><text class="d" x="24" y="84">CAN board: now 3.</text><text class="d" x="24" y="104">Regulator, fuse holder, TVS and 1N5817: now 2 of each.</text><text class="d" x="24" y="124">New: 2 lights, one 470 Ω and one 1 kΩ resistor.</text><text class="d" x="24" y="144">Everything else: unchanged.</text></g>
+</svg>

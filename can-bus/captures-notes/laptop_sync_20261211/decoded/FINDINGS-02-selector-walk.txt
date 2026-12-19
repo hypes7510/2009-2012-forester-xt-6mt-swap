@@ -1,0 +1,71 @@
+FINDINGS FROM candump-20261209-153026_02_selector_walk.log   (2026-12-09, key ON, engine OFF)
+==========================================================================================
+Read by hand from the raw capture (the MARKs were pressed remotely 10-30 s late, so the
+automatic range finder rejected them). ALL OF THIS IS STATUS = CANDIDATE: one capture only.
+Nothing here may feed anything that transmits on the car until it is confirmed on more captures.
+
+Times are laptop clock. What the driver did, from the data:
+  15:30:26  capture start, lever in P
+  15:31:52.8  P -> R        15:32:39.0  R -> N        15:33:28.0  N -> D
+  15:34:21.7  lever into side gate = SPORT (a short wiggle back to D at 15:34:28)
+  15:34:38.1  first tap into MANUAL, 15:34:40.9 back to plain D, 15:34:51.4 SPORT again
+  15:35:33.9  MANUAL mode, 1st
+  15:36:39.5  + tap: 1st -> 2nd (further + taps refused, nothing visible on the bus)
+  15:38:27.1  - tap: 2nd -> 1st
+  15:38:57.5  back to plain D     15:39:37.3 N   15:39:39.0 R   15:39:40.6 P
+
+0x422 byte 2  SHIFT POSITION      07=P  06=R  05=N  04=D  08=MANUAL
+                                  (08 also flashes for a few ms between detents)
+                                  Matches the community hint D=4 N=5 R=6 P=7 manual=8.
+                                  SPORT is NOT here: in sport this byte stays 04 (D).
+0x422 byte 1  MANUAL GEAR         00 = not in manual, 0x09 = manual 1st, 0x12 = manual 2nd
+                                  (looks like two 3-bit gear fields: bits 0-2 and bits 3-5)
+0x420 byte 1  GEAR, two nibbles   88=P  77=R  00=N  11=D/1st
+                                  upshift 11 -> 21 -> 22, downshift 22 -> 12 -> 11
+                                  so one nibble leads (target) and the other follows (actual);
+                                  which is which is not settled.
+0x420 byte 2  bit 3 (0x08)        SPORT mode (set while the lever is in the side gate, not manual)
+              bit 6 (0x40)        set in plain P/R/N/D from 15:30:52, cleared in sport and manual
+0x421 byte 5                      B0 = normal, 10 = sport, 40 = manual (80 for the first 26 s)
+0x420 byte 3                      40 in P and N, 32 in R and D  (in-gear flag or similar)
+0x412 byte 5  (ECM)               17 in P and N, 18 in R and D  (same moments as 0x420 byte 3)
+                                  CORRECTION after the drive capture: this byte is THROTTLE OPENING
+                                  (x 0.39 %), it just moves one count when a gear is engaged.
+0x620 byte 2  bit 2 (0x04)        PARK: 05 in P, 01 in every other position
+0x420 byte 6                      ramps FA -> 04 over about 3 s after the 1->2 shift and back
+                                  to FA after 2->1 (pressure / duty / ratio? unknown)
+
+BRAKE PEDAL (three modules agree, every change at the same instant, and the times fit what the
+driver said about his foot: off the brake in N at 15:32:46.8, on again 15:33:11.4, off 15:35:01.1,
+on 15:38:55.8, off 15:39:46.9):
+0x411 byte 6 bit 4 (0x10)   ECM
+0x512 byte 4 bit 4 (0x10)   VDC
+0x514 byte 0 bit 3 (0x08)   BIU
+
+NOT FOUND: the + and - tap switches themselves. 9 "+" taps and 3 "-" taps were made; only the two
+taps that changed the gear show up. The lever switches seem to be wired to the TCM and not
+broadcast.
+
+Unexplained: at 15:30:52.3 (26 s into the capture, nothing touched) 0x410 byte 7 E0->C0,
+0x420 byte 2 01->41 and 0x421 byte 5 80->B0 changed together.
+Noise: 0x412 bytes 1 and 3 (AF/AE) and 0x601 byte 3 (E0/DF) flicker by one count.
+
+Bus health: 730,708 frames, 18 IDs, about 1,270 frames/s, 0 error frames, 0 overflows.
+
+DECODER NOW FINDS THIS BY ITSELF (range finder fixed 2026-12-09, after the drive): on this same
+capture it reports 0x422 byte 2 = 4:D 5:N 6:R 7:P (score 1.00, matches the community hint) and
+0x420 byte 1 = 00:N 11:D 77:R 88:P. Same answer as the hand reading above.
+
+SECOND CAPTURE THAT AGREES (candump-20261209-154324_datalog.log, the 26-minute drive, combined mode):
+  0x620 byte 2 bit 2 = PARK      agrees 100% with the TCU's own "P Range" switch read over K-line
+  0x420 byte 1 = 88 in P         bits 3 and 7 agree 100% with "P Range"
+  0x422 byte 2                   D (04) agrees 99.8% with the TCU's "D Range Signal"
+Found by the decoder in that drive (all candidates, see its report.txt):
+  Engine speed      0x410 bytes 5-6 little-endian, 1 rpm per count          r=1.000
+  Accelerator pedal 0x412 byte 0 x 0.39 %   (same value in 0x601 byte 4)    r=1.000
+  Throttle opening  0x412 byte 5 x 0.39 %                                   r=1.000
+  Vehicle speed     0x512 bytes 2-3 little-endian x 0.035 mph (0.05625 km/h) r=1.000
+  Wheel speeds      0x513 bytes 0-1, 2-3, 6-7 little-endian x 0.0336 mph    r=1.000
+  Coolant           0x600 byte 3: F = raw x 1.8 - 39.5  (so C = raw - 40)   r=1.000
+  Weaker, not imported: manifold pressure 0x601 byte 3, ATF temperature 0x422 byte 5,
+  turbine speed 0x410 bytes 6-7.

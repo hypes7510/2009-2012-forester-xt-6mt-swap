@@ -1,0 +1,609 @@
+TCM (AUTOMATIC GEARBOX COMPUTER) CAN MESSAGES - BYTE MAP
+2010 Forester XT (SH, 4-speed automatic), written 2026-12-09
+=====================================================================================
+
+STATUS: EVERYTHING HERE IS A CANDIDATE. Nothing in this file may be used by anything that
+transmits on the car (the Pico CAN node) until the owner and both Claude sessions have
+confirmed it. This file was made by reading capture files only. Nothing was sent to the car.
+
+WHAT IT IS BASED ON
+  6 listen-only captures, about 394,000 frames of each TCM message, about 66 minutes on the bus
+  (the statistics below were made on [1]-[5]; [6] was checked against them and fits):
+    [1] 152757_00_key_out      36 s   KEY-ON moment, engine off, P          (CAN only)
+    [2] 153026_02_selector_walk 575 s  engine off, P R N D sport manual      (CAN only)
+    [3] 154324_datalog         1651 s  6 min engine off, start, 20 min drive (with TCU readings)
+    [4] 182021_datalog           80 s  engine off, P, then KEY OFF           (with TCU readings)
+    [5] 192901_datalog          857 s  14 min drive, cruise used, KEY OFF    (with TCU readings)
+    [6] 20261210-001815_canlog  744 s  TEST 1: capture started before KEY-ON, 11 min 41 s
+                                       engine off, start, 43 s idle in P, KEY OFF (CAN capture
+                                       window, but the logger ran in COMBINED mode, so the
+                                       K-line was also polled - "SSM polling ON (ECU init)"
+                                       in .info.txt. No 0x7E0-0x7EF frames on CAN.)
+    [7] 20261210-003543_canlog  534 s  TEST 2: TCM UNPLUGGED, key on, engine off, P, KEY OFF
+                                       (CAN only; not part of the TCM statistics - see
+                                       WHAT THE CAR DOES WITHOUT THE TCM)
+    [8] 20261210-010017_canlog  199 s  TCM plugged back in: key on, start at 43 s, idle, KEY OFF
+    [9] 20261210-012603_01_key_on_P 206 s  logger key-cycle check: key on, two short key-offs
+                                       (14.5 s and 40.3 s), engine off, P (combined mode)
+   [10] 20261210-150324_canlog_cold_start 1056 s on the bus: cold start, selector walk with
+                                       the ECU's neutral switch logged, 10 min idle, KEY OFF
+   [11] 20261210-164655_datalog  about 14 min: PARKED LOAD TEST, combined mode, all 132 SSM
+                                       values. Start, door, fan + A/C, headlights, rear defrost,
+                                       steering, D with brake + A/C, P, KEY OFF (see PARKED LOAD
+                                       TEST below; owner-marks.txt beside the capture)
+   [12] 20261210-181920_datalog  2a: TCM PLUGGED IN, key on engine off, 3 min, lever walk
+                                       P-R-N-D-P, short SSM list at 7 reads/s (see NEUTRAL SOURCE)
+   [13] 20261210-234621_datalog  2b: TCM UNPLUGGED, key on engine off, lever walk, 9 reads/s.
+                                       (234529 = false start with the wrong list; ignore it.)
+  "TCU readings" = the TCU's own values read over the diagnostic K-line at the same time.
+  Raw tables behind every line below: Desktop\car\decoded\TCU-MAP\raw
+  Tools (offline, file readers only): Desktop\car\tools\build\tcumap
+
+THE SHORT VERSION
+  - The TCM sends exactly three messages: 0x420, 0x421, 0x422. 8 bytes each, 100 times a second.
+  - No encryption and NO CHECKSUM in any of them. Two simple counters (see TIMING).
+  - Of the 24 bytes: 11 never change, 9 are understood, 4 are only partly understood.
+  - What is NOT known from listening: which other modules USE these messages, and what they
+    do when the messages stop or say something unexpected. Only the car can answer that
+    (see TESTS STILL NEEDED at the end).
+
+Bits are numbered 0 (lowest, 0x01) to 7 (highest, 0x80). Bytes are numbered 0 to 7.
+
+-------------------------------------------------------------------------------------
+0x420   example at idle in P:  00 88 41 40 5A 40 FA 80
+-------------------------------------------------------------------------------------
+byte 0  TORQUE-DOWN REQUEST TO THE ENGINE, level                          [good]
+        00 = none (99.6 % of the time). During a gear change it goes to 02, 03, 04 or 07
+        for 0.1 to 0.45 s, then back to 00. 61 pulses in drive [3], every one at a shift.
+        04 = ordinary shift, 07 = shift at high rpm / full throttle, 02 and 03 = kick-down.
+        Always moves together with 0x421 byte 1 (same frame): 02<->05, 03<->0A, 04<->0F, 07<->80.
+
+byte 1  GEAR, two halves                                                  [good, 3 captures]
+        88 = P    77 = R    00 = N    11 22 33 44 = 1st..4th gear
+        High half = gear the TCM is going to, low half = gear it is in now.
+        Up-shift 1-2 reads 11 -> 21 -> 22. Down-shift 2-1 reads 22 -> 12 -> 11.
+        Checked against rpm per mph: 1st 158, 2nd 82, 3rd 52, 4th 35 (same in both drives).
+        Values seen: 00 11 12 13 21 22 23 32 33 34 43 44 77 88.
+        Bits 3 and 7 agree 100 % with the TCU's own "P Range" reading.
+
+byte 2  STATE FLAGS                                                       [mostly good]
+        bit 7 (80)  lever in a driving range (R, D or manual). Clear in P and N.
+                    ONLY WITH THE ENGINE RUNNING: never set in the engine-off selector walk
+                    [2]; set in R and D with the engine running in [10] and [11].
+        bit 6 (40)  "normal shift pattern". Clear in sport, in manual, while cruise is
+                    active, and for the first 123 s after key-on (see THE 123 SECOND FLAG).
+        bit 3 (08)  set most of the time in sport mode (not in manual). Exact rule unknown.
+        bits 0-2    torque converter lock-up: 1 = open, 2 = engaging / slipping, 4 = locked.
+                    (bit 0 against the TCU's lock-up duty r = -0.90, bit 2 r = +0.84)
+        bits 4, 5   never set.
+        Values seen: 01 09 41 49 81 84 89 8C C1 C2 C4 C9.
+
+byte 3  UNKNOWN LEVEL                                                     [not understood]
+        40 in P and N. 32 in R, D and manual at a standstill. While driving it moves
+        between 32 and 40 (15 values). Never outside 32..40.
+        Partly follows the TCU's Transfer Duty (whole drive r = -0.86, but only -0.41/-0.46
+        while moving).
+        After the swap the 2018 STI 6MT's DCCD runs from a STANDALONE controller, so no
+        transfer-clutch job is left on CAN. DESIGN CHOICE (not understood): copy the observed
+        behaviour, 40 in N, 32 in gear at a standstill, and replay observed driving values
+        from a speed/gear table like byte 6, unless a test shows the VDC uses this byte.
+        (raw\0x420-b3-b6-correlations.txt, tool B6.java)
+
+byte 4  TURBINE (gearbox input) SPEED, coarse                             [good]
+        about 8 rpm per count, and it STOPS AT FF (about 2,040 rpm) - above that it stays FF.
+        00 with the engine off. 5A at a 755 rpm idle in P. AF at 1,450 rpm fast idle.
+        r = 0.98 against the TCU's own turbine speed in drive [5].
+
+byte 5  always 40                                                         [constant, 5 captures]
+
+byte 6  UNKNOWN LEVEL, looks signed                                       [not understood]
+        FA (= -6) whenever the car is at rest: P, R, N, engine on or off.
+        Under way it mostly stays between about -35 and +75. Bigger when braking hard or
+        accelerating.
+        In the first 5 s after key-on it runs 00 -> 04 -> 00 -> FA by itself (settling).
+        Second look (2026-12-10, both drives, moving only): NOT acceleration, NOT engine rpm
+        minus turbine, NOT line pressure, NOT 0x410 bytes 0/4/5-6, 0x412 torque or 0x501 byte 3
+        (all |r| < 0.3); unsigned and 16-bit with byte 5 or 7 are no better. Only speed
+        (r = -0.33 / -0.59). No clear step at gear changes. Per-gear relations disagree between
+        the two drives. Usually +5..+30 while moving, higher in low gears.
+        STAND-IN FALLBACK if still unnamed: replay values from a speed/gear table of observed
+        values (marked as a fallback, not understood).
+        LIKELY ROAD GRADIENT (idea from the other session, tested 2026-12-10): fit
+        accel = k1 x torque(0x412 b3-4) x 4EAT ratio + k2 x speed^2 + k3 (fit r = 0.89 / 0.92);
+        the leftover acceleration (what torque and drag do not explain = mostly slope),
+        averaged over the last 2 s, against byte 6: r = -0.72 (drive [3]) and -0.51 (drive
+        [5]). Same sign both drives, far stronger than anything else tried. Sign: byte 6 goes
+        UP when the car accelerates less than its torque predicts, i.e. uphill = positive.
+        Not proven: the hill test in CAR_STEPS STEP 7 (same hill up, then down) would confirm.
+        (raw\0x420-b6-gradient-test.txt, tool Grade.java)
+        (raw\0x420-b3-b6-correlations.txt, raw\0x420-b6-second-look.txt; tools B6, B6b)
+        REVIEW 2026-12-10 EVENING - IT IS A CALCULATED VALUE, NOT A SENSOR:
+        - Engine OFF, car at rest, manual mode [2]: selecting 2nd gear moved it from FA (-6)
+          to 04 (+4) over 2.7 s, and back to FA when 1st was selected again. The steps get
+          slower as it nears the end value: a filter with roughly a 1 s time constant.
+          Nothing physical changed, only the gear the TCM had selected.
+        - Engine start (cold start): climbs FA -> 1B (+27) during the 2.2 s start-up phase
+          (turns round within 0.2 s of the lamp byte going 45 -> 00), then back to rest in 3 s.
+        - "FA at rest" is not exact: the cold start sat at F8 (-8) for as long as the brake
+          was pressed with the engine off, F6 (-10) in N with the engine running and the
+          brake on, and went back to FA each time the brake was released. In [2] and [3] the
+          brake made no difference (FA). Not explained.
+        All three fit a number the TCM works out from engine torque x gear ratio against what
+        the car actually does, then smooths - i.e. a road-load / slope estimate - and none
+        fits an acceleration or tilt sensor. Still a candidate; the hill test decides.
+        (raw\0x420-b6-at-rest-brake.txt, tool B6rest.java)
+
+byte 7  always 80                                                         [constant, 5 captures]
+
+-------------------------------------------------------------------------------------
+0x421   example:  FF 00 FF (counter) 00 B0 00 00
+-------------------------------------------------------------------------------------
+byte 0  TORQUE LIMIT TO THE ENGINE                                        [weak, seen once]
+        FF = no limit. Dropped below FF once in 53 minutes: FE..F6 for 0.2 s in 4th gear
+        at 40 mph, 44 % pedal (drive [3] 16:07:43).
+
+byte 1  TORQUE-DOWN REQUEST, amount                                       [good]
+        00 = none. 05, 0A, 0F or 80 during a shift. Partner of 0x420 byte 0 (see there).
+
+byte 2  always FF                                                         [constant]
+
+byte 3  COUNTER. +1 in every frame, 00..FF then round again.              [certain]
+        319,905 frames, not one step missed. Starts at 01 at key-on.
+
+byte 4  always 00                                                         [constant]
+
+byte 5  SHIFT MODE CODE (only the top 4 bits are used)                    [good as codes]
+        B0  normal (P, R, N, D)
+        80  the first 123 s after key-on (see below)
+        10  sport mode (lever in the side gate)
+        40  manual mode (+/-)
+        D0  sport at full throttle / kick-down (13 s in drive [3]); also 0.33 s while cranking
+            in [3]. NOT at the engine start in [6] (stayed B0), so cranking alone is not it.
+        60  cruise control active. Both times it followed the ECM's cruise bits
+            (0x411 byte 6 bits 1 and 7) by 10 ms and lasted exactly as long.
+            The only cruise in any log so far is drive [5]: on 8 s at about 35 mph, and on 3 s at
+            about 30 mph. Neither was cancelled with the brake (the brake light stayed off; in
+            the 2nd, it came on 1.4 s after cruise had already gone off). So a BRAKE cancel has
+            never been logged. (tool Cruise.java)
+        00  unknown. Three stretches of exactly 23.00, 3.00 and 8.00 s in drive [3], in D.
+        Bit 5 (20) is always equal to 0x420 byte 2 bit 6.
+
+byte 6  always 00                                                         [constant]
+byte 7  always 00                                                         [constant]
+
+-------------------------------------------------------------------------------------
+0x422   example, engine running in P:  00 00 07 FF (3F/7F/BF) 5A 00 7D
+-------------------------------------------------------------------------------------
+byte 0  DASH LAMPS                                                        [good]
+        45  key on, engine off (bulb check). All 4 captures with the engine off.
+        00  engine running. Changed 45 -> 00 2.3 s after the engine started.
+        01  sport mode with the engine running (bit 0 = SPORT lamp).
+        Bits 2 and 6 are the two lamps lit only before the engine runs; AT OIL TEMP is
+        very likely one of them. Which bit is which lamp is not known.
+        Rule checked on every capture (2026-12-10, raw\0x422-b0-lamp-changes.txt, tool Lamp.java):
+        45 whenever the engine is not running with the key on (any ATF temp, any time since
+        key-on, lever P); 45 -> 00 about 2.2 s after the engine starts; 01 only while running
+        in the sport gate (lever 04 sport), back to 00 in manual/normal. [4] 182021 is
+        engine OFF (rpm 738 only in its first frame, the engine just stopping, then 0), so
+        its 45 fits. Drive [5] started with the engine already running, so it has no 45.
+
+byte 1  MANUAL-MODE GEAR DISPLAY                                          [good]
+        00 when not in manual mode. In manual:
+        bits 0-2  gear number 1..4
+        bit 3 (08)  an up-shift is allowed now
+        bit 4 (10)  a down-shift is allowed now
+        Seen: 09 (1st, up only)  0A 12 1A (2nd)  0B 13 1B (3rd)  14 (4th, down only).
+        Fits every case: 2nd at a standstill = 12 (no up-shift), 2nd at 40 mph and
+        3,700 rpm = 0A (no down-shift), 2nd at 37 mph = 1A (both).
+
+byte 2  LEVER POSITION                                                    [good, 3 captures]
+        07 = P   06 = R   05 = N   04 = D, and also the SPORT gate (lever pushed left)
+        08 = MANUAL MODE (after a tap on + or -): capture [2] held 08 for 2.8 s and for
+             203.6 s, both times with 0x421 byte 5 = 40 and the gear shown in byte 1.
+        08 ALSO shows for 10-140 ms between detents on every lever move.
+        (2026-12-10 evening: the cold start had the sport gate only, no +/- tap, so it
+        showed 04 with 0x421 byte 5 = 10 and 0x420 byte 2 = 09. "08 is only between
+        detents" was written here for a few hours on that basis; [2] shows it is both.)
+        Matches the community hint for Subaru. D agrees 99.8 % with the TCU's "D Range".
+
+byte 3  always FF                                                         [constant]
+
+byte 4  COUNTER in the top two bits: 0, 1, 2, 0, 1, 2 ...  (3F, 7F, BF)   [certain]
+        Never 3 (FF). 319,905 frames, never out of order. The low six bits are always 3F.
+
+byte 5  ATF (gearbox oil) TEMPERATURE: degrees C = value - 50             [good]
+        3F (13 C) cold in the afternoon, up to 74 (66 C) after the first drive.
+        Within about 1 C of the TCU's own reading from 25 C to 64 C. Below that the CAN
+        byte reads 2 to 4 C lower, and the TCU's diagnostic reading stops at 15 C while
+        the CAN byte keeps going down. So the scale is good when warm, less sure when cold.
+
+byte 6  always 00                                                         [constant]
+byte 7  always 7D                                                         [constant]
+        Also 7D through a real cold start (coolant 57 F, idle 1460 -> 870 rpm,
+        2026-12-10): a constant, NOT an idle-speed target.
+
+COLD START 2026-12-10 (capture candump-20261210-150324_canlog_cold_start, ~12 h soak;
+other session's analysis, notes on the desktop PC at
+N:\subie 6speed\captures\coldstart_20261210\cold_start_findings.md):
+  - 0x422 byte 5 = ATF C + 50 confirmed down to the cold start (ATF 55 F / 13 C).
+  - 0x422 byte 7 = 7D constant (see above). 0x420 byte 4 about 8 rpm/count confirmed.
+  - The 123 s flag is the ECM's key-on timer (0x410 byte 7 bit 5); the TCM copies it 11 ms later.
+  - The ECM's own neutral input (SSM S4 Neutral Position Switch) = 1 in P and N, 0 in R, D and
+    the manual gate, and 0 for about 1.1 s while cranking (starter relay drives the same WR wire).
+  - Sleep: doors, key out and a remote lock after key-off do not wake the bus.
+  REVIEW OF THE SAME CAPTURE (this session, 2026-12-10 evening):
+  - Sport gate at a standstill, engine off: 0x421 byte 5 B0 -> 10 and 0x420 byte 2 41 -> 01,
+    then 09 (bit 3) 40 ms later, held the whole 24.8 s; on leaving, bit 6 came back 100 ms
+    before bit 3 cleared. So bit 3 = sport gate, set from the start when standing still.
+  - Cranking (281 s after key-on): 0x421 byte 5 = D0 and 0x420 byte 2 bit 6 clear for 40 ms
+    only. Now seen four ways while cranking: D0 0.33 s [3], B0 0.43 s inside the 123 s window
+    [8], D0 0.04 s (cold start), nothing [6]. A cranking glitch, not a mode.
+  - ECM 0x412 byte 5 is a level, not a flag: 17 in P and N, 18 in R, D, sport and manual with
+    the engine off ([2] and the cold start, 13 lever moves, never wrong), then 12..1B as the
+    engine warms. It follows the lever 2-63 ms after the TCM's frame. It changes as soon as the
+    lever LEAVES P or N (while the TCM still sends 08), so it could come from the ECM's own
+    neutral wire or from CAN - listening cannot tell which.
+    (raw\WHO-FOLLOWS-THE-LEVER.txt, tool Ev.java)
+  - BIU 0x620 byte 2 bit 2 (P): timing does NOT decide where it comes from. It moves up to
+    130 ms before the TCM's SETTLED lever value, but 10-28 ms AFTER the first TCM frame in
+    which 0x420 byte 1 leaves or reaches 88 (other session, 12 of 12 P moves). That fits both
+    "copies CAN" and "own switch with a short debounce". Test 2 only showed the bit stays set
+    with the TCM unplugged and the lever left in P. Decider: checklist #8 (TCM unplugged,
+    key on, engine off, P-R-N-D-P walk, CAN only) - it also settles ECM 0x412 byte 5.
+  - No other ECM, VDC or BIU bit is a fixed function of the lever with the engine off.
+
+-------------------------------------------------------------------------------------
+TIMING
+-------------------------------------------------------------------------------------
+  - Each message every 10.00 ms (middle value). 98 % of gaps are between 9.4 and 10.6 ms.
+  - Sent as a group: 0x420, then 0x421 about 0.05 ms later, then 0x422 about 0.45 ms later.
+  - The TCM runs on its own clock. Against the ECM's 0x410 it slips a full 10 ms about
+    every 6 minutes, so there is nothing to synchronise to.
+  - KEY-ON (captures [1] and [6], the same both times): first TCM frames 54-60 ms after
+    the first frame on the bus.
+      0x420  00 88 41 40 00 40 00 80   (byte 2 becomes 01 after two frames)
+      0x421  FF 00 FF 01 00 B0 00 00   (byte 5 becomes 80 after two frames)
+      0x422  45 00 07 FF 3F aa 00 7D   (aa = ATF temperature, right from the first frame)
+    Order of first frames in [6]: BIU 0x514/0x620 at 0 ms, 0x002 +9 ms, 0x070 +45 ms,
+    TCM +54 ms, ECM 0x410-412 +70 ms, VDC 0x501/0x51x +85 ms, ECM 0x600 +111 ms.
+    0x420 byte 6 then runs 00 -> 03 -> 00 -> FA between 2.0 and 4.9 s after key-on (same in [1]).
+  - ENGINE START ([6], in P, key had been on 11 min 41 s): turbine byte leaves 00 at the first
+    engine turn; 0x422 byte 0 goes 45 -> 00 2.2 s later (2.3 s in [3]). Nothing else changes.
+  - KEY-OFF (captures [4], [5] and [6]): the three messages simply stop, with no last
+    "goodbye" value, about 0.2 s before the ECM's last messages.
+    CHECKED ON ALL 8 REAL KEY-OFFS ([4] [5] [6] [7] [8], [9] x2, cold start; 2026-12-10
+    evening), always the same order:
+      1. VDC 0x501/0x511/0x512/0x513 and 0x070, 0x075, 0x576, 0x002 - all within about 5 ms
+      2. TCM 0x420/0x421/0x422        2-15 ms after them
+      3. BIU 0x514/0x620              4-25 ms after the TCM
+      4. ECM 0x410/0x411/0x412/0x601  another 170-220 ms; 0x600 drops out 10-30 ms before
+         the other ECM IDs. The ECM is always last (it holds its own power briefly).
+    With the TCM unplugged ([7]) the order is the same without it. The other stops in the
+    file are just the capture being stopped (all IDs within about 20 ms).
+    For a stand-in: stop sending in the same 10-20 ms as the VDC/BIU, never after the ECM.
+    (raw\KEY-OFF-order-all-captures.txt, tool KeyOff.java)
+
+THE 123 SECOND FLAG
+  For the first 123 s after key-on the ECM sends 0x410 byte 7 bit 5 = 1. The moment the ECM
+  clears it, the TCM (10 ms later) sets 0x420 byte 2 bit 6 and changes 0x421 byte 5 from 80
+  to B0. Seen three times at exactly 123 s after key-on ([2] engine off, [5] engine running,
+  [6] engine off after the car had been off for 4.5 hours: 122.99 s, TCM 10 ms later).
+  So this TCM flag is an answer to the ECM, not a timer of its own. What it is for is unknown.
+  SHORT KEY-OFFS (capture [9] 20261210-012603, checked 2026-12-10 evening): after the key was
+  off for 14.5 s and for 40.3 s, the ECM's flag was ALREADY 0 in its first frame and never
+  ran; the TCM sent 41 / B0 from its first frame and kept them. After 4 min ([6] -> [7]),
+  15.5 min ([7] -> [8]) and hours off, the flag ran the full 122.99 s every time. So the ECM
+  only runs it after the key has been off for longer than somewhere between 40 s and 4 min.
+  The TCM starts EVERY key-on with 41 / B0 and switches to 01 / 80 two frames later only if
+  the ECM's frames carry the flag.
+  => A stand-in must copy the ECM's bit (0x410 byte 7 bit 5) frame by frame. A fixed 123 s
+     timer of its own would be wrong after every short key-off.
+  FIRST FRAMES, WHO SPEAKS FIRST (checked with the other session, 2026-12-10):
+    [6] and [10]: the TCM speaks first. 0x420 b2 = 41 and 0x421 b5 = B0 in TCM frames 1-2,
+      the ECM's first 0x410 (flag set) arrives, then 0x420 b2 = 01 from the next TCM frame
+      and 0x421 b5 = 80 from TCM frame 3.
+    [8]: the ECM speaks first (0x410 17 ms before the first 0x420). 0x420 b2 = 01 from the
+      very first TCM frame, but 0x421 b5 is still B0 in TCM frames 1-2 and is 80 from frame 3.
+    So 0x420 b2 follows the last 0x410 seen, with no lag. 0x421 b5 is B0 for the first two
+    TCM frames (0x421 byte 3 counter = 01, 02) whatever the ECM says, then follows the flag.
+    Stand-in rule: 0x420 b2 bit 6 = (no 0x410 seen yet) OR (last 0x410 had no flag);
+    0x421 b5 = B0 for frames 1-2, then B0/80 from the flag.
+  (raw\KEY-ON-123s-flag-all-captures.txt, tool Gaps.java)
+  It runs from key-on and does not wait for the engine. In [4] it was already clear 14 s
+  after the logger connected; [4] did not include the key-on moment, so that capture most
+  likely just started more than 123 s after key-on.
+
+OTHER MODULES THAT FOLLOW THE GEAR LEVER (they may get it from the TCM on CAN, or from
+their own wires - listening cannot tell which)
+  BIU   0x620 byte 2 bit 2 = P        (100 %)
+  CORRECTED 2026-12-10 by the parked load test [11] - these three were coincidences:
+  BIU   0x514 byte 3 bit 2 is NOT "not P". It is the headlight / daytime-running-light lamp:
+        on with the headlight switch while in P [11]. It did NOT come on in D in [11]
+        (parking brake ON). In drive [3] it came on 0.14 s after leaving P = the US
+        daytime running lights, which come on when the lever leaves P with the parking brake off.
+  ECM   0x410 byte 7 bit 3 is NOT "D engaged": in [11] it was set only while the wheel was
+        being turned (in P), and not at P -> D. Candidate: power-steering load (pressure switch).
+  VDC   0x511 byte 7 bit 3 is NOT "D engaged": in [11] and [3] it set at the first steering
+        movement after key-on and stayed set. Candidate: steering angle sensor initialised.
+        (In the drives the first steering happened while reversing out, hence the old match.)
+  ECM   0x600 byte 5 = 0A in every capture (the community hint says bit 5 = MT/AT; it is 0 now)
+  Test 2 answers part of this: with the TCM unplugged in P the BIU's P bit (0x620 byte 2
+  bit 2) did NOT change, so the BIU has its own P signal by wire. (0x514 byte 3 bit 2 was
+  listed here too; it is a lamp bit, see the correction above.)
+
+PARKED LOAD TEST (capture [11], 2026-12-10 16:46-17:00, engine warm-ish, idling)
+  The owner's typed times lag the real events by 5-20 s, so the times below are the moments
+  the switches show on CAN (raw\PARKED-LOADS-rare-bit-changes.txt, tool Steps.java;
+  raw\PARKED-LOADS-before-after.txt, tool Loads.java).
+  THE TCM DID NOT REACT TO ANY LOAD. Fan, A/C (in P and in D), headlights, rear defrost,
+  steering and the door changed nothing in 0x420 / 0x421 / 0x422 (only 0x420 byte 4, the
+  coarse turbine speed, follows engine rpm as before). The TCM reacted only to:
+    - the lever (P -> D at 16:58:27.5-28.8, D -> P at 16:59:53.4-53.6; same codes as before:
+      0x420 b3 40 -> 32 in gear and back to 40 in P)
+    - the brake: 0x420 byte 6 FA -> F6 within 0.35 s of the brake (16:58:25.29), F7 later.
+      Third capture with this; the brake moves byte 6 by itself (see byte 6 above).
+    - ATF warming (0x422 byte 5 stepped once).
+  => The stand-in does not need to know about electrical or A/C loads: the engine computer
+     handles idle-up on its own.
+  What the engine computer did (SSM, averages 2-9 s after vs before):
+    fan + A/C on    throttle 3.9 -> 4.7 deg, airflow 5.0 -> 6.4 g/s, rpm held
+    A/C off         throttle back to 3.7, airflow 5.0
+    headlights, rear defrost: nothing above noise. Battery 14.1-14.2 V all through.
+    steering        throttle 3.3 -> 4.3, airflow 4.5 -> 5.5
+    P -> D (brake held): rpm 753 -> 652, "Idle Speed Map Selection" 1 -> 4, first read as 4
+      at 16:58:29.0. The SSM values are read only every 2.8 s, so the change happened
+      somewhere in the 2.8 s before that (the lever went R -> N -> D at 16:58:27.5-28.8).
+      Timing against the TCM's CAN frames can NOT be told from this. Back in P: rpm back to about 814 but the map stayed
+      4 until key-off 24 s later (SSM reads every 2.8 s). Not explained; the brake was still
+      held. Whether the ECM picks map 4 from the TCM's CAN range or its own inhibitor wire
+      is not known - checklist #8 / CAR_STEPS 2b helps.
+  Other modules - NEW CANDIDATES from this test (each seen once unless stated):
+    0x002 bytes 0-1   STEERING ANGLE, little-endian signed. 0x800C after key-on until the
+                      wheel first moved (bit 15 = not initialised?). Centre = about 0 (-2..-18).
+                      One lock only was reached: +7854 (the owner says left), held 3.5 s.
+                      The right lock was not done. Scale unknown.
+                      0x511 bytes 0-1 and 0x070 bytes 0-1 move at the same moments.
+    0x511 byte 7 bit 3  set at the first steering movement, stays set (also in drive [3])
+    0x410 byte 7 bit 3  set while turning the wheel (16:57:56.65-16:58:09.33): power-steering load?
+    0x410 byte 7 bit 2  A/C COMPRESSOR ON (ECM): 16:55:08.0-16:55:50.0 and 16:59:12.6-16:59:45.6,
+                      each within seconds of the A/C being switched (2 of 2)
+    0x600 byte 6 bit 0  blower on (16:55:06.6 - 17:00:05.65 = the whole time the fan ran)
+    0x620 byte 0 bits 1-3  blower speed 0..7 (stepped 1,2,3...7 as the knob turned, and back)
+    0x514 byte 4 bit 1  blower on (BIU)
+    0x620 byte 0 bit 5 and byte 2 bit 1  DRIVER DOOR OPEN (16:50:04.6-16:51:10.6 and
+                      16:54:50.5-16:54:54.3; 2 of 2)
+    0x514 byte 3 bit 1  parking / tail lamps, bit 2 headlights (also the DRL, see above),
+                      bit 0 rear defrost (2 of 2 each way)
+    0x411 byte 6 bit 4 and 0x514 byte 0 bit 3  brake, 25 ms after the VDC's 0x512 b4 bit 4
+    0x411 byte 0 bit 7  set about 1 s before the ECM went quiet at key-off (key-off flag?)
+
+WHAT THE CAR DOES WITHOUT THE TCM (TEST 2, capture [7], key on, engine off, in P, 534 s)
+compared with capture [6] (TCM plugged in, same night, same key-on, engine off):
+  - 0x420, 0x421, 0x422 are completely absent. So they do come from the TCM.
+  - The bus stays healthy: all 15 other IDs at their normal rates, error frames only in the
+    first 4 ms at key-on (18) and at key-off (15), none in between.
+  - Dash (owner's observation + photo): no extra warning lights with the engine off. The
+    only visible difference: the gear display next to the odometer is BLANK (normally "P").
+    No AT OIL TEMP light. Check engine could not be judged with the engine off.
+  - Three bits were set that were never set in any of the six captures with the TCM
+    present (66 minutes) - candidates for "TCM missing":
+      VDC  0x512 byte 0 bit 6    payload starts C0 60 instead of 80 E0, from 2.0 s after
+                                 key-on (the moment the VDC's F0 F0 start-up value ends)
+           (0x512 byte 1 bit 7 is also clear, but that also happens for 1.7 s while cranking
+            with the TCM present, so it is not specific)
+      BIU  0x514 byte 1 bit 5    set 2.96 s after key-on, cleared 0.1 s before the bus stopped
+      BIU  0x514 byte 7 bit 7    set from the very first frame at key-on
+    One capture only. Door, seat belt and light switch positions were not controlled, so
+    these stay candidates until a repeat.
+    AFTER PLUGGING THE TCM BACK IN (capture [8], 20261210-010017_canlog, 199 s, key on,
+    start at 43 s, idle in P, key off; dash normal, "P" back, no check engine light):
+      VDC 0x512 byte 0 bit 6   clear again (80 E0)      -> fits "TCM missing"
+      BIU 0x514 byte 1 bit 5   clear again              -> fits "TCM missing"
+      BIU 0x514 byte 7 bit 7   STILL SET for the whole capture -> NOT a "TCM missing" bit
+                               (something else changed between [6] and [7]: a latched
+                               memory in the BIU, or a door / light switch state)
+    Also in [8]: the engine was started 43 s after key-on, inside the 123 s window. For
+    0.43 s while cranking the TCM set 0x420 byte 2 bit 6 and sent 0x421 byte 5 = B0, then went
+    back to 01 / 80 until the ECM cleared its flag at 122.99 s. The ECM's bit did not move
+    during cranking. So the TCM does not only echo the ECM here; cranking also touches it
+    (compare D0 for 0.33 s while cranking in [3], and no change at all in [6]).
+  - Did NOT change: ECM 0x410 byte 7 (the 123 s flag cleared at 122.99 s as always - it is
+    the ECM's own timer), 0x411, 0x600 byte 5 (still 0A), 0x601; VDC 0x501, 0x511, 0x513;
+    BIU 0x620; 0x002, 0x075, 0x576.
+  - ECM bytes that read differently but cannot be blamed on the TCM, because the engine had
+    just run for 43 s between the two captures: 0x410 bytes 0 and 2, 0x412 bytes 1, 3, 5, 6,
+    0x600 byte 3 (looks like coolant temperature, 3D -> 46).
+  - NOT tested: anything with the engine running or the car moving without the TCM.
+  Raw: raw\TEST2-compare-0-530s.txt, raw\TEST2-timelines.txt   Tool: tcumap\Cmp.java
+
+-------------------------------------------------------------------------------------
+ANSWERS FROM THE "2010 FORESTER XT" SESSION (2026-12-10) AND THE CHECK AGAINST OUR CAPTURES
+-------------------------------------------------------------------------------------
+  Its sources: the 2010 factory service manual [FSM] and community reverse engineering [RE]
+  (RomRaider forum "Decoding CAN messages", from 5EAT-era cars, not confirmed on an SH 4EAT).
+
+  THE ECM OBEYS THE TCM'S TORQUE-DOWN REQUEST - SEEN IN OUR DATA (drive [5], all 22 events):
+    0x412 bytes 3-4 and bytes 1-2 are two 16-bit torque values (low byte first). Normally
+    equal. During every shift torque-down they split, and bytes 1-2 = bytes 3-4 x
+    (1 - 0x421 byte 1 / 255), e.g. 0x0406 -> 0x03C9 with byte 1 = 0F (969/1030 = 0.941).
+    The split starts in the same 50 ms as the request and ends with it.
+    So 0x421 byte 1 = torque reduction in 1/255 steps, and the ECM acts on it. A stand-in
+    sends 00 there (and 0x420 byte 0 = 00, 0x421 byte 0 = FF): the ECM then never cuts torque.
+    Raw: raw\TORQUE-DOWN-ecm-answer.txt   Tool: tcumap\TqDown.java
+
+  [RE] layout vs this map:
+    AGREE   0x420 byte 1 gear halves (88 P, 77 R, 00 N), byte 2 bits 0-2 lock-up
+    AGREE   0x421 byte 0 torque limit, byte 1 reduction, byte 3 counter
+    AGREE   0x422 byte 0 lamps, byte 1 shift up/down, byte 2 lever D 4 / N 5 / R 6 / P 7 /
+            manual 8 (the FSM's shift-position coding matches too). Ours adds: 8 also flashes
+            between detents, and the sport gate without a +/- tap stays 4.
+    DIFFER  0x420 byte 4 turbine: [RE] 4 rpm/count; ours about 8 rpm/count. Keep ours.
+    DIFFER  0x421 byte 5: [RE] top half 6 = "request torque down". Ours: 60 only while the
+            ECM's cruise bits were set. Either way: a stand-in never sends 6x.
+    DIFFER  0x421 bytes 6-7: [RE] wheel speed x ratio. Ours: always 00 00. Send 00 00.
+    DIFFER  0x422 bytes 3-4: [RE] DTC word. Ours: byte 3 always FF, byte 4 = counter.
+    DIFFER  0x422 bytes 5-6: [RE] two ATF temps, value - 40. Ours: byte 5 = value - 50 fits the
+            TCU's own reading; byte 6 always 00.
+    DIFFER  0x422 byte 7: [RE] AT idle speed target. Ours: always 7D, also through a real cold
+            start (2026-12-10). A constant.
+
+  [FSM] WHAT THE MODULES DO IF THE TCM MESSAGES ARE MISSING WITH THE ENGINE RUNNING:
+    ECM   U0101 (no TCM message for 500 ms or no update for 2000 ms; armed only with the engine
+          running, battery > 10.9 V, starter off), check engine light at once.
+          U0402 = TCM data abnormal. P0700 = the TCM asks for the light in its own data.
+    BIU   U1222 no TCM data (light), U1212 bad data, U1201 counter abnormal.
+    VDC   C0044 no CAN from the TCM, C0045 TCM malfunction: "ABS does not operate. VDC does not
+          operate."  C0057 ECM cooperation control prohibited.
+    Cruise control cancels (ABS/VDC failure).
+    => This is the "lose ABS" risk. The stand-in must keep every one of these quiet. Test 2
+       did not show them because the engine never ran.
+    [forum] A node in a 2008 Outback sending FIXED frames plus a counter ran fine, then failed
+    after 5-15 minutes of driving. The frames must move where the real ones move (gear,
+    turbine speed, counters), and car tests must run 15 minutes or more.
+
+  ECU TABLES THAT DEPEND ON NEUTRAL OR GEAR (from the sibling Forester XT AT ROM definitions
+  AZ1G101R and AZ1G105L in Downloads; the owner's AZ1G601R.xml maps only 46 tuning tables):
+    Base Timing Idle A/B (In-Gear) and (Neutral); CL Delay Maximum Engine Speed (Neutral) and
+    (Per Gear); Target Boost Compensation (1st Gear); Idle Speed Target A-D; DTC switches
+    P0700, P0851, P0852. So the ECM uses neutral vs in-gear and a gear number.
+    Not known: whether the ECM takes the gear from 0x420 byte 1 or computes it from rpm and
+    speed. Next drive log: add the ECU's "Gear Position" (P60), "Neutral Position Switch" (S4),
+    "Auto/Manual Transmission Neutral Status" (PID65b/c) and "Clutch Switch" (S63).
+    Note: the owner's AZ1G601R.xml says <transmission>MT</transmission>. That is only a label
+    copied from the WRX MT definition it was derived from (AZ1G701V). The ROM itself is the
+    AT one: AZ1G601R / 6C12506007 = 2010 USDM Forester XT AT (RomRaider stock ROM list), and
+    the CAL ID at 0x2000 in the owner's .bin files reads AZ1G601R. It does NOT mean MT logic.
+
+  THE SWAP (owner, via the other session, 2026-12-10): 6-speed from a 2018 STI. Its DCCD
+  centre diff runs from a STANDALONE DCCD controller (the car today, 4EAT, has none). That
+  controller stays OFF the CAN bus, or listen-only at most, so the bus stays as the factory
+  modules expect. Check the 2018 STI 6MT neutral/reverse switch pinout before the wiring
+  plan below is final (the T9 pin numbers came from older references).
+
+  WIRED AT SIGNALS AFTER THE SWAP [FSM, from the other session; not this map's job]:
+    starter interlock via the inhibitor P/N contacts (B12 pins 11/12) -> clutch-start switch;
+    ECM neutral input B136-31 -> 6MT neutral switch (plan it together with the starter loop);
+    reverse lamps NOT done yet (brake lights are): plan = harness-side B12 pin 9 (GL, fused
+    ignition) and pin 10 (BrY, to the lamps) through the 6MT reverse switch, closed only in
+    reverse (2015 manual: T9 pins 3/6; meter the 2018 box to confirm); BIU: join red-red and black-blue in the removed AT shifter plug;
+    keep the shift-lock solenoid (or a load) connected, else BIU B1106 and AT OIL TEMP blinks;
+    leave B136-15 (the AT/MT ID pin) alone.
+
+  WHAT THE OTHER SESSION RECOMMENDS THE STAND-IN REPORTS (not decided, not approved):
+    D (lever 4) with a plausible gear, lock-up ON above cruising speed; N (lever 5) whenever
+    the 6MT neutral switch is closed, so the ECM's neutral wire and CAN agree (P0851/P0852);
+    R (6) from the reverse switch; never P while moving; no torque limit or reduction; mode
+    never 6x; no lamp, buzzer or DTC bits; normal ATF temperature; counters moving.
+    Hardware: Pico 2 + transceiver, hardware transmit-off switch, goes silent on a fault.
+
+-------------------------------------------------------------------------------------
+WHAT A STAND-IN WOULD HAVE TO SEND - DRAFT FOR DISCUSSION, NOT APPROVED, NOT FOR THE CAR
+-------------------------------------------------------------------------------------
+  Mechanics (known):  3 messages, 8 bytes, every 10 ms, 0x421 byte 3 counting +1,
+                      0x422 byte 4 cycling 3F 7F BF. No checksum to compute.
+  Quiet values (known, copied from the real TCM at rest with the engine running):
+      0x420  00 gg 41 40 tt 40 FA 80      gg = gear byte, tt = turbine speed byte
+      0x421  FF 00 FF cc 00 B0 00 00      cc = counter
+      0x422  00 00 pp FF kk aa 00 7D      pp = lever position, kk = counter, aa = ATF temp
+      - no torque-down request (0x420 byte 0 = 00, 0x421 byte 1 = 00, 0x421 byte 0 = FF)
+      - no lamps (0x422 byte 0 = 00), a normal ATF temperature (for example 5A = 40 C)
+  NOT decided, needs the car and the other Claude session:
+      - which lever position and gear to report in a manual car (P/N style 88/07 or 00/05,
+        or D style), and what the instrument cluster then shows
+      - whether the turbine speed byte should stay 00 or follow engine rpm
+      - whether the 123 s flag and the engine-off lamp value 45 have to be copied
+      - whether the manual-gearbox ECU looks for these messages at all
+  Known since Test 2: the cluster's gear display, the VDC and the BIU do react to the
+  messages being absent (see WHAT THE CAR DOES WITHOUT THE TCM). Which byte the cluster
+  reads for the gear letter is not proven; 0x422 byte 2 (lever) and byte 1 are the suspects.
+
+-------------------------------------------------------------------------------------
+TESTS STILL NEEDED AT THE CAR
+-------------------------------------------------------------------------------------
+  TEST 1 - key-on capture: DONE 2026-12-10 00:18-00:32, capture [6]. 944,497 frames,
+      0 error frames. Start-up frames, the 123 s flag and the lamp byte at engine start all
+      came out as written above. (The K-line readings were not recorded in this capture.)
+
+  TEST 2 - TCM unplugged: DONE 2026-12-10 00:35-00:45, capture [7]. 518,074 frames.
+      Results in WHAT THE CAR DOES WITHOUT THE TCM above.
+
+  Nothing was transmitted on the car in either test.
+
+  STILL OPEN (no test planned yet, to be agreed with the owner and the other session):
+      - what the ECM, VDC and cluster do without the TCM with the engine RUNNING
+      - a repeat of Test 2 with door closed / belt on, to firm up the three "TCM missing" bits
+      - which lever/gear values a manual car should report
+
+NEUTRAL SOURCE - TESTS 2a / 2b (2026-12-10, captures [12] and [13], key on, engine OFF)
+  Question: does the engine computer learn P/N vs in-gear from its own inhibitor-switch wire
+  or from the TCM's 0x422 b2?
+  2a, TCM plugged in [12]: ECU "Neutral Position Switch" (0x000062 bit 7) = 1 in P and N,
+      0 in R and D; it changed 0.1-0.2 s after 0x422 b2 (= one SSM read at 7/s, so the
+      order of the two can't be told from timing). The "P / R / N / D Range" switches seen in
+      2a are TCU-side SSM switches; they vanish from the list when the TCU doesn't answer.
+      0x422 b2 shows 08 for 10-130 ms while the lever passes between positions.
+  2b, TCM unplugged [13]: 0x420/0x421/0x422 absent. ECU Neutral Position Switch still read
+      P=1, R=0, N=1, D=0, P=1 at every owner confirmation.
+  ANSWER: the engine computer reads neutral from ITS OWN WIRE, not from the TCM's CAN.
+      For the swap: the 6MT neutral switch goes to that ECU input; the stand-in does not
+      need to tell the ECU about neutral. (Idle Speed Map Selection stayed 1 with the engine
+      off in both, as expected; the idle switch to map 4 in D is only seen with the engine
+      running [11].)
+  Also seen with the TCM unplugged:
+      - the cluster shows NO gear letter at all;
+      - the brake-shift lock never released (P and R reachable only with the manual
+        shift-lock release): the TCM drives the shift-lock solenoid. No 6MT equivalent.
+      - 17 error frames in the last 0.2 s at key-off (23:51:38), as the bus went quiet;
+        none during the test. 2a's key-off had none. Not explained; listen-only, nothing sent.
+  ECU codes read after 2b (TCM plugged back in): none
+      (logs\codes-read-20261210-2353-after-test-2b.txt). ABS/BIU not read (needs a scan tool).
+
+ENGINE RUNNING WITH THE TCM UNPLUGGED (2026-12-11 00:01:22-00:02:51, capture [14]
+  20261210-235955_datalog; owner's own decision, controlled: P, parking brake, foot on brake,
+  door open, no lever moves; all 123 ECU SSM values + Neutral Position Switch)
+  - Started normally in P (the starter works without the TCM).
+  - Cold idle about 1,530-1,540 rpm (coolant 63-64 F), Idle Speed Map Selection 1, neutral
+    switch 1, battery 14.2-14.5 V. Nothing odd seen in the idle values in that time.
+  - Dash: check engine, ABS, traction (VDC) on; cruise light FLASHING; no gear letter.
+  - CAN: no new IDs from any other unit; 0x420/421/422 absent; 15 error frames (timing not
+    yet checked).
+  - The owner heard "a slightly weird noise, like something moving along in there" and
+    stopped after 89 s. Source unknown - not identified, may be unrelated. Not repeated.
+  - ECU code after (TCM plugged back in): U0101 CAN LOST COMMUNICATION WITH TCM, stored and
+    pending. Cleared at the owner's request 00:05; the ECU confirmed none stored.
+    ABS/VDC codes not read (scan tool needed).
+  => the stand-in must be on the bus from key-on, or the ECU sets U0101 and the ABS/VDC
+     and cruise drop out, as already expected.
+  ROUND 2 (2026-12-11 00:15:28-00:16:42, 74 s, capture 20261211-001502_datalog; owner had
+  adjusted a possible rattle source after round 1; a normal start in between, capture
+  20261211-000703_datalog, TCM plugged in, had NO noise and NO dash lights - ABS/VDC
+  lights clear by themselves once the TCM is back):
+  - the noise came back with the TCM unplugged; owner: "I think it's the auto itself".
+    So the noise goes with running the automatic with no TCM. Cause not known. No more
+    engine runs without the TCM.
+  - ECU: U0101 again, cleared at the owner's request 00:18, the ECU confirmed none stored.
+
+-------------------------------------------------------------------------------------
+TEST 2b ANSWER: BIU 0x620 b2 bit2 AND ECM 0x412 b5 WITHOUT THE TCM (checked 2026-12-11)
+-------------------------------------------------------------------------------------
+Capture [13] candump-20261210-234621 (TCM unplugged, key on, engine off, lever walk).
+Times are seconds from the first frame; "switch" = ECU Neutral Position Switch over K-line.
+  - 0x620 b2 bit2 (P) still followed the lever with no TCM on the bus: 1 in P, 0 when the
+    lever left P (168.19 s), 1 at each brief return to P (171.27, 172.53, 174.15 s), and it
+    stayed 0 through every N period (198-208, 218-223, 223.7-229.8, 230.1-268.2 s), so it is
+    P only, not P/N. Back to 1 at 284.71 s (final P).
+  - 0x412 b5 went 17 (P/N) / 18 (R/D) at all 16 lever edges, 0.02-0.15 s from the
+    switch (the K-line switch is polled ~9 times/s, so it lags).
+  - So both come from wires of their own (BIU and ECM), not from the TCM's CAN.
+    A stand-in does not need to supply them.
+  - 0x412 b5 base level: test 2a (TCM in, 18:19) read 13 in P/N and 14 in R/D; 2b read
+    17/18. It is the same +1 step for R/D. The base moves with engine state, as noted above
+    (12..1B as the engine warms).
+  - Swap design item (from the "2010 Forester XT" session, 2026-12-11; no action now):
+    the BIU reads P from its own wire, almost certainly the AT shifter's P switch, which
+    also runs the key interlock. With the shifter gone it reads "not P" forever unless a
+    jumper feeds it. Find out what else the BIU does with P (door auto lock/unlock,
+    key-reminder chime, etc.), then choose "always P" or tie it to something such as the
+    parking brake. The same question applies to the ECM's own neutral wire (0x412 b5, ECU
+    Neutral Position Switch) after the swap. The cluster gear letter is TCM-CAN-driven,
+    so that one is the stand-in's choice.

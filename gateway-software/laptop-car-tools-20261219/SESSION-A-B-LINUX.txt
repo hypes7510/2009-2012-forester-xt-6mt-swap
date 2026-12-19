@@ -1,0 +1,50 @@
+SESSION A + B CAPTURE DRIVE, ON THIS LINUX LAPTOP (CARBOX)
+=========================================================
+Full plan: NEXT-CAPTURES-20261212.md on Drive. This sheet only says how to do it on Linux.
+Everything is LISTEN-ONLY with the stock car and the TCM plugged in. Nothing is sent to the car.
+
+ONE-TIME SETUP (before the first drive)
+1. Terminal:  sudo bash ~/car/tools/setup-cables-linux.sh
+   (installs can-utils, builds the Tactrix J2534 driver from github.com/dschultzca/j2534,
+    adds cable rules; the candleLight always comes up LISTEN-ONLY at 500k)
+2. Take the SD card out of the Tactrix. Log out and back in once.
+3. Home test (no car needed): plug in both cables, then ask Claude to check them.
+
+SESSION A: 45-60 min drive (ECU + TCU + CAN)
+Before you leave:
+- Laptop fully charged, lid OPEN, strapped down.
+- candleLight on the OBD port (pins 6/14/5), terminator OFF. Tactrix on the OBD port too.
+- Optional: start a GPS logger app on the phone (elevation for the hill).
+Start:
+1. Desktop icon "3 ECU+TCU+CAN combined (Forester XT)"  (= the Windows "3 ECU+TCU+CAN combined.bat").
+2. Check that TCU_focus loaded and that "Gear Position" is in the list.
+3. Start the CAN capture BEFORE key-on. Then key on.
+4. The CAN log is the must-have. If the ECU/TCU side stalls, leave it; don't stop to fix it.
+5. Nobody touches the laptop while driving. A passenger may press MARK (F2).
+Drive (any order that is safe and legal):
+ 1  idle 1 min in P, drive off
+ 2  town stop-and-go ~10 min
+ 3  short reverse in a car park (never R while rolling)
+ 4  highway, steady 60-70 mph, 10+ min
+ 5  cruise: set, 10 s, cancel with BRAKE / resume, 10 s / tap + x5 (pauses), hold + /
+    tap - x5 (pauses), hold - / CANCEL stalk / set, then MAIN off / set, gas override
+ 6  same long hill UP at steady speed in D, then back DOWN (remember road + time)
+ 7  kick-downs from ~30, 50, 70 mph
+ 8  one hard pull 1->2 only, then one long coast in 4th
+ 9  manual gate up and down every gear, then sport gate 1 min
+10  home: 5 min idle in D, brake held, parking brake on, A/C ON. Watch coolant; stop if it keeps climbing.
+11  key OFF, log 1-2 min more, stop.
+
+SESSION B: ~15 min, right after A (or after 10-20 min parked)
+1. Unplug the Tactrix. Desktop icon "1 CAN only (Forester XT)". Start the CAN log.
+2. Unlock and open the driver door BEFORE key-on. Wait 30 s.
+3. Key ON 30 s, start (hot restart), idle 1 min in P.
+4. Key OFF. Keep logging until the bus goes quiet, then stop.
+
+AFTERWARDS
+- Files are in ~/car/logs/can (candump-*.log + info/decode) and ~/car/logs (romraiderlog_*.csv).
+- Tell Claude; it copies them to Drive / the capture folder for the desktop chat to decode.
+
+Backup if RomRaider's CAN capture fails on Linux (CAN only, no ECU data):
+  mkdir -p ~/car/logs/can; candump -L can0 > ~/car/logs/can/candump-$(date +%Y%m%d-%H%M%S).log
+  (Ctrl+C to stop. can0 is already listen-only after the setup script.)

@@ -1,0 +1,27 @@
+E. START AND END OF THE CAPTURE - candump-20261210-003543_canlog
+   info: # CAN capture 2026-12-10 00:35:43 -0800 | file candump-20261210-003543_canlog.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: OFF
+   info: # session: canlog
+   info: # Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+   info: # end 2026-12-10 00:45:04 -0800 | frames 518074, error frames 33, overflows 0, marks 0 | SSM polling during capture: NO - CAN-only capture
+
+   First and last frame of every ID:
+   0x002  first 00:35:58.604 (+0.014 s)  0C80400000000001    last 00:44:52.034 (-0.192 s before the end)  0C80620000000001
+   0x070  first 00:35:58.640 (+0.050 s)  000040FF0000413D    last 00:44:52.021 (-0.205 s before the end)  2D8000FFA27E0E14
+   0x075  first 00:35:58.679 (+0.089 s)  000001000000017D    last 00:44:52.020 (-0.206 s before the end)  0000000000090EBA
+   0x410  first 00:35:58.666 (+0.075 s)  12002812000000E0    last 00:44:52.227 (-0.000 s before the end)  11002712000000C0
+   0x411  first 00:35:58.666 (+0.075 s)  0500001600000000    last 00:44:52.052 (-0.174 s before the end)  05FFFF0000000004
+   0x412  first 00:35:58.666 (+0.076 s)  006C016C01151008    last 00:44:52.053 (-0.174 s before the end)  0057015701151008
+   0x501  first 00:35:58.681 (+0.090 s)  000000FF00020000    last 00:44:52.021 (-0.205 s before the end)  000000FF002F0000
+   0x511  first 00:35:58.680 (+0.090 s)  0000000000000000    last 00:44:52.021 (-0.206 s before the end)  0000000000000000
+   0x512  first 00:35:58.680 (+0.089 s)  F0F000008001FF3F    last 00:44:52.021 (-0.206 s before the end)  C0600000802E4700
+   0x513  first 00:35:58.680 (+0.089 s)  0000000000000000    last 00:44:52.020 (-0.206 s before the end)  0000000000000000
+   0x514  first 00:35:58.590 (+0.000 s)  0000FE0608800980    last 00:44:52.053 (-0.174 s before the end)  00006106CAAB0780
+   0x576  first 00:35:58.640 (+0.050 s)  0000000002221134    last 00:44:52.022 (-0.205 s before the end)  000000001A001E76
+   0x600  first 00:35:58.706 (+0.116 s)  00000042010A0000    last 00:44:52.013 (-0.213 s before the end)  00000046AC0A0100
+   0x601  first 00:35:58.666 (+0.076 s)  08DE00DE00640000    last 00:44:52.053 (-0.174 s before the end)  08DE00DF00640000
+   0x620  first 00:35:58.593 (+0.003 s)  3000070000000000    last 00:44:52.053 (-0.173 s before the end)  3800070000000000
+
+   Every TCM payload change in the first 5 s:
+
+   Every TCM payload change in the last 40 s (counter bytes hidden):
+

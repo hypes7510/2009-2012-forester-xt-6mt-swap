@@ -1,0 +1,20 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 2 ID_002: 8 Vector__XXX
+ SG_ Engine_Speed : 24|8@1+ (-206,1442) [0|0] "rpm" Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Throttle_Motor_Voltage : 24|8@1+ (1.25,-10) [0|0] "V" Vector__XXX
+
+BO_ 1041 ID_411: 8 Vector__XXX
+ SG_ Engine_Speed_Delta : 0|8@1+ (-0.69,2.75) [0|0] "rpm" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Coolant_Temperature : 24|8@1+ (1.8,-39.5) [0|0] "F" Vector__XXX
+

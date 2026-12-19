@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- TCU focus profile for session 07 (combined ECU + TCU + CAN) and drives.
+     About 19 parameters + range/shift switches so each value updates fast
+     enough to see shifts, lock-up and kick-down. Load: File > Load Profile.
+     Use with Settings > "Log ECU + TCU Together" on (the combined launcher does this). -->
+<profile protocol="SSM">
+    <parameters>
+        <!-- ECU -->
+        <parameter id="P8" livedata="selected" graph="selected" units="rpm"/>
+        <parameter id="P9" livedata="selected" graph="selected" units="mph"/>
+        <parameter id="P13" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P30" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P7" livedata="selected" graph="selected" units="psi"/>
+        <parameter id="P2" livedata="selected" graph="selected" units="F"/>
+        <parameter id="P60" livedata="selected" graph="selected" units="gear"/>
+        <parameter id="P17" livedata="selected" graph="selected" units="V"/>
+        <parameter id="PID65b" livedata="selected" graph="selected" units="On/Off"/>
+        <parameter id="PID65c" livedata="selected" graph="selected" units="On/Off"/>
+        <!-- TCU -->
+        <parameter id="P99" livedata="selected" graph="selected" units="rpm"/>
+        <parameter id="P93" livedata="selected" graph="selected" units="mph"/>
+        <parameter id="P101" livedata="selected" graph="selected" units="mph"/>
+        <parameter id="P104" livedata="selected" graph="selected" units="F"/>
+        <parameter id="P96" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P95" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P97" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P105" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P106" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P100" livedata="selected" graph="selected" units="%"/>
+        <parameter id="P107" livedata="selected" graph="selected" units="%"/>
+    </parameters>
+    <switches>
+        <!-- TCU range / shift state -->
+        <switch id="S110" livedata="selected" graph="selected"/>
+        <switch id="S90" livedata="selected" graph="selected"/>
+        <switch id="S115" livedata="selected" graph="selected"/>
+        <switch id="S89" livedata="selected" graph="selected"/>
+        <switch id="S88" livedata="selected" graph="selected"/>
+        <switch id="S87" livedata="selected" graph="selected"/>
+        <switch id="S86" livedata="selected" graph="selected"/>
+        <switch id="S99" livedata="selected" graph="selected"/>
+        <switch id="S98" livedata="selected" graph="selected"/>
+        <switch id="S167" livedata="selected" graph="selected"/>
+        <!-- ECU neutral and clutch inputs (added 2026-12-10) -->
+        <switch id="S4" livedata="selected" graph="selected"/>
+        <switch id="S63" livedata="selected" graph="selected"/>
+    </switches>
+    <externals>
+    </externals>
+</profile>

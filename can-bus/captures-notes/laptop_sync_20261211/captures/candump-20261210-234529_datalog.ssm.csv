@@ -1,0 +1,1640 @@
+# SSM values read by RomRaider (K-line) during CAN capture candump-20261210-234529_datalog.log. epoch_s uses the same clock as the candump file.
+epoch_s,id,name,units,value
+1796975129.203545,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.203545,P30,Accelerator Pedal Angle,%,0
+1796975129.203545,P17,Battery Voltage,V,12
+1796975129.203545,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.203545,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.203545,P8,Engine Speed,rpm,0
+1796975129.286275,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.286275,P30,Accelerator Pedal Angle,%,0
+1796975129.286275,P17,Battery Voltage,V,12
+1796975129.286275,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.286275,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.286275,P8,Engine Speed,rpm,0
+1796975129.383024,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.383024,P30,Accelerator Pedal Angle,%,0
+1796975129.383024,P17,Battery Voltage,V,12
+1796975129.383024,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.383024,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.383024,P8,Engine Speed,rpm,0
+1796975129.464925,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.464925,P30,Accelerator Pedal Angle,%,0
+1796975129.464925,P17,Battery Voltage,V,12
+1796975129.464925,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.464925,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.464925,P8,Engine Speed,rpm,0
+1796975129.563571,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.563571,P30,Accelerator Pedal Angle,%,0
+1796975129.563571,P17,Battery Voltage,V,12
+1796975129.563571,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.563571,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.563571,P8,Engine Speed,rpm,0
+1796975129.660976,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.660976,P30,Accelerator Pedal Angle,%,0
+1796975129.660976,P17,Battery Voltage,V,12
+1796975129.660976,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.660976,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.660976,P8,Engine Speed,rpm,0
+1796975129.742233,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.742233,P30,Accelerator Pedal Angle,%,0
+1796975129.742233,P17,Battery Voltage,V,12
+1796975129.742233,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.742233,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.742233,P8,Engine Speed,rpm,0
+1796975129.840724,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.840724,P30,Accelerator Pedal Angle,%,0
+1796975129.840724,P17,Battery Voltage,V,12
+1796975129.840724,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.840724,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.840724,P8,Engine Speed,rpm,0
+1796975129.937915,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975129.937915,P30,Accelerator Pedal Angle,%,0
+1796975129.937915,P17,Battery Voltage,V,12
+1796975129.937915,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975129.937915,P239,Global Timing User Adjustment Value,degrees,0
+1796975129.937915,P8,Engine Speed,rpm,0
+1796975130.020167,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.020167,P30,Accelerator Pedal Angle,%,0
+1796975130.020167,P17,Battery Voltage,V,12
+1796975130.020167,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.020167,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.020167,P8,Engine Speed,rpm,0
+1796975130.116862,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.116862,P30,Accelerator Pedal Angle,%,0
+1796975130.116862,P17,Battery Voltage,V,12
+1796975130.116862,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.116862,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.116862,P8,Engine Speed,rpm,0
+1796975130.214515,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.214515,P30,Accelerator Pedal Angle,%,0
+1796975130.214515,P17,Battery Voltage,V,12
+1796975130.214515,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.214515,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.214515,P8,Engine Speed,rpm,0
+1796975130.296829,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.296829,P30,Accelerator Pedal Angle,%,0
+1796975130.296829,P17,Battery Voltage,V,12
+1796975130.296829,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.296829,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.296829,P8,Engine Speed,rpm,0
+1796975130.394186,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.394186,P30,Accelerator Pedal Angle,%,0
+1796975130.394186,P17,Battery Voltage,V,12
+1796975130.394186,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.394186,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.394186,P8,Engine Speed,rpm,0
+1796975130.475102,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.475102,P30,Accelerator Pedal Angle,%,0
+1796975130.475102,P17,Battery Voltage,V,12
+1796975130.475102,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.475102,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.475102,P8,Engine Speed,rpm,0
+1796975130.573579,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.573579,P30,Accelerator Pedal Angle,%,0
+1796975130.573579,P17,Battery Voltage,V,12
+1796975130.573579,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.573579,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.573579,P8,Engine Speed,rpm,0
+1796975130.672188,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.672188,P30,Accelerator Pedal Angle,%,0
+1796975130.672188,P17,Battery Voltage,V,12
+1796975130.672188,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.672188,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.672188,P8,Engine Speed,rpm,0
+1796975130.752474,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.752474,P30,Accelerator Pedal Angle,%,0
+1796975130.752474,P17,Battery Voltage,V,12
+1796975130.752474,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.752474,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.752474,P8,Engine Speed,rpm,0
+1796975130.849267,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.849267,P30,Accelerator Pedal Angle,%,0
+1796975130.849267,P17,Battery Voltage,V,12
+1796975130.849267,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.849267,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.849267,P8,Engine Speed,rpm,0
+1796975130.945789,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975130.945789,P30,Accelerator Pedal Angle,%,0
+1796975130.945789,P17,Battery Voltage,V,12
+1796975130.945789,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975130.945789,P239,Global Timing User Adjustment Value,degrees,0
+1796975130.945789,P8,Engine Speed,rpm,0
+1796975131.026746,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.026746,P30,Accelerator Pedal Angle,%,0
+1796975131.026746,P17,Battery Voltage,V,12
+1796975131.026746,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.026746,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.026746,P8,Engine Speed,rpm,0
+1796975131.124110,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.124110,P30,Accelerator Pedal Angle,%,0
+1796975131.124110,P17,Battery Voltage,V,12
+1796975131.124110,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.124110,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.124110,P8,Engine Speed,rpm,0
+1796975131.222954,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.222954,P30,Accelerator Pedal Angle,%,0
+1796975131.222954,P17,Battery Voltage,V,12
+1796975131.222954,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.222954,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.222954,P8,Engine Speed,rpm,0
+1796975131.304788,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.304788,P30,Accelerator Pedal Angle,%,0
+1796975131.304788,P17,Battery Voltage,V,12
+1796975131.304788,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.304788,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.304788,P8,Engine Speed,rpm,0
+1796975131.402976,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.402976,P30,Accelerator Pedal Angle,%,0
+1796975131.402976,P17,Battery Voltage,V,12
+1796975131.402976,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.402976,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.402976,P8,Engine Speed,rpm,0
+1796975131.501128,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.501128,P30,Accelerator Pedal Angle,%,0
+1796975131.501128,P17,Battery Voltage,V,12
+1796975131.501128,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.501128,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.501128,P8,Engine Speed,rpm,0
+1796975131.582895,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.582895,P30,Accelerator Pedal Angle,%,0
+1796975131.582895,P17,Battery Voltage,V,12
+1796975131.582895,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.582895,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.582895,P8,Engine Speed,rpm,0
+1796975131.679264,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.679264,P30,Accelerator Pedal Angle,%,0
+1796975131.679264,P17,Battery Voltage,V,12
+1796975131.679264,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.679264,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.679264,P8,Engine Speed,rpm,0
+1796975131.777076,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.777076,P30,Accelerator Pedal Angle,%,0
+1796975131.777076,P17,Battery Voltage,V,12
+1796975131.777076,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.777076,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.777076,P8,Engine Speed,rpm,0
+1796975131.858622,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.858622,P30,Accelerator Pedal Angle,%,0
+1796975131.858622,P17,Battery Voltage,V,12
+1796975131.858622,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.858622,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.858622,P8,Engine Speed,rpm,0
+1796975131.956915,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975131.956915,P30,Accelerator Pedal Angle,%,0
+1796975131.956915,P17,Battery Voltage,V,12
+1796975131.956915,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975131.956915,P239,Global Timing User Adjustment Value,degrees,0
+1796975131.956915,P8,Engine Speed,rpm,0
+1796975132.053569,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.053569,P30,Accelerator Pedal Angle,%,0
+1796975132.053569,P17,Battery Voltage,V,12
+1796975132.053569,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.053569,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.053569,P8,Engine Speed,rpm,0
+1796975132.135565,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.135565,P30,Accelerator Pedal Angle,%,0
+1796975132.135565,P17,Battery Voltage,V,12
+1796975132.135565,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.135565,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.135565,P8,Engine Speed,rpm,0
+1796975132.233044,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.233044,P30,Accelerator Pedal Angle,%,0
+1796975132.233044,P17,Battery Voltage,V,12
+1796975132.233044,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.233044,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.233044,P8,Engine Speed,rpm,0
+1796975132.314946,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.314946,P30,Accelerator Pedal Angle,%,0
+1796975132.314946,P17,Battery Voltage,V,12
+1796975132.314946,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.314946,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.314946,P8,Engine Speed,rpm,0
+1796975132.412251,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.412251,P30,Accelerator Pedal Angle,%,0
+1796975132.412251,P17,Battery Voltage,V,12
+1796975132.412251,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.412251,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.412251,P8,Engine Speed,rpm,0
+1796975132.510418,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.510418,P30,Accelerator Pedal Angle,%,0
+1796975132.510418,P17,Battery Voltage,V,12
+1796975132.510418,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.510418,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.510418,P8,Engine Speed,rpm,0
+1796975132.592688,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.592688,P30,Accelerator Pedal Angle,%,0
+1796975132.592688,P17,Battery Voltage,V,12
+1796975132.592688,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.592688,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.592688,P8,Engine Speed,rpm,0
+1796975132.690842,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.690842,P30,Accelerator Pedal Angle,%,0
+1796975132.690842,P17,Battery Voltage,V,12
+1796975132.690842,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.690842,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.690842,P8,Engine Speed,rpm,0
+1796975132.788998,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.788998,P30,Accelerator Pedal Angle,%,0
+1796975132.788998,P17,Battery Voltage,V,12
+1796975132.788998,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.788998,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.788998,P8,Engine Speed,rpm,0
+1796975132.870427,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.870427,P30,Accelerator Pedal Angle,%,0
+1796975132.870427,P17,Battery Voltage,V,12
+1796975132.870427,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.870427,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.870427,P8,Engine Speed,rpm,0
+1796975132.966743,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975132.966743,P30,Accelerator Pedal Angle,%,0
+1796975132.966743,P17,Battery Voltage,V,12
+1796975132.966743,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975132.966743,P239,Global Timing User Adjustment Value,degrees,0
+1796975132.966743,P8,Engine Speed,rpm,0
+1796975133.064506,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.064506,P30,Accelerator Pedal Angle,%,0
+1796975133.064506,P17,Battery Voltage,V,12
+1796975133.064506,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.064506,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.064506,P8,Engine Speed,rpm,0
+1796975133.148459,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.148459,P30,Accelerator Pedal Angle,%,0
+1796975133.148459,P17,Battery Voltage,V,12
+1796975133.148459,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.148459,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.148459,P8,Engine Speed,rpm,0
+1796975133.246647,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.246647,P30,Accelerator Pedal Angle,%,0
+1796975133.246647,P17,Battery Voltage,V,12
+1796975133.246647,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.246647,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.246647,P8,Engine Speed,rpm,0
+1796975133.329815,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.329815,P30,Accelerator Pedal Angle,%,0
+1796975133.329815,P17,Battery Voltage,V,12
+1796975133.329815,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.329815,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.329815,P8,Engine Speed,rpm,0
+1796975133.427201,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.427201,P30,Accelerator Pedal Angle,%,0
+1796975133.427201,P17,Battery Voltage,V,12
+1796975133.427201,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.427201,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.427201,P8,Engine Speed,rpm,0
+1796975133.524693,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.524693,P30,Accelerator Pedal Angle,%,0
+1796975133.524693,P17,Battery Voltage,V,12
+1796975133.524693,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.524693,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.524693,P8,Engine Speed,rpm,0
+1796975133.605756,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.605756,P30,Accelerator Pedal Angle,%,0
+1796975133.605756,P17,Battery Voltage,V,12
+1796975133.605756,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.605756,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.605756,P8,Engine Speed,rpm,0
+1796975133.703117,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.703117,P30,Accelerator Pedal Angle,%,0
+1796975133.703117,P17,Battery Voltage,V,12
+1796975133.703117,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.703117,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.703117,P8,Engine Speed,rpm,0
+1796975133.800020,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.800020,P30,Accelerator Pedal Angle,%,0
+1796975133.800020,P17,Battery Voltage,V,12
+1796975133.800020,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.800020,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.800020,P8,Engine Speed,rpm,0
+1796975133.882168,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.882168,P30,Accelerator Pedal Angle,%,0
+1796975133.882168,P17,Battery Voltage,V,12
+1796975133.882168,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.882168,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.882168,P8,Engine Speed,rpm,0
+1796975133.978798,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975133.978798,P30,Accelerator Pedal Angle,%,0
+1796975133.978798,P17,Battery Voltage,V,12
+1796975133.978798,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975133.978798,P239,Global Timing User Adjustment Value,degrees,0
+1796975133.978798,P8,Engine Speed,rpm,0
+1796975134.076427,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.076427,P30,Accelerator Pedal Angle,%,0
+1796975134.076427,P17,Battery Voltage,V,12
+1796975134.076427,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.076427,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.076427,P8,Engine Speed,rpm,0
+1796975134.158114,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.158114,P30,Accelerator Pedal Angle,%,0
+1796975134.158114,P17,Battery Voltage,V,12
+1796975134.158114,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.158114,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.158114,P8,Engine Speed,rpm,0
+1796975134.255258,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.255258,P30,Accelerator Pedal Angle,%,0
+1796975134.255258,P17,Battery Voltage,V,12
+1796975134.255258,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.255258,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.255258,P8,Engine Speed,rpm,0
+1796975134.352934,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.352934,P30,Accelerator Pedal Angle,%,0
+1796975134.352934,P17,Battery Voltage,V,12
+1796975134.352934,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.352934,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.352934,P8,Engine Speed,rpm,0
+1796975134.434108,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.434108,P30,Accelerator Pedal Angle,%,0
+1796975134.434108,P17,Battery Voltage,V,12
+1796975134.434108,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.434108,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.434108,P8,Engine Speed,rpm,0
+1796975134.530867,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.530867,P30,Accelerator Pedal Angle,%,0
+1796975134.530867,P17,Battery Voltage,V,12
+1796975134.530867,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.530867,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.530867,P8,Engine Speed,rpm,0
+1796975134.628094,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.628094,P30,Accelerator Pedal Angle,%,0
+1796975134.628094,P17,Battery Voltage,V,12
+1796975134.628094,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.628094,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.628094,P8,Engine Speed,rpm,0
+1796975134.709980,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.709980,P30,Accelerator Pedal Angle,%,0
+1796975134.709980,P17,Battery Voltage,V,12
+1796975134.709980,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.709980,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.709980,P8,Engine Speed,rpm,0
+1796975134.808377,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.808377,P30,Accelerator Pedal Angle,%,0
+1796975134.808377,P17,Battery Voltage,V,12
+1796975134.808377,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.808377,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.808377,P8,Engine Speed,rpm,0
+1796975134.906351,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.906351,P30,Accelerator Pedal Angle,%,0
+1796975134.906351,P17,Battery Voltage,V,12
+1796975134.906351,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.906351,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.906351,P8,Engine Speed,rpm,0
+1796975134.987979,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975134.987979,P30,Accelerator Pedal Angle,%,0
+1796975134.987979,P17,Battery Voltage,V,12
+1796975134.987979,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975134.987979,P239,Global Timing User Adjustment Value,degrees,0
+1796975134.987979,P8,Engine Speed,rpm,0
+1796975135.086529,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.086529,P30,Accelerator Pedal Angle,%,0
+1796975135.086529,P17,Battery Voltage,V,12
+1796975135.086529,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.086529,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.086529,P8,Engine Speed,rpm,0
+1796975135.168520,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.168520,P30,Accelerator Pedal Angle,%,0
+1796975135.168520,P17,Battery Voltage,V,12
+1796975135.168520,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.168520,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.168520,P8,Engine Speed,rpm,0
+1796975135.265588,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.265588,P30,Accelerator Pedal Angle,%,0
+1796975135.265588,P17,Battery Voltage,V,12
+1796975135.265588,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.265588,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.265588,P8,Engine Speed,rpm,0
+1796975135.363258,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.363258,P30,Accelerator Pedal Angle,%,0
+1796975135.363258,P17,Battery Voltage,V,12
+1796975135.363258,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.363258,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.363258,P8,Engine Speed,rpm,0
+1796975135.444652,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.444652,P30,Accelerator Pedal Angle,%,0
+1796975135.444652,P17,Battery Voltage,V,12
+1796975135.444652,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.444652,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.444652,P8,Engine Speed,rpm,0
+1796975135.541682,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.541682,P30,Accelerator Pedal Angle,%,0
+1796975135.541682,P17,Battery Voltage,V,12
+1796975135.541682,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.541682,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.541682,P8,Engine Speed,rpm,0
+1796975135.638882,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.638882,P30,Accelerator Pedal Angle,%,0
+1796975135.638882,P17,Battery Voltage,V,12
+1796975135.638882,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.638882,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.638882,P8,Engine Speed,rpm,0
+1796975135.720978,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.720978,P30,Accelerator Pedal Angle,%,0
+1796975135.720978,P17,Battery Voltage,V,12
+1796975135.720978,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.720978,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.720978,P8,Engine Speed,rpm,0
+1796975135.818688,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.818688,P30,Accelerator Pedal Angle,%,0
+1796975135.818688,P17,Battery Voltage,V,12
+1796975135.818688,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.818688,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.818688,P8,Engine Speed,rpm,0
+1796975135.915839,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975135.915839,P30,Accelerator Pedal Angle,%,0
+1796975135.915839,P17,Battery Voltage,V,12
+1796975135.915839,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975135.915839,P239,Global Timing User Adjustment Value,degrees,0
+1796975135.915839,P8,Engine Speed,rpm,0
+1796975136.016860,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.016860,P30,Accelerator Pedal Angle,%,0
+1796975136.016860,P17,Battery Voltage,V,12
+1796975136.016860,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.016860,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.016860,P8,Engine Speed,rpm,0
+1796975136.097654,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.097654,P30,Accelerator Pedal Angle,%,0
+1796975136.097654,P17,Battery Voltage,V,12
+1796975136.097654,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.097654,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.097654,P8,Engine Speed,rpm,0
+1796975136.194209,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.194209,P30,Accelerator Pedal Angle,%,0
+1796975136.194209,P17,Battery Voltage,V,12
+1796975136.194209,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.194209,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.194209,P8,Engine Speed,rpm,0
+1796975136.277817,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.277817,P30,Accelerator Pedal Angle,%,0
+1796975136.277817,P17,Battery Voltage,V,12
+1796975136.277817,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.277817,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.277817,P8,Engine Speed,rpm,0
+1796975136.379830,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.379830,P30,Accelerator Pedal Angle,%,0
+1796975136.379830,P17,Battery Voltage,V,12
+1796975136.379830,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.379830,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.379830,P8,Engine Speed,rpm,0
+1796975136.463082,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.463082,P30,Accelerator Pedal Angle,%,0
+1796975136.463082,P17,Battery Voltage,V,12
+1796975136.463082,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.463082,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.463082,P8,Engine Speed,rpm,0
+1796975136.561866,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.561866,P30,Accelerator Pedal Angle,%,0
+1796975136.561866,P17,Battery Voltage,V,12
+1796975136.561866,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.561866,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.561866,P8,Engine Speed,rpm,0
+1796975136.659684,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.659684,P30,Accelerator Pedal Angle,%,0
+1796975136.659684,P17,Battery Voltage,V,12
+1796975136.659684,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.659684,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.659684,P8,Engine Speed,rpm,0
+1796975136.740398,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.740398,P30,Accelerator Pedal Angle,%,0
+1796975136.740398,P17,Battery Voltage,V,12
+1796975136.740398,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.740398,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.740398,P8,Engine Speed,rpm,0
+1796975136.838561,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.838561,P30,Accelerator Pedal Angle,%,0
+1796975136.838561,P17,Battery Voltage,V,12
+1796975136.838561,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.838561,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.838561,P8,Engine Speed,rpm,0
+1796975136.936762,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975136.936762,P30,Accelerator Pedal Angle,%,0
+1796975136.936762,P17,Battery Voltage,V,12
+1796975136.936762,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975136.936762,P239,Global Timing User Adjustment Value,degrees,0
+1796975136.936762,P8,Engine Speed,rpm,0
+1796975137.019318,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.019318,P30,Accelerator Pedal Angle,%,0
+1796975137.019318,P17,Battery Voltage,V,12
+1796975137.019318,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.019318,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.019318,P8,Engine Speed,rpm,0
+1796975137.116402,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.116402,P30,Accelerator Pedal Angle,%,0
+1796975137.116402,P17,Battery Voltage,V,12
+1796975137.116402,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.116402,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.116402,P8,Engine Speed,rpm,0
+1796975137.198244,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.198244,P30,Accelerator Pedal Angle,%,0
+1796975137.198244,P17,Battery Voltage,V,12
+1796975137.198244,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.198244,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.198244,P8,Engine Speed,rpm,0
+1796975137.296150,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.296150,P30,Accelerator Pedal Angle,%,0
+1796975137.296150,P17,Battery Voltage,V,12
+1796975137.296150,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.296150,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.296150,P8,Engine Speed,rpm,0
+1796975137.392597,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.392597,P30,Accelerator Pedal Angle,%,0
+1796975137.392597,P17,Battery Voltage,V,12
+1796975137.392597,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.392597,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.392597,P8,Engine Speed,rpm,0
+1796975137.489953,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.489953,P30,Accelerator Pedal Angle,%,0
+1796975137.489953,P17,Battery Voltage,V,12
+1796975137.489953,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.489953,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.489953,P8,Engine Speed,rpm,0
+1796975137.572202,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.572202,P30,Accelerator Pedal Angle,%,0
+1796975137.572202,P17,Battery Voltage,V,12
+1796975137.572202,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.572202,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.572202,P8,Engine Speed,rpm,0
+1796975137.670223,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.670223,P30,Accelerator Pedal Angle,%,0
+1796975137.670223,P17,Battery Voltage,V,12
+1796975137.670223,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.670223,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.670223,P8,Engine Speed,rpm,0
+1796975137.752384,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.752384,P30,Accelerator Pedal Angle,%,0
+1796975137.752384,P17,Battery Voltage,V,12
+1796975137.752384,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.752384,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.752384,P8,Engine Speed,rpm,0
+1796975137.851163,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.851163,P30,Accelerator Pedal Angle,%,0
+1796975137.851163,P17,Battery Voltage,V,12
+1796975137.851163,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.851163,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.851163,P8,Engine Speed,rpm,0
+1796975137.947633,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975137.947633,P30,Accelerator Pedal Angle,%,0
+1796975137.947633,P17,Battery Voltage,V,12
+1796975137.947633,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975137.947633,P239,Global Timing User Adjustment Value,degrees,0
+1796975137.947633,P8,Engine Speed,rpm,0
+1796975138.029515,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.029515,P30,Accelerator Pedal Angle,%,0
+1796975138.029515,P17,Battery Voltage,V,12
+1796975138.029515,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.029515,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.029515,P8,Engine Speed,rpm,0
+1796975138.127291,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.127291,P30,Accelerator Pedal Angle,%,0
+1796975138.127291,P17,Battery Voltage,V,12
+1796975138.127291,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.127291,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.127291,P8,Engine Speed,rpm,0
+1796975138.225682,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.225682,P30,Accelerator Pedal Angle,%,0
+1796975138.225682,P17,Battery Voltage,V,12
+1796975138.225682,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.225682,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.225682,P8,Engine Speed,rpm,0
+1796975138.306433,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.306433,P30,Accelerator Pedal Angle,%,0
+1796975138.306433,P17,Battery Voltage,V,12
+1796975138.306433,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.306433,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.306433,P8,Engine Speed,rpm,0
+1796975138.403966,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.403966,P30,Accelerator Pedal Angle,%,0
+1796975138.403966,P17,Battery Voltage,V,12
+1796975138.403966,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.403966,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.403966,P8,Engine Speed,rpm,0
+1796975138.501927,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.501927,P30,Accelerator Pedal Angle,%,0
+1796975138.501927,P17,Battery Voltage,V,12
+1796975138.501927,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.501927,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.501927,P8,Engine Speed,rpm,0
+1796975138.582281,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.582281,P30,Accelerator Pedal Angle,%,0
+1796975138.582281,P17,Battery Voltage,V,12
+1796975138.582281,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.582281,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.582281,P8,Engine Speed,rpm,0
+1796975138.678999,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.678999,P30,Accelerator Pedal Angle,%,0
+1796975138.678999,P17,Battery Voltage,V,12
+1796975138.678999,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.678999,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.678999,P8,Engine Speed,rpm,0
+1796975138.777941,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.777941,P30,Accelerator Pedal Angle,%,0
+1796975138.777941,P17,Battery Voltage,V,12
+1796975138.777941,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.777941,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.777941,P8,Engine Speed,rpm,0
+1796975138.859237,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.859237,P30,Accelerator Pedal Angle,%,0
+1796975138.859237,P17,Battery Voltage,V,12
+1796975138.859237,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.859237,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.859237,P8,Engine Speed,rpm,0
+1796975138.955934,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975138.955934,P30,Accelerator Pedal Angle,%,0
+1796975138.955934,P17,Battery Voltage,V,12
+1796975138.955934,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975138.955934,P239,Global Timing User Adjustment Value,degrees,0
+1796975138.955934,P8,Engine Speed,rpm,0
+1796975139.053853,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.053853,P30,Accelerator Pedal Angle,%,0
+1796975139.053853,P17,Battery Voltage,V,12
+1796975139.053853,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.053853,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.053853,P8,Engine Speed,rpm,0
+1796975139.134962,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.134962,P30,Accelerator Pedal Angle,%,0
+1796975139.134962,P17,Battery Voltage,V,12
+1796975139.134962,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.134962,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.134962,P8,Engine Speed,rpm,0
+1796975139.232542,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.232542,P30,Accelerator Pedal Angle,%,0
+1796975139.232542,P17,Battery Voltage,V,12
+1796975139.232542,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.232542,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.232542,P8,Engine Speed,rpm,0
+1796975139.329605,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.329605,P30,Accelerator Pedal Angle,%,0
+1796975139.329605,P17,Battery Voltage,V,12
+1796975139.329605,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.329605,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.329605,P8,Engine Speed,rpm,0
+1796975139.411463,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.411463,P30,Accelerator Pedal Angle,%,0
+1796975139.411463,P17,Battery Voltage,V,12
+1796975139.411463,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.411463,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.411463,P8,Engine Speed,rpm,0
+1796975139.509427,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.509427,P30,Accelerator Pedal Angle,%,0
+1796975139.509427,P17,Battery Voltage,V,12
+1796975139.509427,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.509427,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.509427,P8,Engine Speed,rpm,0
+1796975139.592301,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.592301,P30,Accelerator Pedal Angle,%,0
+1796975139.592301,P17,Battery Voltage,V,12
+1796975139.592301,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.592301,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.592301,P8,Engine Speed,rpm,0
+1796975139.689887,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.689887,P30,Accelerator Pedal Angle,%,0
+1796975139.689887,P17,Battery Voltage,V,12
+1796975139.689887,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.689887,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.689887,P8,Engine Speed,rpm,0
+1796975139.787162,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.787162,P30,Accelerator Pedal Angle,%,0
+1796975139.787162,P17,Battery Voltage,V,12
+1796975139.787162,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.787162,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.787162,P8,Engine Speed,rpm,0
+1796975139.869460,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.869460,P30,Accelerator Pedal Angle,%,0
+1796975139.869460,P17,Battery Voltage,V,12
+1796975139.869460,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.869460,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.869460,P8,Engine Speed,rpm,0
+1796975139.966834,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975139.966834,P30,Accelerator Pedal Angle,%,0
+1796975139.966834,P17,Battery Voltage,V,12
+1796975139.966834,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975139.966834,P239,Global Timing User Adjustment Value,degrees,0
+1796975139.966834,P8,Engine Speed,rpm,0
+1796975140.064144,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.064144,P30,Accelerator Pedal Angle,%,0
+1796975140.064144,P17,Battery Voltage,V,12
+1796975140.064144,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.064144,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.064144,P8,Engine Speed,rpm,0
+1796975140.145986,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.145986,P30,Accelerator Pedal Angle,%,0
+1796975140.145986,P17,Battery Voltage,V,12
+1796975140.145986,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.145986,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.145986,P8,Engine Speed,rpm,0
+1796975140.245065,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.245065,P30,Accelerator Pedal Angle,%,0
+1796975140.245065,P17,Battery Voltage,V,12
+1796975140.245065,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.245065,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.245065,P8,Engine Speed,rpm,0
+1796975140.326249,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.326249,P30,Accelerator Pedal Angle,%,0
+1796975140.326249,P17,Battery Voltage,V,12
+1796975140.326249,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.326249,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.326249,P8,Engine Speed,rpm,0
+1796975140.423340,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.423340,P30,Accelerator Pedal Angle,%,0
+1796975140.423340,P17,Battery Voltage,V,12
+1796975140.423340,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.423340,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.423340,P8,Engine Speed,rpm,0
+1796975140.522437,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.522437,P30,Accelerator Pedal Angle,%,0
+1796975140.522437,P17,Battery Voltage,V,12
+1796975140.522437,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.522437,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.522437,P8,Engine Speed,rpm,0
+1796975140.607759,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.607759,P30,Accelerator Pedal Angle,%,0
+1796975140.607759,P17,Battery Voltage,V,12
+1796975140.607759,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.607759,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.607759,P8,Engine Speed,rpm,0
+1796975140.709448,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.709448,P30,Accelerator Pedal Angle,%,0
+1796975140.709448,P17,Battery Voltage,V,12
+1796975140.709448,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.709448,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.709448,P8,Engine Speed,rpm,0
+1796975140.790585,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.790585,P30,Accelerator Pedal Angle,%,0
+1796975140.790585,P17,Battery Voltage,V,12
+1796975140.790585,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.790585,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.790585,P8,Engine Speed,rpm,0
+1796975140.887639,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.887639,P30,Accelerator Pedal Angle,%,0
+1796975140.887639,P17,Battery Voltage,V,12
+1796975140.887639,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.887639,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.887639,P8,Engine Speed,rpm,0
+1796975140.985144,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975140.985144,P30,Accelerator Pedal Angle,%,0
+1796975140.985144,P17,Battery Voltage,V,12
+1796975140.985144,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975140.985144,P239,Global Timing User Adjustment Value,degrees,0
+1796975140.985144,P8,Engine Speed,rpm,0
+1796975141.065468,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.065468,P30,Accelerator Pedal Angle,%,0
+1796975141.065468,P17,Battery Voltage,V,12
+1796975141.065468,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.065468,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.065468,P8,Engine Speed,rpm,0
+1796975141.163473,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.163473,P30,Accelerator Pedal Angle,%,0
+1796975141.163473,P17,Battery Voltage,V,12
+1796975141.163473,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.163473,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.163473,P8,Engine Speed,rpm,0
+1796975141.260362,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.260362,P30,Accelerator Pedal Angle,%,0
+1796975141.260362,P17,Battery Voltage,V,12
+1796975141.260362,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.260362,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.260362,P8,Engine Speed,rpm,0
+1796975141.341223,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.341223,P30,Accelerator Pedal Angle,%,0
+1796975141.341223,P17,Battery Voltage,V,12
+1796975141.341223,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.341223,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.341223,P8,Engine Speed,rpm,0
+1796975141.439261,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.439261,P30,Accelerator Pedal Angle,%,0
+1796975141.439261,P17,Battery Voltage,V,12
+1796975141.439261,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.439261,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.439261,P8,Engine Speed,rpm,0
+1796975141.536273,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.536273,P30,Accelerator Pedal Angle,%,0
+1796975141.536273,P17,Battery Voltage,V,12
+1796975141.536273,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.536273,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.536273,P8,Engine Speed,rpm,0
+1796975141.618474,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.618474,P30,Accelerator Pedal Angle,%,0
+1796975141.618474,P17,Battery Voltage,V,12
+1796975141.618474,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.618474,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.618474,P8,Engine Speed,rpm,0
+1796975141.715444,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.715444,P30,Accelerator Pedal Angle,%,0
+1796975141.715444,P17,Battery Voltage,V,12
+1796975141.715444,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.715444,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.715444,P8,Engine Speed,rpm,0
+1796975141.812398,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.812398,P30,Accelerator Pedal Angle,%,0
+1796975141.812398,P17,Battery Voltage,V,12
+1796975141.812398,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.812398,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.812398,P8,Engine Speed,rpm,0
+1796975141.893384,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.893384,P30,Accelerator Pedal Angle,%,0
+1796975141.893384,P17,Battery Voltage,V,12
+1796975141.893384,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.893384,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.893384,P8,Engine Speed,rpm,0
+1796975141.990153,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975141.990153,P30,Accelerator Pedal Angle,%,0
+1796975141.990153,P17,Battery Voltage,V,12
+1796975141.990153,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975141.990153,P239,Global Timing User Adjustment Value,degrees,0
+1796975141.990153,P8,Engine Speed,rpm,0
+1796975142.088919,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.088919,P30,Accelerator Pedal Angle,%,0
+1796975142.088919,P17,Battery Voltage,V,12
+1796975142.088919,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.088919,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.088919,P8,Engine Speed,rpm,0
+1796975142.171622,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.171622,P30,Accelerator Pedal Angle,%,0
+1796975142.171622,P17,Battery Voltage,V,12
+1796975142.171622,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.171622,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.171622,P8,Engine Speed,rpm,0
+1796975142.269907,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.269907,P30,Accelerator Pedal Angle,%,0
+1796975142.269907,P17,Battery Voltage,V,12
+1796975142.269907,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.269907,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.269907,P8,Engine Speed,rpm,0
+1796975142.351321,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.351321,P30,Accelerator Pedal Angle,%,0
+1796975142.351321,P17,Battery Voltage,V,12
+1796975142.351321,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.351321,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.351321,P8,Engine Speed,rpm,0
+1796975142.448012,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.448012,P30,Accelerator Pedal Angle,%,0
+1796975142.448012,P17,Battery Voltage,V,12
+1796975142.448012,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.448012,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.448012,P8,Engine Speed,rpm,0
+1796975142.545271,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.545271,P30,Accelerator Pedal Angle,%,0
+1796975142.545271,P17,Battery Voltage,V,12
+1796975142.545271,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.545271,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.545271,P8,Engine Speed,rpm,0
+1796975142.626157,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.626157,P30,Accelerator Pedal Angle,%,0
+1796975142.626157,P17,Battery Voltage,V,12
+1796975142.626157,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.626157,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.626157,P8,Engine Speed,rpm,0
+1796975142.725623,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.725623,P30,Accelerator Pedal Angle,%,0
+1796975142.725623,P17,Battery Voltage,V,12
+1796975142.725623,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.725623,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.725623,P8,Engine Speed,rpm,0
+1796975142.822727,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.822727,P30,Accelerator Pedal Angle,%,0
+1796975142.822727,P17,Battery Voltage,V,12
+1796975142.822727,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.822727,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.822727,P8,Engine Speed,rpm,0
+1796975142.904189,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975142.904189,P30,Accelerator Pedal Angle,%,0
+1796975142.904189,P17,Battery Voltage,V,12
+1796975142.904189,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975142.904189,P239,Global Timing User Adjustment Value,degrees,0
+1796975142.904189,P8,Engine Speed,rpm,0
+1796975143.000865,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.000865,P30,Accelerator Pedal Angle,%,0
+1796975143.000865,P17,Battery Voltage,V,12
+1796975143.000865,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.000865,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.000865,P8,Engine Speed,rpm,0
+1796975143.097436,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.097436,P30,Accelerator Pedal Angle,%,0
+1796975143.097436,P17,Battery Voltage,V,12
+1796975143.097436,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.097436,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.097436,P8,Engine Speed,rpm,0
+1796975143.178898,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.178898,P30,Accelerator Pedal Angle,%,0
+1796975143.178898,P17,Battery Voltage,V,12
+1796975143.178898,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.178898,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.178898,P8,Engine Speed,rpm,0
+1796975143.275928,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.275928,P30,Accelerator Pedal Angle,%,0
+1796975143.275928,P17,Battery Voltage,V,12
+1796975143.275928,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.275928,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.275928,P8,Engine Speed,rpm,0
+1796975143.373388,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.373388,P30,Accelerator Pedal Angle,%,0
+1796975143.373388,P17,Battery Voltage,V,12
+1796975143.373388,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.373388,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.373388,P8,Engine Speed,rpm,0
+1796975143.454717,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.454717,P30,Accelerator Pedal Angle,%,0
+1796975143.454717,P17,Battery Voltage,V,12
+1796975143.454717,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.454717,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.454717,P8,Engine Speed,rpm,0
+1796975143.551645,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.551645,P30,Accelerator Pedal Angle,%,0
+1796975143.551645,P17,Battery Voltage,V,12
+1796975143.551645,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.551645,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.551645,P8,Engine Speed,rpm,0
+1796975143.650327,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.650327,P30,Accelerator Pedal Angle,%,0
+1796975143.650327,P17,Battery Voltage,V,12
+1796975143.650327,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.650327,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.650327,P8,Engine Speed,rpm,0
+1796975143.732073,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.732073,P30,Accelerator Pedal Angle,%,0
+1796975143.732073,P17,Battery Voltage,V,12
+1796975143.732073,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.732073,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.732073,P8,Engine Speed,rpm,0
+1796975143.829548,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.829548,P30,Accelerator Pedal Angle,%,0
+1796975143.829548,P17,Battery Voltage,V,12
+1796975143.829548,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.829548,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.829548,P8,Engine Speed,rpm,0
+1796975143.926740,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975143.926740,P30,Accelerator Pedal Angle,%,0
+1796975143.926740,P17,Battery Voltage,V,12
+1796975143.926740,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975143.926740,P239,Global Timing User Adjustment Value,degrees,0
+1796975143.926740,P8,Engine Speed,rpm,0
+1796975144.008279,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.008279,P30,Accelerator Pedal Angle,%,0
+1796975144.008279,P17,Battery Voltage,V,12
+1796975144.008279,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.008279,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.008279,P8,Engine Speed,rpm,0
+1796975144.105104,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.105104,P30,Accelerator Pedal Angle,%,0
+1796975144.105104,P17,Battery Voltage,V,12
+1796975144.105104,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.105104,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.105104,P8,Engine Speed,rpm,0
+1796975144.203733,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.203733,P30,Accelerator Pedal Angle,%,0
+1796975144.203733,P17,Battery Voltage,V,12
+1796975144.203733,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.203733,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.203733,P8,Engine Speed,rpm,0
+1796975144.284461,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.284461,P30,Accelerator Pedal Angle,%,0
+1796975144.284461,P17,Battery Voltage,V,12
+1796975144.284461,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.284461,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.284461,P8,Engine Speed,rpm,0
+1796975144.381060,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.381060,P30,Accelerator Pedal Angle,%,0
+1796975144.381060,P17,Battery Voltage,V,12
+1796975144.381060,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.381060,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.381060,P8,Engine Speed,rpm,0
+1796975144.479361,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.479361,P30,Accelerator Pedal Angle,%,0
+1796975144.479361,P17,Battery Voltage,V,12
+1796975144.479361,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.479361,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.479361,P8,Engine Speed,rpm,0
+1796975144.560175,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.560175,P30,Accelerator Pedal Angle,%,0
+1796975144.560175,P17,Battery Voltage,V,12
+1796975144.560175,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.560175,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.560175,P8,Engine Speed,rpm,0
+1796975144.657880,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.657880,P30,Accelerator Pedal Angle,%,0
+1796975144.657880,P17,Battery Voltage,V,12
+1796975144.657880,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.657880,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.657880,P8,Engine Speed,rpm,0
+1796975144.756367,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.756367,P30,Accelerator Pedal Angle,%,0
+1796975144.756367,P17,Battery Voltage,V,12
+1796975144.756367,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.756367,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.756367,P8,Engine Speed,rpm,0
+1796975144.840808,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.840808,P30,Accelerator Pedal Angle,%,0
+1796975144.840808,P17,Battery Voltage,V,12
+1796975144.840808,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.840808,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.840808,P8,Engine Speed,rpm,0
+1796975144.941133,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975144.941133,P30,Accelerator Pedal Angle,%,0
+1796975144.941133,P17,Battery Voltage,V,12
+1796975144.941133,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975144.941133,P239,Global Timing User Adjustment Value,degrees,0
+1796975144.941133,P8,Engine Speed,rpm,0
+1796975145.026180,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.026180,P30,Accelerator Pedal Angle,%,0
+1796975145.026180,P17,Battery Voltage,V,12
+1796975145.026180,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.026180,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.026180,P8,Engine Speed,rpm,0
+1796975145.108635,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.108635,P30,Accelerator Pedal Angle,%,0
+1796975145.108635,P17,Battery Voltage,V,12
+1796975145.108635,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.108635,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.108635,P8,Engine Speed,rpm,0
+1796975145.205006,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.205006,P30,Accelerator Pedal Angle,%,0
+1796975145.205006,P17,Battery Voltage,V,12
+1796975145.205006,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.205006,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.205006,P8,Engine Speed,rpm,0
+1796975145.302126,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.302126,P30,Accelerator Pedal Angle,%,0
+1796975145.302126,P17,Battery Voltage,V,12
+1796975145.302126,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.302126,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.302126,P8,Engine Speed,rpm,0
+1796975145.399989,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.399989,P30,Accelerator Pedal Angle,%,0
+1796975145.399989,P17,Battery Voltage,V,12
+1796975145.399989,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.399989,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.399989,P8,Engine Speed,rpm,0
+1796975145.481064,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.481064,P30,Accelerator Pedal Angle,%,0
+1796975145.481064,P17,Battery Voltage,V,12
+1796975145.481064,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.481064,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.481064,P8,Engine Speed,rpm,0
+1796975145.578317,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.578317,P30,Accelerator Pedal Angle,%,0
+1796975145.578317,P17,Battery Voltage,V,12
+1796975145.578317,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.578317,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.578317,P8,Engine Speed,rpm,0
+1796975145.661310,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.661310,P30,Accelerator Pedal Angle,%,0
+1796975145.661310,P17,Battery Voltage,V,12
+1796975145.661310,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.661310,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.661310,P8,Engine Speed,rpm,0
+1796975145.759499,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.759499,P30,Accelerator Pedal Angle,%,0
+1796975145.759499,P17,Battery Voltage,V,12
+1796975145.759499,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.759499,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.759499,P8,Engine Speed,rpm,0
+1796975145.858715,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.858715,P30,Accelerator Pedal Angle,%,0
+1796975145.858715,P17,Battery Voltage,V,12
+1796975145.858715,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.858715,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.858715,P8,Engine Speed,rpm,0
+1796975145.939670,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975145.939670,P30,Accelerator Pedal Angle,%,0
+1796975145.939670,P17,Battery Voltage,V,12
+1796975145.939670,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975145.939670,P239,Global Timing User Adjustment Value,degrees,0
+1796975145.939670,P8,Engine Speed,rpm,0
+1796975146.037860,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.037860,P30,Accelerator Pedal Angle,%,0
+1796975146.037860,P17,Battery Voltage,V,12
+1796975146.037860,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.037860,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.037860,P8,Engine Speed,rpm,0
+1796975146.135405,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.135405,P30,Accelerator Pedal Angle,%,0
+1796975146.135405,P17,Battery Voltage,V,12
+1796975146.135405,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.135405,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.135405,P8,Engine Speed,rpm,0
+1796975146.216347,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.216347,P30,Accelerator Pedal Angle,%,0
+1796975146.216347,P17,Battery Voltage,V,12
+1796975146.216347,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.216347,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.216347,P8,Engine Speed,rpm,0
+1796975146.313612,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.313612,P30,Accelerator Pedal Angle,%,0
+1796975146.313612,P17,Battery Voltage,V,12
+1796975146.313612,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.313612,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.313612,P8,Engine Speed,rpm,0
+1796975146.410733,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.410733,P30,Accelerator Pedal Angle,%,0
+1796975146.410733,P17,Battery Voltage,V,12
+1796975146.410733,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.410733,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.410733,P8,Engine Speed,rpm,0
+1796975146.492867,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.492867,P30,Accelerator Pedal Angle,%,0
+1796975146.492867,P17,Battery Voltage,V,12
+1796975146.492867,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.492867,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.492867,P8,Engine Speed,rpm,0
+1796975146.591212,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.591212,P30,Accelerator Pedal Angle,%,0
+1796975146.591212,P17,Battery Voltage,V,12
+1796975146.591212,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.591212,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.591212,P8,Engine Speed,rpm,0
+1796975146.673062,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.673062,P30,Accelerator Pedal Angle,%,0
+1796975146.673062,P17,Battery Voltage,V,12
+1796975146.673062,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.673062,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.673062,P8,Engine Speed,rpm,0
+1796975146.772313,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.772313,P30,Accelerator Pedal Angle,%,0
+1796975146.772313,P17,Battery Voltage,V,12
+1796975146.772313,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.772313,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.772313,P8,Engine Speed,rpm,0
+1796975146.870765,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.870765,P30,Accelerator Pedal Angle,%,0
+1796975146.870765,P17,Battery Voltage,V,12
+1796975146.870765,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.870765,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.870765,P8,Engine Speed,rpm,0
+1796975146.951453,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975146.951453,P30,Accelerator Pedal Angle,%,0
+1796975146.951453,P17,Battery Voltage,V,12
+1796975146.951453,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975146.951453,P239,Global Timing User Adjustment Value,degrees,0
+1796975146.951453,P8,Engine Speed,rpm,0
+1796975147.048959,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.048959,P30,Accelerator Pedal Angle,%,0
+1796975147.048959,P17,Battery Voltage,V,12
+1796975147.048959,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.048959,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.048959,P8,Engine Speed,rpm,0
+1796975147.148155,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.148155,P30,Accelerator Pedal Angle,%,0
+1796975147.148155,P17,Battery Voltage,V,12
+1796975147.148155,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.148155,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.148155,P8,Engine Speed,rpm,0
+1796975147.230690,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.230690,P30,Accelerator Pedal Angle,%,0
+1796975147.230690,P17,Battery Voltage,V,12
+1796975147.230690,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.230690,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.230690,P8,Engine Speed,rpm,0
+1796975147.327617,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.327617,P30,Accelerator Pedal Angle,%,0
+1796975147.327617,P17,Battery Voltage,V,12
+1796975147.327617,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.327617,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.327617,P8,Engine Speed,rpm,0
+1796975147.409229,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.409229,P30,Accelerator Pedal Angle,%,0
+1796975147.409229,P17,Battery Voltage,V,12
+1796975147.409229,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.409229,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.409229,P8,Engine Speed,rpm,0
+1796975147.507655,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.507655,P30,Accelerator Pedal Angle,%,0
+1796975147.507655,P17,Battery Voltage,V,12
+1796975147.507655,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.507655,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.507655,P8,Engine Speed,rpm,0
+1796975147.604691,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.604691,P30,Accelerator Pedal Angle,%,0
+1796975147.604691,P17,Battery Voltage,V,12
+1796975147.604691,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.604691,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.604691,P8,Engine Speed,rpm,0
+1796975147.685615,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.685615,P30,Accelerator Pedal Angle,%,0
+1796975147.685615,P17,Battery Voltage,V,12
+1796975147.685615,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.685615,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.685615,P8,Engine Speed,rpm,0
+1796975147.783218,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.783218,P30,Accelerator Pedal Angle,%,0
+1796975147.783218,P17,Battery Voltage,V,12
+1796975147.783218,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.783218,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.783218,P8,Engine Speed,rpm,0
+1796975147.880370,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.880370,P30,Accelerator Pedal Angle,%,0
+1796975147.880370,P17,Battery Voltage,V,12
+1796975147.880370,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.880370,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.880370,P8,Engine Speed,rpm,0
+1796975147.976971,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975147.976971,P30,Accelerator Pedal Angle,%,0
+1796975147.976971,P17,Battery Voltage,V,12
+1796975147.976971,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975147.976971,P239,Global Timing User Adjustment Value,degrees,0
+1796975147.976971,P8,Engine Speed,rpm,0
+1796975148.057417,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.057417,P30,Accelerator Pedal Angle,%,0
+1796975148.057417,P17,Battery Voltage,V,12
+1796975148.057417,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.057417,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.057417,P8,Engine Speed,rpm,0
+1796975148.154214,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.154214,P30,Accelerator Pedal Angle,%,0
+1796975148.154214,P17,Battery Voltage,V,12
+1796975148.154214,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.154214,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.154214,P8,Engine Speed,rpm,0
+1796975148.252785,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.252785,P30,Accelerator Pedal Angle,%,0
+1796975148.252785,P17,Battery Voltage,V,12
+1796975148.252785,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.252785,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.252785,P8,Engine Speed,rpm,0
+1796975148.335036,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.335036,P30,Accelerator Pedal Angle,%,0
+1796975148.335036,P17,Battery Voltage,V,12
+1796975148.335036,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.335036,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.335036,P8,Engine Speed,rpm,0
+1796975148.433257,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.433257,P30,Accelerator Pedal Angle,%,0
+1796975148.433257,P17,Battery Voltage,V,12
+1796975148.433257,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.433257,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.433257,P8,Engine Speed,rpm,0
+1796975148.514122,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.514122,P30,Accelerator Pedal Angle,%,0
+1796975148.514122,P17,Battery Voltage,V,12
+1796975148.514122,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.514122,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.514122,P8,Engine Speed,rpm,0
+1796975148.611596,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.611596,P30,Accelerator Pedal Angle,%,0
+1796975148.611596,P17,Battery Voltage,V,12
+1796975148.611596,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.611596,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.611596,P8,Engine Speed,rpm,0
+1796975148.709433,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.709433,P30,Accelerator Pedal Angle,%,0
+1796975148.709433,P17,Battery Voltage,V,12
+1796975148.709433,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.709433,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.709433,P8,Engine Speed,rpm,0
+1796975148.790940,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.790940,P30,Accelerator Pedal Angle,%,0
+1796975148.790940,P17,Battery Voltage,V,12
+1796975148.790940,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.790940,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.790940,P8,Engine Speed,rpm,0
+1796975148.891202,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.891202,P30,Accelerator Pedal Angle,%,0
+1796975148.891202,P17,Battery Voltage,V,12
+1796975148.891202,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.891202,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.891202,P8,Engine Speed,rpm,0
+1796975148.972691,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975148.972691,P30,Accelerator Pedal Angle,%,0
+1796975148.972691,P17,Battery Voltage,V,12
+1796975148.972691,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975148.972691,P239,Global Timing User Adjustment Value,degrees,0
+1796975148.972691,P8,Engine Speed,rpm,0
+1796975149.070805,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.070805,P30,Accelerator Pedal Angle,%,0
+1796975149.070805,P17,Battery Voltage,V,12
+1796975149.070805,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.070805,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.070805,P8,Engine Speed,rpm,0
+1796975149.168639,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.168639,P30,Accelerator Pedal Angle,%,0
+1796975149.168639,P17,Battery Voltage,V,12
+1796975149.168639,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.168639,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.168639,P8,Engine Speed,rpm,0
+1796975149.250532,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.250532,P30,Accelerator Pedal Angle,%,0
+1796975149.250532,P17,Battery Voltage,V,12
+1796975149.250532,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.250532,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.250532,P8,Engine Speed,rpm,0
+1796975149.347078,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.347078,P30,Accelerator Pedal Angle,%,0
+1796975149.347078,P17,Battery Voltage,V,12
+1796975149.347078,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.347078,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.347078,P8,Engine Speed,rpm,0
+1796975149.444185,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.444185,P30,Accelerator Pedal Angle,%,0
+1796975149.444185,P17,Battery Voltage,V,12
+1796975149.444185,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.444185,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.444185,P8,Engine Speed,rpm,0
+1796975149.541290,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.541290,P30,Accelerator Pedal Angle,%,0
+1796975149.541290,P17,Battery Voltage,V,12
+1796975149.541290,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.541290,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.541290,P8,Engine Speed,rpm,0
+1796975149.622037,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.622037,P30,Accelerator Pedal Angle,%,0
+1796975149.622037,P17,Battery Voltage,V,12
+1796975149.622037,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.622037,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.622037,P8,Engine Speed,rpm,0
+1796975149.721165,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.721165,P30,Accelerator Pedal Angle,%,0
+1796975149.721165,P17,Battery Voltage,V,12
+1796975149.721165,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.721165,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.721165,P8,Engine Speed,rpm,0
+1796975149.802589,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.802589,P30,Accelerator Pedal Angle,%,0
+1796975149.802589,P17,Battery Voltage,V,12
+1796975149.802589,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.802589,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.802589,P8,Engine Speed,rpm,0
+1796975149.900500,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.900500,P30,Accelerator Pedal Angle,%,0
+1796975149.900500,P17,Battery Voltage,V,12
+1796975149.900500,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.900500,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.900500,P8,Engine Speed,rpm,0
+1796975149.996957,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975149.996957,P30,Accelerator Pedal Angle,%,0
+1796975149.996957,P17,Battery Voltage,V,12
+1796975149.996957,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975149.996957,P239,Global Timing User Adjustment Value,degrees,0
+1796975149.996957,P8,Engine Speed,rpm,0
+1796975150.078552,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.078552,P30,Accelerator Pedal Angle,%,0
+1796975150.078552,P17,Battery Voltage,V,12
+1796975150.078552,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.078552,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.078552,P8,Engine Speed,rpm,0
+1796975150.176009,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.176009,P30,Accelerator Pedal Angle,%,0
+1796975150.176009,P17,Battery Voltage,V,12
+1796975150.176009,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.176009,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.176009,P8,Engine Speed,rpm,0
+1796975150.273565,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.273565,P30,Accelerator Pedal Angle,%,0
+1796975150.273565,P17,Battery Voltage,V,12
+1796975150.273565,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.273565,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.273565,P8,Engine Speed,rpm,0
+1796975150.354996,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.354996,P30,Accelerator Pedal Angle,%,0
+1796975150.354996,P17,Battery Voltage,V,12
+1796975150.354996,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.354996,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.354996,P8,Engine Speed,rpm,0
+1796975150.452000,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.452000,P30,Accelerator Pedal Angle,%,0
+1796975150.452000,P17,Battery Voltage,V,12
+1796975150.452000,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.452000,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.452000,P8,Engine Speed,rpm,0
+1796975150.550622,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.550622,P30,Accelerator Pedal Angle,%,0
+1796975150.550622,P17,Battery Voltage,V,12
+1796975150.550622,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.550622,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.550622,P8,Engine Speed,rpm,0
+1796975150.632804,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.632804,P30,Accelerator Pedal Angle,%,0
+1796975150.632804,P17,Battery Voltage,V,12
+1796975150.632804,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.632804,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.632804,P8,Engine Speed,rpm,0
+1796975150.729972,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.729972,P30,Accelerator Pedal Angle,%,0
+1796975150.729972,P17,Battery Voltage,V,12
+1796975150.729972,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.729972,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.729972,P8,Engine Speed,rpm,0
+1796975150.826836,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.826836,P30,Accelerator Pedal Angle,%,0
+1796975150.826836,P17,Battery Voltage,V,12
+1796975150.826836,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.826836,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.826836,P8,Engine Speed,rpm,0
+1796975150.908175,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975150.908175,P30,Accelerator Pedal Angle,%,0
+1796975150.908175,P17,Battery Voltage,V,12
+1796975150.908175,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975150.908175,P239,Global Timing User Adjustment Value,degrees,0
+1796975150.908175,P8,Engine Speed,rpm,0
+1796975151.005308,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.005308,P30,Accelerator Pedal Angle,%,0
+1796975151.005308,P17,Battery Voltage,V,12
+1796975151.005308,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.005308,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.005308,P8,Engine Speed,rpm,0
+1796975151.104347,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.104347,P30,Accelerator Pedal Angle,%,0
+1796975151.104347,P17,Battery Voltage,V,12
+1796975151.104347,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.104347,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.104347,P8,Engine Speed,rpm,0
+1796975151.189672,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.189672,P30,Accelerator Pedal Angle,%,0
+1796975151.189672,P17,Battery Voltage,V,12
+1796975151.189672,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.189672,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.189672,P8,Engine Speed,rpm,0
+1796975151.286274,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.286274,P30,Accelerator Pedal Angle,%,0
+1796975151.286274,P17,Battery Voltage,V,12
+1796975151.286274,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.286274,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.286274,P8,Engine Speed,rpm,0
+1796975151.368746,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.368746,P30,Accelerator Pedal Angle,%,0
+1796975151.368746,P17,Battery Voltage,V,12
+1796975151.368746,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.368746,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.368746,P8,Engine Speed,rpm,0
+1796975151.465631,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.465631,P30,Accelerator Pedal Angle,%,0
+1796975151.465631,P17,Battery Voltage,V,12
+1796975151.465631,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.465631,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.465631,P8,Engine Speed,rpm,0
+1796975151.562559,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.562559,P30,Accelerator Pedal Angle,%,0
+1796975151.562559,P17,Battery Voltage,V,12
+1796975151.562559,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.562559,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.562559,P8,Engine Speed,rpm,0
+1796975151.644335,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.644335,P30,Accelerator Pedal Angle,%,0
+1796975151.644335,P17,Battery Voltage,V,12
+1796975151.644335,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.644335,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.644335,P8,Engine Speed,rpm,0
+1796975151.742145,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.742145,P30,Accelerator Pedal Angle,%,0
+1796975151.742145,P17,Battery Voltage,V,12
+1796975151.742145,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.742145,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.742145,P8,Engine Speed,rpm,0
+1796975151.841473,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.841473,P30,Accelerator Pedal Angle,%,0
+1796975151.841473,P17,Battery Voltage,V,12
+1796975151.841473,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.841473,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.841473,P8,Engine Speed,rpm,0
+1796975151.924416,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975151.924416,P30,Accelerator Pedal Angle,%,0
+1796975151.924416,P17,Battery Voltage,V,12
+1796975151.924416,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975151.924416,P239,Global Timing User Adjustment Value,degrees,0
+1796975151.924416,P8,Engine Speed,rpm,0
+1796975152.021861,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.021861,P30,Accelerator Pedal Angle,%,0
+1796975152.021861,P17,Battery Voltage,V,12
+1796975152.021861,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.021861,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.021861,P8,Engine Speed,rpm,0
+1796975152.118365,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.118365,P30,Accelerator Pedal Angle,%,0
+1796975152.118365,P17,Battery Voltage,V,12
+1796975152.118365,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.118365,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.118365,P8,Engine Speed,rpm,0
+1796975152.199853,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.199853,P30,Accelerator Pedal Angle,%,0
+1796975152.199853,P17,Battery Voltage,V,12
+1796975152.199853,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.199853,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.199853,P8,Engine Speed,rpm,0
+1796975152.297004,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.297004,P30,Accelerator Pedal Angle,%,0
+1796975152.297004,P17,Battery Voltage,V,12
+1796975152.297004,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.297004,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.297004,P8,Engine Speed,rpm,0
+1796975152.393597,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.393597,P30,Accelerator Pedal Angle,%,0
+1796975152.393597,P17,Battery Voltage,V,12
+1796975152.393597,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.393597,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.393597,P8,Engine Speed,rpm,0
+1796975152.474519,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.474519,P30,Accelerator Pedal Angle,%,0
+1796975152.474519,P17,Battery Voltage,V,12
+1796975152.474519,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.474519,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.474519,P8,Engine Speed,rpm,0
+1796975152.571572,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.571572,P30,Accelerator Pedal Angle,%,0
+1796975152.571572,P17,Battery Voltage,V,12
+1796975152.571572,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.571572,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.571572,P8,Engine Speed,rpm,0
+1796975152.669978,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.669978,P30,Accelerator Pedal Angle,%,0
+1796975152.669978,P17,Battery Voltage,V,12
+1796975152.669978,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.669978,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.669978,P8,Engine Speed,rpm,0
+1796975152.753994,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.753994,P30,Accelerator Pedal Angle,%,0
+1796975152.753994,P17,Battery Voltage,V,12
+1796975152.753994,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.753994,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.753994,P8,Engine Speed,rpm,0
+1796975152.853117,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.853117,P30,Accelerator Pedal Angle,%,0
+1796975152.853117,P17,Battery Voltage,V,12
+1796975152.853117,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.853117,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.853117,P8,Engine Speed,rpm,0
+1796975152.934887,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975152.934887,P30,Accelerator Pedal Angle,%,0
+1796975152.934887,P17,Battery Voltage,V,12
+1796975152.934887,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975152.934887,P239,Global Timing User Adjustment Value,degrees,0
+1796975152.934887,P8,Engine Speed,rpm,0
+1796975153.031863,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.031863,P30,Accelerator Pedal Angle,%,0
+1796975153.031863,P17,Battery Voltage,V,12
+1796975153.031863,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.031863,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.031863,P8,Engine Speed,rpm,0
+1796975153.129643,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.129643,P30,Accelerator Pedal Angle,%,0
+1796975153.129643,P17,Battery Voltage,V,12
+1796975153.129643,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.129643,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.129643,P8,Engine Speed,rpm,0
+1796975153.212445,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.212445,P30,Accelerator Pedal Angle,%,0
+1796975153.212445,P17,Battery Voltage,V,12
+1796975153.212445,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.212445,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.212445,P8,Engine Speed,rpm,0
+1796975153.311612,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.311612,P30,Accelerator Pedal Angle,%,0
+1796975153.311612,P17,Battery Voltage,V,12
+1796975153.311612,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.311612,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.311612,P8,Engine Speed,rpm,0
+1796975153.392121,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.392121,P30,Accelerator Pedal Angle,%,0
+1796975153.392121,P17,Battery Voltage,V,12
+1796975153.392121,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.392121,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.392121,P8,Engine Speed,rpm,0
+1796975153.490167,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.490167,P30,Accelerator Pedal Angle,%,0
+1796975153.490167,P17,Battery Voltage,V,12
+1796975153.490167,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.490167,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.490167,P8,Engine Speed,rpm,0
+1796975153.587455,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.587455,P30,Accelerator Pedal Angle,%,0
+1796975153.587455,P17,Battery Voltage,V,12
+1796975153.587455,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.587455,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.587455,P8,Engine Speed,rpm,0
+1796975153.669413,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.669413,P30,Accelerator Pedal Angle,%,0
+1796975153.669413,P17,Battery Voltage,V,12
+1796975153.669413,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.669413,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.669413,P8,Engine Speed,rpm,0
+1796975153.766727,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.766727,P30,Accelerator Pedal Angle,%,0
+1796975153.766727,P17,Battery Voltage,V,12
+1796975153.766727,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.766727,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.766727,P8,Engine Speed,rpm,0
+1796975153.863939,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.863939,P30,Accelerator Pedal Angle,%,0
+1796975153.863939,P17,Battery Voltage,V,12
+1796975153.863939,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.863939,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.863939,P8,Engine Speed,rpm,0
+1796975153.944598,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975153.944598,P30,Accelerator Pedal Angle,%,0
+1796975153.944598,P17,Battery Voltage,V,12
+1796975153.944598,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975153.944598,P239,Global Timing User Adjustment Value,degrees,0
+1796975153.944598,P8,Engine Speed,rpm,0
+1796975154.042895,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975154.042895,P30,Accelerator Pedal Angle,%,0
+1796975154.042895,P17,Battery Voltage,V,12
+1796975154.042895,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975154.042895,P239,Global Timing User Adjustment Value,degrees,0
+1796975154.042895,P8,Engine Speed,rpm,0
+1796975154.140346,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975154.140346,P30,Accelerator Pedal Angle,%,0
+1796975154.140346,P17,Battery Voltage,V,12
+1796975154.140346,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975154.140346,P239,Global Timing User Adjustment Value,degrees,0
+1796975154.140346,P8,Engine Speed,rpm,0
+1796975154.221367,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796975154.221367,P30,Accelerator Pedal Angle,%,0
+1796975154.221367,P17,Battery Voltage,V,12
+1796975154.221367,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796975154.221367,P239,Global Timing User Adjustment Value,degrees,0
+1796975154.221367,P8,Engine Speed,rpm,0

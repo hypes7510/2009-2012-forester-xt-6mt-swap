@@ -1,0 +1,19 @@
+﻿16:49:36.983  epoch 1796950176.983  engine running (owner said 'Running', still in the seat)
+16:50:25.439  epoch 1796950225.439  driver door open, owner getting out (engine idling in P)
+16:50:56.738  epoch 1796950256.738  owner says closing the driver door now (from inside? 'without moving')
+16:55:00.981  epoch 1796950500.981  owner back in the seat, door shut (door opened and closed shortly before)
+16:55:14.977  epoch 1796950514.977  A/C ON (owner said)
+16:55:24.450  epoch 1796950524.45  info from owner: blower fan at MAX, vents on DEFROST setting (was already like that during A/C on)
+16:56:03.823  epoch 1796950563.823  A/C OFF (owner said); fan still max, defrost setting still on
+16:56:22.330  epoch 1796950582.33  headlights ON (owner's message read 'Why it's on', taken as 'Lights on')
+16:57:00.518  epoch 1796950620.518  headlights OFF (owner said)
+16:57:09.338  epoch 1796950629.338  rear defrost ON (owner said)
+16:57:46.799  epoch 1796950666.799  rear defrost OFF (owner said)
+16:57:58.916  epoch 1796950678.916  steering START (lock left 3 s, lock right 3 s, centre)
+16:58:08.965  epoch 1796950688.965  steering DONE, wheel straight
+16:58:20.369  epoch 1796950700.369  CORRECTION: at 'steering done' (16:58:08.9) the wheel was still at full LEFT lock; it is straight only now
+16:58:37.731  epoch 1796950717.731  lever to D, foot hard on brake, parking brake on (owner's message 'MND' = 'in D')
+16:59:17.048  epoch 1796950757.048  A/C ON in D (foot on brake)
+16:59:50.414  epoch 1796950790.414  A/C OFF in D (foot on brake)
+16:59:59.756  epoch 1796950799.756  lever back to P (owner said)
+17:00:20.589  epoch 1796950820.589  fan off, vents normal, KEY OFF (owner said)

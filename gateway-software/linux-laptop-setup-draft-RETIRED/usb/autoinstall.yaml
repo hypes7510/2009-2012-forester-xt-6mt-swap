@@ -1,0 +1,104 @@
+#cloud-config
+# !!! RETIRED 2026-12-12: DO NOT USE !!!
+# The owner CANCELLED erasing E: (the SanDisk holds the original car Windows, which must stay bootable).
+# This file wipes the WHOLE SanDisk. On 2026-12-12 at 03:46 it was stopped only by the size check
+# (the real size is 480,103,981,056 bytes, not 480,101,368,320). Never "fix" the size and retry.
+# The first early-command below now always stops. The new plan (option A or B) needs a new installer.
+# One-button Ubuntu 26.04.1 Desktop install for the ASUS G531GT car laptop.
+# Owner 2026-12-12: no VM test. Try it on the laptop; the SanDisk is wiped anyway, so a failed run can be retried.
+# Installer media = an 8 GB FAT32 partition shrunk from C: on the NVMe (no USB stick).
+#
+# SAFETY: it installs ONLY onto the SanDisk SSD PLUS 480GB (SATA, the old "<user2>" Windows).
+# The Intel NVMe with the owner's main Windows (C:) is never matched, so it can't be wiped.
+# If the SanDisk isn't found, the install stops with an error and nothing is written.
+autoinstall:
+  version: 1
+
+  # Guard: stop before anything is written unless the exact SanDisk is there
+  # (serial [disk serial removed], 480,101,368,320 bytes, a SATA disk, not NVMe).
+  early-commands:
+    - echo "CARBOX: this installer is RETIRED (owner kept E:) - stopping, nothing written"; exit 1
+    - |
+      D=/dev/disk/by-id/ata-SanDisk_SSD_PLUS_480GB_[disk serial removed]
+      [ -b "$D" ] || { echo "CARBOX: SanDisk [disk serial removed] not found - stopping, nothing written"; exit 1; }
+      case "$(readlink -f "$D")" in /dev/nvme*) echo "CARBOX: target is NVMe - stopping"; exit 1;; esac
+      [ "$(blockdev --getsize64 "$D")" = "[disk size]" ] || { echo "CARBOX: size mismatch - stopping"; exit 1; }
+      echo "CARBOX: target OK: $(readlink -f "$D")"
+
+  # The owner types their own name and password on this one screen.
+  interactive-sections:
+    - identity
+
+  locale: en_US.UTF-8
+  keyboard:
+    layout: us
+  timezone: geoip
+
+  # The GTX 1650 driver (Ubuntu's signed build, works with Secure Boot on).
+  drivers:
+    install: true
+
+  storage:
+    config:
+      - id: carbox-disk
+        type: disk
+        match:
+          serial: "*[disk serial removed]"        # this exact SanDisk only (laptop report 2026-12-12)
+        ptable: gpt
+        wipe: superblock-recursive
+        preserve: false
+        grub_device: false
+      # 1 GB boot partition (EFI) on the SanDisk itself, so Windows' own boot partition on the NVMe is left alone.
+      - id: carbox-esp
+        type: partition
+        device: carbox-disk
+        size: 1G
+        flag: boot
+        grub_device: true
+        number: 1
+      - id: carbox-esp-fmt
+        type: format
+        volume: carbox-esp
+        fstype: fat32
+      - id: carbox-esp-mnt
+        type: mount
+        device: carbox-esp-fmt
+        path: /boot/efi
+      # 150 GB for Linux and its programs.
+      - id: carbox-root
+        type: partition
+        device: carbox-disk
+        size: 150G
+        number: 2
+      - id: carbox-root-fmt
+        type: format
+        volume: carbox-root
+        fstype: ext4
+        label: CARBOX
+      - id: carbox-root-mnt
+        type: mount
+        device: carbox-root-fmt
+        path: /
+      # The rest (about 295 GB) = SHARED, for both Linux and Windows. Formatted NTFS at first boot.
+      - id: carbox-shared
+        type: partition
+        device: carbox-disk
+        size: -1
+        number: 3
+
+  late-commands:
+    # Copy the first-boot setup files from the USB stick.
+    - mkdir -p /target/opt/carbox
+    - cp -r /cdrom/carbox/. /target/opt/carbox/
+    - chmod +x /target/opt/carbox/*.sh
+    - cp /target/opt/carbox/carbox-firstboot.service /target/etc/systemd/system/
+    - curtin in-target --target=/target -- systemctl enable carbox-firstboot.service
+    # Every new user gets the "Talk to Claude" starter on login and on the desktop.
+    - mkdir -p /target/etc/xdg/autostart /target/usr/share/applications
+    - cp /target/opt/carbox/talk-to-claude.desktop /target/usr/share/applications/
+    - cp /target/opt/carbox/talk-to-claude.desktop /target/etc/xdg/autostart/
+    # Boot menu: show Ubuntu AND Windows for 10 s, and remember the last one picked.
+    - sed -i 's/^GRUB_DEFAULT=.*/GRUB_DEFAULT=saved/; s/^GRUB_TIMEOUT_STYLE=.*/GRUB_TIMEOUT_STYLE=menu/; s/^GRUB_TIMEOUT=.*/GRUB_TIMEOUT=10/' /target/etc/default/grub
+    - echo 'GRUB_SAVEDEFAULT=true' >> /target/etc/default/grub
+    - echo 'GRUB_DISABLE_OS_PROBER=false' >> /target/etc/default/grub
+    - curtin in-target --target=/target -- update-grub

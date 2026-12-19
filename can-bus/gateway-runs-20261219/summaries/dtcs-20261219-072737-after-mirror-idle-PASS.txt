@@ -1,0 +1,3 @@
+stored    (service 03): no answer from any module
+pending   (service 07): no answer from any module
+permanent (service 0A): no answer from any module

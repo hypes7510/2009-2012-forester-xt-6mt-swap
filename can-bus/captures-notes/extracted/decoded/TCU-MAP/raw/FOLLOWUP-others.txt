@@ -1,0 +1,314 @@
+MODE FLAGS TOGETHER - candump-20261209-152757_00_key_out
+   420.b2 421.b5 422.b0 422.b2   seconds   first seen     at that moment
+   01      80      45      07           35.57   15:28:49.326   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   41      B0      45      07            0.02   15:28:49.306   rng ?  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+GEAR DISPLAY - candump-20261209-152757_00_key_out
+   422.b1 422.b2 420.b1   seconds   first seen     at that moment
+   00      07      88           35.59   15:28:49.306   rng ?  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+TORQUE REQUEST PAIR - candump-20261209-152757_00_key_out
+   420.b0 421.b1 421.b0   seconds   first seen     at that moment
+   00      00      FF           35.59   15:28:49.306   rng ?  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+TIMING AND COUNTERS - candump-20261209-152757_00_key_out
+   0x421 follows 0x420 by: p1 0.042 median 0.050 p99 0.525 ms;   0x422 follows 0x420 by: p1 0.131 median 0.456 p99 0.698 ms
+   Delay of 0x420 after the ECM's 0x410 (ms), median for each minute - a steady value means the two modules are in step:
+     
+   0x421 byte 3 counter: 3559 frames, 0 steps that were not +1
+   0x422 byte 4 top two bits: sequence 0,1,2,0,1,2 broken 0 times in 3559 frames (value 3 never used)
+   0x421 byte 3 starts at 01, 0x422 byte 4 starts at 3F
+
+MODE FLAGS TOGETHER - candump-20261209-153026_02_selector_walk
+   420.b2 421.b5 422.b0 422.b2   seconds   first seen     at that moment
+   01      40      45      08          206.43   15:34:38.196   rng D  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   41      B0      45      04          104.34   15:33:28.064   rng M  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   41      B0      45      07           81.50   15:30:52.321   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   09      10      45      04           58.38   15:34:21.798   rng D  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   41      B0      45      05           50.62   15:32:39.059   rng M  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+   41      B0      45      06           47.76   15:31:52.904   rng M  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+   01      80      45      07           25.97   15:30:26.354   rng ?  g420 88    0.0 mph     0 rpm  pedal   0%       
+   41      B0      45      08            0.16   15:31:52.824   rng P  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+   49      B0      45      04            0.12   15:34:28.277   rng D  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   01      10      45      04            0.09   15:34:21.778   rng D  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+
+GEAR DISPLAY - candump-20261209-153026_02_selector_walk
+   422.b1 422.b2 420.b1   seconds   first seen     at that moment
+   00      04      11          162.90   15:33:28.064   rng M  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   00      07      88          107.47   15:30:26.354   rng ?  g420 88    0.0 mph     0 rpm  pedal   0%       
+   12      08      22          106.64   15:36:40.532   rng M  g420 22    0.0 mph     0 rpm  pedal   0%       
+   09      08      11           98.24   15:34:38.236   rng M  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   00      05      00           50.62   15:32:39.059   rng M  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+   00      06      77           47.76   15:31:52.904   rng M  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+   12      08      21            1.03   15:36:39.503   rng M  g420 21    0.0 mph     0 rpm  pedal   0%       
+   09      08      12            0.37   15:38:27.211   rng M  g420 12    0.0 mph     0 rpm  pedal   0%       
+   00      08      00            0.13   15:31:52.824   rng P  g420 00    0.0 mph     0 rpm  pedal   0%  BRAKE
+   00      08      11            0.07   15:34:38.196   rng D  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   09      08      21            0.04   15:36:39.463   rng M  g420 21    0.0 mph     0 rpm  pedal   0%       
+   01      08      12            0.04   15:38:27.172   rng M  g420 12    0.0 mph     0 rpm  pedal   0%       
+   09      04      11            0.03   15:34:40.986   rng M  g420 11    0.0 mph     0 rpm  pedal   0%  BRAKE
+   00      08      77            0.02   15:32:39.049   rng R  g420 77    0.0 mph     0 rpm  pedal   0%  BRAKE
+   12      08      12            0.01   15:38:27.161   rng M  g420 12    0.0 mph     0 rpm  pedal   0%       
+
+TORQUE REQUEST PAIR - candump-20261209-153026_02_selector_walk
+   420.b0 421.b1 421.b0   seconds   first seen     at that moment
+   00      00      FF          575.37   15:30:26.354   rng ?  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+TIMING AND COUNTERS - candump-20261209-153026_02_selector_walk
+   0x421 follows 0x420 by: p1 0.042 median 0.109 p99 0.844 ms;   0x422 follows 0x420 by: p1 0.140 median 0.476 p99 1.209 ms
+   Delay of 0x420 after the ECM's 0x410 (ms), median for each minute - a steady value means the two modules are in step:
+      9.10 7.79 5.82 4.02 2.26 0.96 8.85 7.15 5.36
+   0x421 byte 3 counter: 57537 frames, 0 steps that were not +1
+   0x422 byte 4 top two bits: sequence 0,1,2,0,1,2 broken 0 times in 57537 frames (value 3 never used)
+   0x421 byte 3 starts at EB, 0x422 byte 4 starts at 7F
+
+MODE FLAGS TOGETHER - candump-20261209-192901_datalog
+   420.b2 421.b5 422.b0 422.b2   seconds   first seen     at that moment
+   C1      B0      00      04          270.63   19:32:25.693   rng M  g420 11    0.0 mph   860 rpm  pedal   0%  BRAKE
+   41      B0      00      07          206.00   19:29:49.280   rng P  g420 88    0.0 mph  1541 rpm  pedal   0%  BRAKE
+   81      40      00      08          195.25   19:32:48.141   rng D  g420 12   18.3 mph  1595 rpm  pedal   0%       
+   84      40      00      08           51.71   19:33:01.369   rng M  g420 22   27.9 mph  2306 rpm  pedal   7%       
+   01      80      00      07           48.00   19:29:01.286   rng ?  g420 88    0.0 mph  1489 rpm  pedal   0%       
+   C1      B0      00      06           43.43   19:32:11.185   rng R  g420 77    0.0 mph   982 rpm  pedal   0%  BRAKE
+   41      B0      00      05           11.83   19:32:25.513   rng R  g420 00    0.0 mph   844 rpm  pedal   0%  BRAKE
+   81      60      00      04           11.06   19:34:23.840   rng D  g420 43   35.3 mph  2318 rpm  pedal   0%       
+   8C      10      01      04            7.62   19:39:44.757   rng D  g420 44   66.7 mph  2414 rpm  pedal   0%       
+   C4      B0      00      04            6.01   19:39:38.728   rng D  g420 44   68.7 mph  2576 rpm  pedal  22%       
+   81      10      01      04            3.48   19:32:45.451   rng D  g420 22   16.3 mph  1535 rpm  pedal  17%       
+   41      B0      00      06            0.99   19:32:11.155   rng M  g420 77    0.0 mph   970 rpm  pedal   0%  BRAKE
+   41      B0      00      08            0.44   19:32:11.074   rng P  g420 00    0.0 mph   987 rpm  pedal   0%  BRAKE
+   89      10      01      04            0.26   19:36:12.659   rng D  g420 43   31.3 mph  1542 rpm  pedal   0%       
+   41      B0      00      04            0.16   19:34:10.542   rng M  g420 11    0.0 mph   875 rpm  pedal   0%       
+   C1      B0      00      08            0.07   19:34:06.332   rng D  g420 12    6.0 mph   829 rpm  pedal   0%  BRAKE
+   81      00      00      04            0.04   19:33:59.993   rng M  g420 22   18.6 mph  1284 rpm  pedal   0%  BRAKE
+   84      10      01      04            0.02   19:39:44.737   rng D  g420 44   66.7 mph  2411 rpm  pedal   0%       
+
+GEAR DISPLAY - candump-20261209-192901_datalog
+   422.b1 422.b2 420.b1   seconds   first seen     at that moment
+   00      07      88          254.00   19:29:01.286   rng ?  g420 88    0.0 mph  1489 rpm  pedal   0%       
+   00      04      44           94.61   19:34:24.780   rng D  g420 44   35.1 mph  1235 rpm  pedal   2%       
+   00      04      11           76.87   19:32:25.693   rng M  g420 11    0.0 mph   860 rpm  pedal   0%  BRAKE
+   09      08      11           63.97   19:32:49.890   rng M  g420 11   14.7 mph  2158 rpm  pedal   2%       
+   1A      08      22           46.68   19:32:56.600   rng M  g420 22   21.6 mph  2086 rpm  pedal  21%       
+   00      04      22           46.38   19:32:32.312   rng D  g420 22    9.9 mph  1362 rpm  pedal   0%       
+   00      06      77           44.42   19:32:11.155   rng M  g420 77    0.0 mph   970 rpm  pedal   0%  BRAKE
+   12      08      22           40.85   19:32:54.670   rng M  g420 22   18.8 mph  1484 rpm  pedal  14%       
+   00      04      33           36.02   19:34:19.601   rng D  g420 33   24.6 mph  1826 rpm  pedal  15%       
+   14      08      44           35.40   19:33:43.825   rng M  g420 44   30.0 mph  1665 rpm  pedal  14%       
+   1B      08      33           29.59   19:33:41.235   rng M  g420 33   27.4 mph  1944 rpm  pedal  19%       
+   00      05      00           11.83   19:32:25.513   rng R  g420 00    0.0 mph   844 rpm  pedal   0%  BRAKE
+   00      04      21            8.99   19:32:30.903   rng D  g420 21    8.0 mph  1571 rpm  pedal   9%       
+   00      04      32            8.68   19:34:17.911   rng D  g420 32   22.8 mph  2142 rpm  pedal  19%       
+   00      04      43            8.50   19:34:23.711   rng D  g420 43   35.1 mph  2553 rpm  pedal  14%       
+   00      04      34            7.38   19:34:49.958   rng D  g420 34   27.6 mph   919 rpm  pedal   0%  BRAKE
+   00      04      23            6.80   19:34:53.508   rng D  g420 23   14.6 mph   806 rpm  pedal   0%  BRAKE
+   13      08      33            6.12   19:33:38.425   rng M  g420 33   24.2 mph  1445 rpm  pedal  15%       
+   00      04      12            4.23   19:32:35.232   rng D  g420 12    6.3 mph   811 rpm  pedal   0%  BRAKE
+   1A      08      23            4.09   19:36:21.818   rng M  g420 23   29.3 mph  1258 rpm  pedal   0%       
+   09      08      12            3.89   19:32:48.161   rng M  g420 12   18.3 mph  1577 rpm  pedal   0%       
+   1B      08      34            3.73   19:33:46.755   rng M  g420 34   28.8 mph   995 rpm  pedal   0%  BRAKE
+   1B      08      32            2.30   19:36:33.657   rng M  g420 32   48.9 mph  3901 rpm  pedal   0%       
+   12      08      21            2.28   19:32:53.720   rng M  g420 21   18.9 mph  2915 rpm  pedal  14%       
+   0A      08      22            2.17   19:36:31.417   rng M  g420 22   36.9 mph  2989 rpm  pedal  44%       
+   12      08      23            2.00   19:33:48.394   rng M  g420 23   21.3 mph   952 rpm  pedal   0%  BRAKE
+   14      08      43            1.71   19:33:43.155   rng M  g420 43   29.4 mph  2086 rpm  pedal  21%       
+   13      08      32            0.95   19:33:37.476   rng M  g420 32   24.4 mph  2289 rpm  pedal   0%       
+   00      04      13            0.69   19:40:21.793   rng D  g420 13    6.2 mph   672 rpm  pedal   0%  BRAKE
+   13      08      34            0.59   19:33:46.715   rng M  g420 34   28.9 mph   992 rpm  pedal   0%  BRAKE
+   00      08      00            0.44   19:32:11.074   rng P  g420 00    0.0 mph   987 rpm  pedal   0%  BRAKE
+   13      08      23            0.10   19:33:48.355   rng M  g420 23   21.6 mph   952 rpm  pedal   0%  BRAKE
+   0A      08      21            0.08   19:32:53.680   rng M  g420 21   18.8 mph  2875 rpm  pedal  20%       
+   09      08      21            0.06   19:32:53.670   rng M  g420 21   18.8 mph  2851 rpm  pedal  21%       
+   1B      08      43            0.05   19:33:43.125   rng M  g420 43   29.4 mph  2076 rpm  pedal  21%       
+   14      08      34            0.05   19:33:46.704   rng M  g420 34   29.0 mph   992 rpm  pedal   0%  BRAKE
+   1B      08      23            0.05   19:36:21.808   rng M  g420 23   29.3 mph  1258 rpm  pedal   0%       
+   12      08      12            0.05   19:37:02.363   rng M  g420 12    6.2 mph   730 rpm  pedal   0%  BRAKE
+   1A      08      32            0.04   19:33:37.445   rng M  g420 32   24.4 mph  2300 rpm  pedal   4%       
+   12      04      22            0.04   19:33:59.993   rng M  g420 22   18.6 mph  1284 rpm  pedal   0%  BRAKE
+   01      08      12            0.04   19:37:02.374   rng M  g420 12    6.2 mph   730 rpm  pedal   0%  BRAKE
+   00      08      77            0.04   19:38:56.352   rng R  g420 77    0.0 mph   625 rpm  pedal   0%  BRAKE
+   1A      04      22            0.04   19:40:03.115   rng M  g420 22   28.9 mph  3101 rpm  pedal  40%       
+   00      08      12            0.03   19:32:48.141   rng D  g420 12   18.3 mph  1595 rpm  pedal   0%       
+   0A      08      32            0.03   19:36:33.627   rng M  g420 32   48.9 mph  3862 rpm  pedal   0%       
+   00      08      22            0.03   19:39:25.649   rng D  g420 22   18.6 mph  2167 rpm  pedal  31%       
+   1A      04      32            0.03   19:39:28.528   rng M  g420 32   35.3 mph  3498 rpm  pedal  43%       
+   00      08      43            0.02   19:36:12.919   rng D  g420 43   31.0 mph  1388 rpm  pedal   0%       
+   12      04      21            0.02   19:38:54.382   rng M  g420 21    0.0 mph   666 rpm  pedal   0%  BRAKE
+   00      08      34            0.02   19:39:52.377   rng D  g420 34   49.9 mph  1804 rpm  pedal   0%  BRAKE
+   00      08      21            0.01   19:38:54.622   rng D  g420 21    0.0 mph   650 rpm  pedal   0%  BRAKE
+   00      08      11            0.01   19:42:06.152   rng D  g420 11    0.0 mph   658 rpm  pedal   0%  BRAKE
+
+TORQUE REQUEST PAIR - candump-20261209-192901_datalog
+   420.b0 421.b1 421.b0   seconds   first seen     at that moment
+   00      00      FF          854.00   19:29:01.286   rng ?  g420 88    0.0 mph  1489 rpm  pedal   0%       
+   04      0F      FF            3.00   19:32:31.793   rng D  g420 21    9.3 mph  1612 rpm  pedal   8%       
+
+ANALOG BYTES - candump-20261209-192901_datalog
+   0x420 byte 4 against engine rpm, lever in P or N (turbine turns with the engine):
+         500.0..750.0    n=   265   p10   81.0  median   89.0  p90   90.0
+         750.0..1000.0   n=   568   p10   90.0  median   92.0  p90  116.0
+        1000.0..1250.0   n=   959   p10  121.0  median  133.0  p90  140.0
+        1250.0..1500.0   n=   228   p10  174.0  median  178.0  p90  181.0
+        1500.0..1750.0   n=   606   p10  184.0  median  188.0  p90  207.0
+        1750.0..2000.0   n=     5   p10  213.0  median  220.0  p90  243.0
+
+   0x420 byte 4 against engine rpm, lever in R/D/manual:
+           0.0..500.0    n=     5   p10    9.0  median   10.0  p90   29.0
+         500.0..1000.0   n=  2432   p10    0.0  median   17.0  p90  132.0
+        1000.0..1500.0   n=   975   p10  107.0  median  165.0  p90  208.0
+        1500.0..2000.0   n=  1002   p10  124.0  median  188.0  p90  245.0
+        2000.0..2500.0   n=   867   p10  172.0  median  255.0  p90  255.0
+        2500.0..3000.0   n=   279   p10  219.0  median  255.0  p90  255.0
+        3000.0..3500.0   n=   247   p10  250.0  median  255.0  p90  255.0
+        3500.0..4000.0   n=   104   p10  255.0  median  255.0  p90  255.0
+
+   0x420 byte 4 against turbine rpm read from the TCU:
+           0.0..250.0    n=  1411   p10    0.0  median    0.0  p90   18.0
+         250.0..500.0    n=   201   p10   33.0  median   48.0  p90   62.0
+         500.0..750.0    n=   956   p10   74.0  median   90.0  p90   93.0
+         750.0..1000.0   n=   954   p10   99.0  median  118.0  p90  126.0
+        1000.0..1250.0   n=  1521   p10  130.0  median  138.0  p90  154.0
+        1250.0..1500.0   n=  1028   p10  164.0  median  180.0  p90  186.0
+        1500.0..1750.0   n=   899   p10  189.0  median  200.0  p90  215.0
+        1750.0..2000.0   n=   521   p10  222.0  median  234.0  p90  247.0
+        2000.0..2250.0   n=   495   p10  255.0  median  255.0  p90  255.0
+        2250.0..2500.0   n=   289   p10  255.0  median  255.0  p90  255.0
+        2500.0..2750.0   n=   156   p10  255.0  median  255.0  p90  255.0
+        2750.0..3000.0   n=    79   p10  255.0  median  255.0  p90  255.0
+        3000.0..3250.0   n=    20   p10  255.0  median  255.0  p90  255.0
+        3250.0..3500.0   n=     6   p10  255.0  median  255.0  p90  255.0
+        3500.0..3750.0   n=     5   p10  255.0  median  255.0  p90  255.0
+        3750.0..4000.0   n=    10   p10  255.0  median  255.0  p90  255.0
+
+   ATF temperature read from the TCU (F) for each value of 0x422 byte 5:
+          76.0..80.0     n=    52   p10   84.2  median   84.2  p90   84.2
+          80.0..84.0     n=   703   p10   87.8  median   95.0  p90   96.8
+          84.0..88.0     n=  1546   p10   98.6  median   98.6  p90  100.4
+          88.0..92.0     n=   903   p10  104.0  median  104.0  p90  105.8
+          92.0..96.0     n=   648   p10  107.6  median  107.6  p90  113.0
+          96.0..100.0    n=   588   p10  114.8  median  116.6  p90  120.2
+         100.0..104.0    n=  1893   p10  122.0  median  123.8  p90  127.4
+         104.0..108.0    n=  2160   p10  129.2  median  134.6  p90  134.6
+         108.0..112.0    n=    58   p10  136.4  median  136.4  p90  136.4
+
+   0x420 byte 3 by range and gear:
+      range D gear 11 n=   767  p10    50.0  median    50.0  p90    55.0
+      range D gear 12 n=    43  p10    50.0  median    50.0  p90    50.0
+      range D gear 13 n=     6  p10    50.0  median    50.0  p90    50.0
+      range D gear 21 n=    91  p10    50.0  median    50.0  p90    56.0
+      range D gear 22 n=   463  p10    50.0  median    50.0  p90    59.0
+      range D gear 23 n=    68  p10    50.0  median    50.0  p90    50.0
+      range D gear 32 n=    88  p10    50.0  median    50.0  p90    55.0
+      range D gear 33 n=   359  p10    50.0  median    50.0  p90    50.0
+      range D gear 34 n=    74  p10    50.0  median    50.0  p90    50.0
+      range D gear 43 n=    85  p10    50.0  median    53.0  p90    63.0
+      range D gear 44 n=   946  p10    50.0  median    55.0  p90    64.0
+      range M gear 00 n=     8  p10    50.0  median    63.0  p90    64.0
+      range M gear 11 n=   639  p10    50.0  median    50.0  p90    50.0
+      range M gear 12 n=    42  p10    50.0  median    50.0  p90    62.0
+      range M gear 21 n=    23  p10    50.0  median    58.0  p90    64.0
+      range M gear 22 n=   899  p10    50.0  median    50.0  p90    60.0
+      range M gear 23 n=    62  p10    50.0  median    50.0  p90    50.0
+      range M gear 32 n=    33  p10    50.0  median    50.0  p90    64.0
+      range M gear 33 n=   356  p10    50.0  median    50.0  p90    64.0
+      range M gear 34 n=    45  p10    50.0  median    50.0  p90    64.0
+      range M gear 43 n=    17  p10    54.0  median    61.0  p90    61.0
+      range M gear 44 n=   354  p10    50.0  median    50.0  p90    60.0
+      range N gear 00 n=   118  p10    50.0  median    64.0  p90    64.0
+      range P gear 88 n=  2522  p10    64.0  median    64.0  p90    64.0
+      range R gear 77 n=   443  p10    50.0  median    50.0  p90    56.0
+
+   0x420 byte 3 against transfer duty (%), lever in D/manual:
+          20.0..30.0     n=  2889   p10   50.0  median   50.0  p90   64.0
+          30.0..40.0     n=  1903   p10   50.0  median   50.0  p90   54.0
+          40.0..50.0     n=   484   p10   50.0  median   50.0  p90   50.0
+          50.0..60.0     n=   138   p10   50.0  median   50.0  p90   50.0
+          60.0..70.0     n=    45   p10   50.0  median   50.0  p90   50.0
+          70.0..80.0     n=     5   p10   50.0  median   50.0  p90   50.0
+
+   0x420 byte 3 against pedal (%), lever in D/manual:
+           0.0..10.0     n=  3759   p10   50.0  median   50.0  p90   64.0
+          10.0..20.0     n=   645   p10   50.0  median   54.0  p90   58.0
+          20.0..30.0     n=   489   p10   50.0  median   50.0  p90   58.0
+          30.0..40.0     n=   238   p10   50.0  median   50.0  p90   55.0
+          40.0..50.0     n=   237   p10   50.0  median   50.0  p90   51.0
+          50.0..60.0     n=    73   p10   50.0  median   50.0  p90   50.0
+          60.0..70.0     n=    15   p10   50.0  median   50.0  p90   50.0
+          70.0..80.0     n=    12   p10   50.0  median   50.0  p90   50.0
+
+   0x420 byte 3 against speed (mph), lever in D/manual:
+           0.0..10.0     n=  1616   p10   50.0  median   50.0  p90   52.0
+          10.0..20.0     n=   975   p10   50.0  median   50.0  p90   57.0
+          20.0..30.0     n=  1041   p10   50.0  median   50.0  p90   60.0
+          30.0..40.0     n=   794   p10   50.0  median   51.0  p90   64.0
+          40.0..50.0     n=   483   p10   50.0  median   50.0  p90   64.0
+          50.0..60.0     n=   408   p10   50.0  median   54.0  p90   64.0
+          60.0..70.0     n=   145   p10   50.0  median   52.0  p90   64.0
+          70.0..80.0     n=     6   p10   50.0  median   56.0  p90   58.0
+
+   0x420 byte 6 (read as signed) by range and gear:
+      range D gear 11 n=   767  p10    -7.0  median    -6.0  p90    36.0
+      range D gear 12 n=    43  p10    17.0  median    31.0  p90    39.0
+      range D gear 13 n=     6  p10    59.0  median    63.0  p90    65.0
+      range D gear 21 n=    91  p10    18.0  median    29.0  p90    43.0
+      range D gear 22 n=   463  p10     4.0  median    25.0  p90    36.0
+      range D gear 23 n=    68  p10     9.0  median    28.0  p90    68.0
+      range D gear 32 n=    88  p10     6.0  median    14.0  p90    26.0
+      range D gear 33 n=   359  p10     8.0  median    20.0  p90    45.0
+      range D gear 34 n=    74  p10    17.0  median    42.0  p90    56.0
+      range D gear 43 n=    85  p10     0.0  median     5.0  p90    12.0
+      range D gear 44 n=   946  p10    -1.0  median     5.0  p90    19.0
+      range M gear 00 n=     8  p10    -8.0  median    -7.0  p90    12.0
+      range M gear 11 n=   639  p10    -7.0  median    -6.0  p90    25.0
+      range M gear 12 n=    42  p10    19.0  median    26.0  p90    32.0
+      range M gear 21 n=    23  p10    -5.0  median    19.0  p90    22.0
+      range M gear 22 n=   899  p10    14.0  median    22.0  p90    40.0
+      range M gear 23 n=    62  p10     1.0  median    32.0  p90    55.0
+      range M gear 32 n=    33  p10     9.0  median    16.0  p90    23.0
+      range M gear 33 n=   356  p10    -1.0  median     7.0  p90    27.0
+      range M gear 34 n=    45  p10     4.0  median    15.0  p90    30.0
+      range M gear 43 n=    17  p10    -5.0  median     4.0  p90    20.0
+      range M gear 44 n=   354  p10     3.0  median     8.0  p90    13.0
+      range N gear 00 n=   118  p10    -7.0  median    -7.0  p90    31.0
+      range P gear 88 n=  2522  p10    -8.0  median    -7.0  p90    -6.0
+      range R gear 77 n=   443  p10    -8.0  median    -6.0  p90    35.0
+
+   0x420 byte 6 (signed) against engine rpm minus turbine rpm, D/manual:
+        -800.0..-600.0   n=     6   p10    2.0  median   20.0  p90   53.0
+        -600.0..-400.0   n=    17   p10    3.0  median   18.0  p90   54.0
+        -400.0..-200.0   n=   623   p10    2.0  median    7.0  p90   33.0
+        -200.0..0.0      n=   927   p10   -1.0  median   12.0  p90   45.0
+           0.0..200.0    n=  1142   p10    3.0  median   16.0  p90   31.0
+         200.0..400.0    n=   450   p10    2.0  median   19.0  p90   30.0
+         400.0..600.0    n=   483   p10   -6.0  median   10.0  p90   35.0
+         600.0..800.0    n=  1214   p10   -7.0  median   -6.0  p90   34.0
+         800.0..1000.0   n=   391   p10    8.0  median   22.0  p90   44.0
+        1000.0..1200.0   n=   146   p10    4.0  median   10.0  p90   35.0
+        1200.0..1400.0   n=    65   p10    2.0  median    8.0  p90   23.0
+
+   0x420 byte 6 (signed) against acceleration (mph/s), D/manual:
+          -7.0..-6.0     n=     9   p10   44.0  median   55.0  p90   64.0
+          -6.0..-5.0     n=    69   p10   38.0  median   52.0  p90   68.0
+          -5.0..-4.0     n=   153   p10   22.0  median   42.0  p90   66.0
+          -4.0..-3.0     n=   240   p10    9.0  median   28.0  p90   45.0
+          -3.0..-2.0     n=   447   p10    2.0  median   16.0  p90   32.0
+          -2.0..-1.0     n=   823   p10    0.0  median    5.0  p90   19.0
+          -1.0..0.0      n=   967   p10   -1.0  median   10.0  p90   22.0
+           0.0..1.0      n=  1374   p10   -7.0  median   -6.0  p90   21.0
+           1.0..2.0      n=   400   p10    9.0  median   21.0  p90   29.0
+           2.0..3.0      n=   300   p10    4.0  median   26.0  p90   44.0
+           3.0..4.0      n=   228   p10    4.0  median   21.0  p90   48.0
+           4.0..5.0      n=   176   p10    7.0  median   23.0  p90   45.0
+           5.0..6.0      n=   138   p10    4.0  median   18.0  p90   33.0
+           6.0..7.0      n=   112   p10    5.0  median   23.0  p90   48.0
+           7.0..8.0      n=    21   p10   22.0  median   26.0  p90   34.0
+           8.0..9.0      n=    10   p10   30.0  median   35.0  p90   35.0
+
+TIMING AND COUNTERS - candump-20261209-192901_datalog
+   0x421 follows 0x420 by: p1 0.042 median 0.057 p99 1.191 ms;   0x422 follows 0x420 by: p1 0.082 median 0.442 p99 1.523 ms
+   Delay of 0x420 after the ECM's 0x410 (ms), median for each minute - a steady value means the two modules are in step:
+      9.06 7.80 5.87 4.33 2.62 1.00 9.15 7.73 5.77 4.38 2.73 0.86 9.04 7.73
+   0x421 byte 3 counter: 85700 frames, 0 steps that were not +1
+   0x422 byte 4 top two bits: sequence 0,1,2,0,1,2 broken 0 times in 85700 frames (value 3 never used)
+   0x421 byte 3 starts at 50, 0x422 byte 4 starts at 3F
+

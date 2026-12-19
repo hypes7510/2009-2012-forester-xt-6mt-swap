@@ -1,0 +1,204 @@
+CAN DECODER REPORT - candump-20261209-154324_datalog.log
+==========================================================================
+CAN data is not encrypted - this report works out which bytes mean what.
+Everything here is a CANDIDATE until a second capture agrees. Candidates must never feed
+anything that transmits on the car; only user-confirmed signals get promoted.
+
+Frames: 2096695   IDs: 18   Duration: 1650.8 s   MARKs: 20   SSM values: 34 parameters (candump .ssm.csv)
+
+1. IDs ON THE BUS
+----------------
+ID          Hz     DLC  changing bytes (C = rolling counter, X = checksum-like)   note
+0x002        100.0  8    01C.....                                                     
+0x070         50.0  8    X1..X5CX                                                     
+0x075         50.0  8    .....5CX                                                     
+0x410        100.0  8    01234567                                                     hint: ECM
+0x411        100.0  8    0.23..67                                                     hint: ECM
+0x412        100.0  8    01234567                                                     hint: ECM
+0x420        100.0  8    01234.6.                                                     hint: TCM
+0x421        100.0  8    01.C.5..                                                     hint: TCM, counter byte 3, torque reduction
+0x422        100.0  8    012.45..                                                     hint: TCM, shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+0x501         50.0  8    .....C..                                                     hint: VDC
+0x511         50.0  8    012345.7                                                     hint: VDC
+0x512         50.0  8    01234C67                                                     hint: VDC
+0x513         50.0  8    01234567                                                     hint: VDC
+0x514         50.0  8    0..3456.                                                     hint: BIU
+0x576         50.0  8    ....XXCX                                                     
+0x600         20.0  8    .123C.6.                                                     hint: ECM, byte 5 bit 5 = MT/AT
+0x601        100.0  8    .1.34...                                                     hint: ECM
+0x620         50.0  8    0.2.....                                                     
+
+2. MATCHES WITH SSM VALUES (numbers)  value = raw * scale + offset
+-----------------------------------
+ATF Temperature                        0x422      byte 5                 r=0.999 lag   -50 ms  scale 1.7 offset -48 F  exact 56%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 56% of samples). It is imported by itself once another capture gives the same scale and offset
+ATF Temperature                        0x422      bytes 4-5 little       r=0.999 lag   -50 ms  scale 0.006692 offset -50 F  exact 63%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 63% of samples). It is imported by itself once another capture gives the same scale and offset
+ATF Temperature                        0x600      bytes 2-3 little       r=0.902 lag -1000 ms  scale 0.004222 offset -3.7 F  exact 4%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 4% of samples). It is imported by itself once another capture gives the same scale and offset
+Turbine Revolution Speed               0x410      bytes 6-7 big          r=0.963 lag  -200 ms  scale 1.05 offset -271 rpm  exact 4%
+Turbine Revolution Speed               0x410      byte 6                 r=0.957 lag  -200 ms  scale 255 offset 0 rpm  exact 45%
+Turbine Revolution Speed               0x410      bytes 5-6 little       r=0.957 lag  -200 ms  scale 0.97 offset -140 rpm  exact 2%
+Engine Speed                           0x410      bytes 5-6 little       r=1.000 lag  -150 ms  scale 1 offset 0 rpm  exact 44%
+Engine Speed                           0x410      byte 6                 r=0.996 lag  -150 ms  scale 261 offset 0 rpm  exact 68%
+Engine Speed                           0x410      bytes 6-7 big          r=0.994 lag  -150 ms  scale 1.06 offset -108 rpm  exact 0%
+Transfer Duty Ratio                    0x420      byte 1                 r=0.902 lag  -950 ms  scale -0.276 offset 44 %  exact 2%
+Transfer Duty Ratio                    0x420      bytes 0-1 little       r=0.902 lag  -950 ms  scale -0.001078 offset 44 %  exact 2%
+Transfer Duty Ratio                    0x420      bytes 1-2 big          r=0.901 lag  -950 ms  scale -0.001081 offset 44 %  exact 5%
+Accelerator Pedal Angle                0x412      byte 0                 r=1.000 lag  -150 ms  scale 0.39 offset 0 %  exact 96%
+Accelerator Pedal Angle                0x601      byte 4                 r=1.000 lag  -150 ms  scale 0.39 offset 0 %  exact 96%
+Accelerator Pedal Angle                0x601      bytes 3-4 little       r=1.000 lag  -150 ms  scale 0.001527 offset -0.144 %  exact 98%
+Rear Wheel Speed                       0x512      bytes 2-3 little       r=1.000 lag    +0 ms  scale 0.0336 offset 0.0336 mph  exact 95%
+Rear Wheel Speed                       0x513      bytes 0-1 little       r=1.000 lag   -50 ms  scale 0.03365 offset 0.03365 mph  exact 93%
+Rear Wheel Speed                       0x513      bytes 6-7 little       r=1.000 lag   -50 ms  scale 0.034 offset -0.068 mph  exact 86%
+Front Wheel Speed                      0x512      bytes 2-3 little       r=1.000 lag    +0 ms  scale 0.03361 offset 0.03361 mph  exact 96%
+Front Wheel Speed                      0x513      bytes 6-7 little       r=1.000 lag   -50 ms  scale 0.034 offset -0.068 mph  exact 86%
+Front Wheel Speed                      0x513      bytes 2-3 little       r=1.000 lag   -50 ms  scale 0.03364 offset 0.03364 mph  exact 93%
+Manifold Absolute Pressure             0x601      bytes 3-4 big          r=0.959 lag  -150 ms  scale 0.000252 offset 1.48 psi  exact 34%
+Manifold Absolute Pressure             0x601      byte 3                 r=0.959 lag  -150 ms  scale 0.064 offset 1.55 psi  exact 38%
+Throttle Opening Angle                 0x412      bytes 4-5 little       r=1.000 lag  -150 ms  scale 0.001537 offset 0.33 %  exact 63%
+Throttle Opening Angle                 0x412      byte 5                 r=1.000 lag  -150 ms  scale 0.39 offset 0.39 %  exact 65%
+Throttle Opening Angle                 0x412      bytes 5-6 big          r=1.000 lag  -150 ms  scale 0.001538 offset 0.31 %  exact 63%
+Coolant Temperature                    0x600      byte 3                 r=1.000 lag  -150 ms  scale 1.8 offset -39.5 F  exact 98%
+Coolant Temperature                    0x600      bytes 2-3 little       r=1.000 lag  -150 ms  scale 0.007 offset -39 F  exact 98%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 98% of samples). It is imported by itself once another capture gives the same scale and offset
+Coolant Temperature                    0x411      byte 7                 r=0.925 lag  +150 ms  scale 2.875 offset 66 F  exact 7%
+      ! NOT imported: the value only drifted one way in this capture, so this could be coincidence (exact in 7% of samples). It is imported by itself once another capture gives the same scale and offset
+Vehicle Speed                          0x512      bytes 2-3 little       r=1.000 lag  -150 ms  scale 0.035 offset 0 mph  exact 99%
+Vehicle Speed                          0x513      bytes 6-7 little       r=1.000 lag  -200 ms  scale 0.035 offset 0 mph  exact 95%
+Vehicle Speed                          0x513      bytes 2-3 little       r=1.000 lag  -200 ms  scale 0.035 offset -0.035 mph  exact 95%
+
+3. MATCHES WITH SSM SWITCHES (on/off bits)
+------------------------------------------
+D Range Signal                         0x422      byte 2 bit 1           agree 99.8% lag  -200 ms (inverted)
+D Range Signal                         0x420      byte 2 bit 7           agree 97.3% lag  -100 ms
+D Range Signal                         0x422      byte 2 bit 0           agree 97.3% lag  -150 ms (inverted)
+P Range                                0x420      byte 1 bit 3           agree 100.0% lag   -50 ms
+      ! NOT imported: the switch changed only 2 time(s) in this capture, so this could be coincidence. It is imported by itself once another capture shows the same bit
+P Range                                0x420      byte 1 bit 7           agree 100.0% lag   -50 ms
+      ! NOT imported: the switch changed only 2 time(s) in this capture, so this could be coincidence. It is imported by itself once another capture shows the same bit
+P Range                                0x620      byte 2 bit 2           agree 100.0% lag   -50 ms
+      ! NOT imported: the switch changed only 2 time(s) in this capture, so this could be coincidence. It is imported by itself once another capture shows the same bit
+R Range Signal                         0x420      byte 1 bit 6           agree 95.8% lag   -50 ms
+R Range Signal                         0x420      byte 1 bit 2           agree 95.7% lag   -50 ms
+
+4. SELECTOR RANGE (from MARKs P R N D 3 2 1 / AUTO range)
+---------------------------------------------------------
+Community hint (UNCONFIRMED on an SH Forester): 0x422 shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+  0x422 in this capture: yes
+0x420      byte 1 bits 0-3        score 0.63   1:D/N|7:R|8:P   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bits 4-7        score 0.63   1:D/N|7:R|8:P   differs from the 0x422 hint (0/4 values)
+0x422      byte 2 bits 0-3        score 0.63   4:D/N|6:R|7:P   differs from the 0x422 hint (3/4 values)
+0x420      byte 1                 score 0.63   17:D/N|119:R|136:P   differs from the 0x422 hint (0/4 values)
+0x422      byte 2                 score 0.63   4:D/N|6:R|7:P   differs from the 0x422 hint (3/4 values)
+0x422      byte 2 bit 1           score 0.47   0:D/N|1:P/R   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bit 3           score 0.46   0:D/N/R|1:P   differs from the 0x422 hint (0/4 values)
+0x420      byte 1 bit 7           score 0.46   0:D/N/R|1:P   differs from the 0x422 hint (0/4 values)
+0x514      byte 3 bit 2           score 0.46   0:P|1:D/N/R   differs from the 0x422 hint (0/4 values)
+0x620      byte 2 bit 2           score 0.46   0:D/N/R|1:P   differs from the 0x422 hint (0/4 values)
+
+5. WHAT CHANGED AT EACH MARK (steady before -> steady after, bytes only)
+------------------------------------------------------------------------
+MARK AUTO range P                 15:43:24.607  (no steady byte changed)
+MARK setup done, key on engine off P. Engine start and drive follow 15:45:37.292  (no steady byte changed)
+MARK engine start                 15:49:08.422  (no steady byte changed)
+MARK AUTO range N (was P)         15:55:45.988  5 byte(s) changed:
+      0x420 byte 1: 0x88 -> 0x77
+      0x420 byte 2: 0x41 -> 0xC1
+      0x422 byte 2: 0x07 -> 0x06
+      0x514 byte 3: 0x00 -> 0x04
+      0x620 byte 2: 0x05 -> 0x01
+MARK AUTO range R (was N)         15:55:46.216  5 byte(s) changed:
+      0x420 byte 1: 0x88 -> 0x77
+      0x420 byte 2: 0x41 -> 0xC1
+      0x422 byte 2: 0x07 -> 0x06
+      0x514 byte 3: 0x00 -> 0x04
+      0x620 byte 2: 0x05 -> 0x01
+MARK AUTO range N (was R)         15:55:54.414  4 byte(s) changed:
+      0x410 byte 7: 0xC0 -> 0xC8
+      0x420 byte 1: 0x77 -> 0x11
+      0x420 byte 6: 0xFA -> 0xF9
+      0x422 byte 2: 0x06 -> 0x04
+MARK AUTO range D (was N)         15:55:54.658  6 byte(s) changed:
+      0x410 byte 7: 0xC0 -> 0xC8
+      0x412 byte 2: 0x01 -> 0x02
+      0x412 byte 4: 0x01 -> 0x02
+      0x420 byte 1: 0x77 -> 0x11
+      0x420 byte 6: 0xFA -> 0xF9
+      0x422 byte 2: 0x06 -> 0x04
+MARK AUTO range N (was D)         15:56:07.546  4 byte(s) changed:
+      0x410 byte 7: 0xC0 -> 0xC8
+      0x420 byte 1: 0x11 -> 0x77
+      0x422 byte 2: 0x04 -> 0x06
+      0x600 byte 2: 0x00 -> 0x01
+MARK AUTO range R (was N)         15:56:07.774  4 byte(s) changed:
+      0x410 byte 7: 0xC0 -> 0xC8
+      0x420 byte 1: 0x11 -> 0x77
+      0x422 byte 2: 0x04 -> 0x06
+      0x600 byte 2: 0x00 -> 0x01
+MARK AUTO range N (was R)         15:56:15.499  3 byte(s) changed:
+      0x420 byte 1: 0x77 -> 0x11
+      0x422 byte 2: 0x06 -> 0x04
+      0x600 byte 3: 0x6A -> 0x6B
+MARK AUTO range D (was N)         15:56:15.969  3 byte(s) changed:
+      0x420 byte 1: 0x77 -> 0x11
+      0x422 byte 2: 0x06 -> 0x04
+      0x600 byte 3: 0x6A -> 0x6B
+MARK AUTO range N (was D)         16:09:32.882  3 byte(s) changed:
+      0x410 byte 7: 0xC0 -> 0xC8
+      0x420 byte 1: 0x11 -> 0x77
+      0x422 byte 2: 0x04 -> 0x06
+MARK AUTO range R (was N)         16:09:33.126  5 byte(s) changed:
+      0x410 byte 7: 0xC0 -> 0xC8
+      0x420 byte 1: 0x11 -> 0x77
+      0x422 byte 2: 0x04 -> 0x06
+      0x511 byte 3: 0x00 -> 0xFF
+      0x600 byte 2: 0x00 -> 0x01
+MARK AUTO range N (was R)         16:09:37.807  2 byte(s) changed:
+      0x420 byte 1: 0x77 -> 0x11
+      0x422 byte 2: 0x06 -> 0x04
+MARK AUTO range D (was N)         16:09:38.034  3 byte(s) changed:
+      0x420 byte 1: 0x77 -> 0x11
+      0x422 byte 2: 0x06 -> 0x04
+      0x600 byte 2: 0x00 -> 0x01
+MARK AUTO range R (was D)         16:09:50.789  (no steady byte changed)
+MARK AUTO range D (was R)         16:10:07.644  3 byte(s) changed:
+      0x420 byte 1: 0x77 -> 0x11
+      0x422 byte 2: 0x06 -> 0x04
+      0x600 byte 2: 0x00 -> 0x01
+MARK AUTO range N (was D)         16:10:13.489  2 byte(s) changed:
+      0x410 byte 6: 0x02 -> 0x03
+      0x420 byte 2: 0xC1 -> 0x41
+MARK AUTO range R (was N)         16:10:13.960  9 byte(s) changed:
+      0x410 byte 6: 0x02 -> 0x03
+      0x412 byte 2: 0x01 -> 0x00
+      0x412 byte 4: 0x01 -> 0x00
+      0x420 byte 1: 0x11 -> 0x88
+      0x420 byte 2: 0xC1 -> 0x41
+      0x420 byte 3: 0x32 -> 0x40
+      0x422 byte 2: 0x04 -> 0x07
+      0x514 byte 3: 0x04 -> 0x00
+      0x620 byte 2: 0x01 -> 0x05
+MARK AUTO range P (was R)         16:10:14.430  6 byte(s) changed:
+      0x410 byte 6: 0x02 -> 0x03
+      0x412 byte 2: 0x01 -> 0x00
+      0x412 byte 4: 0x01 -> 0x00
+      0x420 byte 3: 0x32 -> 0x40
+      0x514 byte 3: 0x04 -> 0x00
+      0x620 byte 2: 0x01 -> 0x05
+
+6. BEST CANDIDATES (also in candump-20261209-154324_datalog.decode.signals.txt)
+-----------------------------------------------------------------
+Turbine Revolution Speed 0x410,0x410,6,2,big,1.05,-271,rpm,status=candidate,note=numeric score 0.963 lag -200 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Engine Speed 0x410,0x410,5,2,little,1,0,rpm,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Accelerator Pedal Angle 0x412,0x412,0,1,big,0.39,0,%,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Rear Wheel Speed 0x512,0x512,2,2,little,0.0336,0.0336,mph,status=candidate,note=numeric score 1.000 lag 0 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Front Wheel Speed 0x512,0x512,2,2,little,0.03361,0.03361,mph,status=candidate,note=numeric score 1.000 lag 0 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure 0x601,0x601,3,2,big,0.000252,1.48,psi,status=candidate,note=numeric score 0.959 lag -150 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Throttle Opening Angle 0x412,0x412,4,2,little,0.001537,0.33,%,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Coolant Temperature 0x600,0x600,3,1,big,1.8,-39.5,F,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Vehicle Speed 0x512,0x512,2,2,little,0.035,0,mph,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+D Range Signal 0x422,0x422,2.1,1b,big,-1,1,,status=candidate,note=switch score 0.998 lag -200 ms from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+Selector Range 0x420,0x420,1.0,4b,big,1,0,,enum=1:D/N|7:R|8:P,status=candidate,note=range score 0.635 from candump-20261209-154324_datalog.log - NOT for transmitting until confirmed
+
+Open the .decode.dbc in SavvyCAN (File > Load DBC) to see these signals on the capture.

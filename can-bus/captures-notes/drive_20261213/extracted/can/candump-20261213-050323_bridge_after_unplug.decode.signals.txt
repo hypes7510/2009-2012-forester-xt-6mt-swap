@@ -1,0 +1,3 @@
+# Candidate CAN signals from candump-20261213-050323_bridge_after_unplug.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.

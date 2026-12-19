@@ -1,0 +1,7 @@
+B. WHAT EACH TCM FIELD MOVES WITH - candump-20261210-003543_canlog
+   r = correlation (-1..1). 'fit' turns the raw TCM value into the other signal: other = raw * a + b.
+   Sampled 10 times a second. Bits are numbered 0 = lowest (0x01) .. 7 = highest (0x80).
+
+   5327 samples, 0 TCM fields that change, 231 fields from other modules
+
+

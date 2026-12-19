@@ -1,0 +1,38 @@
+# CAN capture 2026-12-09 19:29:01 -0800 | file candump-20261209-192901_datalog.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: ON (ECU+TCU)
+# session: datalog
+# Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+(1796873341.282003) SSM polling ON at start (ECU+TCU)
+(1796873341.479732) MARK AUTO range P
+(1796873531.329335) MARK AUTO range R (was P)
+(1796873545.814932) MARK AUTO range D (was R)
+(1796873646.421530) MARK AUTO range N (was D)
+(1796873650.818953) MARK AUTO range D (was N)
+(1796873934.917924) MARK AUTO range R (was D)
+(1796873936.464620) MARK AUTO range N (was R)
+(1796873942.161467) MARK AUTO range R (was N)
+(1796873942.681177) MARK AUTO range P (was R)
+(1796873948.352808) MARK AUTO range R (was P)
+(1796873951.708789) MARK AUTO range N (was R)
+(1796873952.226289) MARK AUTO range D (was N)
+(1796874091.761585) MARK AUTO range N (was D)
+(1796874092.270363) MARK AUTO range R (was N)
+(1796874100.284517) MARK AUTO range N (was R)
+(1796874100.543456) MARK AUTO range D (was N)
+(1796874113.218089) MARK AUTO range N (was D)
+(1796874113.477938) MARK AUTO range R (was N)
+(1796874122.279472) MARK AUTO range N (was R)
+(1796874122.539381) MARK AUTO range D (was N)
+(1796874126.422153) MARK AUTO range N (was D)
+(1796874126.677173) MARK AUTO range R (was N)
+(1796874134.173001) MARK AUTO range N (was R)
+(1796874134.433939) MARK AUTO range D (was N)
+(1796874139.333446) MARK AUTO range N (was D)
+(1796874139.592655) MARK AUTO range R (was N)
+(1796874139.852638) MARK AUTO range P (was R)
+(1796874205.783000) SSM polling OFF
+(1796874210.124925) SSM polling ON (ECU init)
+(1796874209.892000) SSM polling OFF
+(1796874213.135917) SSM polling ON (ECU init)
+(1796874213.842259) MARK AUTO stop: key off (CAN bus silent for 15 s)
+(1796874213.941609) SSM polling still ON at end
+# end 2026-12-09 19:43:33 -0800 | frames 1088449, error frames 2, overflows 0, marks 28 | SSM polling during capture: YES (4 on/off changes)

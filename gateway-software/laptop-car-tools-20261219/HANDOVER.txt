@@ -1,0 +1,59 @@
+HANDOVER - CARBOX RomRaider Linux (from the terminal chat "Windows-style app", 2026-12-13)
+=========================================================================================
+Read this first, then ~/car/README-LINUX.txt and ~/car/CAR_STEPS.txt.
+
+THE CAR / THE PLAN
+- 2010 Subaru Forester XT. Tune ROM: ~/car/subie/owner-10FXT-St2.52+ewg-1050x-CobbSF-REV4.bin
+- Work so far (on Windows): modified RomRaider v2 logging ECU + TCU over the Tactrix OpenPort 2.0
+  (K-line/SSM) and listen-only CAN capture with a candleLight USB-CAN adapter, to map the TCM's CAN
+  messages. TCM Tests 1+2 were done 2026-12-10; results in ~/car/decoded/TCU-MAP/TCU-BYTE-MAP.txt.
+  Next in CAR_STEPS.txt: "DATA TO COLLECT BEFORE BUILDING THE TCM STAND-IN".
+- SAFETY RULES: CAN stays listen-only/receive-only. status=candidate signals must never feed anything
+  that transmits (e.g. the planned Pico CAN node). Nothing flashes or writes the ECU without the user
+  saying so explicitly.
+- The other Claude chat "2010 Forester XT" (on the Windows laptop) owns the car plan. It has been sent
+  a full status update; no reply yet.
+
+THIS LINUX COMPUTER (CARBOX, Ubuntu 26.04)
+- The Windows drive (nvme0n1p3) can be mounted READ-ONLY: udisksctl mount -b /dev/nvme0n1p3 -o ro
+  (shows up at /run/media/owner/ECC8FB18C8FAE02E). Never write to it.
+- Everything was copied to ~/car. ~/Desktop/car is a link to ~/car (the mod expects Desktop/car).
+- Java 8 64-bit: ~/car/tools/jdk8. Launchers: ~/car/tools/romraider.sh (editor), romraider.sh -logger.
+  Desktop + dock shortcuts: "RomRaider Logger (Forester XT)", "RomRaider (Forester XT)".
+- ~/.RomRaider/settings.xml was converted from the Windows settings.
+
+CHANGES MADE TO THE v2 JAR (backup: RomRaider.jar.bak-before-linux)
+1. EcuLogger.class: the 32-bit Java check now expects "64" (one constant changed), so the logger opens
+   on 64-bit Linux Java. Don't use this jar with 32-bit Java on Windows.
+2. Linux CAN capture (source: ~/car/tools/linuxport/src, decompiled from v2 with CFR + edited):
+   LinuxUsb (new: libusb-1.0 via JNA, sysfs device list, systemd-inhibit keep-awake),
+   CandleLightDevice (Linux open/control/bulk-read path, gs_usb endpoint 0x81, kernel driver
+   auto-detached while capturing), CanCaptureSession (Linux sync read loop; decompile artifacts cleaned),
+   UsbWatch (Linux /sys scan), J2534Check (checks /usr/local/lib/j2534.so).
+   Rebuild: javac -source 1.8 -target 1.8 -cp RomRaider.jar:lib/common/*  then  jar uf RomRaider.jar com
+3. plugins/phidget_ik.plugin and lm2_mts.plugin renamed *.windows-only (Windows-only DLLs).
+
+TESTED: the logger opens; the CAN plugin loads the signal library; with no cables, it correctly says
+"not plugged in" / "J2534 driver not installed" / "adapter not found".
+NOT TESTED: anything with the Tactrix or the candleLight plugged in, or with the car.
+
+STILL TO DO
+1. User runs:  sudo bash ~/car/tools/setup-cables-linux.sh   (builds j2534.so from
+   github.com/dschultzca/j2534, udev rules for Tactrix 0403:cc4d and candleLight 1d50:606f, can0
+   listen-only, dialout group). Then remove the Tactrix SD card, replug the cables, log out and back in.
+2. Test at the car: ECU logging, then "Log ECU + TCU Together", then CAN capture (CAN-only first,
+   Tactrix unplugged), following CAR_STEPS.txt.
+3. Claude Desktop (official Linux beta) is installed and opens at login. Log out/in once for Cowork (kvm).
+
+OTHER
+- "Pane desktop" (Windows-style web desktop artifact): https://claude.ai/artifact/Q3Jf8ri8EHYEE9zVfU6ywD
+  /home/<user>/desktop-app/index.html. The background agent expanding it was stopped by the user.
+
+UPDATE 2026-12-13 (Help session, Claude Desktop on CARBOX)
+- setup-cables-linux.sh DONE (RESULT=0): /usr/local/lib/j2534.so, /etc/udev/rules.d/60-car-cables.rules,
+  can-utils. Fixed: driver builds from /tmp/j2534/j2534. Log: ~/car/logs/setup-cables.log
+- Desktop icons: "3 ECU+TCU+CAN combined (Forester XT)" and "1 CAN only (Forester XT)"
+  (scripts in ~/car/tools, = Windows --mode=combined / --mode=can).
+- Checklist for the capture drive: ~/car/SESSION-A-B-LINUX.txt
+- NEXT: SD card out of Tactrix, plug both cables, test CAN + ECU/TCU logging (combined mode) at the car.
+- NOTE: the SanDisk now holds only Ubuntu; E: Windows is gone. C:\E-drive-archive (44 GB) exists.

@@ -1,0 +1,5 @@
+# CAN capture 2026-12-09 15:27:57 -0800 | file candump-20261209-152757_00_key_out.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: OFF
+# session: 00_key_out
+# Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+(1796858940.751709) MARK key on engine off P
+# end 2026-12-09 15:29:24 -0800 | frames 45212, error frames 13, overflows 0, marks 1 | SSM polling during capture: NO - CAN-only capture

@@ -1,0 +1,38 @@
+﻿value,footprint,lcsc,note
+47uF 50V,CP_Elec_8x10,C20539328,Ext
+1uF 50V X7R,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C1848,Basic
+10uF 25V X7R,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C6119932,Ext (X7R); Basic X5R alt C15850
+100nF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C49678,Basic
+10uF 25V,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C6119932,Ext (X7R); Basic X5R alt C15850
+18pF C0G,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C113825,Ext
+4.7nF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C1744,Basic
+"SMCJ24A (TVS, unidirectional)",D_SMC_Handsoldering,C4154615,Ext
+1N4148W (flyback),D_SOD-123,C81598,Basic
+SS14,D_SMA_Handsoldering,C2480,Basic
+green (main status),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C2297,Basic
+green (backup alive),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C2297,Basic
+green (relay on),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C2297,Basic
+BAT54S (clamp),SOT-23_Handsoldering,C7420333,Preferred Ext
+ESD2CAN24-Q1 (DBZ),SOT-23_Handsoldering,C41956256,Ext (Nexperia PESD2CAN24LT-QR)
+MMBT3904,SOT-23_Handsoldering,C20526,Basic
+4.7k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17673,Basic
+2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17520,Basic
+8.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17828,Basic
+1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17513,Basic
+470,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17710,Basic
+100k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C149504,Basic
+15k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17475,Basic
+680,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17798,Basic
+10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17414,Basic
+60.4 1%,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C72998,Ext
+22k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17560,Basic
+6.8k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17772,Basic
+40MHz ABM8G CL18,Crystal_SMD_3225-4Pin_3.2x2.5mm_HandSoldering,C1985459,Ext (exact Abracon part)
+MCP2518FDT-E/SL (CAN A),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN A),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+MCP2518FDT-E/SL (CAN B),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN B),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+MCP2518FDT-E/SL (CAN C),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN C),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+MCP2518FDT-E/SL (CAN D),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN D),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)

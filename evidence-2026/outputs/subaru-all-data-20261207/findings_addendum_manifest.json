@@ -1,0 +1,12 @@
+{
+  "added_on": "2026-12-07",
+  "description": "Engineering handoff summary, including explicit user confirmation that no CAN has been recorded and correction of old B55-2 wire-color note. Original measurement files remain unchanged. Main manifest covers the original package; this addendum covers the new summary.",
+  "files": [
+    {
+      "zip_path": "tcu_findings.md",
+      "source_path": "A:\\<user>\\Documents\\ChatGPT\\New project\\tcu_findings.md",
+      "bytes": 31289,
+      "sha256": "1e05466aad36a465622fbc11073abfdf55337e030d11b94819c853322a7ed3c3"
+    }
+  ]
+}

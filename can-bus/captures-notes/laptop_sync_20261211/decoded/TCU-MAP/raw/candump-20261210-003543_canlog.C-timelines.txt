@@ -1,0 +1,4 @@
+C. TIMELINES OF THE SLOW TCM BYTES - candump-20261210-003543_canlog
+   Each line: when the byte changed, old -> new, how long the old value lasted, and what the car was doing.
+
+G. GEAR: engine rpm per mph, grouped by the two halves of 0x420 byte 1 - candump-20261210-003543_canlog

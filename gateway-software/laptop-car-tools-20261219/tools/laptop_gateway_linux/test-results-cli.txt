@@ -1,0 +1,11 @@
+== C1 bench refuses on a live bus ==
+  Type BENCH to start: Heard 99 frames I did not send: this is a live bus. Bench test refused.
+  RESULT: PASS
+== C2 forward command + check ==
+  car sent 19404 -> TCM got 19392 | TCM sent 6000 -> car got 6000 | check {'PASS': True, 'IDLE_READY': True, 'lost_frames': 0, 'delay_p99_ms': 1.096, 'delay_max_ms': 2.66}
+  RESULT: PASS
+== C3 listen command sends nothing ==
+  heard car 3937 tcm 1216, sent 0, leaked 0
+  RESULT: PASS
+
+ALL PASS

@@ -1,0 +1,56 @@
+CAN DECODER REPORT - candump-20261210-001815_canlog.log
+==========================================================================
+CAN data is not encrypted - this report works out which bytes mean what.
+Everything here is a CANDIDATE until a second capture agrees. Candidates must never feed
+anything that transmits on the car; only user-confirmed signals get promoted.
+
+Frames: 944497   IDs: 18   Duration: 743.8 s   MARKs: 1   SSM values: 29 parameters (candump .ssm.csv)
+
+1. IDs ON THE BUS
+----------------
+ID          Hz     DLC  changing bytes (C = rolling counter, X = checksum-like)   note
+0x002        100.0  8    ..C.....                                                     
+0x070         50.0  8    X12.X5CX                                                     
+0x075         50.0  8    ..2..5CX                                                     
+0x410        100.0  8    0.23.567                                                     hint: ECM
+0x411        100.0  8    0123..67                                                     hint: ECM
+0x412        100.0  8    .123456.                                                     hint: ECM
+0x420        100.0  8    ..2.4.6.                                                     hint: TCM
+0x421        100.0  8    ...C.5..                                                     hint: TCM, counter byte 3, torque reduction
+0x422        100.0  8    0...45..                                                     hint: TCM, shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+0x501         50.0  8    .....C..                                                     hint: VDC
+0x511         50.0  8    .....5..                                                     hint: VDC
+0x512         50.0  8    01...C67                                                     hint: VDC
+0x513         50.0  8    ........                                                     hint: VDC
+0x514         50.0  8    ..2.456.                                                     hint: BIU
+0x576         50.0  8    0...XXCX                                                     
+0x600         20.0  8    .123C.6.                                                     hint: ECM, byte 5 bit 5 = MT/AT
+0x601        100.0  8    ...3....                                                     hint: ECM
+0x620         50.0  8    0.......                                                     
+
+2. MATCHES WITH SSM VALUES (numbers)  value = raw * scale + offset
+-----------------------------------
+(no CAN field follows any SSM number with |r| >= 0.85)
+
+3. MATCHES WITH SSM SWITCHES (on/off bits)
+------------------------------------------
+(none)
+
+4. SELECTOR RANGE (from MARKs P R N D 3 2 1 / AUTO range)
+---------------------------------------------------------
+Community hint (UNCONFIRMED on an SH Forester): 0x422 shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+  0x422 in this capture: yes
+(needs at least 2 different range MARKs in the capture)
+
+5. WHAT CHANGED AT EACH MARK (steady before -> steady after, bytes only)
+------------------------------------------------------------------------
+MARK AUTO range P                 00:19:27.745  3 byte(s) changed:
+      0x512 byte 0: 0xF0 -> 0x80
+      0x512 byte 1: 0xF0 -> 0xE0
+      0x514 byte 2: 0xFE -> 0x61
+
+6. BEST CANDIDATES (also in candump-20261210-001815_canlog.decode.signals.txt)
+-----------------------------------------------------------------
+(none yet)
+
+Open the .decode.dbc in SavvyCAN (File > Load DBC) to see these signals on the capture.

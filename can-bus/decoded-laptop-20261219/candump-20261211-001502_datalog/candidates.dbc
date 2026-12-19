@@ -1,0 +1,37 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Final_Fueling_Base_2_byte : 24|8@1+ (0.97,-17.5) [0|0] "lambda" Vector__XXX
+ SG_ Target_Boost_Relative_4_byte : 16|16@1+ (-0.000875,-7.5) [0|0] "psi relative" Vector__XXX
+ SG_ Target_Boost_4_byte : 40|16@1+ (-0.000189,-11.5) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Target_Boost_2_byte : 40|16@1+ (-0.00019,-11.5) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le__4_byte : 24|8@1+ (-9,162) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Engine_Load_Relative : 24|8@1+ (36,-648) [0|0] "%" Vector__XXX
+ SG_ Battery_Voltage : 24|8@1+ (2.3,-30) [0|0] "V" Vector__XXX
+ SG_ Fuel_Injector_1_Latency_4_byte : 24|8@1+ (-0.196,4.5) [0|0] "ms" Vector__XXX
+ SG_ Engine_Speed : 24|8@1+ (1253,-22554) [0|0] "rpm" Vector__XXX
+ SG_ Manifold_Absolute_Pressu__4_byte : 24|8@1+ (-9.125,182) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Absolute_Pressu__2_byte : 24|8@1+ (-9.25,185) [0|0] "psi absolute" Vector__XXX
+ SG_ Throttle_Motor_Voltage : 24|8@1+ (2.25,-29) [0|0] "V" Vector__XXX
+ SG_ Volumetric_Efficiency_2__culated : 24|8@1+ (104,-1872) [0|0] "%" Vector__XXX
+
+BO_ 1041 ID_411: 8 Vector__XXX
+ SG_ Manifold_Relative_Pressu__4_byte : 56|8@1+ (-9,36) [0|0] "psi relative" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Throttle_Plate_Opening_A__2_byte : 40|8@1+ (0.4,0) [0|0] "%" Vector__XXX
+ SG_ Primary_Wastegate_Duty_M__4_byte : 40|8@1+ (0.186,42) [0|0] "%" Vector__XXX
+
+BO_ 1537 ID_601: 8 Vector__XXX
+ SG_ Final_Fueling_Base_4_byte : 0|8@1+ (-0.122,0.98) [0|0] "lambda" Vector__XXX
+ SG_ Manifold_Relative_Pressure : 0|8@1+ (1.125,-9) [0|0] "psi" Vector__XXX
+ SG_ Boost_Error : 0|8@1+ (-1.11,-2.2) [0|0] "psi" Vector__XXX
+ SG_ Volumetric_Efficiency_2__culated : 0|8@1+ (-10.5,84) [0|0] "%" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le__2_byte : 24|8@1+ (0.058,-12.75) [0|0] "psi relative sea level" Vector__XXX
+

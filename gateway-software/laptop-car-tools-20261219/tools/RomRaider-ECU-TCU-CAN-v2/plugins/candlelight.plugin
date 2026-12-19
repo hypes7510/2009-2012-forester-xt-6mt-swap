@@ -1,0 +1,70 @@
+datasource.class=com.romraider.logger.external.candlelight.plugin.CandleLightDataSource
+
+# candleLight / gs_usb passive CAN capture (Windows, WinUSB driver on interface MI_00).
+#
+# The adapter is configured LISTEN-ONLY: it never ACKs, never sends error
+# frames and the plugin never writes to the bulk OUT endpoint. If the adapter
+# firmware does not advertise listen-only support the plugin refuses to start.
+#
+# Capture starts when any "CAN ..." parameter is ticked in the logger's
+# External list (Data, Graph or Dashboard tab) and stops when the last one is
+# unticked or the logger is closed. Each start creates a new file
+#   <log.dir>/candump-YYYYMMDD-HHMMSS.log
+# in Linux "candump -l" format, e.g. (1733700000.123456) can0 7E8#0210C0
+# Timestamps are host wall-clock (epoch seconds.microseconds) so they line up
+# with RomRaider's CSV log.
+#
+# All settings below are optional; defaults shown.
+
+# Directory for the candump files. Default: "can" sub-folder of the logger
+# output directory (Settings > Log File Output Location). Use forward slashes
+# or doubled backslashes, e.g. C:/Users/me/Documents/RomRaider/can
+#log.dir=
+
+# CAN bit rate (bit/s) and target sample point (fraction or percent).
+#bitrate=500000
+#sample.point=0.875
+
+# Select one adapter by USB serial number when several are connected.
+#device.serial=
+# Override the WinUSB interface GUID (normally read from the registry value
+# DeviceInterfaceGUIDs under the MI_00 device's "Device Parameters" key).
+#device.guid=
+
+# Interface name written into the candump log.
+#interface.name=can0
+
+# Request adapter hardware timestamps (GS_CAN_MODE_HW_TIMESTAMP) if supported.
+#hw.timestamp=true
+# host   = host clock at USB reception (default; aligns with RomRaider's CSV)
+# device = host clock at the first frame + adapter hardware timestamp deltas
+#          (finer inter-frame timing, but the adapter clock drifts vs. the PC)
+#timestamp.source=host
+
+# overlapped = 16 queued bulk reads (default, no frame loss at full bus load)
+# sync       = one blocking read at a time with a WinUSB pipe timeout
+#rx.mode=overlapped
+
+# How often the log file is flushed to disk (milliseconds).
+#flush.interval.ms=1000
+
+# Optional decoded signals, shown as extra "CAN <Name>" parameters.
+# None are defined by default.
+#
+#   signal.N=Name,ID,byteStart,byteLength,big|little,scale,offset,units[,signed|unsigned[,gaugeMin,gaugeMax]]
+#
+#   N          any integer; signals are listed in numeric order
+#   Name       parameter name (no commas); shown as "CAN Name"
+#   ID         CAN identifier, hex with 0x prefix or decimal. IDs above 0x7FF
+#              are matched as 29-bit extended identifiers
+#   byteStart  first data byte, 0-based (0..7)
+#   byteLength number of bytes, 1..8 (byteStart+byteLength <= 8)
+#   big|little big = first byte is most significant (Motorola),
+#              little = first byte is least significant (Intel)
+#   scale, offset   value = raw * scale + offset
+#   units      units label (may be empty)
+#   signed     optional, two's complement raw value (default unsigned)
+#   gaugeMin, gaugeMax  optional dashboard gauge range
+#
+# Example only (verify IDs/scaling for your own car before relying on them):
+#signal.1=Example Signal,0x140,2,2,big,1,0,raw

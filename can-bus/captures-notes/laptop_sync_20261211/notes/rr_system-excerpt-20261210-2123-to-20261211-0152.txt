@@ -1,0 +1,566 @@
+rr_system.log excerpt from the laptop (%USERPROFILE%\.RomRaider\rr_system.log). Times only, no dates: the log starts 2026-12-10 21:23; the only midnight rollover is at original line 14027 (23:59:55 -> 00:00:08), so earlier lines are 12-10 and later ones 12-11. Test 2a (18:19) predates this log. Removed: repeated connection-retry lines while the car was off (serial/J2534 retries, TCU init timeouts, open/close). First column = original line number.
+
+ 13429: 23:45:20,131 INFO  [Query Manager] - ECU ID = 6C12506007
+ 13430: 23:45:20,132 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 13434: 23:45:20,160 INFO  [Query Manager] - TX Manager Started.
+ 13435: 23:45:20,160 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 13436: 23:45:20,170 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 13437: 23:45:20,325 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 121 parameters, 47 switches from def version 370. 
+ 13438: 23:45:20,328 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 13439: 23:45:29,162 INFO  [AWT-EventQueue-0] - candleLight interface 0: ep 0x81 type 2 mps 32; ep 0x02 type 2 mps 32;
+ 13440: 23:45:29,163 INFO  [AWT-EventQueue-0] - candleLight: opened instance=USB\VID_1D50&PID_606F&MI_00\6&1790A4B0&0&0000 serial=0019002F5246570D20313833 guid={c15b4308-04d3-11e6-b3ea-6057189e6443} path=\\?\usb#vid_1d50&pid_606f&mi_00#6&1790a4b0&0&0000#{c15b4308-04d3-11e6-b3ea-6057189e6443}
+ 13441: 23:45:29,163 INFO  [AWT-EventQueue-0] - candleLight: DEVICE_CONFIG channels=1 sw_version=2 hw_version=1
+ 13442: 23:45:29,163 INFO  [AWT-EventQueue-0] - candleLight: BT_CONST fclk_can=48000000 tseg1=1..16 tseg2=1..8 sjw_max=4 brp=1..1024 brp_inc=1 feature=0xf3 (LISTEN_ONLY|LOOP_BACK|HW_TIMESTAMP|IDENTIFY|USER_ID|PAD_PKTS_TO_MAX_PKT_SIZE)
+ 13443: 23:45:29,164 INFO  [AWT-EventQueue-0] - candleLight: bit timing brp=6 prop_seg=6 phase_seg1=7 phase_seg2=2 sjw=2 (16 tq/bit, 500000 bit/s, sample point 87.5%)
+ 13444: 23:45:29,166 INFO  [AWT-EventQueue-0] - candleLight: channel 0 started, mode flags 0x11 (LISTEN_ONLY|HW_TIMESTAMP), logging to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.log
+ 13445: 23:45:29,166 INFO  [AWT-EventQueue-0] - candleLight: capturing (listen-only) to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.log
+ 13446: 23:45:29,167 INFO  [AWT-EventQueue-0] - candleLight: live data log C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.datalog.csv
+ 13447: 23:45:29,204 INFO  [AsyncDataUpdater] - SSM->CAN bridge: recording SSM values to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.ssm.csv
+ 13448: 23:45:54,276 INFO  [candleLight CAN reader] - candleLight: reader stopped; frames=24355 errorFrames=0 overflows=0 usbErrors=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.log
+ 13449: 23:45:54,279 INFO  [AWT-EventQueue-0] - candleLight: capture stopped; frames=24355 errorFrames=0 overflows=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.log
+ 13450: 23:45:55,885 INFO  [CAN auto-decode] - CAN data log rebuilt: C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234529_datalog.datalog.csv (253 rows, 55 CAN signals, 6 ECU/TCU values)
+ 13451: 23:45:55,906 INFO  [CAN auto-decode] - auto-decode: candump-20261210-234529_datalog.log -> 15 IDs, 0 candidate(s), 0 new in library. See C:\Users\<user>\Desktop\car\decoded\candump-20261210-234529_datalog
+ 13452: 23:46:21,589 INFO  [AWT-EventQueue-0] - candleLight interface 0: ep 0x81 type 2 mps 32; ep 0x02 type 2 mps 32;
+ 13453: 23:46:21,589 INFO  [AWT-EventQueue-0] - candleLight: opened instance=USB\VID_1D50&PID_606F&MI_00\6&1790A4B0&0&0000 serial=0019002F5246570D20313833 guid={c15b4308-04d3-11e6-b3ea-6057189e6443} path=\\?\usb#vid_1d50&pid_606f&mi_00#6&1790a4b0&0&0000#{c15b4308-04d3-11e6-b3ea-6057189e6443}
+ 13454: 23:46:21,590 INFO  [AWT-EventQueue-0] - candleLight: DEVICE_CONFIG channels=1 sw_version=2 hw_version=1
+ 13455: 23:46:21,590 INFO  [AWT-EventQueue-0] - candleLight: BT_CONST fclk_can=48000000 tseg1=1..16 tseg2=1..8 sjw_max=4 brp=1..1024 brp_inc=1 feature=0xf3 (LISTEN_ONLY|LOOP_BACK|HW_TIMESTAMP|IDENTIFY|USER_ID|PAD_PKTS_TO_MAX_PKT_SIZE)
+ 13456: 23:46:21,590 INFO  [AWT-EventQueue-0] - candleLight: bit timing brp=6 prop_seg=6 phase_seg1=7 phase_seg2=2 sjw=2 (16 tq/bit, 500000 bit/s, sample point 87.5%)
+ 13457: 23:46:21,593 INFO  [AWT-EventQueue-0] - candleLight: channel 0 started, mode flags 0x11 (LISTEN_ONLY|HW_TIMESTAMP), logging to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.log
+ 13458: 23:46:21,593 INFO  [AWT-EventQueue-0] - candleLight: capturing (listen-only) to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.log
+ 13459: 23:46:21,593 INFO  [AWT-EventQueue-0] - candleLight: live data log C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.datalog.csv
+ 13460: 23:46:21,686 INFO  [AsyncDataUpdater] - SSM->CAN bridge: recording SSM values to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.ssm.csv
+ 13461: 23:51:38,989 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 15 more bytes, waited 382 ms) - asking again, try 2 of 3  [requests 8643, missed answers: ECU 2, TCU 3, reconnects 1]
+ 13462: 23:51:54,223 INFO  [AWT-EventQueue-0] - KEY OFF: CAN bus silent for 15 s - stopping the file log by itself
+ 13463: 23:51:54,331 INFO  [candleLight CAN reader] - candleLight: reader stopped; frames=308182 errorFrames=17 overflows=0 usbErrors=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.log
+ 13464: 23:51:54,333 INFO  [AWT-EventQueue-0] - candleLight: capture stopped; frames=308182 errorFrames=17 overflows=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.log
+ 13465: 23:51:56,681 INFO  [CAN auto-decode] - CAN data log rebuilt: C:\Users\<user>\Desktop\car\logs\can\candump-20261210-234621_datalog.datalog.csv (3173 rows, 56 CAN signals, 8 ECU/TCU values)
+ 13466: 23:51:56,705 INFO  [CAN auto-decode] - auto-decode: candump-20261210-234621_datalog.log -> 15 IDs, 1 candidate(s), 1 new in library. See C:\Users\<user>\Desktop\car\decoded\candump-20261210-234621_datalog
+ 13467: 23:52:39,088 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 15 more bytes, waited 382 ms) - asking again, try 2 of 3  [requests 9190, missed answers: ECU 3, TCU 3, reconnects 1]
+ 13468: 23:52:39,967 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 15 more bytes, waited 764 ms) - asking again, try 3 of 3  [requests 9190, missed answers: ECU 4, TCU 3, reconnects 1]
+ 13469: 23:52:42,092 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 15 more bytes)
+ 13470: 23:52:42,092 ERROR [Query Manager] - Error occurred
+ 13471: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 15 more bytes
+ 13472: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 13473: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 13474: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 13475: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 13476: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 13477: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 13478: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:60)
+ 13479: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:436)
+ 13480: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 13481: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 13482: 	at java.lang.Thread.run(Unknown Source)
+ 13484: 23:52:42,844 INFO  [Query Manager] - TX Manager Stopped.
+ 13485: 23:52:42,844 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 13504: 23:52:53,153 INFO  [Query Manager] - TCU ID = 98FE603000
+ 13505: 23:52:53,401 INFO  [Query Manager] - ECU ID = 6C12506007
+ 13506: 23:52:53,401 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 13510: 23:52:53,423 INFO  [Query Manager] - TX Manager Started.
+ 13511: 23:52:53,423 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 13512: 23:52:53,426 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 13513: 23:52:53,580 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 132 parameters, 60 switches from def version 370. 
+ 13514: 23:52:53,583 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 13515: 23:53:10,551 INFO  [AWT-EventQueue-0] - DT codes defined: true, definition version: 370
+ 13516: 23:53:10,551 INFO  [AWT-EventQueue-0] - DT codes defined: true, definition version: 370
+ 13518: 23:53:14,720 INFO  [Query Manager] - TX Manager Stopped.
+ 13519: 23:53:14,730 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 13522: 23:53:16,214 INFO  [AWT-EventQueue-0] - Success reading ECU DTC codes, none set
+ 13524: 23:53:25,375 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 13527: 23:53:25,536 INFO  [Query Manager] - TCU ID = 98FE603000
+ 13528: 23:53:25,780 INFO  [Query Manager] - ECU ID = 6C12506007
+ 13532: 23:53:25,811 INFO  [Query Manager] - TX Manager Started.
+ 13533: 23:53:25,811 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 13534: 23:53:45,728 INFO  [Query Manager] - SSM link: TCU missed an answer (readMsg error: timeout expired waiting for 21 more bytes, waited 447 ms) - asking again, try 2 of 3  [requests 9498, missed answers: ECU 5, TCU 4, reconnects 2]
+ 13535: 23:53:46,775 INFO  [Query Manager] - SSM link: TCU missed an answer (readMsg error: timeout expired waiting for 21 more bytes, waited 894 ms) - asking again, try 3 of 3  [requests 9498, missed answers: ECU 5, TCU 5, reconnects 2]
+ 13536: 23:53:48,939 WARN  [Query Manager] - SSM link: TCU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 21 more bytes)
+ 13537: 23:53:48,939 ERROR [Query Manager] - Error occurred
+ 13538: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 21 more bytes
+ 13539: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 13540: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 13541: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 13542: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 13543: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 13544: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 13545: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:69)
+ 13546: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:425)
+ 13547: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 13548: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 13549: 	at java.lang.Thread.run(Unknown Source)
+ 13551: 23:53:49,688 INFO  [Query Manager] - TX Manager Stopped.
+ 13552: 23:53:49,688 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 13556: 23:53:51,976 INFO  [Query Manager] - ECU ID = 6C12506007
+ 13557: 23:53:51,976 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 13561: 23:53:51,998 INFO  [Query Manager] - TX Manager Started.
+ 13562: 23:53:51,998 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 13563: 23:53:52,008 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 13564: 23:53:52,105 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 121 parameters, 47 switches from def version 370. 
+ 13565: 23:53:52,107 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 13566: 23:54:33,309 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 361 ms) - asking again, try 2 of 3  [requests 9942, missed answers: ECU 6, TCU 6, reconnects 3]
+ 13567: 23:54:34,145 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 722 ms) - asking again, try 3 of 3  [requests 9942, missed answers: ECU 7, TCU 6, reconnects 3]
+ 13568: 23:54:36,256 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 13 more bytes)
+ 13569: 23:54:36,256 ERROR [Query Manager] - Error occurred
+ 13570: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 13 more bytes
+ 13571: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 13572: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 13573: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 13574: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 13575: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 13576: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 13577: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:60)
+ 13578: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:436)
+ 13579: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 13580: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 13581: 	at java.lang.Thread.run(Unknown Source)
+ 13583: 23:54:37,004 INFO  [Query Manager] - TX Manager Stopped.
+ 13584: 23:54:37,004 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14012: 23:59:07,574 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14016: 23:59:07,596 INFO  [Query Manager] - TX Manager Started.
+ 14017: 23:59:07,596 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14018: 23:59:07,597 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14019: 23:59:55,817 INFO  [AWT-EventQueue-0] - candleLight interface 0: ep 0x81 type 2 mps 32; ep 0x02 type 2 mps 32;
+ 14020: 23:59:55,817 INFO  [AWT-EventQueue-0] - candleLight: opened instance=USB\VID_1D50&PID_606F&MI_00\6&1790A4B0&0&0000 serial=0019002F5246570D20313833 guid={c15b4308-04d3-11e6-b3ea-6057189e6443} path=\\?\usb#vid_1d50&pid_606f&mi_00#6&1790a4b0&0&0000#{c15b4308-04d3-11e6-b3ea-6057189e6443}
+ 14021: 23:59:55,818 INFO  [AWT-EventQueue-0] - candleLight: DEVICE_CONFIG channels=1 sw_version=2 hw_version=1
+ 14022: 23:59:55,818 INFO  [AWT-EventQueue-0] - candleLight: BT_CONST fclk_can=48000000 tseg1=1..16 tseg2=1..8 sjw_max=4 brp=1..1024 brp_inc=1 feature=0xf3 (LISTEN_ONLY|LOOP_BACK|HW_TIMESTAMP|IDENTIFY|USER_ID|PAD_PKTS_TO_MAX_PKT_SIZE)
+ 14023: 23:59:55,818 INFO  [AWT-EventQueue-0] - candleLight: bit timing brp=6 prop_seg=6 phase_seg1=7 phase_seg2=2 sjw=2 (16 tq/bit, 500000 bit/s, sample point 87.5%)
+ 14024: 23:59:55,820 INFO  [AWT-EventQueue-0] - candleLight: channel 0 started, mode flags 0x11 (LISTEN_ONLY|HW_TIMESTAMP), logging to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.log
+ 14025: 23:59:55,821 INFO  [AWT-EventQueue-0] - candleLight: capturing (listen-only) to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.log
+ 14026: 23:59:55,821 INFO  [AWT-EventQueue-0] - candleLight: live data log C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.datalog.csv
+ 14027: 23:59:55,844 INFO  [AsyncDataUpdater] - SSM->CAN bridge: recording SSM values to C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.ssm.csv
+ 14028: 00:00:08,739 INFO  [AWT-EventQueue-0] - Select ALL: 121 parameters (ECU 121, TCU 0)
+ 14029: 00:03:07,736 INFO  [AWT-EventQueue-0] - KEY OFF: CAN bus silent for 15 s - stopping the file log by itself
+ 14030: 00:03:07,846 INFO  [candleLight CAN reader] - candleLight: reader stopped; frames=171674 errorFrames=15 overflows=0 usbErrors=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.log
+ 14031: 00:03:07,849 INFO  [AWT-EventQueue-0] - candleLight: capture stopped; frames=171674 errorFrames=15 overflows=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.log
+ 14032: 00:03:10,226 INFO  [CAN auto-decode] - CAN data log rebuilt: C:\Users\<user>\Desktop\car\logs\can\candump-20261210-235955_datalog.datalog.csv (1766 rows, 81 CAN signals, 122 ECU/TCU values)
+ 14033: 00:03:10,248 INFO  [CAN auto-decode] - auto-decode: candump-20261210-235955_datalog.log -> 15 IDs, 27 candidate(s), 25 new in library. See C:\Users\<user>\Desktop\car\decoded\candump-20261210-235955_datalog
+ 14034: 00:03:52,993 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 38 more bytes, waited 631 ms) - asking again, try 2 of 3  [requests 11326, missed answers: ECU 9, TCU 6, reconnects 4]
+ 14035: 00:03:54,518 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 38 more bytes, waited 1262 ms) - asking again, try 3 of 3  [requests 11326, missed answers: ECU 10, TCU 6, reconnects 4]
+ 14036: 00:03:56,786 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 38 more bytes)
+ 14037: 00:03:56,786 ERROR [Query Manager] - Error occurred
+ 14038: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 38 more bytes
+ 14039: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 14040: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 14041: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 14042: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 14043: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 14044: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 14045: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:60)
+ 14046: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:431)
+ 14047: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 14048: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 14049: 	at java.lang.Thread.run(Unknown Source)
+ 14051: 00:03:57,535 INFO  [Query Manager] - TX Manager Stopped.
+ 14052: 00:03:57,535 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14079: 00:04:12,904 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14080: 00:04:13,151 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14081: 00:04:13,152 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 14085: 00:04:13,181 INFO  [Query Manager] - TX Manager Started.
+ 14086: 00:04:13,182 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14087: 00:04:13,191 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14088: 00:04:13,323 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 132 parameters, 60 switches from def version 370. 
+ 14089: 00:04:13,325 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 14090: 00:04:23,467 INFO  [AWT-EventQueue-0] - DT codes defined: true, definition version: 370
+ 14091: 00:04:23,467 INFO  [AWT-EventQueue-0] - DT codes defined: true, definition version: 370
+ 14093: 00:04:27,721 INFO  [Query Manager] - TX Manager Stopped.
+ 14094: 00:04:27,737 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14098: 00:04:29,237 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14101: 00:04:29,397 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14102: 00:04:29,650 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14106: 00:04:29,665 INFO  [Query Manager] - TX Manager Started.
+ 14107: 00:04:29,665 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14109: 00:04:53,963 INFO  [Query Manager] - TX Manager Stopped.
+ 14110: 00:04:53,966 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14111: 00:04:55,482 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 03
+ 14112: 00:04:55,482 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 43 01 C1 01
+ 14113: 00:04:55,482 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 07
+ 14114: 00:04:55,482 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 47 01 C1 01
+ 14115: 00:05:02,424 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 04
+ 14116: 00:05:02,430 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 44
+ 14117: 00:05:02,430 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 03
+ 14118: 00:05:02,434 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 43 00
+ 14119: 00:05:13,645 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14122: 00:05:13,821 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14123: 00:05:14,064 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14127: 00:05:14,080 INFO  [Query Manager] - TX Manager Started.
+ 14128: 00:05:14,080 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14129: 00:06:09,228 INFO  [Query Manager] - SSM link: TCU missed an answer (readMsg error: timeout expired waiting for 21 more bytes, waited 447 ms) - asking again, try 2 of 3  [requests 12017, missed answers: ECU 11, TCU 7, reconnects 5]
+ 14130: 00:06:21,594 INFO  [Query Manager] - SSM link: TCU missed an answer (readMsg error: timeout expired waiting for 21 more bytes, waited 447 ms) - asking again, try 2 of 3  [requests 12105, missed answers: ECU 11, TCU 8, reconnects 5]
+ 14131: 00:06:22,647 INFO  [Query Manager] - SSM link: TCU missed an answer (readMsg error: timeout expired waiting for 21 more bytes, waited 894 ms) - asking again, try 3 of 3  [requests 12105, missed answers: ECU 11, TCU 9, reconnects 5]
+ 14132: 00:06:24,808 WARN  [Query Manager] - SSM link: TCU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 21 more bytes)
+ 14133: 00:06:24,808 ERROR [Query Manager] - Error occurred
+ 14134: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 21 more bytes
+ 14135: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 14136: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 14137: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 14138: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 14139: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 14140: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 14141: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:69)
+ 14142: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:425)
+ 14143: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 14144: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 14145: 	at java.lang.Thread.run(Unknown Source)
+ 14147: 00:06:25,558 INFO  [Query Manager] - TX Manager Stopped.
+ 14148: 00:06:25,558 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14152: 00:06:27,850 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14153: 00:06:27,850 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 14157: 00:06:27,874 INFO  [Query Manager] - TX Manager Started.
+ 14158: 00:06:27,874 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14159: 00:06:27,878 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14160: 00:06:27,980 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 121 parameters, 47 switches from def version 370. 
+ 14161: 00:06:27,982 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 14162: 00:06:28,576 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 19 more bytes, waited 523 ms) - asking again, try 2 of 3  [requests 12106, missed answers: ECU 12, TCU 10, reconnects 6]
+ 14163: 00:06:59,997 INFO  [AWT-EventQueue-0] - Select ALL: 121 parameters (ECU 121, TCU 0)
+ 14164: 00:07:03,237 INFO  [AWT-EventQueue-0] - candleLight interface 0: ep 0x81 type 2 mps 32; ep 0x02 type 2 mps 32;
+ 14165: 00:07:03,238 INFO  [AWT-EventQueue-0] - candleLight: opened instance=USB\VID_1D50&PID_606F&MI_00\6&1790A4B0&0&0000 serial=0019002F5246570D20313833 guid={c15b4308-04d3-11e6-b3ea-6057189e6443} path=\\?\usb#vid_1d50&pid_606f&mi_00#6&1790a4b0&0&0000#{c15b4308-04d3-11e6-b3ea-6057189e6443}
+ 14166: 00:07:03,238 INFO  [AWT-EventQueue-0] - candleLight: DEVICE_CONFIG channels=1 sw_version=2 hw_version=1
+ 14167: 00:07:03,239 INFO  [AWT-EventQueue-0] - candleLight: BT_CONST fclk_can=48000000 tseg1=1..16 tseg2=1..8 sjw_max=4 brp=1..1024 brp_inc=1 feature=0xf3 (LISTEN_ONLY|LOOP_BACK|HW_TIMESTAMP|IDENTIFY|USER_ID|PAD_PKTS_TO_MAX_PKT_SIZE)
+ 14168: 00:07:03,239 INFO  [AWT-EventQueue-0] - candleLight: bit timing brp=6 prop_seg=6 phase_seg1=7 phase_seg2=2 sjw=2 (16 tq/bit, 500000 bit/s, sample point 87.5%)
+ 14169: 00:07:03,241 INFO  [AWT-EventQueue-0] - candleLight: channel 0 started, mode flags 0x11 (LISTEN_ONLY|HW_TIMESTAMP), logging to C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.log
+ 14170: 00:07:03,241 INFO  [AWT-EventQueue-0] - candleLight: capturing (listen-only) to C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.log
+ 14171: 00:07:03,241 INFO  [AWT-EventQueue-0] - candleLight: live data log C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.datalog.csv
+ 14172: 00:07:05,154 INFO  [AsyncDataUpdater] - SSM->CAN bridge: recording SSM values to C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.ssm.csv
+ 14173: 00:08:58,388 INFO  [AWT-EventQueue-0] - KEY OFF: CAN bus silent for 15 s - stopping the file log by itself
+ 14174: 00:08:58,537 INFO  [candleLight CAN reader] - candleLight: reader stopped; frames=126411 errorFrames=0 overflows=0 usbErrors=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.log
+ 14175: 00:08:58,540 INFO  [AWT-EventQueue-0] - candleLight: capture stopped; frames=126411 errorFrames=0 overflows=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.log
+ 14176: 00:09:00,632 INFO  [CAN auto-decode] - CAN data log rebuilt: C:\Users\<user>\Desktop\car\logs\can\candump-20261211-000703_datalog.datalog.csv (998 rows, 83 CAN signals, 121 ECU/TCU values)
+ 14177: 00:09:00,653 INFO  [CAN auto-decode] - auto-decode: 1 repeated weak match(es) added to the library
+ 14178: 00:09:00,656 INFO  [CAN auto-decode] - auto-decode: candump-20261211-000703_datalog.log -> 18 IDs, 4 candidate(s), 2 new in library. See C:\Users\<user>\Desktop\car\decoded\candump-20261211-000703_datalog
+ 14179: 00:09:24,983 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 22 more bytes, waited 458 ms) - asking again, try 2 of 3  [requests 12958, missed answers: ECU 13, TCU 10, reconnects 6]
+ 14180: 00:09:26,057 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 22 more bytes, waited 916 ms) - asking again, try 3 of 3  [requests 12958, missed answers: ECU 14, TCU 10, reconnects 6]
+ 14181: 00:09:28,217 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 22 more bytes)
+ 14182: 00:09:28,217 ERROR [Query Manager] - Error occurred
+ 14183: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 22 more bytes
+ 14184: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 14185: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 14186: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 14187: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 14188: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 14189: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 14190: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:60)
+ 14191: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:431)
+ 14192: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 14193: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 14194: 	at java.lang.Thread.run(Unknown Source)
+ 14196: 00:09:28,969 INFO  [Query Manager] - TX Manager Stopped.
+ 14197: 00:09:28,969 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14697: 00:14:45,342 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14701: 00:14:45,373 INFO  [Query Manager] - TX Manager Started.
+ 14702: 00:14:45,373 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14703: 00:14:45,387 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14704: 00:15:02,849 INFO  [AWT-EventQueue-0] - candleLight interface 0: ep 0x81 type 2 mps 32; ep 0x02 type 2 mps 32;
+ 14705: 00:15:02,849 INFO  [AWT-EventQueue-0] - candleLight: opened instance=USB\VID_1D50&PID_606F&MI_00\6&1790A4B0&0&0000 serial=0019002F5246570D20313833 guid={c15b4308-04d3-11e6-b3ea-6057189e6443} path=\\?\usb#vid_1d50&pid_606f&mi_00#6&1790a4b0&0&0000#{c15b4308-04d3-11e6-b3ea-6057189e6443}
+ 14706: 00:15:02,850 INFO  [AWT-EventQueue-0] - candleLight: DEVICE_CONFIG channels=1 sw_version=2 hw_version=1
+ 14707: 00:15:02,850 INFO  [AWT-EventQueue-0] - candleLight: BT_CONST fclk_can=48000000 tseg1=1..16 tseg2=1..8 sjw_max=4 brp=1..1024 brp_inc=1 feature=0xf3 (LISTEN_ONLY|LOOP_BACK|HW_TIMESTAMP|IDENTIFY|USER_ID|PAD_PKTS_TO_MAX_PKT_SIZE)
+ 14708: 00:15:02,850 INFO  [AWT-EventQueue-0] - candleLight: bit timing brp=6 prop_seg=6 phase_seg1=7 phase_seg2=2 sjw=2 (16 tq/bit, 500000 bit/s, sample point 87.5%)
+ 14709: 00:15:02,852 INFO  [AWT-EventQueue-0] - candleLight: channel 0 started, mode flags 0x11 (LISTEN_ONLY|HW_TIMESTAMP), logging to C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.log
+ 14710: 00:15:02,852 INFO  [AWT-EventQueue-0] - candleLight: capturing (listen-only) to C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.log
+ 14711: 00:15:02,853 INFO  [AWT-EventQueue-0] - candleLight: live data log C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.datalog.csv
+ 14712: 00:15:03,168 INFO  [AsyncDataUpdater] - SSM->CAN bridge: recording SSM values to C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.ssm.csv
+ 14713: 00:16:50,383 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 23 more bytes, waited 469 ms) - asking again, try 2 of 3  [requests 13399, missed answers: ECU 16, TCU 10, reconnects 7]
+ 14714: 00:16:51,488 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 23 more bytes, waited 938 ms) - asking again, try 3 of 3  [requests 13399, missed answers: ECU 17, TCU 10, reconnects 7]
+ 14715: 00:16:53,654 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 23 more bytes)
+ 14716: 00:16:53,654 ERROR [Query Manager] - Error occurred
+ 14717: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 23 more bytes
+ 14718: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 14719: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 14720: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 14721: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 14722: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 14723: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 14724: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:60)
+ 14725: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:431)
+ 14726: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 14727: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 14728: 	at java.lang.Thread.run(Unknown Source)
+ 14730: 00:16:54,404 INFO  [Query Manager] - TX Manager Stopped.
+ 14731: 00:16:54,404 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14735: 00:16:57,706 INFO  [AWT-EventQueue-0] - KEY OFF: CAN bus silent for 15 s - stopping the file log by itself
+ 14736: 00:16:57,793 INFO  [candleLight CAN reader] - candleLight: reader stopped; frames=96611 errorFrames=17 overflows=0 usbErrors=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.log
+ 14737: 00:16:57,796 INFO  [AWT-EventQueue-0] - candleLight: capture stopped; frames=96611 errorFrames=17 overflows=0 file=C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.log
+ 14745: 00:16:59,826 INFO  [CAN auto-decode] - CAN data log rebuilt: C:\Users\<user>\Desktop\car\logs\can\candump-20261211-001502_datalog.datalog.csv (992 rows, 93 CAN signals, 122 ECU/TCU values)
+ 14746: 00:16:59,849 INFO  [CAN auto-decode] - auto-decode: candump-20261211-001502_datalog.log -> 15 IDs, 21 candidate(s), 9 new in library. See C:\Users\<user>\Desktop\car\decoded\candump-20261211-001502_datalog
+ 14859: 00:18:10,529 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14860: 00:18:10,778 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14861: 00:18:10,778 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 14865: 00:18:10,799 INFO  [Query Manager] - TX Manager Started.
+ 14866: 00:18:10,799 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14867: 00:18:10,810 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14868: 00:18:10,959 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 132 parameters, 60 switches from def version 370. 
+ 14869: 00:18:10,962 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 14870: 00:18:18,517 INFO  [AWT-EventQueue-0] - DT codes defined: true, definition version: 370
+ 14871: 00:18:18,517 INFO  [AWT-EventQueue-0] - DT codes defined: true, definition version: 370
+ 14873: 00:18:22,950 INFO  [Query Manager] - TX Manager Stopped.
+ 14874: 00:18:22,953 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14878: 00:18:24,466 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14881: 00:18:24,622 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14882: 00:18:24,879 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14886: 00:18:24,895 INFO  [Query Manager] - TX Manager Started.
+ 14887: 00:18:24,895 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14889: 00:18:37,168 INFO  [Query Manager] - TX Manager Stopped.
+ 14890: 00:18:37,172 INFO  [AsyncDataUpdater] - AsyncDataUpdater stopped.
+ 14891: 00:18:38,689 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 03
+ 14892: 00:18:38,689 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 43 01 C1 01
+ 14893: 00:18:38,689 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 07
+ 14894: 00:18:38,689 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 47 01 C1 01
+ 14895: 00:18:44,684 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 04
+ 14896: 00:18:44,688 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 44
+ 14897: 00:18:44,688 INFO  [AWT-EventQueue-0] - Scan tool request  ---> 00 00 07 E0 03
+ 14898: 00:18:44,691 INFO  [AWT-EventQueue-0] - Scan tool response <--- 00 00 07 E8 43 00
+ 14899: 00:18:58,254 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14902: 00:18:58,429 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14903: 00:18:58,678 INFO  [Query Manager] - ECU ID = 6C12506007
+ 14907: 00:18:58,693 INFO  [Query Manager] - TX Manager Started.
+ 14908: 00:18:58,693 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 14909: 00:19:19,958 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 361 ms) - asking again, try 2 of 3  [requests 13729, missed answers: ECU 19, TCU 10, reconnects 8]
+ 14910: 00:19:20,788 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 722 ms) - asking again, try 3 of 3  [requests 13729, missed answers: ECU 20, TCU 10, reconnects 8]
+ 14911: 00:19:22,892 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 13 more bytes)
+ 14912: 00:19:22,892 ERROR [Query Manager] - Error occurred
+ 14913: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 13 more bytes
+ 14914: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 14915: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 14916: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 14917: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 14918: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 14919: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 14920: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:69)
+ 14921: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:421)
+ 14922: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 14923: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 14924: 	at java.lang.Thread.run(Unknown Source)
+ 14926: 00:19:23,655 INFO  [Query Manager] - TX Manager Stopped.
+ 14927: 00:19:23,655 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 14930: 00:19:23,830 INFO  [Query Manager] - TCU ID = 98FE603000
+ 14994: 00:20:05,732 INFO  [main] - RomRaider 1.1.0 NOV26 2025 Build: 1227
+ 14995: 00:20:05,732 INFO  [main] - When requesting assistance at https://www.romraider.com, please include the System Properties information below:
+ 14996: 00:20:05,732 INFO  [main] - Friday, December 11, 2026 12:20:05 AM PST
+ 14997: 00:20:05,732 INFO  [main] - System Properties: 
+ 14998: 	{java.runtime.name=Java(TM) SE Runtime Environment
+ 14999: 	 sun.boot.library.path=C:\Program Files (x86)\Java\jre1.8.0_503\bin
+ 15000: 	 java.vm.version=25.503-b01
+ 15001: 	 java.vm.vendor=Oracle Corporation
+ 15002: 	 java.vendor.url=https://java.oracle.com/
+ 15003: 	 path.separator=;
+ 15004: 	 java.vm.name=Java HotSpot(TM) Client VM
+ 15005: 	 file.encoding.pkg=sun.io
+ 15006: 	 user.country=US
+ 15007: 	 user.script=
+ 15008: 	 sun.java.launcher=SUN_STANDARD
+ 15009: 	 sun.os.patch.level=
+ 15010: 	 java.vm.specification.name=Java Virtual Machine Specification
+ 15011: 	 user.dir=C:\Users\<user>\Desktop\car\tools\RomRaider-ECU-TCU-CAN-v2
+ 15012: 	 java.runtime.version=1.8.0_503-b01
+ 15013: 	 java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment
+ 15014: 	 java.endorsed.dirs=C:\Program Files (x86)\Java\jre1.8.0_503\lib\endorsed
+ 15015: 	 os.arch=x86
+ 15016: 	 java.io.tmpdir=C:\Users\<user>\AppData\Local\Temp\
+ 15017: 	 line.separator=
+ 15018: 
+ 15019: 	 java.vm.specification.vendor=Oracle Corporation
+ 15020: 	 user.variant=
+ 15021: 	 os.name=Windows 10
+ 15022: 	 sun.jnu.encoding=Cp1252
+ 15023: 	 java.library.path=C:\Program Files (x86)\Java\jre1.8.0_503\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\<user>\AppData\Local\Microsoft\WindowsApps;.
+ 15024: 	 java.specification.name=Java Platform API Specification
+ 15025: 	 java.class.version=52.0
+ 15026: 	 sun.management.compiler=HotSpot Client Compiler
+ 15027: 	 os.version=10.0
+ 15028: 	 user.home=C:\Users\<user>
+ 15029: 	 user.timezone=America/Los_Angeles
+ 15030: 	 java.awt.printerjob=sun.awt.windows.WPrinterJob
+ 15031: 	 file.encoding=Cp1252
+ 15032: 	 java.specification.version=1.8
+ 15033: 	 java.class.path=RomRaider.jar
+ 15034: 	 user.name=owner
+ 15035: 	 java.vm.specification.version=1.8
+ 15036: 	 sun.java.command=RomRaider.jar -logger --mode=combined
+ 15037: 	 java.home=C:\Program Files (x86)\Java\jre1.8.0_503
+ 15038: 	 sun.arch.data.model=32
+ 15039: 	 user.language=en
+ 15040: 	 java.specification.vendor=Oracle Corporation
+ 15041: 	 awt.toolkit=sun.awt.windows.WToolkit
+ 15042: 	 java.vm.info=mixed mode
+ 15043: 	 java.version=1.8.0_503
+ 15044: 	 java.ext.dirs=C:\Program Files (x86)\Java\jre1.8.0_503\lib\ext;C:\Windows\Sun\Java\lib\ext
+ 15045: 	 sun.boot.class.path=C:\Program Files (x86)\Java\jre1.8.0_503\lib\resources.jar;C:\Program Files (x86)\Java\jre1.8.0_503\lib\rt.jar;C:\Program Files (x86)\Java\jre1.8.0_503\lib\jsse.jar;C:\Program Files (x86)\Java\jre1.8.0_503\lib\jce.jar;C:\Program Files (x86)\Java\jre1.8.0_503\lib\charsets.jar;C:\Program Files (x86)\Java\jre1.8.0_503\lib\jfr.jar;C:\Program Files (x86)\Java\jre1.8.0_503\classes
+ 15046: 	 java.vendor=Oracle Corporation
+ 15047: 	 java.specification.maintenance.version=6
+ 15048: 	 file.separator=\
+ 15049: 	 java.vendor.url.bug=https://bugreport.sun.com/bugreport/
+ 15050: 	 sun.io.unicode.encoding=UnicodeLittle
+ 15051: 	 sun.cpu.endian=little
+ 15052: 	 sun.desktop=windows
+ 15053: 	 sun.cpu.isalist=pentium_pro+mmx pentium_pro pentium+mmx pentium i486 i386 i86}
+ 15054: 00:20:05,825 INFO  [main] - Startup mode: ECU + TCU + CAN combined
+ 15055: 00:20:05,825 INFO  [main] - Loaded settings from file: C:/Users/<user>/.RomRaider/settings.xml
+ 15056: 00:20:05,841 INFO  [main] - Dual ECU+TCU logging enabled
+ 15057: 00:20:05,888 INFO  [main] - Logger locale: en_US
+ 15058: 00:20:06,105 WARN  [main] - No cars_def.xml file found, possible missing DTD issue?
+ 15059: 00:20:06,288 INFO  [main] - 321 ECU definitions loaded from 1 files
+ 15060: 00:20:06,288 INFO  [main] - Plugin loaded: AEM UEGO AFR [9600 baud] v0.05
+ 15061: 00:20:06,288 INFO  [main] - Plugin loaded: AEM X-Wifi Controller v0.01
+ 15062: 00:20:06,288 INFO  [main] - Plugin loaded: AEM UEGO Lambda [19200] v0.02
+ 15063: 00:20:06,288 INFO  [main] - Plugin loaded: APSX D1|D2 WBO2 v0.01
+ 15064: 00:20:06,304 INFO  [main] - candleLight: signal.100025 -> CAN Turbine Revolution Speed 0x410
+ 15065: 00:20:06,304 INFO  [main] - candleLight: signal.100026 -> CAN Engine Speed 0x410
+ 15066: 00:20:06,304 INFO  [main] - candleLight: signal.100027 -> CAN Accelerator Pedal Angle 0x412
+ 15067: 00:20:06,304 INFO  [main] - candleLight: signal.100028 -> CAN Rear Wheel Speed 0x512
+ 15068: 00:20:06,304 INFO  [main] - candleLight: signal.100029 -> CAN Front Wheel Speed 0x512
+ 15069: 00:20:06,304 INFO  [main] - candleLight: signal.100030 -> CAN Manifold Absolute Pressure 0x601
+ 15070: 00:20:06,304 INFO  [main] - candleLight: signal.100031 -> CAN Throttle Opening Angle 0x412
+ 15071: 00:20:06,304 INFO  [main] - candleLight: signal.100032 -> CAN Coolant Temperature 0x600
+ 15072: 00:20:06,304 INFO  [main] - candleLight: signal.100033 -> CAN Vehicle Speed 0x512
+ 15073: 00:20:06,304 INFO  [main] - candleLight: signal.100034 -> CAN D Range Signal 0x422
+ 15074: 00:20:06,304 INFO  [main] - candleLight: signal.100037 -> CAN Turbine Revolution Speed 0x420
+ 15075: 00:20:06,304 INFO  [main] - candleLight: signal.100038 -> CAN P Range 0x420
+ 15076: 00:20:06,304 INFO  [main] - candleLight: signal.100039 -> CAN Stop Light Switch 0x512
+ 15077: 00:20:06,304 INFO  [main] - candleLight: signal.100040 -> CAN Tiptronic Mode Switch 0x421
+ 15078: 00:20:06,304 INFO  [main] - candleLight: signal.100041 -> CAN Cruise Control Signal 0x411
+ 15079: 00:20:06,304 INFO  [main] - candleLight: signal.100042 -> CAN Selector Range 0x420
+ 15080: 00:20:06,304 INFO  [main] - candleLight: signal.100045 -> CAN Load and Reverse Brake (L and RB) Duty 0x411
+ 15081: 00:20:06,304 INFO  [main] - candleLight: signal.100046 -> CAN Line Pressure Duty Ratio 0x411
+ 15082: 00:20:06,304 INFO  [main] - candleLight: signal.100047 -> CAN ATF Temperature Lamp 0x411
+ 15083: 00:20:06,304 INFO  [main] - candleLight: signal.100048 -> CAN Diagnosis Lamp 0x411
+ 15084: 00:20:06,304 INFO  [main] - candleLight: signal.100051 -> CAN Transfer Duty Ratio 0x420
+ 15085: 00:20:06,304 INFO  [main] - candleLight: signal.100052 -> CAN Battery Voltage 0x412
+ 15086: 00:20:06,304 INFO  [main] - candleLight: signal.100053 -> CAN Manifold Absolute Pressure 0x412
+ 15087: 00:20:06,304 INFO  [main] - candleLight: signal.100054 -> CAN A/F Learning #1 (4-byte)* 0x422
+ 15088: 00:20:06,304 INFO  [main] - candleLight: signal.100055 -> CAN A/F Learning #1 A (Stored)* 0x422
+ 15089: 00:20:06,304 INFO  [main] - candleLight: signal.100056 -> CAN A/F Learning #1 (2-byte)** 0x422
+ 15090: 00:20:06,304 INFO  [main] - candleLight: signal.100057 -> CAN Engine Load (Relative) 0x410
+ 15091: 00:20:06,304 INFO  [main] - candleLight: signal.100058 -> CAN Target Boost (4-byte)* 0x420
+ 15092: 00:20:06,304 INFO  [main] - candleLight: signal.100059 -> CAN D Range Signal 0x420
+ 15093: 00:20:06,304 INFO  [main] - candleLight: signal.100060 -> CAN Neutral Position Switch 0x422
+ 15094: 00:20:06,304 INFO  [main] - candleLight: signal.100063 -> CAN Manifold Relative Sea Level Pressure (2-byte)** 0x601
+ 15095: 00:20:06,304 INFO  [main] - candleLight: signal.100064 -> CAN A/F Learning #1 A (Stored)* 0x420
+ 15096: 00:20:06,304 INFO  [main] - candleLight: signal.100065 -> CAN Manifold Absolute Pressure (4-byte)* 0x601
+ 15097: 00:20:06,304 INFO  [main] - candleLight: signal.100066 -> CAN Manifold Relative Sea Level Pressure (4-byte)* 0x601
+ 15098: 00:20:06,304 INFO  [main] - candleLight: signal.100067 -> CAN Ignition Total Timing 0x412
+ 15099: 00:20:06,304 INFO  [main] - candleLight: signal.100068 -> CAN Boost Error* 0x601
+ 15100: 00:20:06,304 INFO  [main] - candleLight: signal.100069 -> CAN Volumetric Efficiency 2.0L (Calculated) 0x412
+ 15101: 00:20:06,304 INFO  [main] - candleLight: signal.100070 -> CAN Fuel Injector #1 Latency (4-byte)* 0x412
+ 15102: 00:20:06,304 INFO  [main] - candleLight: signal.100071 -> CAN Final Fueling Base (2-byte)* 0x412
+ 15103: 00:20:06,304 INFO  [main] - candleLight: signal.100072 -> CAN Line Pressure Duty Ratio 0x412
+ 15104: 00:20:06,304 INFO  [main] - candleLight: signal.100073 -> CAN Final Fueling Base (4-byte)* 0x412
+ 15105: 00:20:06,304 INFO  [main] - candleLight: signal.100074 -> CAN Volumetric Efficiency 2.5L (Calculated) 0x412
+ 15106: 00:20:06,304 INFO  [main] - candleLight: signal.100075 -> CAN Engine Load (1-byte)** 0x412
+ 15107: 00:20:06,304 INFO  [main] - candleLight: signal.100076 -> CAN Throttle Plate Opening Angle (4-byte)* 0x412
+ 15108: 00:20:06,304 INFO  [main] - candleLight: signal.100077 -> CAN Manifold Relative Pressure (4-byte)* 0x601
+ 15109: 00:20:06,304 INFO  [main] - candleLight: signal.100078 -> CAN Throttle Motor Voltage 0x412
+ 15110: 00:20:06,304 INFO  [main] - candleLight: signal.100079 -> CAN Manifold Absolute Pressure (2-byte)** 0x601
+ 15111: 00:20:06,304 INFO  [main] - candleLight: signal.100080 -> CAN Throttle Plate Opening Angle (2-byte)** 0x412
+ 15112: 00:20:06,304 INFO  [main] - candleLight: signal.100081 -> CAN Manifold Relative Pressure 0x601
+ 15113: 00:20:06,304 INFO  [main] - candleLight: signal.100082 -> CAN Mass Airflow Sensor Voltage 0x410
+ 15114: 00:20:06,304 INFO  [main] - candleLight: signal.100083 -> CAN Fuel Injector #1 Pulse Width 0x412
+ 15115: 00:20:06,304 INFO  [main] - candleLight: signal.100084 -> CAN Engine Load (4-Byte)* 0x412
+ 15116: 00:20:06,304 INFO  [main] - candleLight: signal.100085 -> CAN Manifold Relative Pressure (Corrected) 0x601
+ 15117: 00:20:06,304 INFO  [main] - candleLight: signal.100088 -> CAN P Range 0x620
+ 15118: 00:20:06,304 INFO  [main] - candleLight: signal.100089 -> CAN R Range Signal 0x420
+ 15119: 00:20:06,304 INFO  [main] - candleLight: signal.100092 -> CAN Neutral Position Switch 0x412
+ 15120: 00:20:06,304 INFO  [main] - candleLight: signal.100095 -> CAN Battery Voltage 0x410
+ 15121: 00:20:06,304 INFO  [main] - candleLight: signal.100096 -> CAN Engine Speed 0x411
+ 15122: 00:20:06,304 INFO  [main] - candleLight: signal.100097 -> CAN Final Fueling Base (4-byte)* 0x410
+ 15123: 00:20:06,304 INFO  [main] - candleLight: signal.100098 -> CAN Final Fueling Base (2-byte)* 0x410
+ 15124: 00:20:06,304 INFO  [main] - candleLight: signal.100099 -> CAN Ignition Total Timing 0x410
+ 15125: 00:20:06,304 INFO  [main] - candleLight: signal.100100 -> CAN Manifold Relative Pressure (Corrected) 0x410
+ 15126: 00:20:06,304 INFO  [main] - candleLight: signal.100101 -> CAN Closed Loop Fueling Target (2-byte)* 0x411
+ 15127: 00:20:06,319 INFO  [main] - candleLight: signal.100102 -> CAN Manifold Relative Sea Level Pressure (4-byte)* 0x410
+ 15128: 00:20:06,319 INFO  [main] - candleLight: signal.100103 -> CAN Mass Airflow Sensor Voltage 0x411
+ 15129: 00:20:06,319 INFO  [main] - candleLight: signal.100104 -> CAN Manifold Relative Pressure (4-byte)* 0x410
+ 15130: 00:20:06,319 INFO  [main] - candleLight: signal.100105 -> CAN Manifold Relative Pressure 0x410
+ 15131: 00:20:06,319 INFO  [main] - candleLight: signal.100106 -> CAN Boost Error* 0x410
+ 15132: 00:20:06,319 INFO  [main] - candleLight: signal.100107 -> CAN Ignition Base Timing* 0x601
+ 15133: 00:20:06,319 INFO  [main] - candleLight: signal.100108 -> CAN Volumetric Efficiency 2.5L (Calculated) 0x601
+ 15134: 00:20:06,319 INFO  [main] - candleLight: signal.100109 -> CAN Engine Load (Relative) 0x411
+ 15135: 00:20:06,319 INFO  [main] - candleLight: signal.100110 -> CAN Mass Airflow 0x411
+ 15136: 00:20:06,319 INFO  [main] - candleLight: signal.100111 -> CAN Fuel Injector #1 Latency (4-byte)* 0x410
+ 15137: 00:20:06,319 INFO  [main] - candleLight: signal.100112 -> CAN Fuel Injector #1 Pulse Width 0x600
+ 15138: 00:20:06,319 INFO  [main] - candleLight: signal.100113 -> CAN Injector Duty Cycle 0x600
+ 15139: 00:20:06,319 INFO  [main] - candleLight: signal.100114 -> CAN Closed Loop Fueling Target (4-byte)* 0x411
+ 15140: 00:20:06,319 INFO  [main] - candleLight: signal.100115 -> CAN Manifold Absolute Pressure (4-byte)* 0x411
+ 15141: 00:20:06,319 INFO  [main] - candleLight: signal.100116 -> CAN Manifold Absolute Pressure (2-byte)** 0x411
+ 15142: 00:20:06,319 INFO  [main] - candleLight: signal.100117 -> CAN Throttle Motor Voltage 0x410
+ 15143: 00:20:06,319 INFO  [main] - candleLight: signal.100118 -> CAN Engine Load (Calculated) 0x411
+ 15144: 00:20:06,319 INFO  [main] - candleLight: signal.100119 -> CAN Volumetric Efficiency 2.0L (Calculated) 0x411
+ 15145: 00:20:06,319 INFO  [main] - candleLight: signal.100122 -> CAN Engine Speed 0x002
+ 15146: 00:20:06,319 INFO  [main] - candleLight: signal.100123 -> CAN Engine Speed Delta* 0x411
+ 15147: 00:20:06,319 INFO  [main] - candleLight: signal.100126 -> CAN Intake OCV Current Left 0x411
+ 15148: 00:20:06,319 INFO  [main] - candleLight: signal.100129 -> CAN Final Fueling Base (4-byte)* 0x601
+ 15149: 00:20:06,319 INFO  [main] - candleLight: signal.100130 -> CAN Target Boost Relative (4-byte)* 0x410
+ 15150: 00:20:06,319 INFO  [main] - candleLight: signal.100131 -> CAN Target Boost (4-byte)* 0x410
+ 15151: 00:20:06,319 INFO  [main] - candleLight: signal.100132 -> CAN Target Boost (2-byte)** 0x410
+ 15152: 00:20:06,319 INFO  [main] - candleLight: signal.100133 -> CAN Manifold Relative Pressure (4-byte)* 0x411
+ 15153: 00:20:06,319 INFO  [main] - candleLight: signal.100134 -> CAN Primary Wastegate Duty Maximum* (4-byte)* 0x412
+ 15154: 00:20:06,319 INFO  [main] - candleLight: signal.100135 -> CAN Manifold Absolute Pressure (4-byte)* 0x410
+ 15155: 00:20:06,319 INFO  [main] - candleLight: signal.100136 -> CAN Manifold Absolute Pressure (2-byte)** 0x410
+ 15156: 00:20:06,319 INFO  [main] - candleLight: signal.100137 -> CAN Volumetric Efficiency 2.0L (Calculated) 0x410
+ 15157: 00:20:06,319 INFO  [main] - Plugin loaded: candleLight CAN Capture v0.1
+ 15158: 00:20:06,319 INFO  [main] - Plugin loaded: ECOTRONS Accurate Lambda Meter v0.01
+ 15159: 00:20:06,319 INFO  [main] - Plugin loaded: 14Point7 NAW_7S UEGO v0.03
+ 15160: 00:20:06,319 INFO  [main] - Plugin loaded: Innovate Wideband AFR v0.02
+ 15161: 00:20:06,366 WARN  [main] - Innovate LogWorks MTS control does not appear to be installed on this computer
+ 15162: 00:20:06,366 INFO  [main] - Plugin loaded: MRF Stealth Gauge v0.02
+ 15163: 00:20:06,366 ERROR [main] - Error loading external datasource: com.romraider.logger.external.phidget.interfacekit.plugin.IntfKitDataSource, specified in: C:\Users\<user>\Desktop\car\tools\RomRaider-ECU-TCU-CAN-v2\.\plugins\phidget_ik.plugin
+ 15164: java.lang.ExceptionInInitializerError: no phidget21 in java.library.path
+ 15165: Could not locate the Phidget C library.
+ 15166: The Windows Phidget21 MSI must be installed.
+ 15167: 	at com.phidgets.Manager.<clinit>(Manager.java:45)
+ 15168: 	at com.romraider.logger.external.phidget.interfacekit.io.IntfKitManager.findIntfkits(Unknown Source)
+ 15169: 	at com.romraider.logger.external.phidget.interfacekit.plugin.IntfKitDataSource.<init>(Unknown Source)
+ 15170: 	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+ 15171: 	at sun.reflect.NativeConstructorAccessorImpl.newInstance(Unknown Source)
+ 15172: 	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(Unknown Source)
+ 15173: 	at java.lang.reflect.Constructor.newInstance(Unknown Source)
+ 15174: 	at java.lang.Class.newInstance(Unknown Source)
+ 15175: 	at com.romraider.logger.external.core.ExternalDataSourceLoaderImpl.dataSource(Unknown Source)
+ 15176: 	at com.romraider.logger.external.core.ExternalDataSourceLoaderImpl.loadExternalDataSources(Unknown Source)
+ 15177: 	at com.romraider.logger.ecu.EcuLogger.loadLoggerPlugins(EcuLogger.java:675)
+ 15178: 	at com.romraider.logger.ecu.EcuLogger.construct(EcuLogger.java:366)
+ 15179: 	at com.romraider.logger.ecu.EcuLogger.<init>(EcuLogger.java:320)
+ 15180: 	at com.romraider.logger.ecu.EcuLogger.getEcuLogger(EcuLogger.java:312)
+ 15181: 	at com.romraider.logger.ecu.EcuLogger.startLogger(EcuLogger.java:3102)
+ 15182: 	at com.romraider.ECUExec.openLogger(Unknown Source)
+ 15183: 	at com.romraider.ECUExec.main(Unknown Source)
+ 15184: 00:20:06,382 INFO  [main] - Plugin loaded: PLX SM-AFR v0.05
+ 15185: 00:20:06,382 INFO  [main] - Plugin loaded: Tech Edge (Format 2.0) v0.03
+ 15186: 00:20:06,382 INFO  [main] - Plugin loaded: TXS Tuner Logger v2013.04.04
+ 15187: 00:20:06,382 INFO  [main] - Plugin loaded: TXS UTEC Logger v2013.04.04
+ 15188: 00:20:06,382 INFO  [main] - Plugin loaded: Zeitronix ZT-2 v0.03
+ 15189: 00:20:06,553 INFO  [main] - loaded protocol SSM: 245 parameters, 172 switches from def version 370. 
+ 15190: 00:20:06,772 INFO  [main] - USB: CAN adapter: plugged in, ready
+ 15191: 00:20:06,772 INFO  [main] - USB: Tactrix: plugged in, ready
+ 15192: 00:20:06,869 INFO  [Query Manager] - J2534 Library names loaded from file: ./customize/j2534Libraries.properties
+ 15193: 00:20:06,885 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 15445: 00:22:46,700 INFO  [Query Manager] - ECU ID = 6C12506007
+ 15446: 00:22:46,701 INFO  [AWT-EventQueue-0] - CAL ID: null, Car: null
+ 15450: 00:22:46,728 INFO  [Query Manager] - TX Manager Started.
+ 15451: 00:22:46,729 INFO  [AsyncDataUpdater] - Starting AsyncDataUpdateHandler
+ 15452: 00:22:46,833 INFO  [AWT-EventQueue-0] - Loading logger config for new ECU ID: 6C12506007, loaded protocol SSM: 121 parameters, 47 switches from def version 370. 
+ 15453: 00:22:46,836 INFO  [AWT-EventQueue-0] - Loading profile: C:\Users\<user>\Documents\tcu.xml
+ 15454: 00:22:47,043 INFO  [AsyncDataUpdater] - SSM->CAN bridge: receiving ECU/TCU values (6 in the first update)
+ 15455: 00:22:50,699 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 361 ms) - asking again, try 2 of 3  [requests 37, missed answers: ECU 1, TCU 0, reconnects 0]
+ 15456: 00:22:57,146 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 361 ms) - asking again, try 2 of 3  [requests 102, missed answers: ECU 2, TCU 0, reconnects 0]
+ 15457: 00:22:57,982 INFO  [Query Manager] - SSM link: ECU missed an answer (readMsg error: timeout expired waiting for 13 more bytes, waited 722 ms) - asking again, try 3 of 3  [requests 102, missed answers: ECU 3, TCU 0, reconnects 0]
+ 15458: 00:23:00,086 WARN  [Query Manager] - SSM link: ECU did not answer 3 times in a row - reconnecting (readMsg error: timeout expired waiting for 13 more bytes)
+ 15459: 00:23:00,086 ERROR [Query Manager] - Error occurred
+ 15460: com.romraider.io.j2534.api.J2534Exception: readMsg error: timeout expired waiting for 13 more bytes
+ 15461: 	at com.romraider.io.j2534.api.J2534Impl.readMsg(Unknown Source)
+ 15462: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141$1.read(J2534ConnectionISO9141.java:128)
+ 15463: 	at com.romraider.logger.ecu.comms.manager.SsmLink.exchange(SsmLink.java:165)
+ 15464: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.sendWithRetry(J2534ConnectionISO9141.java:120)
+ 15465: 	at com.romraider.io.j2534.api.J2534ConnectionISO9141.send(J2534ConnectionISO9141.java:78)
+ 15466: 	at com.romraider.logger.ecu.comms.io.connection.SSMLoggerConnection.sendAddressReads(Unknown Source)
+ 15467: 	at com.romraider.logger.ecu.comms.manager.TransmissionManagerImpl.sendQueries(TransmissionManagerImpl.java:60)
+ 15468: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.sendEcuQueries(QueryManagerImpl.java:436)
+ 15469: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.runLogger(QueryManagerImpl.java:342)
+ 15470: 	at com.romraider.logger.ecu.comms.manager.QueryManagerImpl.run(QueryManagerImpl.java:188)
+ 15471: 	at java.lang.Thread.run(Unknown Source)
+ 15472: 00:23:00,775 WARN  [USB watch] - USB: CAN adapter was UNPLUGGED
+ 15474: 00:23:00,837 INFO  [Query Manager] - TX Manager Stopped.
+ 15475: 00:23:00,837 INFO  [Query Manager] - Trying previous J2534/ISO9141 connection: C:\Windows\SysWOW64\op20pt32.dll
+ 15478: 00:23:01,006 INFO  [Query Manager] - TCU ID = 98FE603000
+ 15479: 00:23:01,776 WARN  [USB watch] - USB: Tactrix was UNPLUGGED
+ 15480: 00:23:01,778 WARN  [AWT-EventQueue-0] - WARNING shown: TACTRIX UNPLUGGED - The Tactrix USB cable was unplugged from the laptop.  No engine/transmission values until it is plugged back in (it then reconnects by itself). The CAN recording is not affected.
+ 15482: 00:23:03,523 WARN  [Query Manager] - J2534/ISO9141 Error stopping msg filter: PassThruStopMsgFilter error [9:ERR_TIMEOUT], ERR_TIMEOUT
+ 15483: 00:23:04,024 WARN  [Query Manager] - J2534/ISO9141 Error disconnecting channel: PassThruDisconnect error [9:ERR_TIMEOUT], ERR_TIMEOUT
+ 15484: 00:23:04,525 WARN  [Query Manager] - J2534/ISO9141 Error closing device: PassThruClose error [9:ERR_TIMEOUT], ERR_TIMEOUT

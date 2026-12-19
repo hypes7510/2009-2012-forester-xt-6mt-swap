@@ -1,0 +1,27 @@
+﻿candump-20261210-003543_canlog 0x512 byte 0 mask FF starts F0 at 00:35:58.680
+   00:36:00.677  (+   2.09 s from start)  F0 -> C0 after     2.00 s   payload C060000080654540
+candump-20261210-003543_canlog 0x512 byte 1 mask FF starts F0 at 00:35:58.680
+   00:36:00.677  (+   2.09 s from start)  F0 -> 60 after     2.00 s   payload C060000080654540
+candump-20261210-003543_canlog 0x514 byte 1 mask FF starts 00 at 00:35:58.590
+   00:36:01.546  (+   2.96 s from start)  00 -> 20 after     2.96 s   payload 002061060AAC0180
+   00:44:52.053  (+ 533.46 s from start)  20 -> 00 after   530.51 s   payload 00006106CAAB0780
+candump-20261210-003543_canlog 0x514 byte 7 mask FF starts 80 at 00:35:58.590
+candump-20261210-003543_canlog 0x410 byte 0 mask FF starts 12 at 00:35:58.666
+   00:38:04.155  (+ 125.56 s from start)  12 -> 11 after   125.49 s   payload 11002712000000C0
+candump-20261210-003543_canlog 0x410 byte 2 mask FF starts 28 at 00:35:58.666
+   00:37:29.988  (+  91.40 s from start)  28 -> 27 after    91.32 s   payload 12002712000000E0
+candump-20261210-003543_canlog 0x412 byte 6 mask FF starts 10 at 00:35:58.666
+candump-20261210-003543_canlog 0x412 byte 5 mask FF starts 15 at 00:35:58.666
+   00:35:58.996  (+   0.41 s from start)  15 -> 16 after     0.33 s   payload 006C016C01161008
+   00:40:09.676  (+ 251.09 s from start)  16 -> 15 after   250.68 s   payload 0059015901151008
+   00:40:11.205  (+ 252.61 s from start)  15 -> 16 after     1.53 s   payload 0058015801161008
+   00:40:11.215  (+ 252.62 s from start)  16 -> 15 after     0.01 s   payload 0058015801151008
+   00:40:11.385  (+ 252.79 s from start)  15 -> 16 after     0.17 s   payload 0058015801161008
+   00:40:11.405  (+ 252.81 s from start)  16 -> 15 after     0.02 s   payload 0058015801151008
+   00:40:11.535  (+ 252.94 s from start)  15 -> 16 after     0.13 s   payload 0058015801161008
+   00:40:11.545  (+ 252.95 s from start)  16 -> 15 after     0.01 s   payload 0058015801151008
+   00:40:11.555  (+ 252.96 s from start)  15 -> 16 after     0.01 s   payload 0058015801161008
+   00:40:11.565  (+ 252.97 s from start)  16 -> 15 after     0.01 s   payload 0058015801151008
+   ... more
+candump-20261210-003543_canlog 0x410 byte 7 mask FF starts E0 at 00:35:58.666
+   00:38:01.656  (+ 123.07 s from start)  E0 -> C0 after   122.99 s   payload 12002712000000C0

@@ -1,0 +1,49 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Engine_Speed : 40|16@1+ (1,1) [0|0] "rpm" Vector__XXX
+ SG_ Mass_Airflow_Sensor_Voltage : 40|16@1+ (0.000572,0.86) [0|0] "V" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Battery_Voltage : 40|16@1+ (0.008579,-27.5) [0|0] "V" Vector__XXX
+ SG_ Ignition_Total_Timing : 55|16@0+ (0.066,-305) [0|0] "degrees" Vector__XXX
+ SG_ Volumetric_Efficiency_2__culated : 40|16@1+ (0.37,-1713) [0|0] "%" Vector__XXX
+ SG_ Fuel_Injector_1_Latency_4_byte : 40|16@1+ (-0.000795,4.625) [0|0] "ms" Vector__XXX
+ SG_ Throttle_Opening_Angle : 32|16@1+ (0.001617,-0.057) [0|0] "%" Vector__XXX
+ SG_ Final_Fueling_Base_2_byte : 48|8@1+ (1,-18) [0|0] "lambda" Vector__XXX
+ SG_ Line_Pressure_Duty_Ratio : 48|8@1+ (13.5,-216) [0|0] "%" Vector__XXX
+ SG_ Final_Fueling_Base_4_byte : 48|8@1+ (1,-18) [0|0] "lambda" Vector__XXX
+ SG_ Volumetric_Efficiency_2__culated_2 : 40|16@1+ (0.29,-1342) [0|0] "%" Vector__XXX
+ SG_ Engine_Load_1_byte : 8|16@1+ (0.00054,0.21) [0|0] "g/rev" Vector__XXX
+ SG_ Throttle_Plate_Opening_A__4_byte : 40|8@1+ (0.4,0) [0|0] "%" Vector__XXX
+ SG_ Throttle_Motor_Voltage : 40|16@1+ (0.008558,-27.5) [0|0] "V" Vector__XXX
+ SG_ Throttle_Plate_Opening_A__2_byte : 40|8@1+ (0.4,0) [0|0] "%" Vector__XXX
+ SG_ Fuel_Injector_1_Pulse_Width : 40|16@1+ (0.006864,-32) [0|0] "ms" Vector__XXX
+ SG_ Engine_Load_4_Byte : 8|16@1+ (0.000546,0.206) [0|0] "g/rev" Vector__XXX
+
+BO_ 1056 ID_420: 8 Vector__XXX
+ SG_ Transfer_Duty_Ratio : 24|8@1+ (-2,134) [0|0] "%" Vector__XXX
+ SG_ A_F_Learning_1_A_Stored : 48|8@1+ (-0.69,163) [0|0] "%" Vector__XXX
+ SG_ Selector_Range : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Coolant_Temperature : 24|8@1+ (1.8,-39.5) [0|0] "F" Vector__XXX
+
+BO_ 1537 ID_601: 8 Vector__XXX
+ SG_ Manifold_Relative_Sea_Le__2_byte : 24|8@1+ (0.058,-12.75) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Absolute_Pressu__4_byte : 24|8@1+ (0.058,1.97) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le__4_byte : 24|8@1+ (0.058,-12.75) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Absolute_Pressure : 24|8@1+ (0.058,1.97) [0|0] "psi" Vector__XXX
+ SG_ Boost_Error : 24|8@1+ (-0.057,1.08) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Pressu__4_byte : 24|8@1+ (0.057,-12.75) [0|0] "psi relative" Vector__XXX
+ SG_ Manifold_Absolute_Pressu__2_byte : 24|8@1+ (0.058,1.97) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Relative_Pressure : 24|8@1+ (0.058,-12.75) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Pressu_rrected : 24|8@1+ (0.058,-12.75) [0|0] "psi" Vector__XXX
+
+VAL_ 1056 Selector_Range 0 "P" 1 "D" ;

@@ -1,0 +1,7 @@
+# Candidate CAN signals from candump-20261210-012603_01_key_on_P.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Load and Reverse Brake (L and RB) Duty 0x411,0x411,0,2,little,-0.78,51022,%,status=candidate,note=numeric score 1.000 lag 200 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+Line Pressure Duty Ratio 0x411,0x411,0,2,little,0.38,-24782,%,status=candidate,note=numeric score 0.998 lag 200 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+ATF Temperature Lamp 0x411,0x411,0.7,1b,big,-1,1,,status=candidate,note=switch score 1.000 lag 0 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed
+Diagnosis Lamp 0x411,0x411,0.7,1b,big,-1,1,,status=candidate,note=switch score 1.000 lag 0 ms from candump-20261210-012603_01_key_on_P.log - NOT for transmitting until confirmed

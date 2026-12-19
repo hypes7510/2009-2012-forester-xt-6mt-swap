@@ -1,0 +1,39 @@
+SESSION C - the logs still missing (Linux laptop)            prepared 2026-12-17
+=========================================================================
+From the Drive files NEXT-CAPTURES-20261212.md and FINDINGS-20261213. TCM IN, stock
+car, LISTEN-ONLY. Nothing is sent to the car. Do things only where legal and safe.
+
+SETUP (same as 12-13)
+  - Plug in the Tactrix + candleLight. KEY ON FIRST, then the desktop icon
+    "3 ECU+TCU+CAN combined" (the TCU only answers if the key is on before it starts).
+  - Optional: a GPS app on the phone recording the whole drive.
+  - Tell Claude "key on" / "starting" - it watches the logs over the hotspot.
+  - Seat the OBD plug firmly (last time it came loose at 05:02).
+
+DRIVE C1 (about 25-30 min), say each one out loud as you do it:
+  1. HIGHWAY: steady 60-70 mph for 5-10 min (lock-up in 4th).
+  2. CRUISE (on the highway, quiet traffic):
+     a. SET, hold 10 s.
+     b. tap +  five times (pause between taps), then HOLD + for a few seconds.
+     c. tap -  five times (pause between taps), then HOLD - for a few seconds.
+     d. Cancel with the CANCEL stalk (not the brake).
+     e. RESUME, hold 10 s.
+     f. Press the gas to go past the set speed, then let go (override).
+     g. Cancel with the BRAKE.
+  3. KICK-DOWNS: one each from about 30, 50 and 70 mph.
+  4. LONG COAST: foot fully off in 4th, 20-30 s.
+  Then home, key off, let it log 1-2 min, it auto-stops.
+
+DOOR-ONLY WAKE (C2, about 20 min later, CAN only)
+  Answers the open question: does the bus (and the TCM) wake on the DOOR alone?
+  1. Car locked and asleep at least 15 min.  2. Desktop icon "1 CAN only", start.
+  3. Unlock + open the driver door. NO key. Wait 60 s.  4. Close it, lock, walk away.
+  5. Let it log until the bus goes quiet.
+  (Owner does not remember what happened on 12-13 at 05:44:47, so this test is the answer.)
+
+OPTIONAL C3: codes from every module (scan tool, key on, engine off, DON'T clear).
+
+NOTES
+  - Gear Position will NOT appear in RomRaider: this ECU doesn't offer that
+    parameter (RomRaider drops it). Not needed - the gear is in CAN frame 0x420.
+  - Rear O2 stays parked (owner, 12-12).

@@ -1,0 +1,186 @@
+TCM GATEWAY / STAND-IN BOX - PLAN (draft 2026-12-11, owner liked it; nothing built or bought)
+=====================================================================================
+
+IDEA
+  One box that sits between the real TCM and the car's CAN bus now, and becomes the
+  6MT stand-in at the swap with a firmware change or a setting. It lets the stand-in be
+  proven while driving normally, which can't be done any other way: tonight's test showed
+  the automatic must not run without its TCM (noise, U0101, ABS/VDC off, cruise off).
+  NOT a full transmission controller: the real TCM keeps running the automatic.
+
+WHAT THE TCM TELLS THE CAR (must keep flowing while the automatic is fitted)
+  - "cut torque during a shift" request to the ECM (most important for shift quality/wear)
+  - gear and lever position (ECM, ABS/VDC, cluster letter)
+  - cruise status (cruise is cancelled without it)
+  - ATF temperature, AT OIL TEMP / warning lamps
+  - start-up flag (copy of the ECM's 123 s flag) and the frame counter
+  Details: TCU-BYTE-MAP.txt.
+
+WIRING
+  The TCM's two CAN wires are split at its plug (ideally with a plug-in adapter harness,
+  so no factory wire is cut):
+    car side  <-> box CAN port A
+    TCM side  <-> box CAN port B
+  BYPASS RELAY (owner approved the idea): a relay whose contacts are CLOSED WHEN
+  UNPOWERED join the TCM straight back to the car bus = stock. The box powers the relay
+  only while it is healthy. A watchdog drops the relay if the firmware stops. Also a
+  hand switch to force bypass. Worst case of any box fault = car is stock again.
+  Open point: the relay should only switch while the bus is quiet (key-on, before the
+  first frames). If the box is not ready in time, it stays in bypass for that key cycle.
+
+MODES
+  1 PASS-THROUGH (default while the automatic is fitted): forwards everything both ways
+    unchanged (well under 1 ms added). Car behaves as stock, torque cut included.
+  2 MIRROR: takes the TCM's live values (gear, torque cut, cruise, temperature) but builds
+    0x420/0x421/0x422 itself: own counter, timing, start-up, shut-down, flag copy - exactly
+    as the stand-in will. Proves the stand-in's message building over weeks of driving
+    while the car still gets true information.
+  3 STAND-IN (after the swap): makes up everything itself, with a fixed "no torque cut" and
+    gear/lever values that suit a manual. With the automatic fitted: key-on checks only.
+
+HARDWARE (to be chosen; nothing bought without the owner's OK)
+  - microcontroller with TWO CAN ports (Pico + 2 CAN controller chips, or a chip with
+    two built-in CAN ports)
+  - 2 CAN transceivers, car-safe 12 V supply (load dump / reverse battery protection),
+    fuse, the bypass relay + watchdog, enclosure, adapter harness for the TCM plug
+
+INFORMATION STILL NEEDED
+  - which pins on the TCM plugs are CAN-H, CAN-L, power, ground (photos + service manual)
+  - does the TCM hold one of the bus's two 120 ohm end resistors? (key OFF, multimeter
+    across CAN-H/CAN-L with and without the TCM plugged in). This decides the termination
+    on the box's TCM-side port.
+  - drive data already planned (cold start, hill, cruise cancelled with the brake, long
+    drive): fills in the last unknown bytes.
+  - which gear/lever values the stand-in should send with a manual (decide with both
+    sessions).
+
+TEST ORDER (each step agreed with the owner first)
+  a. Bench: box alone, plus the replay checker on every recording.
+  b. Car, parked, key on, PASS-THROUGH: no codes, normal dash. Then engine on, parked.
+  c. Normal driving in PASS-THROUGH for a while, recording as usual.
+  d. MIRROR: parked first, then driving. Compare against the recordings.
+  e. STAND-IN mode: key-on only while the automatic is fitted.
+  f. After the swap: first start parked 15+ min, then drive.
+
+WIRING (draft 1, 2026-12-11) - drawing: GATEWAY-WIRING.svg in this folder
+  Owner has a Pico 2. CAN = 2x Adafruit PiCowbell CAN (MCP2515 + TJA1051T/3).
+  Pico pins: shared SPI SCK GP18, MOSI GP19, MISO GP16. Board A (car side) CS GP20,
+  INT GP21 (as supplied). Board B (TCM side) CS GP17, INT GP22 (cut its two jumpers, add
+  two wires). Relay drive GP15. 5 V into VSYS through D3.
+  X1 4-pin connector in the cut CAN wires: 1 car CAN-H, 2 car CAN-L, 3 TCM CAN-H,
+  4 TCM CAN-L. Jumper plug 1-3 and 2-4 = stock.
+  K1 (TQ2-5V, DPDT): COM = TCM CAN-H / CAN-L. NC = car CAN-H / CAN-L (bypass, no power).
+  NO = board B. Board A stays on the car bus all the time and only listens while K1 is off.
+  Coil: +5 V (regulator output) -> S1 "force stock" switch -> coil -> Q1 -> ground.
+  D2 1N4148 across the coil, band to the + side.
+  Q1 = 2N3904 NPN (NOT the 2N7000 first listed: a 2N7000 is only guaranteed to switch
+  fully at 4.5 V on its gate, and the Pico gives 3.3 V). R1 680 ohm GP15 -> base.
+  R2 2.2 k base -> ground: low on purpose, so a small leak from a Pico 2 pin cannot
+  hold the relay in.
+  Power: +12 V ignition (TCM's feed) -> F1 1 A -> D1 TVS 1.5KE27A to ground (band to +12)
+  -> U1 Pololu D36V28F5 -> 5 V. D3 1N5817 between U1's 5 V and VSYS, so USB can be plugged
+  in while fitted; on USB alone the relay stays off.
+  PARTS CHANGED vs the first list: 2N3904 instead of 2N7000; add 680 ohm, 2.2 k, 1N5817.
+  No separate 120 ohm resistors (the CAN boards have them, removable).
+  STILL TO DECIDE: board A's TERM jumper (multimeter check); if the TCM turns out to hold
+  a bus end resistor, a second relay pole/relay to switch board A's resistor in only
+  while K1 is on. Relay pin numbers to be taken from the datasheet and checked by meter.
+  Picture versions (2026-12-11): GATEWAY-PARTS-PICTURES.svg (what each part looks like)
+  and GATEWAY-WIRING-PICTURES.svg (same connections, drawn with the parts).
+
+FAILSAFE AFTER THE SWAP - DECIDED BY THE OWNER 2026-12-11: ONE BOX, BACKUP PICO INSIDE
+  Problem: with the manual fitted there is no TCM behind the relay. Bypass then joins the
+  car to nothing: U0101, ABS/VDC lights, cruise off - the thing the box exists to prevent.
+  Design: a BACKUP PICO inside the same box takes the place the real TCM has today.
+  Built now, so the swap needs a flash and no rewiring.
+    - backup Pico 2 + CAN board C (plugs straight on: CS GP20, INT GP21 as supplied)
+    - own fuse F2, own TVS, own regulator U2, own 1N5817 into VSYS; fed from the same
+      +12 V key-on wire, joined before F1
+    - board C's CAN-H / CAN-L are joined to the K1 COM contacts = the TCM's two CAN wires
+      (same points as X1 pins 3 and 4)
+    - AUTOMATIC FITTED: backup firmware only listens (sends nothing, no acknowledge).
+      Leave fuse F2 out until its program is proven on the bench.
+    - AFTER THE SWAP: flash both Picos; X1 pins 3 and 4 stay empty. The backup runs the
+      simplest possible firmware: always sends the stand-in messages, nothing else.
+    - main Pico healthy: relay on, main sends its own messages to the car (board A), keeps
+      forwarding the car's messages to the backup (board B; it needs the ECM's flag), and
+      watches that the backup is alive
+    - first layer: main Pico's watchdog restarts it after a freeze
+    - main Pico fails: the relay drops (same hardware as now), the backup is joined
+      straight to the car and is already sending
+    - after a drop the main Pico does not pull the relay back in until the next key-on
+    - lights: LED 1 + 1 k across the relay coil (lit = relay on = main in charge);
+      LED 2 + 470 ohm on the backup's GP15 (lit = backup alive)
+    - S1 is now "FORCE BYPASS": stock while the automatic is in, backup after the swap
+  Board C's TERM jumper: cut, so no third end resistor sits on the car's bus while the
+  automatic is fitted. After the swap the multimeter check decides: if the TCM held an end
+  resistor, 120 ohm goes back across board C.
+  Not covered: both Picos dead at once, a broken CAN wire, a mistake common to both
+  firmwares. Then the car behaves as with the TCM unplugged.
+  Drawings: GATEWAY-WIRING-PICTURES.svg draft 2 shows the backup (panel D).
+  GATEWAY-WIRING.svg (line diagram) draft 2 shows it too (dashed section at the bottom).
+  Line-diagram names: F2, D4 (TVS), U2, D5 (1N5817), R3 1 k + LED1, R4 470 + LED2.
+  Not known yet: how long the car accepts missing TCM messages before U0101 and before the
+  ABS/VDC and cruise lights; whether the few ms of relay travel and the counter jump at a
+  switch-over set anything. Both can be measured with the automatic still fitted (switch
+  between box and real TCM), each test agreed with the owner first.
+  Extra parts: 1 Pico 2, 1 CAN board (third), 1 regulator, 1 fuse holder, 1 TVS,
+  1 1N5817, 2 green LEDs, 1 resistor 470 ohm, 1 resistor 1 k.
+
+FACTS FROM THE ORIGINAL SESSION'S CAPTURES (received 2026-12-11; not an approval)
+  - U0101 needs the ENGINE RUNNING. Test 2b: key on, engine off, TCM unplugged ~7 min,
+    no ECU codes. Engine runs without TCM (89 s, 74 s): U0101 both times. How fast it
+    sets is not known (codes were read only after key-off). So a key-on-only test can't
+    use "no U0101" as its pass check. ABS/VDC lights cleared by themselves on the next
+    normal start with the TCM back in.
+  - Bus load: test 2a, 392,396 frames in ~6 min = ~1,100 frames/s at 500k.
+  - Key-off order: VDC group first, TCM 2-15 ms later, then BIU, then ECM 170-220 ms later.
+  - ECM 123 s flag (0x410 b7 bit5): does NOT re-run after key-off of 14.5 s or 40.3 s;
+    does re-run after 4 min or more. Copying it (not timing it ourselves) is right.
+  - DESIGN ADDITION (their suggestion, adopted into the plan): the watchdog only
+    catches a hung program. In PASS-THROUGH also drop K1 to bypass mid-cycle when
+    forwarding stalls or errors: MCP2515 RX overflow, bus-off or error-passive on A or
+    B, or frames-in vs frames-out mismatch for more than a few ms. With the automatic in,
+    bypass = stock, so dropping out mid-drive is the safe direction.
+  - RULE: pass-through TRANSMITS on the car bus with the engine running. The
+    listen-only rule covered captures; this step needs the owner's own explicit
+    go-ahead when it comes, not just this plan.
+
+REVIEW BY THE DESKTOP SESSION "2010 Forester XT" (relayed 2026-12-11; not an approval)
+  Verdict: design sound. Line diagram checked: D2 and LED1 polarity, Q1 drive with the
+  R2 pull-down, TVS direction, NC -> car / NO -> board B poles all correct.
+  1. CAN-BOARD CHOICE IS OPEN - DO NOT ORDER THE PICOWBELLS YET.
+     Real risk is throughput, not wiring. The MCP2515 has only 2 receive buffers. The
+     TCM sends 0x420/421/422 back-to-back (~0.25 ms per frame), the ECM does the same
+     with 410/411/412. At ~1,100 frames/s each way, each frame must be read, re-queued
+     and sent within ~0.25-0.5 ms on both chips over one shared SPI bus. Expect receive
+     overflow unless the firmware is C (pico-sdk), interrupt-driven, SPI at 10 MHz;
+     MicroPython / CircuitPython will not keep up. Compare before buying:
+       (a) CAN boards with an MCP2518FD or MCP251863 (big receive FIFOs, 20 MHz SPI)
+       (b) can2040 (software CAN controller on the Pico's PIO, used by Klipper) with
+           plain 3.3 V transceivers such as SN65HVD230 - check RP2350 support and that
+           two instances (one per PIO) run together; the backup needs a third.
+     Whatever is chosen, the gate is test step a: bench replay of the busiest capture,
+     both directions at once, ZERO dropped frames over 30+ min.
+     The wiring drawings change if the board changes (pins, power, termination).
+  2. TERMINATION: the desktop reads the FSM as putting the bus end resistors in the ECM
+     and the VDC unit, not the TCM. Confirm by meter: key off, TCM unplugged, OBD pins
+     6-14 still about 60 ohm. If so: CUT board A's TERM; KEEP board B's 120 ohm (the
+     board B <-> TCM piece is its own short bus and needs termination; one resistor is
+     OK because it is short, 2x120 would be ideal). Fits the original session's test 2b:
+     7 min with the TCM unplugged, 0 error frames until key-off.
+  3. KEY-ON READINESS: the TCM's first frame comes ~54-55 ms after the bus wakes, so the
+     box must be ready within ~50 ms of ignition power. Fine in C; if not ready it stays
+     in bypass for that key cycle (already the rule).
+  4. MIRROR WHILE DRIVING: copy the TCM's 0x421 b1 torque request byte for byte with no
+     added delay (a wrong or late torque cut affects shifts). If anything is unsure,
+     MIRROR does only counter and timing and passes the data bytes through.
+  5. MIRROR copies 0x420 b2 bit7 (C1 in R/D, engine running) and b3 (35 -> 32 settling
+     in gear) from the TCM; it must not build them.
+  From the original session's test 2b (TCU-BYTE-MAP.txt, "TEST 2b ANSWER"): with the TCM
+  unplugged, BIU 0x620 b2 bit2 (P only) and ECM 0x412 b5 (17 in P/N, 18 in R/D) still
+  followed the lever - both come from their own wires, so the stand-in need not supply
+  them.
+  Desktop's own one-Pico copy: N:\subie 6speed\gateway_plans_20261211\
+  GATEWAY-WIRING-one-Pico.svg (on the desktop PC). Laptop's original draft 1 rebuilt as
+  GATEWAY-WIRING-DRAFT1-ONE-PICO.svg in this folder.

@@ -1,0 +1,81 @@
+value,footprint,lcsc,note
+47uF 50V,CP_Elec_8x10,C20539328,Ext
+1uF 50V X7R,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C1848,Basic
+10uF 25V X7R,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C6119932,Ext (X7R); Basic X5R alt C15850
+100nF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C49678,Basic
+10uF 25V,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C6119932,Ext (X7R); Basic X5R alt C15850
+18pF C0G,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C113825,Ext
+4.7nF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C1744,Basic
+"SMCJ24A (TVS, unidirectional)",D_SMC_Handsoldering,C224045,Ext (Littelfuse SMCJ24A)
+1N4148W (flyback),D_SOD-123,C81598,Basic
+SS14,D_SMA_Handsoldering,C2480,Basic
+green (main status),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C2297,Basic
+green (backup alive),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C2297,Basic
+green (relay on),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C2297,Basic
+BAT54S (clamp),SOT-23_Handsoldering,C7507573,Ext (Nexperia BAT54S-QR AEC-Q101)
+ESD2CAN24-Q1 (DBZ),SOT-23_Handsoldering,C41956256,Ext (Nexperia PESD2CAN24LT-QR)
+MMBT3904,SOT-23_Handsoldering,C20526,Basic
+AO3400A,SOT-23_Handsoldering,C20917,Basic (v2 pulse drive Q1)
+BAT54S (charge pump),SOT-23_Handsoldering,C7507573,Ext (Nexperia BAT54S-QR AEC-Q101)
+4.7k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17673,Basic
+2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17520,Basic
+8.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17828,Basic
+1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17513,Basic
+470,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17710,Basic
+100k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C149504,Basic
+15k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17475,Basic
+680,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17798,Basic
+10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17414,Basic
+60.4 1%,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C72998,Ext
+22k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17560,Basic
+6.8k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17772,Basic
+40MHz ABM8G CL18,Crystal_SMD_3225-4Pin_3.2x2.5mm_HandSoldering,C1985459,Ext (exact Abracon part)
+MCP2518FDT-E/SL (CAN A),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN A),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+MCP2518FDT-E/SL (CAN B),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN B),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+MCP2518FDT-E/SL (CAN C),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN C),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+MCP2518FDT-E/SL (CAN D),SOIC-14_3.9x8.7mm_P1.27mm,C626758,Ext - JLC stock ~10k (2026-12-12)
+TJA1051T/3 (CAN D),SOIC-8_3.9x4.9mm_P1.27mm,C38695,Ext - JLC stock ~139k (2026-12-12)
+22nF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C51574,Basic (verify stock)
+220k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17556,Basic
+"74LVC1G17 (Schmitt, pulse OK)",SOT-23-5_HandSoldering,C202202,Ext (TI SN74LVC1G17QDBVRQ1 AEC-Q100)
+"74LVC1G17 (Schmitt, backup pulse OK)",SOT-23-5_HandSoldering,C202202,Ext (TI SN74LVC1G17QDBVRQ1 AEC-Q100)
+BAT54S (charge pump C),SOT-23_Handsoldering,C7507573,Ext (Nexperia BAT54S-QR AEC-Q101)
+"TPS3824-33 (supervisor + watchdog)",SOT-23-5_HandSoldering,C85018,Ext (TI TPS3824-33DBVR; confirm JLC stock)
+"TPS3824-33 (backup supervisor + watchdog)",SOT-23-5_HandSoldering,C85018,Ext (TI TPS3824-33DBVR; confirm JLC stock)
+1N4148W (delay isolation),D_SOD-123,C81598,Basic
+"BAT54S (delay isolation, one diode used)",SOT-23_Handsoldering,C7507573,Ext (Nexperia BAT54S-QR AEC-Q101)
+PESD2CAN24LT-Q (Nexperia),SOT-23_Handsoldering,C41956256,Ext (Nexperia PESD2CAN24LT-QR AEC-Q101)
+47uF 50V hybrid,CP_Elec_8x10.5,C454346,Ext (Panasonic EEH-ZC1H470P)
+MCP2518FDT-E/SLVAO (CAN A),SOIC-14_3.9x8.7mm_P1.27mm,C5122743,Ext automotive (JLC stock ~95 on 2026-12-17)
+MCP2518FDT-E/SLVAO (CAN B),SOIC-14_3.9x8.7mm_P1.27mm,C5122743,Ext automotive (JLC stock ~95 on 2026-12-17)
+MCP2518FDT-E/SLVAO (CAN C),SOIC-14_3.9x8.7mm_P1.27mm,C5122743,Ext automotive (JLC stock ~95 on 2026-12-17)
+MCP2518FDT-E/SLVAO (CAN D),SOIC-14_3.9x8.7mm_P1.27mm,C5122743,Ext automotive (JLC stock ~95 on 2026-12-17)
+0R,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17477,Basic (0805 0R jumper, ESD flow-through)
+BSS138BK,SOT-23_Handsoldering,C282529,Ext (Nexperia BSS138BK AEC-Q101; Q9/Q10 WDI isolation, low Coss)
+1N4148W (rev-pol block),D_SOD-123,C81598,Basic (reverse-polarity light)
+red (12V REVERSED),LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C84256,Basic (red 0805 LED)
+SQD50P06-15L,TO-252-2,C3281500,Ext (Vishay SQD50P06-15L_GE3 AEC-Q101 reverse-polarity FET)
+BZT52C15Q (15 V Vgs clamp),D_SOD-123,C507912,Ext (Diodes BZT52C15Q-7-F AEC-Q101)
+47k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C17713,Basic
+TPSMC33CA-VR (bidir TVS),D_SMC_Handsoldering,C1982267,Ext (Littelfuse TPSMC33CA-VR AEC-Q101 input TVS)
+4.7k,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C17936,Basic (R84 reverse light, 1206 for 250 mW)
+1N4148W (LED reverse clamp),D_SOD-123,C81598,Basic
+SQD40P10-40L,TO-252-2,C141570,Ext (Vishay SQD40P10-40L_GE3 AEC-Q101 -100 V reverse-polarity FET)
+SMCJ33CA (bidir TVS),D_SMC_Handsoldering,C224050,Ext (Littelfuse SMCJ33CA bidirectional input TVS)
+1A mini blade,Fuseholder_Blade_Mini_Keystone_3568,C5249699,Keystone 3568 (LCSC 0 stock: JLC pre-order / global sourcing)
+1A mini blade (REMOVABLE: out until backup proven),Fuseholder_Blade_Mini_Keystone_3568,C5249699,Keystone 3568
+"PWR IN (+12V key-on, GND)","PhoenixContact_MSTB_2,5_2-GF-5,08_1x02_P5.08mm_Horizontal_ThreadedFlange",C480526,Phoenix 1776508
+"X1 CABLE (car H/L, TCM H/L, GND)","PhoenixContact_MSTB_2,5_5-GF-5,08_1x05_P5.08mm_Horizontal_ThreadedFlange",C480558,Phoenix 1776537
+"CAN D expansion (H, L, GND)","PhoenixContact_MSTB_2,5_3-GF-5,08_1x03_P5.08mm_Horizontal_ThreadedFlange",C480529,Phoenix 1776511
+"SPARE 12V INPUTS (IN1, IN2, GND)","PhoenixContact_MSTB_2,5_3-GF-5,08_1x03_P5.08mm_Horizontal_ThreadedFlange",C480529,Phoenix 1776511
+"FORCE BYPASS 2-pole (1-2 coil, 3-4 TX-OK; closed = normal)",PinHeader_1x04_P2.54mm_Vertical,C3335156,Samtec TSW-104-07-G-S gold
+"SPARE GPIO (main GP5, GP6)",PinHeader_1x04_P2.54mm_Vertical,C3335156,Samtec TSW-104-07-G-S gold
+IM03TS,Relay_IM_THT_Std_D0.85,C5366572,TE 1-1462037-8
+TERM A (default OFF),SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,C3313585,CTS 206-2ST
+TERM B (default ON),SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,C3313585,CTS 206-2ST
+TERM C (default OFF),SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,C3313585,CTS 206-2ST
+TERM D (default user),SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,C3313585,CTS 206-2ST
+6MT FITTED (OFF = AT fitted),SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,C3313585,CTS 206-2ST

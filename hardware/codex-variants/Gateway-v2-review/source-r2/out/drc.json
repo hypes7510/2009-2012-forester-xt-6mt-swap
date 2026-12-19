@@ -1,0 +1,2931 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-16T21:47:00",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "gateway_carrier.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "ccf343a9-7093-4174-b4a1-3be8faeff169"
+                },
+                {
+                    "description": "Reference field of H1",
+                    "pos": {
+                        "x": 4.0,
+                        "y": -0.15
+                    },
+                    "uuid": "0bdcfb74-894d-47ff-a9a3-8f9b75b27b26"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "ccf343a9-7093-4174-b4a1-3be8faeff169"
+                },
+                {
+                    "description": "Reference field of H2",
+                    "pos": {
+                        "x": 176.0,
+                        "y": -0.15
+                    },
+                    "uuid": "9cad9da6-7eee-4b7c-b2a6-489a9ad77141"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (VOUT)",
+                    "pos": {
+                        "x": 29.84,
+                        "y": 76.8
+                    },
+                    "uuid": "30c2eab9-ddba-4ca3-90f2-95b5b7ea08cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (GND)",
+                    "pos": {
+                        "x": 32.38,
+                        "y": 76.8
+                    },
+                    "uuid": "998346e7-7060-470f-9e2d-03047ef80413"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (GND)",
+                    "pos": {
+                        "x": 34.92,
+                        "y": 76.8
+                    },
+                    "uuid": "bf98ce1e-3382-4b66-b272-25cb3e132007"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (VIN)",
+                    "pos": {
+                        "x": 37.46,
+                        "y": 76.8
+                    },
+                    "uuid": "98568c50-5284-44f3-a2b1-a7bb7953f9be"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (EN)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 76.8
+                    },
+                    "uuid": "da637e82-d741-48be-910e-3f0a19c21ba9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (PG)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 83.74
+                    },
+                    "uuid": "8ca456d8-8633-4a9c-88dc-619c758c7814"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (VOUT)",
+                    "pos": {
+                        "x": 29.84,
+                        "y": 24.8
+                    },
+                    "uuid": "9bb1d054-325e-4144-ae15-b2d2f6f6acb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (GND)",
+                    "pos": {
+                        "x": 32.38,
+                        "y": 24.8
+                    },
+                    "uuid": "c82bbff1-7c3e-47ab-8f67-d1de3aa387ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (GND)",
+                    "pos": {
+                        "x": 34.92,
+                        "y": 24.8
+                    },
+                    "uuid": "b7f33a52-77c0-4a5e-a66d-742f2fe7f636"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (VIN)",
+                    "pos": {
+                        "x": 37.46,
+                        "y": 24.8
+                    },
+                    "uuid": "f3517849-a565-4ea5-8615-475137fe9a09"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (EN)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 24.8
+                    },
+                    "uuid": "c5e6fcf2-e947-4ead-a64f-98cd9c86fd11"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (PG)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 31.74
+                    },
+                    "uuid": "0c5e8fb4-d9ce-4bbe-b762-850cb3f09891"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C8",
+                    "pos": {
+                        "x": 18.125,
+                        "y": 79.734999
+                    },
+                    "uuid": "5616efbe-f724-4cd0-80ed-681bfb1ca52a"
+                },
+                {
+                    "description": "Segment of R11 on F.Silkscreen",
+                    "pos": {
+                        "x": 17.867936,
+                        "y": 79.33
+                    },
+                    "uuid": "7e20ec3a-c61d-489a-848a-430638e2d532"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D9",
+                    "pos": {
+                        "x": 23.595,
+                        "y": 79.434999
+                    },
+                    "uuid": "2a28080c-8a4e-4c1d-8f19-4da58aebaee8"
+                },
+                {
+                    "description": "Segment of R12 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.457936,
+                        "y": 79.33
+                    },
+                    "uuid": "32034abb-9201-4289-b0fd-234a9e5d8d1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R9 on F.Silkscreen",
+                    "pos": {
+                        "x": 17.867936,
+                        "y": 27.33
+                    },
+                    "uuid": "071a63b5-c3ff-4170-9e08-e8c594f908c8"
+                },
+                {
+                    "description": "Reference field of C7",
+                    "pos": {
+                        "x": 18.125,
+                        "y": 27.735
+                    },
+                    "uuid": "0cf90930-57e2-4a4f-9e5e-292e9bf51a34"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D8",
+                    "pos": {
+                        "x": 23.595,
+                        "y": 27.435
+                    },
+                    "uuid": "44e4e3df-95a0-4f45-885c-366d5212dbd7"
+                },
+                {
+                    "description": "Segment of R10 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.457936,
+                        "y": 27.33
+                    },
+                    "uuid": "e968b598-b274-49a3-af06-38e4de1496c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R41 on F.Silkscreen",
+                    "pos": {
+                        "x": 151.057936,
+                        "y": 79.73
+                    },
+                    "uuid": "e32feabf-a215-4ce3-996e-f85317bc59e0"
+                },
+                {
+                    "description": "Reference field of SW3",
+                    "pos": {
+                        "x": 149.984999,
+                        "y": 80.085
+                    },
+                    "uuid": "e3888283-e2df-4f35-a31f-b075ca610766"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 88.465
+                    },
+                    "uuid": "6b298e29-93bd-4bfd-a37e-f3686b19ec37"
+                },
+                {
+                    "description": "Reference field of R52",
+                    "pos": {
+                        "x": 155.935,
+                        "y": 88.905
+                    },
+                    "uuid": "c263595f-c4c0-4a7b-808a-66073e8f2ede"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 154.934999,
+                        "y": 81.085
+                    },
+                    "uuid": "1fbcb45c-fa78-45c3-a481-563d8aba7773"
+                },
+                {
+                    "description": "Reference field of R52",
+                    "pos": {
+                        "x": 155.935,
+                        "y": 88.905
+                    },
+                    "uuid": "c263595f-c4c0-4a7b-808a-66073e8f2ede"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 88.465
+                    },
+                    "uuid": "6b298e29-93bd-4bfd-a37e-f3686b19ec37"
+                },
+                {
+                    "description": "Reference field of C40",
+                    "pos": {
+                        "x": 151.315,
+                        "y": 88.905
+                    },
+                    "uuid": "ac43372c-fcc3-4e63-8b38-02b79a96a867"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U22 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 98.06
+                    },
+                    "uuid": "b86ee154-c248-47f1-bb26-f2caf99d5ccc"
+                },
+                {
+                    "description": "Reference field of C37",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 97.92
+                    },
+                    "uuid": "fde01384-066d-46b2-a287-da730988f541"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U22 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 97.965
+                    },
+                    "uuid": "ab796821-8a86-4d0f-bf4b-e7979a7efde4"
+                },
+                {
+                    "description": "Reference field of C37",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 97.92
+                    },
+                    "uuid": "fde01384-066d-46b2-a287-da730988f541"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C35",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 97.4
+                    },
+                    "uuid": "443641a6-5d06-4f81-b7c1-98eb3a35ea4f"
+                },
+                {
+                    "description": "Reference field of C37",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 97.92
+                    },
+                    "uuid": "fde01384-066d-46b2-a287-da730988f541"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C39",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 89.865
+                    },
+                    "uuid": "7314a5ab-ba7d-4132-a955-d28d06ec0134"
+                },
+                {
+                    "description": "Reference field of Y3",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 90.8
+                    },
+                    "uuid": "c1b64bcf-779a-4948-9032-d94358e03166"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 88.465
+                    },
+                    "uuid": "6b298e29-93bd-4bfd-a37e-f3686b19ec37"
+                },
+                {
+                    "description": "Reference field of R44",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 88.905
+                    },
+                    "uuid": "72a39c6e-40af-45ae-8128-af64a963cf7a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C11",
+                    "pos": {
+                        "x": 116.605,
+                        "y": 56.864999
+                    },
+                    "uuid": "355a48f2-3d4a-42ab-9fbf-200fdd51324d"
+                },
+                {
+                    "description": "Segment of D12 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.245,
+                        "y": 56.504999
+                    },
+                    "uuid": "379e162c-6e8a-4ba1-a92f-6cba23d6eec1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U21 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 48.06
+                    },
+                    "uuid": "1cf90767-1381-4789-88c3-319c25f435ae"
+                },
+                {
+                    "description": "Reference field of C30",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 47.92
+                    },
+                    "uuid": "d34defd6-c50b-4f00-b5ef-2b64d14cbf42"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C30",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 47.92
+                    },
+                    "uuid": "d34defd6-c50b-4f00-b5ef-2b64d14cbf42"
+                },
+                {
+                    "description": "Segment of U21 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 47.965
+                    },
+                    "uuid": "db8e4f5e-fc3f-4e67-989e-80181674dec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C28",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 47.4
+                    },
+                    "uuid": "67822c8f-424a-40a1-ad9f-cb3fcb02505f"
+                },
+                {
+                    "description": "Reference field of C30",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 47.92
+                    },
+                    "uuid": "d34defd6-c50b-4f00-b5ef-2b64d14cbf42"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C46",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 64.865
+                    },
+                    "uuid": "0e8990ed-25b3-4b8e-8543-3eb60f525037"
+                },
+                {
+                    "description": "Reference field of Y4",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 65.8
+                    },
+                    "uuid": "dbe1d037-2cdb-48a9-ad48-f273d61dd543"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D11 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.655,
+                        "y": 52.114999
+                    },
+                    "uuid": "4958a06e-08a5-41ba-97b2-1f3d0dec91e0"
+                },
+                {
+                    "description": "Reference field of C10",
+                    "pos": {
+                        "x": 112.015,
+                        "y": 52.474999
+                    },
+                    "uuid": "b9ff9dbb-6114-4ce5-b806-7261c9b66e56"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R18 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.167936,
+                        "y": 47.679999
+                    },
+                    "uuid": "cbdbf42b-8caa-4970-a699-6c082721b28f"
+                },
+                {
+                    "description": "Reference field of C9",
+                    "pos": {
+                        "x": 107.425,
+                        "y": 48.084999
+                    },
+                    "uuid": "e336a66d-3105-4274-a055-fe9b29ddf66c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.005,
+                        "y": 44.935
+                    },
+                    "uuid": "5ad80455-a7f0-476e-aa2b-70c7c3270863"
+                },
+                {
+                    "description": "Reference field of R18",
+                    "pos": {
+                        "x": 107.395,
+                        "y": 45.294999
+                    },
+                    "uuid": "ea60a5df-a075-43bb-8170-a26f2202b15c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R60 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.757936,
+                        "y": 47.679999
+                    },
+                    "uuid": "4fc7224a-9ed3-4645-949a-a38b5f6c7c32"
+                },
+                {
+                    "description": "Reference field of D11",
+                    "pos": {
+                        "x": 112.895,
+                        "y": 47.784999
+                    },
+                    "uuid": "701a4eb6-dea3-4e05-84a4-5efca0fcdac3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U23 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 73.06
+                    },
+                    "uuid": "6c6fa791-d05c-4810-81a3-48103a279018"
+                },
+                {
+                    "description": "Reference field of C44",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 72.92
+                    },
+                    "uuid": "e06d295c-f7ea-425f-9d96-69435d84f7dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U23 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 72.965
+                    },
+                    "uuid": "24ed77d1-7bbb-4f7f-8fea-9f1dbe9c4251"
+                },
+                {
+                    "description": "Reference field of C44",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 72.92
+                    },
+                    "uuid": "e06d295c-f7ea-425f-9d96-69435d84f7dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C42",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 72.4
+                    },
+                    "uuid": "4abcb71f-a7fd-4f7b-b69c-94a48f6e367d"
+                },
+                {
+                    "description": "Reference field of C44",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 72.92
+                    },
+                    "uuid": "e06d295c-f7ea-425f-9d96-69435d84f7dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C12",
+                    "pos": {
+                        "x": 107.425,
+                        "y": 64.104999
+                    },
+                    "uuid": "51b53693-a999-4d3c-b072-cf0be9f273cf"
+                },
+                {
+                    "description": "Segment of D13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.005,
+                        "y": 63.744999
+                    },
+                    "uuid": "7215ac61-09d5-4b19-8e22-4b7a5396b735"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R64 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.167936,
+                        "y": 59.249999
+                    },
+                    "uuid": "7ece450c-0863-48fe-99b5-5d4cedb1649c"
+                },
+                {
+                    "description": "Reference field of D13",
+                    "pos": {
+                        "x": 108.245,
+                        "y": 59.414999
+                    },
+                    "uuid": "e23d6aa9-c2c3-4e00-b79d-35e84b7fd530"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 149.625,
+                        "y": 40.065
+                    },
+                    "uuid": "04211388-77f7-4201-82a2-43e026bbf277"
+                },
+                {
+                    "description": "Reference field of C33",
+                    "pos": {
+                        "x": 155.905,
+                        "y": 40.504999
+                    },
+                    "uuid": "aa19f26d-1fdb-40fe-a825-eebe5e7272e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 149.625,
+                        "y": 40.065
+                    },
+                    "uuid": "04211388-77f7-4201-82a2-43e026bbf277"
+                },
+                {
+                    "description": "Reference field of R39",
+                    "pos": {
+                        "x": 151.285,
+                        "y": 40.504999
+                    },
+                    "uuid": "7a7414bd-4673-4b52-a2e7-bf5d7980ae62"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SW1",
+                    "pos": {
+                        "x": 149.984999,
+                        "y": 5.084999
+                    },
+                    "uuid": "a3432d80-70ae-4aa1-b8bf-993a54be034e"
+                },
+                {
+                    "description": "Segment of R31 on F.Silkscreen",
+                    "pos": {
+                        "x": 151.057936,
+                        "y": 4.73
+                    },
+                    "uuid": "b5d183a0-eaea-4f94-abb6-68583cde475d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of E2 on F.Silkscreen",
+                    "pos": {
+                        "x": 148.305,
+                        "y": 31.375
+                    },
+                    "uuid": "8be7b28f-ec35-4013-bd00-ba53e24a571b"
+                },
+                {
+                    "description": "Reference field of R37",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 31.734999
+                    },
+                    "uuid": "dc5bf51c-d0de-46b7-a70c-e802173038b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 13.464999
+                    },
+                    "uuid": "57abda05-9ed5-4aae-a5e6-a4947e491c65"
+                },
+                {
+                    "description": "Reference field of C26",
+                    "pos": {
+                        "x": 151.315,
+                        "y": 13.905
+                    },
+                    "uuid": "5c080e94-c46b-4df1-a9e6-3a94a10923e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 13.464999
+                    },
+                    "uuid": "57abda05-9ed5-4aae-a5e6-a4947e491c65"
+                },
+                {
+                    "description": "Reference field of R50",
+                    "pos": {
+                        "x": 155.935,
+                        "y": 13.905
+                    },
+                    "uuid": "9acf56b5-f069-4661-b65b-afe0893e9589"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R34",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 13.905
+                    },
+                    "uuid": "51a6e8bd-eabe-4f84-a78a-5d348669ab9f"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 13.464999
+                    },
+                    "uuid": "57abda05-9ed5-4aae-a5e6-a4947e491c65"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R50",
+                    "pos": {
+                        "x": 155.935,
+                        "y": 13.905
+                    },
+                    "uuid": "9acf56b5-f069-4661-b65b-afe0893e9589"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 154.934999,
+                        "y": 6.084999
+                    },
+                    "uuid": "e591c543-263a-4c67-b63f-b9a070029fec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Rectangle of K1 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.4,
+                        "y": 2.99
+                    },
+                    "uuid": "4feac72d-0134-47e3-8874-3a9d39c07cb2"
+                },
+                {
+                    "description": "Reference field of J3",
+                    "pos": {
+                        "x": 107.315,
+                        "y": 13.435
+                    },
+                    "uuid": "76bd6dfd-a8fe-430a-b524-9d37a0ba877b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Rectangle of K1 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.4,
+                        "y": 2.99
+                    },
+                    "uuid": "4feac72d-0134-47e3-8874-3a9d39c07cb2"
+                },
+                {
+                    "description": "Reference field of R13",
+                    "pos": {
+                        "x": 111.825,
+                        "y": 13.345
+                    },
+                    "uuid": "c03ee338-a9a9-4cf1-b535-eb39d1fe0839"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 108.695,
+                        "y": 17.085
+                    },
+                    "uuid": "17715c42-4e93-4ea7-b82f-eaff9f516cde"
+                },
+                {
+                    "description": "Reference field of Q1",
+                    "pos": {
+                        "x": 108.25,
+                        "y": 20.02
+                    },
+                    "uuid": "80ce5719-17c7-4f1e-814a-c9a086912f2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.935,
+                        "y": 19.735
+                    },
+                    "uuid": "12790ab7-604a-46d2-8418-ab2854febaa4"
+                },
+                {
+                    "description": "Reference field of Q1",
+                    "pos": {
+                        "x": 108.25,
+                        "y": 20.02
+                    },
+                    "uuid": "80ce5719-17c7-4f1e-814a-c9a086912f2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D15",
+                    "pos": {
+                        "x": 108.25,
+                        "y": 24.41
+                    },
+                    "uuid": "87110fa8-1504-4dc7-81ea-b8f0cc643973"
+                },
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.01,
+                        "y": 24.35
+                    },
+                    "uuid": "c6e50c36-bf1b-4be2-bd7a-25cd09bb842e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D15",
+                    "pos": {
+                        "x": 108.25,
+                        "y": 24.41
+                    },
+                    "uuid": "87110fa8-1504-4dc7-81ea-b8f0cc643973"
+                },
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.01,
+                        "y": 24.35
+                    },
+                    "uuid": "8f64000d-ebdd-4675-99aa-28739bbe5771"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW5 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.735,
+                        "y": 37.675
+                    },
+                    "uuid": "06024618-eb9d-437c-830d-505b81748b20"
+                },
+                {
+                    "description": "Reference field of R22",
+                    "pos": {
+                        "x": 116.575,
+                        "y": 38.114999
+                    },
+                    "uuid": "ecb66d97-bd82-4052-9a85-70a70c20bc86"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R15 on F.Silkscreen",
+                    "pos": {
+                        "x": 114.865,
+                        "y": 26.372936
+                    },
+                    "uuid": "21186e12-5cb3-41c7-bf71-ae8d58a70134"
+                },
+                {
+                    "description": "Reference field of C49",
+                    "pos": {
+                        "x": 114.68,
+                        "y": 26.6
+                    },
+                    "uuid": "72ce2c00-665f-4be0-8f32-6451f9b83708"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW5 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.735,
+                        "y": 37.675
+                    },
+                    "uuid": "06024618-eb9d-437c-830d-505b81748b20"
+                },
+                {
+                    "description": "Reference field of R21",
+                    "pos": {
+                        "x": 111.985,
+                        "y": 38.114999
+                    },
+                    "uuid": "9cbd8b59-fb28-45aa-997d-c025d2db99fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW5 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.735,
+                        "y": 37.675
+                    },
+                    "uuid": "06024618-eb9d-437c-830d-505b81748b20"
+                },
+                {
+                    "description": "Reference field of R20",
+                    "pos": {
+                        "x": 107.395,
+                        "y": 38.114999
+                    },
+                    "uuid": "9aec41b1-1b22-4891-9561-16bbfc8b5f94"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW5 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.635,
+                        "y": 30.295
+                    },
+                    "uuid": "6cf66f26-23e5-4f3c-b0d3-43cc5c0f387e"
+                },
+                {
+                    "description": "Reference field of R22",
+                    "pos": {
+                        "x": 116.575,
+                        "y": 38.114999
+                    },
+                    "uuid": "ecb66d97-bd82-4052-9a85-70a70c20bc86"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C25",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 14.864999
+                    },
+                    "uuid": "5eb68732-93f2-4306-85d2-b3187d7fd7a5"
+                },
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 15.8
+                    },
+                    "uuid": "ba6ba271-fb79-451a-9ec7-0ea6dcc9e1b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of Q2",
+                    "pos": {
+                        "x": 108.245,
+                        "y": 40.605
+                    },
+                    "uuid": "14cb20b3-21cd-4607-a543-65e72c6c800f"
+                },
+                {
+                    "description": "Segment of R20 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.167936,
+                        "y": 40.499999
+                    },
+                    "uuid": "283caf96-83e1-4ccb-a9e6-0f861155261f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U20 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.26,
+                        "y": 23.06
+                    },
+                    "uuid": "36feb983-11cc-476c-9faf-d66cf99e0a89"
+                },
+                {
+                    "description": "Reference field of C23",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 22.92
+                    },
+                    "uuid": "e0fb51ad-3cb5-414c-82c3-fe9166e5ea73"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C23",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 22.92
+                    },
+                    "uuid": "e0fb51ad-3cb5-414c-82c3-fe9166e5ea73"
+                },
+                {
+                    "description": "Reference field of C21",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 22.4
+                    },
+                    "uuid": "fcfd7700-b673-40d8-8eea-392e1555b412"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of Y2",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 40.8
+                    },
+                    "uuid": "05659a9b-9342-42d4-99ef-f628b099aa48"
+                },
+                {
+                    "description": "Reference field of C32",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 39.865
+                    },
+                    "uuid": "9931b78d-ccf6-481d-8f8f-c04849f806dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D10",
+                    "pos": {
+                        "x": 116.415,
+                        "y": 13.345
+                    },
+                    "uuid": "051d106b-05e9-44dc-bf5c-36bccc3897ec"
+                },
+                {
+                    "description": "Rectangle of K1 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.4,
+                        "y": 2.99
+                    },
+                    "uuid": "4feac72d-0134-47e3-8874-3a9d39c07cb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Rectangle of K1 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.4,
+                        "y": 2.99
+                    },
+                    "uuid": "4feac72d-0134-47e3-8874-3a9d39c07cb2"
+                },
+                {
+                    "description": "Footprint text of K1 (1)",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 2.84
+                    },
+                    "uuid": "b906a524-b02f-4fe0-be91-95769df2446b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R51",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 43.354999
+                    },
+                    "uuid": "2093333c-5eed-405f-8895-363c4b64d084"
+                },
+                {
+                    "description": "Segment of R38 on F.Silkscreen",
+                    "pos": {
+                        "x": 146.467936,
+                        "y": 42.889999
+                    },
+                    "uuid": "331a51fc-0606-40bb-9fda-b600cc6eb667"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 63.464999
+                    },
+                    "uuid": "9e5b15b6-8958-416c-bf1a-b141289e8472"
+                },
+                {
+                    "description": "Reference field of R53",
+                    "pos": {
+                        "x": 155.935,
+                        "y": 63.905
+                    },
+                    "uuid": "c28c9a41-07ea-4090-990b-66013d41e21c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 154.934999,
+                        "y": 56.084999
+                    },
+                    "uuid": "278d0626-9d01-41a6-9d8f-0844137f44d4"
+                },
+                {
+                    "description": "Reference field of R53",
+                    "pos": {
+                        "x": 155.935,
+                        "y": 63.905
+                    },
+                    "uuid": "c28c9a41-07ea-4090-990b-66013d41e21c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R48",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 63.905
+                    },
+                    "uuid": "63ccdf2c-ba9b-45f4-83b4-afd20a3a1353"
+                },
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 63.464999
+                    },
+                    "uuid": "9e5b15b6-8958-416c-bf1a-b141289e8472"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.034999,
+                        "y": 63.464999
+                    },
+                    "uuid": "9e5b15b6-8958-416c-bf1a-b141289e8472"
+                },
+                {
+                    "description": "Reference field of C47",
+                    "pos": {
+                        "x": 151.315,
+                        "y": 63.905
+                    },
+                    "uuid": "e709ef74-e429-4874-b5b7-428daf87e0b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C8",
+                    "pos": {
+                        "x": 18.125,
+                        "y": 79.734999
+                    },
+                    "uuid": "5616efbe-f724-4cd0-80ed-681bfb1ca52a"
+                },
+                {
+                    "description": "Pad 2 [/SENSE_B] of R11 on F.Cu",
+                    "pos": {
+                        "x": 19.095,
+                        "y": 78.595
+                    },
+                    "uuid": "a8ae26af-636f-4e61-9a36-fb2c16f8de7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C8",
+                    "pos": {
+                        "x": 18.125,
+                        "y": 79.734999
+                    },
+                    "uuid": "5616efbe-f724-4cd0-80ed-681bfb1ca52a"
+                },
+                {
+                    "description": "Pad 1 [/V12_B] of R11 on F.Cu",
+                    "pos": {
+                        "x": 17.095,
+                        "y": 78.595
+                    },
+                    "uuid": "6dcaeb20-18dd-4854-9303-22f38d0e8358"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D9",
+                    "pos": {
+                        "x": 23.595,
+                        "y": 79.434999
+                    },
+                    "uuid": "2a28080c-8a4e-4c1d-8f19-4da58aebaee8"
+                },
+                {
+                    "description": "Pad 2 [/GND] of R12 on F.Cu",
+                    "pos": {
+                        "x": 23.685,
+                        "y": 78.595
+                    },
+                    "uuid": "5d74c0e7-9eec-48b0-a7a0-01f2eacab6a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D8",
+                    "pos": {
+                        "x": 23.595,
+                        "y": 27.435
+                    },
+                    "uuid": "44e4e3df-95a0-4f45-885c-366d5212dbd7"
+                },
+                {
+                    "description": "Pad 2 [/GND] of R10 on F.Cu",
+                    "pos": {
+                        "x": 23.685,
+                        "y": 26.595
+                    },
+                    "uuid": "a826dd66-0d0d-44da-a1f9-0df0d819a1ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C7",
+                    "pos": {
+                        "x": 18.125,
+                        "y": 27.735
+                    },
+                    "uuid": "0cf90930-57e2-4a4f-9e5e-292e9bf51a34"
+                },
+                {
+                    "description": "Pad 2 [/SENSE_M] of R9 on F.Cu",
+                    "pos": {
+                        "x": 19.095,
+                        "y": 26.595
+                    },
+                    "uuid": "8cc5e644-0c7b-484a-a0d0-3af255a1972a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C7",
+                    "pos": {
+                        "x": 18.125,
+                        "y": 27.735
+                    },
+                    "uuid": "0cf90930-57e2-4a4f-9e5e-292e9bf51a34"
+                },
+                {
+                    "description": "Pad 1 [/V12_M] of R9 on F.Cu",
+                    "pos": {
+                        "x": 17.095,
+                        "y": 26.595
+                    },
+                    "uuid": "a659e2c3-4a9b-4508-b177-a2d4ad11e5eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (VOUT)",
+                    "pos": {
+                        "x": 29.84,
+                        "y": 76.8
+                    },
+                    "uuid": "30c2eab9-ddba-4ca3-90f2-95b5b7ea08cb"
+                },
+                {
+                    "description": "Pad 1 [/5V_B] of C6 on F.Cu",
+                    "pos": {
+                        "x": 29.8,
+                        "y": 75.8375
+                    },
+                    "uuid": "80b64695-9ca5-47f8-85bc-165a4641cf57"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (VOUT)",
+                    "pos": {
+                        "x": 29.84,
+                        "y": 24.8
+                    },
+                    "uuid": "9bb1d054-325e-4144-ae15-b2d2f6f6acb0"
+                },
+                {
+                    "description": "Pad 1 [/5V_M] of C3 on F.Cu",
+                    "pos": {
+                        "x": 29.8,
+                        "y": 23.8375
+                    },
+                    "uuid": "42d98850-f8ef-4775-a027-66c978a59c34"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U22",
+                    "pos": {
+                        "x": 137.2,
+                        "y": 92.1
+                    },
+                    "uuid": "d2096e28-ab8b-4702-9e7b-7ee197c2f00f"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C39 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 91.545
+                    },
+                    "uuid": "6f462ff8-6c88-4d72-8d13-63be4098eeae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y3",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 90.8
+                    },
+                    "uuid": "c1b64bcf-779a-4948-9032-d94358e03166"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C39 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 91.545
+                    },
+                    "uuid": "6f462ff8-6c88-4d72-8d13-63be4098eeae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C37",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 97.92
+                    },
+                    "uuid": "fde01384-066d-46b2-a287-da730988f541"
+                },
+                {
+                    "description": "Pad 5 [/3V3_B] of U22 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 97.405
+                    },
+                    "uuid": "1030516a-bd1e-430c-9f49-ceddbc8d23a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C35",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 97.4
+                    },
+                    "uuid": "443641a6-5d06-4f81-b7c1-98eb3a35ea4f"
+                },
+                {
+                    "description": "Pad 5 [/3V3_B] of U22 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 97.405
+                    },
+                    "uuid": "1030516a-bd1e-430c-9f49-ceddbc8d23a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C35",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 97.4
+                    },
+                    "uuid": "443641a6-5d06-4f81-b7c1-98eb3a35ea4f"
+                },
+                {
+                    "description": "Pad 6 [/TCM_L] of U22 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 96.135
+                    },
+                    "uuid": "84905c40-3186-42d3-8a0d-f504dbfe4e46"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C39",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 89.865
+                    },
+                    "uuid": "7314a5ab-ba7d-4132-a955-d28d06ec0134"
+                },
+                {
+                    "description": "Pad 3 [/OSC2_C] of Y3 on F.Cu",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 88.95
+                    },
+                    "uuid": "e4c88d50-cb1a-470c-8c1b-211e2f3bd475"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C11",
+                    "pos": {
+                        "x": 116.605,
+                        "y": 56.864999
+                    },
+                    "uuid": "355a48f2-3d4a-42ab-9fbf-200fdd51324d"
+                },
+                {
+                    "description": "Pad 2 [/3V3_B] of D12 on F.Cu",
+                    "pos": {
+                        "x": 115.985,
+                        "y": 55.874999
+                    },
+                    "uuid": "3b7d1b29-1c94-42eb-881c-66d9b9afca90"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R66",
+                    "pos": {
+                        "x": 113.685,
+                        "y": 59.714999
+                    },
+                    "uuid": "f22b59e8-ee93-403f-8abe-92df7b64509f"
+                },
+                {
+                    "description": "Pad 2 [/GND] of R65 on F.Cu",
+                    "pos": {
+                        "x": 112.985,
+                        "y": 58.514999
+                    },
+                    "uuid": "7d62fb79-2eb4-4805-a383-917af3c0ea40"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R67",
+                    "pos": {
+                        "x": 118.275,
+                        "y": 59.714999
+                    },
+                    "uuid": "c245a0c3-792d-44e2-8e87-37562f00ac87"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C11 on F.Cu",
+                    "pos": {
+                        "x": 117.6425,
+                        "y": 58.544999
+                    },
+                    "uuid": "8eed617c-554d-441d-8e99-de3ad7241ddd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C30",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 47.92
+                    },
+                    "uuid": "d34defd6-c50b-4f00-b5ef-2b64d14cbf42"
+                },
+                {
+                    "description": "Pad 5 [/3V3_M] of U21 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 47.405
+                    },
+                    "uuid": "b2e9b128-2c62-4173-a25d-ccdebcc60598"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C28",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 47.4
+                    },
+                    "uuid": "67822c8f-424a-40a1-ad9f-cb3fcb02505f"
+                },
+                {
+                    "description": "Pad 5 [/3V3_M] of U21 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 47.405
+                    },
+                    "uuid": "b2e9b128-2c62-4173-a25d-ccdebcc60598"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C28",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 47.4
+                    },
+                    "uuid": "67822c8f-424a-40a1-ad9f-cb3fcb02505f"
+                },
+                {
+                    "description": "Pad 6 [/B_L] of U21 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 46.135
+                    },
+                    "uuid": "386c5634-da22-4ea0-86b0-5a0ddc47a109"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C46",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 64.865
+                    },
+                    "uuid": "0e8990ed-25b3-4b8e-8543-3eb60f525037"
+                },
+                {
+                    "description": "Pad 3 [/OSC2_D] of Y4 on F.Cu",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 63.95
+                    },
+                    "uuid": "511a7871-c9a4-4836-9129-16e3c9f8369a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y4",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 65.8
+                    },
+                    "uuid": "dbe1d037-2cdb-48a9-ad48-f273d61dd543"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C46 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 66.545
+                    },
+                    "uuid": "00c3906d-ef47-4f9c-808d-60ca5bd6e86e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C10",
+                    "pos": {
+                        "x": 112.015,
+                        "y": 52.474999
+                    },
+                    "uuid": "b9ff9dbb-6114-4ce5-b806-7261c9b66e56"
+                },
+                {
+                    "description": "Pad 2 [/3V3_M] of D11 on F.Cu",
+                    "pos": {
+                        "x": 111.395,
+                        "y": 51.484999
+                    },
+                    "uuid": "d93ce887-b231-46b8-a851-2b3a68d118d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C9",
+                    "pos": {
+                        "x": 107.425,
+                        "y": 48.084999
+                    },
+                    "uuid": "e336a66d-3105-4274-a055-fe9b29ddf66c"
+                },
+                {
+                    "description": "Pad 2 [/GND] of R18 on F.Cu",
+                    "pos": {
+                        "x": 108.395,
+                        "y": 46.944999
+                    },
+                    "uuid": "a9da4826-26db-497e-96a4-bb947351eb7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C9",
+                    "pos": {
+                        "x": 107.425,
+                        "y": 48.084999
+                    },
+                    "uuid": "e336a66d-3105-4274-a055-fe9b29ddf66c"
+                },
+                {
+                    "description": "Pad 1 [/RSTQB] of R18 on F.Cu",
+                    "pos": {
+                        "x": 106.395,
+                        "y": 46.944999
+                    },
+                    "uuid": "40711c6c-3d89-49fe-aaf6-7ae429981c2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R18",
+                    "pos": {
+                        "x": 107.395,
+                        "y": 45.294999
+                    },
+                    "uuid": "ea60a5df-a075-43bb-8170-a26f2202b15c"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 106.745,
+                        "y": 44.305
+                    },
+                    "uuid": "ad89620e-7fd7-484b-accc-7c55ce8b5d52"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D11",
+                    "pos": {
+                        "x": 112.895,
+                        "y": 47.784999
+                    },
+                    "uuid": "701a4eb6-dea3-4e05-84a4-5efca0fcdac3"
+                },
+                {
+                    "description": "Pad 2 [/IN1_M] of R60 on F.Cu",
+                    "pos": {
+                        "x": 112.985,
+                        "y": 46.944999
+                    },
+                    "uuid": "860d288d-9458-4e49-ae61-ae0eb4afc189"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U23",
+                    "pos": {
+                        "x": 137.2,
+                        "y": 67.1
+                    },
+                    "uuid": "e3c8e677-9ca9-467c-b62e-14462b1fc5af"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C46 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 66.545
+                    },
+                    "uuid": "00c3906d-ef47-4f9c-808d-60ca5bd6e86e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C44",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 72.92
+                    },
+                    "uuid": "e06d295c-f7ea-425f-9d96-69435d84f7dd"
+                },
+                {
+                    "description": "Pad 5 [/3V3_M] of U23 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 72.405
+                    },
+                    "uuid": "7ef8deb5-fcc6-47ce-9605-da23a547d57b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C42",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 72.4
+                    },
+                    "uuid": "4abcb71f-a7fd-4f7b-b69c-94a48f6e367d"
+                },
+                {
+                    "description": "Pad 6 [/D_L] of U23 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 71.135
+                    },
+                    "uuid": "7fa58072-ac54-4fd4-9788-bc78fe175c4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D13",
+                    "pos": {
+                        "x": 108.245,
+                        "y": 59.414999
+                    },
+                    "uuid": "e23d6aa9-c2c3-4e00-b79d-35e84b7fd530"
+                },
+                {
+                    "description": "Pad 1 [/IN2_12V] of R64 on F.Cu",
+                    "pos": {
+                        "x": 106.395,
+                        "y": 58.514999
+                    },
+                    "uuid": "21a4894a-aa4e-4682-931f-1c16093f63ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C12",
+                    "pos": {
+                        "x": 107.425,
+                        "y": 64.104999
+                    },
+                    "uuid": "51b53693-a999-4d3c-b072-cf0be9f273cf"
+                },
+                {
+                    "description": "Pad 2 [/3V3_M] of D13 on F.Cu",
+                    "pos": {
+                        "x": 106.745,
+                        "y": 63.114999
+                    },
+                    "uuid": "3fbf42f8-9bd4-460a-bf1e-f239f1ba6a2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D13",
+                    "pos": {
+                        "x": 108.245,
+                        "y": 59.414999
+                    },
+                    "uuid": "e23d6aa9-c2c3-4e00-b79d-35e84b7fd530"
+                },
+                {
+                    "description": "Pad 2 [/IN2_M] of R64 on F.Cu",
+                    "pos": {
+                        "x": 108.395,
+                        "y": 58.514999
+                    },
+                    "uuid": "20cfd93d-625a-4d20-a6ce-90378b88f5ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R33",
+                    "pos": {
+                        "x": 157.864999,
+                        "y": 5.135
+                    },
+                    "uuid": "c4409c2e-f73a-4866-b265-0e281b3ba8e5"
+                },
+                {
+                    "description": "Pad 2 [/3V3_M] of R32 on F.Cu",
+                    "pos": {
+                        "x": 156.875,
+                        "y": 3.995
+                    },
+                    "uuid": "d9bee6c8-6845-49f6-93ed-342026ee9267"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SW1",
+                    "pos": {
+                        "x": 149.984999,
+                        "y": 5.084999
+                    },
+                    "uuid": "a3432d80-70ae-4aa1-b8bf-993a54be034e"
+                },
+                {
+                    "description": "Pad 1 [/CS_A] of R31 on F.Cu",
+                    "pos": {
+                        "x": 150.285,
+                        "y": 3.995
+                    },
+                    "uuid": "7b078717-2e59-487b-a5af-4ea3b0d0fb22"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C21",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 22.4
+                    },
+                    "uuid": "fcfd7700-b673-40d8-8eea-392e1555b412"
+                },
+                {
+                    "description": "Pad 6 [/CAR_L] of U20 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 21.135
+                    },
+                    "uuid": "65082e0d-afa5-4e7c-9084-9caf86da1a32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C21",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 22.4
+                    },
+                    "uuid": "fcfd7700-b673-40d8-8eea-392e1555b412"
+                },
+                {
+                    "description": "Pad 5 [/3V3_M] of U20 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 22.405
+                    },
+                    "uuid": "2c5df245-3cfb-4afb-b78b-87c069350014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R37",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 31.734999
+                    },
+                    "uuid": "dc5bf51c-d0de-46b7-a70c-e802173038b4"
+                },
+                {
+                    "description": "Pad 2 [/B_L] of E2 on F.Cu",
+                    "pos": {
+                        "x": 146.045,
+                        "y": 30.745
+                    },
+                    "uuid": "99a114a9-ebc7-4e6a-9a38-2ef01f9fde61"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D15",
+                    "pos": {
+                        "x": 108.25,
+                        "y": 24.41
+                    },
+                    "uuid": "87110fa8-1504-4dc7-81ea-b8f0cc643973"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 106.75,
+                        "y": 23.72
+                    },
+                    "uuid": "b467218c-e004-4917-8cb3-bcb3fa1dd32a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C49",
+                    "pos": {
+                        "x": 114.68,
+                        "y": 26.6
+                    },
+                    "uuid": "72ce2c00-665f-4be0-8f32-6451f9b83708"
+                },
+                {
+                    "description": "Pad 1 [/QG] of R15 on F.Cu",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 25.6
+                    },
+                    "uuid": "c851d8e7-5f6e-438e-b4a4-c5e534b4df61"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C49",
+                    "pos": {
+                        "x": 114.68,
+                        "y": 26.6
+                    },
+                    "uuid": "72ce2c00-665f-4be0-8f32-6451f9b83708"
+                },
+                {
+                    "description": "Pad 2 [/GND] of R15 on F.Cu",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 27.6
+                    },
+                    "uuid": "47ce4985-b288-4029-8c53-0498daae1d10"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C25",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 14.864999
+                    },
+                    "uuid": "5eb68732-93f2-4306-85d2-b3187d7fd7a5"
+                },
+                {
+                    "description": "Pad 3 [/OSC2_A] of Y1 on F.Cu",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 13.95
+                    },
+                    "uuid": "4266bce9-b6f0-4643-901d-626d475420f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 15.8
+                    },
+                    "uuid": "ba6ba271-fb79-451a-9ec7-0ea6dcc9e1b2"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C25 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 16.544999
+                    },
+                    "uuid": "bd94c0dd-6d17-4117-838e-28cd617a9c61"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U20",
+                    "pos": {
+                        "x": 137.2,
+                        "y": 17.1
+                    },
+                    "uuid": "1b110987-a6e7-453d-99c9-2630be1809cf"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C25 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 16.544999
+                    },
+                    "uuid": "bd94c0dd-6d17-4117-838e-28cd617a9c61"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R62",
+                    "pos": {
+                        "x": 118.335,
+                        "y": 48.084999
+                    },
+                    "uuid": "4b8ea4d4-84a2-4397-8dce-9ee1a91a4d45"
+                },
+                {
+                    "description": "Pad 2 [/GND] of R61 on F.Cu",
+                    "pos": {
+                        "x": 117.575,
+                        "y": 46.944999
+                    },
+                    "uuid": "f8ecc38b-2d77-4944-a815-ad81cac0061c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R16",
+                    "pos": {
+                        "x": 113.685,
+                        "y": 40.904999
+                    },
+                    "uuid": "343e6f45-98f2-445d-8a9b-e527974006ac"
+                },
+                {
+                    "description": "Pad 2 [/3V3_B] of R21 on F.Cu",
+                    "pos": {
+                        "x": 112.985,
+                        "y": 39.764999
+                    },
+                    "uuid": "441818de-87f0-4c07-b9e3-5dd0e4064c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q2",
+                    "pos": {
+                        "x": 108.245,
+                        "y": 40.605
+                    },
+                    "uuid": "14cb20b3-21cd-4607-a543-65e72c6c800f"
+                },
+                {
+                    "description": "Pad 2 [/STRAPS_M] of R20 on F.Cu",
+                    "pos": {
+                        "x": 108.395,
+                        "y": 39.764999
+                    },
+                    "uuid": "aed96836-c258-4272-96fa-5f4d9cdd0250"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R17",
+                    "pos": {
+                        "x": 118.275,
+                        "y": 40.904999
+                    },
+                    "uuid": "2aa32bf1-e4e2-4e3a-8f37-3c3e87fdde41"
+                },
+                {
+                    "description": "Pad 2 [/STRAPS_B] of R22 on F.Cu",
+                    "pos": {
+                        "x": 117.575,
+                        "y": 39.764999
+                    },
+                    "uuid": "c6b85bad-a9b0-4c4b-8bd8-866b371f8919"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C32",
+                    "pos": {
+                        "x": 135.05,
+                        "y": 39.865
+                    },
+                    "uuid": "9931b78d-ccf6-481d-8f8f-c04849f806dd"
+                },
+                {
+                    "description": "Pad 3 [/OSC2_B] of Y2 on F.Cu",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 38.95
+                    },
+                    "uuid": "c0148da9-7838-4da7-abda-f8a66dd91ae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C23",
+                    "pos": {
+                        "x": 138.899999,
+                        "y": 22.92
+                    },
+                    "uuid": "e0fb51ad-3cb5-414c-82c3-fe9166e5ea73"
+                },
+                {
+                    "description": "Pad 5 [/3V3_M] of U20 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 22.405
+                    },
+                    "uuid": "2c5df245-3cfb-4afb-b78b-87c069350014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U21",
+                    "pos": {
+                        "x": 137.2,
+                        "y": 42.1
+                    },
+                    "uuid": "97a35384-6d3d-4a60-96f8-cfb98a1f2df6"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C32 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 41.545
+                    },
+                    "uuid": "77a4e6f7-99e0-4631-807c-7bd7f3690b60"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y2",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 40.8
+                    },
+                    "uuid": "05659a9b-9342-42d4-99ef-f628b099aa48"
+                },
+                {
+                    "description": "Pad 2 [/GND] of C32 on F.Cu",
+                    "pos": {
+                        "x": 136.0875,
+                        "y": 41.545
+                    },
+                    "uuid": "77a4e6f7-99e0-4631-807c-7bd7f3690b60"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R51",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 43.354999
+                    },
+                    "uuid": "2093333c-5eed-405f-8895-363c4b64d084"
+                },
+                {
+                    "description": "Pad 2 [/TM_B] of R38 on F.Cu",
+                    "pos": {
+                        "x": 147.695,
+                        "y": 42.154999
+                    },
+                    "uuid": "074729f6-1f27-48ed-bcc6-4cdd710acd59"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R51",
+                    "pos": {
+                        "x": 146.695,
+                        "y": 43.354999
+                    },
+                    "uuid": "2093333c-5eed-405f-8895-363c4b64d084"
+                },
+                {
+                    "description": "Pad 1 [/TH_B] of R38 on F.Cu",
+                    "pos": {
+                        "x": 145.695,
+                        "y": 42.154999
+                    },
+                    "uuid": "42b78e50-6f8e-42b9-be02-da8642841f23"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R43",
+                    "pos": {
+                        "x": 157.864999,
+                        "y": 80.135
+                    },
+                    "uuid": "c0776c7a-0fca-46a5-babe-4cb07574f9ad"
+                },
+                {
+                    "description": "Pad 2 [/3V3_B] of R42 on F.Cu",
+                    "pos": {
+                        "x": 156.875,
+                        "y": 78.995
+                    },
+                    "uuid": "f3dd9eab-d697-47dc-8ee6-f2b720c7aa1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 149.984999,
+                        "y": 55.084999
+                    },
+                    "uuid": "2865dcf8-5f4f-4578-a4c3-9c47bf0fa0e1"
+                },
+                {
+                    "description": "Pad 1 [/CS_D] of R46 on F.Cu",
+                    "pos": {
+                        "x": 150.285,
+                        "y": 53.995
+                    },
+                    "uuid": "12cfec4c-c4ba-4729-8569-464ebbf7268c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C42",
+                    "pos": {
+                        "x": 140.52,
+                        "y": 72.4
+                    },
+                    "uuid": "4abcb71f-a7fd-4f7b-b69c-94a48f6e367d"
+                },
+                {
+                    "description": "Pad 5 [/3V3_M] of U23 on F.Cu",
+                    "pos": {
+                        "x": 139.675,
+                        "y": 72.405
+                    },
+                    "uuid": "7ef8deb5-fcc6-47ce-9605-da23a547d57b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SW3",
+                    "pos": {
+                        "x": 149.984999,
+                        "y": 80.085
+                    },
+                    "uuid": "e3888283-e2df-4f35-a31f-b075ca610766"
+                },
+                {
+                    "description": "Pad 1 [/CS_C] of R41 on F.Cu",
+                    "pos": {
+                        "x": 150.285,
+                        "y": 78.995
+                    },
+                    "uuid": "f429c3a4-db66-482f-b879-ed072dc81965"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

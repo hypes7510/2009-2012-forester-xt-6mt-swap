@@ -1,0 +1,13 @@
+# Candidate CAN signals from candump-20261217-215521_datalog.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Accelerator Pedal Angle 0x410,0x410,4,1,big,0.39,0,%,status=candidate,note=numeric score 1.000 lag -200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Rear Wheel Speed 0x512,0x512,2,2,little,0.0336,0.0336,mph,status=candidate,note=numeric score 1.000 lag -50 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Throttle Opening Angle 0x412,0x412,4,2,little,0.001592,0.062,%,status=candidate,note=numeric score 0.999 lag -200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Front Wheel Speed 0x512,0x512,2,2,little,0.03361,0.03361,mph,status=candidate,note=numeric score 1.000 lag 0 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure 0x601,0x601,3,2,big,0.000258,1.375,psi,status=candidate,note=numeric score 0.957 lag -200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Engine Speed 0x410,0x410,5,2,little,1,-1,rpm,status=candidate,note=numeric score 0.999 lag -200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Vehicle Speed 0x512,0x512,2,2,little,0.035,-0.035,mph,status=candidate,note=numeric score 1.000 lag -200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Battery Voltage 0x422,0x422,0,1,big,-0.037,14.25,V,status=candidate,note=numeric score 0.962 lag 200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Turbine Revolution Speed 0x420,0x420,4,1,big,9.375,-131,rpm,status=candidate,note=numeric score 0.968 lag -50 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed
+Neutral Position Switch 0x420,0x420,2.7,1b,big,-1,1,,status=candidate,note=switch score 0.999 lag -200 ms from candump-20261217-215521_datalog.log - NOT for transmitting until confirmed

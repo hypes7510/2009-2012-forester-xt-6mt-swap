@@ -1,0 +1,28 @@
+﻿candump-20261209-154324_datalog  - samples every 100 ms while moving (> 3 mph)
+
+0x420 byte 6 (signed)
+   speed mph (0x512)                             r=-0.332  (lag 600 ms)
+   TCU Turbine Revolution Speed                  r=-0.383  (lag 0 ms)
+   TCU Engine Speed                              r=-0.317  (lag 0 ms)
+   TCU Rear Wheel Speed                          r=-0.313  (lag 600 ms)
+   TCU Front Wheel Speed                         r=-0.313  (lag 600 ms)
+   TCU Vehicle Speed                             r=-0.308  (lag 600 ms)
+
+0x420 byte 3
+   accel mph/s (d speed/dt, 0x512)               r=-0.346  (lag 400 ms)
+   TCU Transfer Duty Ratio                       r=-0.406  (lag 300 ms)
+   TCU Rear Wheel Speed                          r=+0.311  (lag 0 ms)
+   TCU Front Wheel Speed                         r=+0.311  (lag 0 ms)
+   TCU Vehicle Speed                             r=+0.318  (lag 0 ms)
+candump-20261209-192901_datalog  - samples every 100 ms while moving (> 3 mph)
+
+0x420 byte 6 (signed)
+   speed mph (0x512)                             r=-0.588  (lag 200 ms)
+   TCU High Clutch Duty                          r=+0.473  (lag 600 ms)
+   TCU Turbine Revolution Speed                  r=-0.356  (lag 0 ms)
+   TCU Front Wheel Speed                         r=-0.588  (lag 400 ms)
+   TCU Rear Wheel Speed                          r=-0.588  (lag 400 ms)
+   TCU Low Clutch Duty                           r=-0.491  (lag 600 ms)
+
+0x420 byte 3
+   TCU Transfer Duty Ratio                       r=-0.459  (lag 200 ms)

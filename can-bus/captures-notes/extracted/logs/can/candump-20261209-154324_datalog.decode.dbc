@@ -1,0 +1,34 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Turbine_Revolution_Speed : 55|16@0+ (1.05,-271) [0|0] "rpm" Vector__XXX
+ SG_ Engine_Speed : 40|16@1+ (1,0) [0|0] "rpm" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Accelerator_Pedal_Angle : 0|8@1+ (0.39,0) [0|0] "%" Vector__XXX
+ SG_ Throttle_Opening_Angle : 32|16@1+ (0.001537,0.33) [0|0] "%" Vector__XXX
+
+BO_ 1056 ID_420: 8 Vector__XXX
+ SG_ Selector_Range : 8|4@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1058 ID_422: 8 Vector__XXX
+ SG_ D_Range_Signal : 17|1@1+ (-1,1) [0|0] "" Vector__XXX
+
+BO_ 1298 ID_512: 8 Vector__XXX
+ SG_ Rear_Wheel_Speed : 16|16@1+ (0.0336,0.0336) [0|0] "mph" Vector__XXX
+ SG_ Front_Wheel_Speed : 16|16@1+ (0.03361,0.03361) [0|0] "mph" Vector__XXX
+ SG_ Vehicle_Speed : 16|16@1+ (0.035,0) [0|0] "mph" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Coolant_Temperature : 24|8@1+ (1.8,-39.5) [0|0] "F" Vector__XXX
+
+BO_ 1537 ID_601: 8 Vector__XXX
+ SG_ Manifold_Absolute_Pressure : 31|16@0+ (0.000252,1.48) [0|0] "psi" Vector__XXX
+
+VAL_ 1056 Selector_Range 1 "D/N" 7 "R" 8 "P" ;

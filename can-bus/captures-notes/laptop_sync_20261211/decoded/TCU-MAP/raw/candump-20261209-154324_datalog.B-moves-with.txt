@@ -1,0 +1,546 @@
+B. WHAT EACH TCM FIELD MOVES WITH - candump-20261209-154324_datalog
+   r = correlation (-1..1). 'fit' turns the raw TCM value into the other signal: other = raw * a + b.
+   Sampled 10 times a second. Bits are numbered 0 = lowest (0x01) .. 7 = highest (0x80).
+
+   16499 samples, 112 TCM fields that change, 604 fields from other modules
+
+0x420 byte 0   (mean 0.02, sd 0.31)
+      TCM-own  0x421 byte 1                           r=+0.888
+      TCM-own  0x421 bytes 0-1 LE                     r=+0.888
+      TCM-own  0x420 bytes 0-1 BE                     r=+0.840
+0x420 byte 1   (mean 86.21, sd 50.50)
+      TCU-read D Range Signal (On/Off)                r=-0.957  fit a=-0.0094590 b=1.3178  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.931  fit a=0.0091532 b=-0.31929  (reading lags 300 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.898  fit a=-0.27602 b=43.576  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.767  fit a=-0.69272 b=189.04  (reading lags 0 ms, 14958 samples)
+      CAN      0x514 byte 3                           r=-0.935  fit a=-0.036977 b=5.2934
+      CAN      0x514 bytes 3-4 BE                     r=-0.926  fit a=-9.3604 b=1457.5
+      CAN      0x620 byte 2                           r=+0.901  fit a=0.043321 b=-0.51604
+      CAN      0x511 byte 7                           r=-0.892  fit a=-0.070297 b=10.447
+      TCM-own  0x420 bytes 0-1 LE                     r=+1.000
+      TCM-own  0x420 bytes 1-2 BE                     r=+1.000
+      TCM-own  0x420 byte 3                           r=+0.830
+0x420 byte 2   (mean 113.40, sd 51.37)
+      TCU-read P Range (On/Off)                       r=-0.888  fit a=-0.0085217 b=1.4350  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.814  fit a=0.0078494 b=-0.38313  (reading lags 200 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.751  fit a=0.22540 b=-5.6366  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.743  fit a=0.65509 b=55.111  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3                           r=+0.894  fit a=0.034760 b=-1.8362
+      CAN      0x514 bytes 3-4 BE                     r=+0.886  fit a=8.8039 b=-347.83
+      CAN      0x620 byte 2                           r=-0.861  fit a=-0.040715 b=7.8358
+      CAN      0x511 byte 7                           r=+0.842  fit a=0.065257 b=-3.0130
+      TCM-own  0x420 bytes 2-3 BE                     r=+1.000
+      TCM-own  0x420 bytes 1-2 LE                     r=+1.000
+0x420 byte 3   (mean 58.08, sd 6.68)
+      TCU-read Transfer Duty Ratio (%)                r=-0.860  fit a=-1.9882 b=135.30  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.838  fit a=0.061965 b=-3.1322  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.793  fit a=-0.058882 b=3.9280  (reading lags 200 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.713  fit a=-4.8382 b=410.52  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3                           r=-0.840  fit a=-0.25132 b=16.703
+      CAN      0x514 bytes 3-4 BE                     r=-0.832  fit a=-63.619 b=4345.7
+      CAN      0x620 byte 2                           r=+0.809  fit a=0.29434 b=-13.877
+      CAN      0x511 byte 7                           r=-0.795  fit a=-0.47373 b=31.903
+      TCM-own  0x420 bytes 2-3 LE                     r=+1.000
+      TCM-own  0x420 bytes 3-4 BE                     r=+0.999
+      TCM-own  0x420 byte 1                           r=+0.830
+0x420 byte 4   (mean 111.43, sd 90.59)
+      TCU-read Turbine Revolution Speed (rpm)         r=+0.895  fit a=10.112 b=-133.60  (reading lags 200 ms, 14966 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.831  fit a=9.2580 b=142.58  (reading lags 0 ms, 14966 samples)
+      TCU-read Rear Wheel Speed (mph)                 r=+0.634  fit a=0.12816 b=-3.7505  (reading lags 400 ms, 14966 samples)
+      TCU-read Front Wheel Speed (mph)                r=+0.634  fit a=0.12818 b=-3.7358  (reading lags 400 ms, 14966 samples)
+      CAN      0x410 bytes 5-6 LE                     r=+0.838  fit a=9.4422 b=117.33
+      CAN      0x410 bytes 6-7 BE                     r=+0.828  fit a=8.6964 b=241.38
+      CAN      0x410 byte 6                           r=+0.825  fit a=0.035322 b=0.18186
+      CAN      0x410 byte 3                           r=+0.704  fit a=0.019016 b=17.350
+      TCM-own  0x420 bytes 3-4 LE                     r=+1.000
+0x420 byte 6   (mean 169.77, sd 110.30)
+      TCU-read D Range Signal (On/Off)                r=-0.702  fit a=-0.0031278 b=1.0485  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.664  fit a=0.0029461 b=-0.045301  (reading lags 400 ms, 14966 samples)
+      CAN      0x513 bytes 0-1 BE                     r=-0.692  fit a=-122.47 b=33409
+      CAN      0x513 byte 0                           r=-0.692  fit a=-0.47837 b=130.49
+      CAN      0x513 bytes 4-5 BE                     r=-0.691  fit a=-122.52 b=33435
+      CAN      0x513 bytes 3-4 LE                     r=-0.691  fit a=-122.52 b=33435
+0x420 bytes 0-1 LE   (mean 22069.84, sd 12927.28)
+      TCU-read D Range Signal (On/Off)                r=-0.957  fit a=-3.6949e-05 b=1.3178  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.931  fit a=3.5755e-05 b=-0.31929  (reading lags 300 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.898  fit a=-0.0010782 b=43.576  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.767  fit a=-0.0027059 b=189.04  (reading lags 0 ms, 14958 samples)
+      CAN      0x514 byte 3                           r=-0.935  fit a=-0.00014444 b=5.2934
+      CAN      0x514 bytes 3-4 BE                     r=-0.926  fit a=-0.036564 b=1457.5
+      CAN      0x620 byte 2                           r=+0.901  fit a=0.00016922 b=-0.51605
+      CAN      0x511 byte 7                           r=-0.892  fit a=-0.00027460 b=10.448
+      TCM-own  0x420 byte 1                           r=+1.000
+      TCM-own  0x420 byte 3                           r=+0.830
+0x420 bytes 0-1 BE   (mean 90.80, sd 93.03)
+      TCM-own  0x420 byte 0                           r=+0.840
+0x420 bytes 1-2 LE   (mean 29116.63, sd 13112.12)
+      TCU-read P Range (On/Off)                       r=-0.887  fit a=-3.3349e-05 b=1.4396  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.812  fit a=3.0703e-05 b=-0.38691  (reading lags 200 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.750  fit a=0.00088157 b=-5.7433  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.742  fit a=0.0025638 b=54.753  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3                           r=+0.893  fit a=0.00013605 b=-1.8557
+      CAN      0x514 bytes 3-4 BE                     r=+0.885  fit a=0.034458 b=-352.76
+      CAN      0x620 byte 2                           r=-0.860  fit a=-0.00015936 b=7.8586
+      CAN      0x511 byte 7                           r=+0.841  fit a=0.00025540 b=-3.0491
+      TCM-own  0x420 byte 2                           r=+1.000
+0x420 bytes 1-2 BE   (mean 22183.23, sd 12887.33)
+      TCU-read D Range Signal (On/Off)                r=-0.957  fit a=-3.7050e-05 b=1.3243  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.931  fit a=3.5837e-05 b=-0.32523  (reading lags 300 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.898  fit a=-0.0010812 b=43.766  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.767  fit a=-0.0027120 b=189.48  (reading lags 0 ms, 14958 samples)
+      CAN      0x514 byte 3                           r=-0.934  fit a=-0.00014479 b=5.3174
+      CAN      0x514 bytes 3-4 BE                     r=-0.925  fit a=-0.036651 b=1463.6
+      CAN      0x620 byte 2                           r=+0.900  fit a=0.00016963 b=-0.54420
+      CAN      0x511 byte 7                           r=-0.891  fit a=-0.00027527 b=10.493
+      TCM-own  0x420 byte 1                           r=+1.000
+      TCM-own  0x420 byte 3                           r=+0.830
+0x420 bytes 2-3 LE   (mean 14982.50, sd 1670.26)
+      TCU-read Transfer Duty Ratio (%)                r=-0.857  fit a=-0.0079218 b=138.52  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.831  fit a=0.00024548 b=-3.2114  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.786  fit a=-0.00023350 b=4.0068  (reading lags 200 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.706  fit a=-0.019177 b=416.85  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3                           r=-0.833  fit a=-0.00099582 b=17.025
+      CAN      0x514 bytes 3-4 BE                     r=-0.825  fit a=-0.25208 b=4427.3
+      CAN      0x620 byte 2                           r=+0.802  fit a=0.0011663 b=-14.255
+      CAN      0x511 byte 7                           r=-0.788  fit a=-0.0018774 b=32.515
+      TCM-own  0x420 byte 3                           r=+1.000
+      TCM-own  0x420 byte 1                           r=+0.826
+0x420 bytes 2-3 BE   (mean 29088.50, sd 13146.23)
+      TCU-read P Range (On/Off)                       r=-0.888  fit a=-3.3298e-05 b=1.4372  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.813  fit a=3.0670e-05 b=-0.38516  (reading lags 200 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.751  fit a=0.00088063 b=-5.6927  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.743  fit a=0.0025597 b=54.941  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3                           r=+0.894  fit a=0.00013582 b=-1.8453
+      CAN      0x514 bytes 3-4 BE                     r=+0.886  fit a=0.034401 b=-350.14
+      CAN      0x620 byte 2                           r=-0.861  fit a=-0.00015909 b=7.8465
+      CAN      0x511 byte 7                           r=+0.842  fit a=0.00025499 b=-3.0301
+      TCM-own  0x420 byte 2                           r=+1.000
+0x420 bytes 3-4 LE   (mean 28585.27, sd 23190.00)
+      TCU-read Turbine Revolution Speed (rpm)         r=+0.895  fit a=0.039500 b=-135.85  (reading lags 200 ms, 14966 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.831  fit a=0.036161 b=140.58  (reading lags 0 ms, 14966 samples)
+      TCU-read Rear Wheel Speed (mph)                 r=+0.634  fit a=0.00050056 b=-3.7772  (reading lags 400 ms, 14966 samples)
+      TCU-read Front Wheel Speed (mph)                r=+0.634  fit a=0.00050061 b=-3.7624  (reading lags 400 ms, 14966 samples)
+      CAN      0x410 bytes 5-6 LE                     r=+0.838  fit a=0.036881 b=115.25
+      CAN      0x410 bytes 6-7 BE                     r=+0.828  fit a=0.033969 b=239.45
+      CAN      0x410 byte 6                           r=+0.825  fit a=0.00013797 b=0.17405
+      CAN      0x410 byte 3                           r=+0.704  fit a=7.4280e-05 b=17.346
+      TCM-own  0x420 byte 4                           r=+1.000
+0x420 bytes 3-4 BE   (mean 14980.54, sd 1706.75)
+      TCU-read Transfer Duty Ratio (%)                r=-0.853  fit a=-0.0076853 b=135.00  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.828  fit a=0.00023870 b=-3.1106  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.780  fit a=-0.00022580 b=3.8924  (reading lags 200 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.698  fit a=-0.018469 b=406.33  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3                           r=-0.829  fit a=-0.00097025 b=16.640
+      CAN      0x514 bytes 3-4 BE                     r=-0.822  fit a=-0.24578 b=4332.5
+      CAN      0x620 byte 2                           r=+0.801  fit a=0.0011391 b=-13.845
+      CAN      0x511 byte 7                           r=-0.784  fit a=-0.0018279 b=31.771
+      TCM-own  0x420 byte 3                           r=+0.999
+      TCM-own  0x420 byte 1                           r=+0.823
+0x420 byte 0 bit 0   (mean 0.00, sd 0.04)
+      TCM-own  0x421 byte 1 bit 7                     r=+1.000
+0x420 byte 0 bit 1   (mean 0.00, sd 0.04)
+      TCM-own  0x421 byte 1 bit 7                     r=+0.938
+0x420 byte 0 bit 2   (mean 0.00, sd 0.06)
+      nothing above r=0.6
+0x420 byte 1 bit 0   (mean 0.34, sd 0.47)
+      TCU-read Transfer Duty Ratio (%)                r=+0.674  fit a=21.835 b=12.896  (reading lags 400 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=-0.660  fit a=-0.68360 b=0.68360  (reading lags 300 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=+0.674  fit a=0.71309 b=0.28691
+      CAN      0x620 byte 2 bit 2                     r=-0.674  fit a=-0.71309 b=0.71309
+      CAN      0x002 byte 0 bit 1                     r=+0.634  fit a=0.66800 b=0.32406
+      CAN      0x511 byte 7 bit 3                     r=+0.634  fit a=0.66800 b=0.32406
+0x420 byte 1 bit 1   (mean 0.28, sd 0.45)
+      nothing above r=0.6
+0x420 byte 1 bit 2   (mean 0.10, sd 0.30)
+      nothing above r=0.6
+0x420 byte 1 bit 3   (mean 0.47, sd 0.50)
+      TCU-read P Range (On/Off)                       r=+1.000  fit a=0.99970 b=-3.1032e-09  (reading lags 100 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.948  fit a=-0.95242 b=0.95242  (reading lags 0 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.895  fit a=-27.975 b=32.992  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.834  fit a=-76.659 b=165.31  (reading lags 0 ms, 14958 samples)
+      CAN      0x620 byte 2 bit 2                     r=+1.000  fit a=1.0000 b=-1.0206e-08
+      CAN      0x514 byte 3 bit 2                     r=-1.000  fit a=-0.99976 b=0.99988
+      CAN      0x002 byte 0 bit 1                     r=-0.945  fit a=-0.94188 b=0.99447
+      CAN      0x511 byte 7 bit 3                     r=-0.945  fit a=-0.94188 b=0.99447
+      TCM-own  0x422 byte 2 bit 0                     r=+0.996
+      TCM-own  0x420 byte 2 bit 7                     r=-0.995
+      TCM-own  0x422 byte 2 bit 1                     r=+0.953
+0x420 byte 1 bit 4   (mean 0.33, sd 0.47)
+      TCU-read Transfer Duty Ratio (%)                r=+0.664  fit a=21.552 b=13.049  (reading lags 400 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=-0.657  fit a=-0.68134 b=0.68134  (reading lags 100 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=+0.671  fit a=0.71069 b=0.28931
+      CAN      0x620 byte 2 bit 2                     r=-0.671  fit a=-0.71069 b=0.71069
+      CAN      0x002 byte 0 bit 1                     r=+0.631  fit a=0.66568 b=0.32633
+      CAN      0x511 byte 7 bit 3                     r=+0.631  fit a=0.66568 b=0.32633
+0x420 byte 1 bit 5   (mean 0.28, sd 0.45)
+      nothing above r=0.6
+0x420 byte 1 bit 6   (mean 0.10, sd 0.29)
+      nothing above r=0.6
+0x420 byte 1 bit 7   (mean 0.47, sd 0.50)
+      TCU-read P Range (On/Off)                       r=+1.000  fit a=0.99970 b=-3.1032e-09  (reading lags 100 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.948  fit a=-0.95242 b=0.95242  (reading lags 0 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.895  fit a=-27.975 b=32.992  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.834  fit a=-76.659 b=165.31  (reading lags 0 ms, 14958 samples)
+      CAN      0x620 byte 2 bit 2                     r=+1.000  fit a=1.0000 b=-1.0206e-08
+      CAN      0x514 byte 3 bit 2                     r=-1.000  fit a=-0.99976 b=0.99988
+      CAN      0x002 byte 0 bit 1                     r=-0.945  fit a=-0.94188 b=0.99447
+      CAN      0x511 byte 7 bit 3                     r=-0.945  fit a=-0.94188 b=0.99447
+      TCM-own  0x422 byte 2 bit 0                     r=+0.996
+      TCM-own  0x420 byte 2 bit 7                     r=-0.995
+      TCM-own  0x422 byte 2 bit 1                     r=+0.953
+0x420 byte 2 bit 0   (mean 0.95, sd 0.22)
+      TCU-read Lock Up Duty Ratio (%)                 r=-0.899  fit a=-46.444 b=46.521  (reading lags 300 ms, 14966 samples)
+0x420 byte 2 bit 1   (mean 0.01, sd 0.11)
+      nothing above r=0.6
+0x420 byte 2 bit 2   (mean 0.04, sd 0.19)
+      TCU-read Lock Up Duty Ratio (%)                 r=+0.837  fit a=49.831 b=0.57478  (reading lags 300 ms, 14966 samples)
+0x420 byte 2 bit 3   (mean 0.04, sd 0.20)
+      nothing above r=0.6
+0x420 byte 2 bit 6   (mean 0.70, sd 0.46)
+      TCU-read D Range Signal (On/Off)                r=-0.631  fit a=-0.67819 b=0.99936  (reading lags 0 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.611  fit a=-20.461 b=34.743  (reading lags 0 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.618  fit a=-0.67421 b=0.99939
+      CAN      0x620 byte 2 bit 2                     r=+0.618  fit a=0.67421 b=0.00060924
+      TCM-own  0x421 byte 5 bit 5                     r=+1.000
+      TCM-own  0x421 byte 5 bit 7                     r=+0.980
+      TCM-own  0x421 byte 5 bit 4                     r=+0.857
+0x420 byte 2 bit 7   (mean 0.52, sd 0.50)
+      TCU-read P Range (On/Off)                       r=-0.994  fit a=-0.99381 b=0.99381  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.949  fit a=0.95330 b=0.0021142  (reading lags 200 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.892  fit a=27.868 b=5.1499  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.829  fit a=76.150 b=89.163  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3 bit 2                     r=+0.995  fit a=0.99465 b=0.0053462
+      CAN      0x620 byte 2 bit 2                     r=-0.995  fit a=-0.99465 b=0.99465
+      CAN      0x002 byte 0 bit 1                     r=+0.941  fit a=0.93776 b=0.057154
+      CAN      0x511 byte 7 bit 3                     r=+0.941  fit a=0.93776 b=0.057154
+      TCM-own  0x422 byte 2 bit 0                     r=-0.999
+      TCM-own  0x420 byte 1 bit 3                     r=-0.995
+      TCM-own  0x420 byte 1 bit 7                     r=-0.995
+0x420 byte 3 bit 0   (mean 0.04, sd 0.20)
+      nothing above r=0.6
+0x420 byte 3 bit 1   (mean 0.42, sd 0.49)
+      TCU-read Transfer Duty Ratio (%)                r=+0.819  fit a=25.560 b=9.2568  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=-0.797  fit a=-0.79553 b=0.79553  (reading lags 400 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.756  fit a=0.75851 b=0.19429  (reading lags 300 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.675  fit a=61.942 b=103.92  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3 bit 2                     r=+0.801  fit a=0.81134 b=0.18866
+      CAN      0x620 byte 2 bit 2                     r=-0.801  fit a=-0.81134 b=0.81134
+      CAN      0x002 byte 0 bit 1                     r=+0.757  fit a=0.76392 b=0.23040
+      CAN      0x511 byte 7 bit 3                     r=+0.757  fit a=0.76392 b=0.23040
+      TCM-own  0x420 byte 2 bit 7                     r=+0.801
+      TCM-own  0x422 byte 2 bit 0                     r=-0.801
+      TCM-own  0x420 byte 1 bit 3                     r=-0.801
+0x420 byte 3 bit 2   (mean 0.04, sd 0.19)
+      nothing above r=0.6
+0x420 byte 3 bit 3   (mean 0.05, sd 0.21)
+      nothing above r=0.6
+0x420 byte 3 bit 4   (mean 0.46, sd 0.50)
+      TCU-read P Range (On/Off)                       r=-0.871  fit a=-0.86494 b=0.86507  (reading lags 400 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.864  fit a=26.814 b=7.5062  (reading lags 300 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.818  fit a=0.81662 b=0.13190  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.735  fit a=67.077 b=98.635  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3 bit 2                     r=+0.871  fit a=0.87268 b=0.12732
+      CAN      0x620 byte 2 bit 2                     r=-0.871  fit a=-0.87268 b=0.87268
+      CAN      0x002 byte 0 bit 1                     r=+0.823  fit a=0.82213 b=0.17244
+      CAN      0x511 byte 7 bit 3                     r=+0.823  fit a=0.82213 b=0.17244
+      TCM-own  0x420 byte 1 bit 3                     r=-0.871
+      TCM-own  0x420 byte 1 bit 7                     r=-0.871
+      TCM-own  0x422 byte 2 bit 0                     r=-0.869
+0x420 byte 3 bit 5   (mean 0.46, sd 0.50)
+      TCU-read P Range (On/Off)                       r=-0.871  fit a=-0.86494 b=0.86507  (reading lags 400 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=+0.864  fit a=26.814 b=7.5062  (reading lags 300 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.818  fit a=0.81662 b=0.13190  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.735  fit a=67.077 b=98.635  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3 bit 2                     r=+0.871  fit a=0.87268 b=0.12732
+      CAN      0x620 byte 2 bit 2                     r=-0.871  fit a=-0.87268 b=0.87268
+      CAN      0x002 byte 0 bit 1                     r=+0.823  fit a=0.82213 b=0.17244
+      CAN      0x511 byte 7 bit 3                     r=+0.823  fit a=0.82213 b=0.17244
+      TCM-own  0x420 byte 1 bit 3                     r=-0.871
+      TCM-own  0x420 byte 1 bit 7                     r=-0.871
+      TCM-own  0x422 byte 2 bit 0                     r=-0.869
+0x420 byte 3 bit 6   (mean 0.54, sd 0.50)
+      TCU-read P Range (On/Off)                       r=+0.871  fit a=0.86494 b=0.00013584  (reading lags 400 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.864  fit a=-26.814 b=34.320  (reading lags 300 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.818  fit a=-0.81662 b=0.94852  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.735  fit a=-67.077 b=165.71  (reading lags 400 ms, 14962 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.871  fit a=-0.87268 b=1.0000
+      CAN      0x620 byte 2 bit 2                     r=+0.871  fit a=0.87268 b=-1.0593e-08
+      CAN      0x002 byte 0 bit 1                     r=-0.823  fit a=-0.82213 b=0.99457
+      CAN      0x511 byte 7 bit 3                     r=-0.823  fit a=-0.82213 b=0.99457
+      TCM-own  0x420 byte 1 bit 3                     r=+0.871
+      TCM-own  0x420 byte 1 bit 7                     r=+0.871
+      TCM-own  0x422 byte 2 bit 0                     r=+0.869
+0x420 byte 4 bit 0   (mean 0.40, sd 0.49)
+      nothing above r=0.6
+0x420 byte 4 bit 1   (mean 0.41, sd 0.49)
+      nothing above r=0.6
+0x420 byte 4 bit 2   (mean 0.43, sd 0.50)
+      nothing above r=0.6
+0x420 byte 4 bit 3   (mean 0.38, sd 0.48)
+      nothing above r=0.6
+0x420 byte 4 bit 4   (mean 0.47, sd 0.50)
+      nothing above r=0.6
+0x420 byte 4 bit 5   (mean 0.44, sd 0.50)
+      TCU-read Turbine Revolution Speed (rpm)         r=+0.616  fit a=1236.8 b=478.68  (reading lags 300 ms, 14966 samples)
+0x420 byte 4 bit 6   (mean 0.30, sd 0.46)
+      nothing above r=0.6
+0x420 byte 4 bit 7   (mean 0.51, sd 0.50)
+      TCU-read Turbine Revolution Speed (rpm)         r=+0.729  fit a=1462.3 b=274.60  (reading lags 100 ms, 14966 samples)
+      TCU-read Engine Speed (rpm)                     r=+0.666  fit a=1318.8 b=526.88  (reading lags 0 ms, 14966 samples)
+      CAN      0x410 byte 6 bit 2                     r=+0.671  fit a=0.66115 b=0.079564
+      CAN      0x410 byte 3 bit 2                     r=+0.612  fit a=0.57239 b=0.032978
+0x420 byte 6 bit 0   (mean 0.28, sd 0.45)
+      nothing above r=0.6
+0x420 byte 6 bit 1   (mean 0.72, sd 0.45)
+      nothing above r=0.6
+0x420 byte 6 bit 2   (mean 0.19, sd 0.40)
+      nothing above r=0.6
+0x420 byte 6 bit 3   (mean 0.80, sd 0.40)
+      nothing above r=0.6
+0x420 byte 6 bit 4   (mean 0.78, sd 0.41)
+      nothing above r=0.6
+0x420 byte 6 bit 5   (mean 0.71, sd 0.45)
+      TCU-read D Range Signal (On/Off)                r=-0.621  fit a=-0.66902 b=0.99400  (reading lags 300 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.602  fit a=-0.66092 b=0.99419
+      CAN      0x620 byte 2 bit 2                     r=+0.602  fit a=0.66092 b=0.0058079
+0x420 byte 6 bit 6   (mean 0.66, sd 0.47)
+      TCU-read D Range Signal (On/Off)                r=-0.697  fit a=-0.72250 b=0.99267  (reading lags 0 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.660  fit a=0.68033 b=0.0073300  (reading lags 0 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.675  fit a=-0.70975 b=0.99293
+      CAN      0x620 byte 2 bit 2                     r=+0.675  fit a=0.70975 b=0.0070746
+      CAN      0x002 byte 0 bit 1                     r=-0.645  fit a=-0.67628 b=0.99293
+      CAN      0x511 byte 7 bit 3                     r=-0.645  fit a=-0.67628 b=0.99293
+0x420 byte 6 bit 7   (mean 0.65, sd 0.48)
+      TCU-read D Range Signal (On/Off)                r=-0.703  fit a=-0.72639 b=0.99203  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.665  fit a=0.68401 b=0.0079681  (reading lags 400 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.680  fit a=-0.71336 b=0.99231
+      CAN      0x620 byte 2 bit 2                     r=+0.680  fit a=0.71336 b=0.0076883
+      CAN      0x002 byte 0 bit 1                     r=-0.650  fit a=-0.67967 b=0.99231
+      CAN      0x511 byte 7 bit 3                     r=-0.650  fit a=-0.67967 b=0.99231
+0x421 byte 0   (mean 255.00, sd 0.06)
+      TCM-own  0x421 bytes 0-1 BE                     r=+0.948
+0x421 byte 1   (mean 0.20, sd 4.72)
+      TCM-own  0x421 bytes 0-1 LE                     r=+1.000
+      TCM-own  0x420 byte 0                           r=+0.888
+0x421 byte 3   (mean 127.49, sd 73.88)
+      nothing above r=0.6
+0x421 byte 5   (mean 140.07, sd 58.15)
+      nothing above r=0.6
+0x421 bytes 0-1 LE   (mean 306.84, sd 1208.20)
+      TCM-own  0x421 byte 1                           r=+1.000
+      TCM-own  0x420 byte 0                           r=+0.888
+0x421 bytes 0-1 BE   (mean 65280.08, sd 14.86)
+      TCM-own  0x421 byte 0                           r=+0.948
+0x421 byte 0 bit 0   (mean 1.00, sd 0.01)
+      nothing above r=0.6
+0x421 byte 0 bit 1   (mean 1.00, sd 0.01)
+      nothing above r=0.6
+0x421 byte 0 bit 2   (mean 1.00, sd 0.01)
+      nothing above r=0.6
+0x421 byte 1 bit 0   (mean 0.00, sd 0.05)
+      nothing above r=0.6
+0x421 byte 1 bit 1   (mean 0.00, sd 0.05)
+      nothing above r=0.6
+0x421 byte 1 bit 2   (mean 0.00, sd 0.05)
+      nothing above r=0.6
+0x421 byte 1 bit 3   (mean 0.00, sd 0.05)
+      nothing above r=0.6
+0x421 byte 1 bit 7   (mean 0.00, sd 0.04)
+      TCM-own  0x420 byte 0 bit 0                     r=+1.000
+      TCM-own  0x420 byte 0 bit 1                     r=+0.938
+0x421 byte 3 bit 0   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 1   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 2   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 3   (mean 0.50, sd 0.50)
+      CAN      0x075 byte 6 bit 2                     r=-0.614  fit a=-0.61392 b=0.80696
+      CAN      0x512 byte 5 bit 2                     r=-0.605  fit a=-0.60531 b=0.80247
+      CAN      0x070 byte 6 bit 2                     r=-0.605  fit a=-0.60495 b=0.80247
+0x421 byte 3 bit 4   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 5   (mean 0.50, sd 0.50)
+      nothing above r=0.6
+0x421 byte 3 bit 6   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 5                     r=+0.793  fit a=0.79284 b=0.10364
+      CAN      0x512 byte 5 bit 5                     r=+0.733  fit a=0.73271 b=0.13382
+0x421 byte 3 bit 7   (mean 0.50, sd 0.50)
+      CAN      0x501 byte 5 bit 6                     r=+0.896  fit a=0.89636 b=0.051879
+      CAN      0x512 byte 5 bit 6                     r=+0.866  fit a=0.86617 b=0.067030
+0x421 byte 5 bit 4   (mean 0.76, sd 0.43)
+      TCM-own  0x422 byte 2 bit 2                     r=+0.947
+      TCM-own  0x422 byte 2 bit 3                     r=-0.947
+      TCM-own  0x420 byte 2 bit 6                     r=+0.857
+0x421 byte 5 bit 5   (mean 0.70, sd 0.46)
+      TCU-read D Range Signal (On/Off)                r=-0.631  fit a=-0.67819 b=0.99936  (reading lags 0 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.611  fit a=-20.461 b=34.743  (reading lags 0 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.618  fit a=-0.67421 b=0.99939
+      CAN      0x620 byte 2 bit 2                     r=+0.618  fit a=0.67421 b=0.00060924
+      TCM-own  0x420 byte 2 bit 6                     r=+1.000
+      TCM-own  0x422 byte 2 bit 2                     r=+0.812
+      TCM-own  0x422 byte 2 bit 3                     r=-0.812
+0x421 byte 5 bit 6   (mean 0.23, sd 0.42)
+      TCM-own  0x422 byte 2 bit 2                     r=-0.975
+      TCM-own  0x422 byte 2 bit 3                     r=+0.975
+      TCM-own  0x422 byte 1 bit 3                     r=+0.865
+0x421 byte 5 bit 7   (mean 0.71, sd 0.45)
+      TCU-read D Range Signal (On/Off)                r=-0.620  fit a=-0.67154 b=1.0000  (reading lags 0 ms, 14966 samples)
+      CAN      0x514 byte 3 bit 2                     r=-0.606  fit a=-0.66718 b=1.0000
+      CAN      0x620 byte 2 bit 2                     r=+0.606  fit a=0.66718 b=7.5659e-10
+      TCM-own  0x420 byte 2 bit 6                     r=+0.980
+      TCM-own  0x422 byte 2 bit 2                     r=+0.828
+      TCM-own  0x422 byte 2 bit 3                     r=-0.828
+0x422 byte 0   (mean 14.71, sd 28.19)
+      TCU-read Coolant Temperature (F)                r=-0.688  fit a=-1.2280 b=145.64  (reading lags 400 ms, 14962 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.628  fit a=0.11620 b=6.8877  (reading lags 0 ms, 14958 samples)
+      TCU-read Line Pressure Duty Ratio (%)           r=-0.612  fit a=-0.15683 b=37.466  (reading lags 0 ms, 14966 samples)
+      TCU-read Brake Clutch Duty Ratio (%)            r=-0.600  fit a=-1.1016 b=76.790  (reading lags 0 ms, 14966 samples)
+      CAN      0x412 byte 6                           r=-0.998  fit a=-0.014466 b=14.001
+      CAN      0x412 bytes 6-7 BE                     r=-0.998  fit a=-3.7097 b=3590.7
+      CAN      0x512 byte 0                           r=+0.998  fit a=1.8551 b=-0.011384
+      CAN      0x512 bytes 0-1 BE                     r=+0.998  fit a=474.67 b=237.09
+      TCM-own  0x422 bytes 0-1 BE                     r=+1.000
+0x422 byte 1   (mean 3.18, sd 6.88)
+      TCM-own  0x422 bytes 1-2 BE                     r=+1.000
+      TCM-own  0x422 bytes 0-1 LE                     r=+1.000
+0x422 byte 2   (mean 6.35, sd 1.53)
+      TCM-own  0x422 bytes 1-2 LE                     r=+1.000
+0x422 byte 4   (mean 127.00, sd 52.27)
+      TCM-own  0x422 bytes 4-5 BE                     r=+1.000
+0x422 byte 5   (mean 85.19, sd 18.01)
+      TCU-read ATF Temperature (F)                    r=+0.999  fit a=1.7130 b=-49.133  (reading lags 100 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.916  fit a=2.3583 b=-72.687  (reading lags 0 ms, 14958 samples)
+      TCU-read P Range (On/Off)                       r=-0.758  fit a=-0.021228 b=2.2785  (reading lags 0 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.720  fit a=0.020274 b=-1.2226  (reading lags 0 ms, 14966 samples)
+      CAN      0x600 bytes 2-3 LE                     r=+0.924  fit a=344.75 b=-5549.3
+      CAN      0x600 byte 3                           r=+0.924  fit a=1.3464 b=-21.663
+      CAN      0x600 bytes 3-4 BE                     r=+0.924  fit a=344.66 b=-5416.5
+      CAN      0x412 bytes 6-7 LE                     r=+0.869  fit a=5.8854 b=1137.1
+      TCM-own  0x422 bytes 4-5 LE                     r=+1.000
+0x422 bytes 0-1 LE   (mean 828.65, sd 1755.06)
+      TCM-own  0x422 byte 1                           r=+1.000
+0x422 bytes 0-1 BE   (mean 3768.90, sd 7214.26)
+      TCU-read Coolant Temperature (F)                r=-0.688  fit a=-0.0047962 b=145.66  (reading lags 400 ms, 14962 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.628  fit a=0.00045399 b=6.8858  (reading lags 0 ms, 14958 samples)
+      TCU-read Line Pressure Duty Ratio (%)           r=-0.612  fit a=-0.00061288 b=37.469  (reading lags 0 ms, 14966 samples)
+      TCU-read Brake Clutch Duty Ratio (%)            r=-0.600  fit a=-0.0043053 b=76.810  (reading lags 0 ms, 14966 samples)
+      CAN      0x412 byte 6                           r=-0.998  fit a=-5.6522e-05 b=14.001
+      CAN      0x412 bytes 6-7 BE                     r=-0.998  fit a=-0.014495 b=3590.8
+      CAN      0x512 byte 0                           r=+0.998  fit a=0.0072483 b=-0.040686
+      CAN      0x512 bytes 0-1 BE                     r=+0.998  fit a=1.8546 b=229.59
+      TCM-own  0x422 byte 0                           r=+1.000
+0x422 bytes 1-2 LE   (mean 1628.74, sd 396.27)
+      TCM-own  0x422 byte 2                           r=+1.000
+0x422 bytes 1-2 BE   (mean 820.29, sd 1762.41)
+      TCM-own  0x422 byte 1                           r=+1.000
+0x422 bytes 4-5 LE   (mean 21935.33, sd 4610.19)
+      TCU-read ATF Temperature (F)                    r=+0.999  fit a=0.0066905 b=-49.963  (reading lags 100 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=+0.916  fit a=0.0092107 b=-73.828  (reading lags 0 ms, 14958 samples)
+      TCU-read P Range (On/Off)                       r=-0.758  fit a=-8.2909e-05 b=2.2887  (reading lags 0 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=+0.720  fit a=7.9182e-05 b=-1.2324  (reading lags 0 ms, 14966 samples)
+      CAN      0x600 bytes 2-3 LE                     r=+0.924  fit a=1.3465 b=-5716.3
+      CAN      0x600 byte 3                           r=+0.924  fit a=0.0052587 b=-22.316
+      CAN      0x600 bytes 3-4 BE                     r=+0.924  fit a=1.3461 b=-5583.5
+      CAN      0x412 bytes 6-7 LE                     r=+0.869  fit a=0.022987 b=1134.3
+      TCM-own  0x422 byte 5                           r=+1.000
+0x422 bytes 4-5 BE   (mean 32597.19, sd 13380.32)
+      TCM-own  0x422 byte 4                           r=+1.000
+0x422 byte 0 bit 0   (mean 0.27, sd 0.45)
+      CAN      0x412 byte 6 bit 0                     r=+0.847  fit a=0.77726 b=7.7635e-09
+      CAN      0x412 byte 6 bit 1                     r=-0.847  fit a=-0.77726 b=1.0000
+      CAN      0x411 byte 0 bit 0                     r=+0.846  fit a=0.77840 b=0.0010829
+      CAN      0x512 byte 0 bit 7                     r=+0.846  fit a=0.77840 b=0.0010829
+      TCM-own  0x422 byte 5 bit 6                     r=-0.811
+0x422 byte 0 bit 2   (mean 0.21, sd 0.41)
+      TCU-read Coolant Temperature (F)                r=-0.689  fit a=-84.772 b=145.57  (reading lags 400 ms, 14962 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.627  fit a=7.9951 b=6.8986  (reading lags 0 ms, 14958 samples)
+      TCU-read Line Pressure Duty Ratio (%)           r=-0.611  fit a=-10.799 b=37.452  (reading lags 0 ms, 14966 samples)
+      CAN      0x412 byte 6 bit 0                     r=+0.998  fit a=0.99715 b=7.3223e-09
+      CAN      0x412 byte 6 bit 1                     r=-0.998  fit a=-0.99715 b=1.0000
+      CAN      0x411 byte 0 bit 0                     r=+0.998  fit a=0.99900 b=0.0010003
+      CAN      0x512 byte 0 bit 7                     r=+0.998  fit a=0.99900 b=0.0010003
+      TCM-own  0x422 byte 5 bit 6                     r=-0.962
+0x422 byte 0 bit 6   (mean 0.21, sd 0.41)
+      TCU-read Coolant Temperature (F)                r=-0.689  fit a=-84.772 b=145.57  (reading lags 400 ms, 14962 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=+0.627  fit a=7.9951 b=6.8986  (reading lags 0 ms, 14958 samples)
+      TCU-read Line Pressure Duty Ratio (%)           r=-0.611  fit a=-10.799 b=37.452  (reading lags 0 ms, 14966 samples)
+      CAN      0x412 byte 6 bit 0                     r=+0.998  fit a=0.99715 b=7.3223e-09
+      CAN      0x412 byte 6 bit 1                     r=-0.998  fit a=-0.99715 b=1.0000
+      CAN      0x411 byte 0 bit 0                     r=+0.998  fit a=0.99900 b=0.0010003
+      CAN      0x512 byte 0 bit 7                     r=+0.998  fit a=0.99900 b=0.0010003
+      TCM-own  0x422 byte 5 bit 6                     r=-0.962
+0x422 byte 1 bit 0   (mean 0.16, sd 0.37)
+      TCM-own  0x422 byte 2 bit 2                     r=-0.817
+      TCM-own  0x422 byte 2 bit 3                     r=+0.817
+0x422 byte 1 bit 1   (mean 0.08, sd 0.27)
+      nothing above r=0.6
+0x422 byte 1 bit 2   (mean 0.02, sd 0.14)
+      nothing above r=0.6
+0x422 byte 1 bit 3   (mean 0.18, sd 0.38)
+      TCM-own  0x422 byte 2 bit 2                     r=-0.885
+      TCM-own  0x422 byte 2 bit 3                     r=+0.885
+      TCM-own  0x421 byte 5 bit 6                     r=+0.865
+0x422 byte 1 bit 4   (mean 0.08, sd 0.28)
+      nothing above r=0.6
+0x422 byte 2 bit 0   (mean 0.48, sd 0.50)
+      TCU-read P Range (On/Off)                       r=+0.995  fit a=0.99486 b=-1.2078e-08  (reading lags 100 ms, 14966 samples)
+      TCU-read D Range Signal (On/Off)                r=-0.949  fit a=-0.95308 b=0.95475  (reading lags 300 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.892  fit a=-27.886 b=33.013  (reading lags 400 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.831  fit a=-76.256 b=165.30  (reading lags 0 ms, 14958 samples)
+      CAN      0x620 byte 2 bit 2                     r=+0.996  fit a=0.99592 b=-1.4242e-09
+      CAN      0x514 byte 3 bit 2                     r=-0.996  fit a=-0.99568 b=0.99988
+      CAN      0x002 byte 0 bit 1                     r=-0.942  fit a=-0.93872 b=0.99480
+      CAN      0x511 byte 7 bit 3                     r=-0.942  fit a=-0.93872 b=0.99480
+      TCM-own  0x420 byte 2 bit 7                     r=-0.999
+      TCM-own  0x420 byte 1 bit 3                     r=+0.996
+      TCM-own  0x420 byte 1 bit 7                     r=+0.996
+0x422 byte 2 bit 1   (mean 0.50, sd 0.50)
+      TCU-read D Range Signal (On/Off)                r=-0.997  fit a=-0.99686 b=0.99700  (reading lags 300 ms, 14966 samples)
+      TCU-read P Range (On/Off)                       r=+0.950  fit a=0.94567 b=3.9667e-09  (reading lags 100 ms, 14966 samples)
+      TCU-read Transfer Duty Ratio (%)                r=-0.857  fit a=-26.652 b=33.080  (reading lags 200 ms, 14966 samples)
+      TCU-read Coolant Temperature (F)                r=-0.793  fit a=-72.531 b=165.32  (reading lags 0 ms, 14958 samples)
+      CAN      0x620 byte 2 bit 2                     r=+0.953  fit a=0.95153 b=1.7106e-10
+      CAN      0x514 byte 3 bit 2                     r=-0.953  fit a=-0.95129 b=0.99988
+      CAN      0x002 byte 0 bit 1                     r=-0.911  fit a=-0.90636 b=0.99952
+      CAN      0x511 byte 7 bit 3                     r=-0.911  fit a=-0.90636 b=0.99952
+      TCM-own  0x420 byte 1 bit 3                     r=+0.953
+      TCM-own  0x420 byte 1 bit 7                     r=+0.953
+      TCM-own  0x420 byte 2 bit 7                     r=-0.949
+0x422 byte 2 bit 2   (mean 0.78, sd 0.41)
+      TCM-own  0x421 byte 5 bit 6                     r=-0.975
+      TCM-own  0x421 byte 5 bit 4                     r=+0.947
+      TCM-own  0x422 byte 1 bit 3                     r=-0.885
+0x422 byte 2 bit 3   (mean 0.22, sd 0.41)
+      TCM-own  0x421 byte 5 bit 6                     r=+0.975
+      TCM-own  0x421 byte 5 bit 4                     r=-0.947
+      TCM-own  0x422 byte 1 bit 3                     r=+0.885
+0x422 byte 4 bit 6   (mean 0.33, sd 0.47)
+      nothing above r=0.6
+0x422 byte 4 bit 7   (mean 0.33, sd 0.47)
+      nothing above r=0.6
+0x422 byte 5 bit 0   (mean 0.65, sd 0.48)
+      nothing above r=0.6
+0x422 byte 5 bit 1   (mean 0.64, sd 0.48)
+      nothing above r=0.6
+0x422 byte 5 bit 2   (mean 0.60, sd 0.49)
+      nothing above r=0.6
+0x422 byte 5 bit 3   (mean 0.66, sd 0.48)
+      nothing above r=0.6
+0x422 byte 5 bit 4   (mean 0.49, sd 0.50)
+      nothing above r=0.6
+0x422 byte 5 bit 5   (mean 0.57, sd 0.50)
+      CAN      0x600 byte 3 bit 4                     r=+0.764  fit a=0.71115 b=0.28885
+      CAN      0x412 byte 7 bit 0                     r=+0.622  fit a=0.59750 b=0.0063344
+0x422 byte 5 bit 6   (mean 0.77, sd 0.42)
+      TCU-read Coolant Temperature (F)                r=+0.722  fit a=86.136 b=60.800  (reading lags 400 ms, 14962 samples)
+      TCU-read ATF Temperature (F)                    r=+0.615  fit a=48.897 b=59.068  (reading lags 400 ms, 14966 samples)
+      TCU-read Manifold Absolute Pressure (psi)       r=-0.612  fit a=-7.5667 b=14.435  (reading lags 0 ms, 14958 samples)
+      CAN      0x411 byte 0 bit 0                     r=-0.964  fit a=-0.94465 b=0.94465
+      CAN      0x512 byte 0 bit 7                     r=-0.964  fit a=-0.94465 b=0.94465
+      CAN      0x512 byte 1 bit 4                     r=+0.964  fit a=0.94465 b=0.055347
+      CAN      0x412 byte 6 bit 0                     r=-0.960  fit a=-0.93847 b=0.93847
+      TCM-own  0x422 byte 0 bit 2                     r=-0.962
+      TCM-own  0x422 byte 0 bit 6                     r=-0.962
+      TCM-own  0x422 byte 0 bit 0                     r=-0.811
+

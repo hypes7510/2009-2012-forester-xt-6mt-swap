@@ -1,0 +1,45 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Battery_Voltage : 16|16@1+ (0.004413,-8.5) [0|0] "V" Vector__XXX
+ SG_ Final_Fueling_Base_4_byte : 24|8@1+ (0.44,-7.875) [0|0] "lambda" Vector__XXX
+ SG_ Final_Fueling_Base_2_byte : 24|8@1+ (0.44,-7.875) [0|0] "lambda" Vector__XXX
+ SG_ Ignition_Total_Timing : 40|16@1+ (0.01539,0) [0|0] "degrees" Vector__XXX
+ SG_ Manifold_Relative_Pressu_rrected : 24|8@1+ (-4.375,79) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le__4_byte : 24|8@1+ (-4.375,79) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Relative_Pressu__4_byte : 24|8@1+ (-4.375,79) [0|0] "psi relative" Vector__XXX
+ SG_ Manifold_Relative_Pressure : 24|8@1+ (-4.4,79) [0|0] "psi" Vector__XXX
+ SG_ Boost_Error : 24|8@1+ (4.375,-92) [0|0] "psi" Vector__XXX
+ SG_ Fuel_Injector_1_Latency_4_byte : 24|8@1+ (-0.11,2.875) [0|0] "ms" Vector__XXX
+ SG_ Throttle_Motor_Voltage : 24|8@1+ (1.23,-9.75) [0|0] "V" Vector__XXX
+
+BO_ 1041 ID_411: 8 Vector__XXX
+ SG_ Engine_Speed : 56|8@1+ (1533,-6132) [0|0] "rpm" Vector__XXX
+ SG_ Closed_Loop_Fueling_Targ__2_byte : 56|8@1+ (-0.046,1.2) [0|0] "lambda" Vector__XXX
+ SG_ Mass_Airflow_Sensor_Voltage : 56|8@1+ (0.93,-2.8) [0|0] "V" Vector__XXX
+ SG_ Engine_Load_Relative : 56|8@1+ (42,-168) [0|0] "%" Vector__XXX
+ SG_ Mass_Airflow : 56|8@1+ (13.75,-55) [0|0] "g/s" Vector__XXX
+ SG_ Closed_Loop_Fueling_Targ__4_byte : 56|8@1+ (-0.67,17.5) [0|0] "estimated AFR" Vector__XXX
+ SG_ Manifold_Absolute_Pressu__4_byte : 56|8@1+ (-8.75,52) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Absolute_Pressu__2_byte : 56|8@1+ (-8.75,52) [0|0] "psi absolute" Vector__XXX
+ SG_ Engine_Load_Calculated : 56|8@1+ (0.65,-2.625) [0|0] "g/rev" Vector__XXX
+ SG_ Volumetric_Efficiency_2__culated : 56|8@1+ (129,-516) [0|0] "%" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Throttle_Plate_Opening_A__4_byte : 40|8@1+ (0.394,0) [0|0] "%" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Fuel_Injector_1_Pulse_Width : 16|8@1+ (0.85,0) [0|0] "ms" Vector__XXX
+ SG_ Injector_Duty_Cycle : 16|8@1+ (1.07,0) [0|0] "%" Vector__XXX
+
+BO_ 1537 ID_601: 8 Vector__XXX
+ SG_ Ignition_Base_Timing : 0|8@1+ (-2.45,19.5) [0|0] "degrees" Vector__XXX
+ SG_ Volumetric_Efficiency_2__culated : 0|8@1+ (-12.75,102) [0|0] "%" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le__2_byte : 24|8@1+ (0.058,-12.75) [0|0] "psi relative sea level" Vector__XXX
+

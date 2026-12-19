@@ -1,0 +1,4 @@
+(version 1)
+# Hand-solder board: a GND pad on the pour is fine with one thermal spoke when tracks block the others.
+(rule "one spoke ok"
+  (constraint min_resolved_spokes 1))

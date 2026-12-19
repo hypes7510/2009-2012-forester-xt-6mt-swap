@@ -1,0 +1,14 @@
+Quantity,Manufacturer Part Number,Manufacturer,Note
+1,TQ2-4.5V,Panasonic,bypass relay K1
+2,2N3904BU,onsemi,relay driver Q1
+5,1N4148,onsemi,relay flyback D2
+4,1N5817,onsemi,5V to VSYS + reverse-polarity in front of the regulator
+1,SMCJ24A,Littelfuse,input TVS D1
+5,CF14JT680R,Stackpole,R1 680R
+5,CF14JT2K20,Stackpole,R2 2.2k
+5,CF14JT1K00,Stackpole,R3 1k
+2,WP7113GD,Kingbright,green LED
+1,1609,Adafruit,Perma-Proto half-size perfboard
+1,PRPC040SAAN-RC,Sullins,40-pin header strip
+2,SPC02SYAN,Sullins,jumper shunt (FORCE BYPASS)
+1,1591CSBK,Hammond,ABS box 120x65x40

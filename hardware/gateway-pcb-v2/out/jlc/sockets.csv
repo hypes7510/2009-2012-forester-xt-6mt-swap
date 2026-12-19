@@ -1,0 +1,7 @@
+Designator,Comment,LCSC,X,Y,Rotation
+U3A,"Samtec SSW-120-01-G-S 1x20 female socket, gold (Pico 2 plugs in)",C5930900,55.000,-32.130,90.0
+U3B,"Samtec SSW-120-01-G-S 1x20 female socket, gold (Pico 2 plugs in)",C5930900,72.780,-32.130,90.0
+U4A,"Samtec SSW-120-01-G-S 1x20 female socket, gold (Pico 2 plugs in)",C5930900,82.000,-32.130,90.0
+U4B,"Samtec SSW-120-01-G-S 1x20 female socket, gold (Pico 2 plugs in)",C5930900,99.780,-32.130,90.0
+U1A,HCTL PM254-1-05-Z-8.5 1x5 female socket (Pololu D36V28F5 plugs in),C2897368,34.920,-27.000,0.0
+U2A,HCTL PM254-1-05-Z-8.5 1x5 female socket (Pololu D36V28F5 plugs in),C2897368,34.920,-79.000,0.0

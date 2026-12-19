@@ -1,0 +1,66 @@
+﻿candump-20261209-154324_datalog  - 0x420 byte 6, samples every 100 ms while moving (> 3 mph)
+
+Correlations (best of lags 0..500 ms; |r| >= 0.3 shown):
+   b6 signed  vs speed (0x512)                r=-0.330 (lag 500 ms)
+
+Per current gear (0x420 byte 1 low half), byte 6 signed:
+   gear 1:   765 samples  min  -29  mean  +22.3  max  +54   r vs speed -0.60  vs 0x412 torque -0.35  vs 0x410 b4 -0.42
+   gear 2:  1629 samples  min  -26  mean  +14.3  max  +48   r vs speed -0.33  vs 0x412 torque +0.32  vs 0x410 b4 +0.10
+   gear 3:  2000 samples  min  -27  mean  +13.6  max  +54   r vs speed -0.39  vs 0x412 torque -0.25  vs 0x410 b4 -0.34
+   gear 4:  1049 samples  min   -6  mean  +14.4  max  +75   r vs speed +0.07  vs 0x412 torque -0.12  vs 0x410 b4 -0.12
+
+Around gear changes (0x420 byte 1, settled gear to settled gear), byte 6 signed:
+   15:56:28.370  1->2   10.4 mph   b6: -1 s  +26   at  +27   +1 s  +31
+   15:56:38.389  2->3   23.4 mph   b6: -1 s  +22   at  +18   +1 s  +22
+   15:57:17.605  3->2   10.9 mph   b6: -1 s  +26   at  +31   +1 s  +18
+   15:57:38.863  2->3   23.1 mph   b6: -1 s  +24   at  +14   +1 s  +12
+   15:57:45.963  3->2   11.1 mph   b6: -1 s  +32   at  +31   +1 s  +26
+   15:57:48.002  2->1    7.2 mph   b6: -1 s  +26   at  +21   +1 s  +21
+   15:57:58.341  1->2   40.2 mph   b6: -1 s   +1   at   -7   +1 s  +12
+   15:58:01.041  2->3   51.9 mph   b6: -1 s  +21   at  +13   +1 s   +7
+   15:58:10.200  3->2   38.8 mph   b6: -1 s   -2   at   +7   +1 s   +3
+   15:58:30.558  2->1    5.1 mph   b6: -1 s  +21   at  +51   +1 s  +42
+   15:58:45.577  1->2   35.3 mph   b6: -1 s   +2   at   -7   +1 s   +1
+   15:59:15.374  2->1    3.9 mph   b6: -1 s  +19   at  +17   +1 s   +8
+   15:59:49.630  1->2   43.5 mph   b6: -1 s   -4   at  -10   +1 s   +6
+   15:59:55.550  3->4   32.9 mph   b6: -1 s  +19   at  +15   +1 s   +9
+   16:00:03.449  4->3   27.5 mph   b6: -1 s   +6   at  +16   +1 s  +19
+   16:00:14.668  3->4   35.1 mph   b6: -1 s  +14   at  +11   +1 s  +13
+   16:00:25.287  4->3   24.0 mph   b6: -1 s  +19   at  +26   +1 s  +20
+   16:00:35.706  3->2   10.9 mph   b6: -1 s  +17   at  +22   +1 s  +21
+   16:01:10.723  1->2   11.2 mph   b6: -1 s  +24   at  +22   +1 s  +33
+   16:01:21.002  2->1   18.1 mph   b6: -1 s  +31   at  +42   +1 s   +8
+   up-shifts 30, mean change (+1 s minus -1 s) +0.7;  down-shifts 29, mean change -3.8
+candump-20261209-192901_datalog  - 0x420 byte 6, samples every 100 ms while moving (> 3 mph)
+
+Correlations (best of lags 0..500 ms; |r| >= 0.3 shown):
+   b6 signed  vs speed (0x512)                r=-0.588 (lag 200 ms)
+
+Per current gear (0x420 byte 1 low half), byte 6 signed:
+   gear 1:   253 samples  min   -2  mean  +30.0  max  +57   r vs speed -0.00  vs 0x412 torque +0.61  vs 0x410 b4 +0.41
+   gear 2:  1362 samples  min   +1  mean  +23.9  max  +72   r vs speed -0.20  vs 0x412 torque +0.29  vs 0x410 b4 +0.25
+   gear 3:   715 samples  min   -3  mean  +17.2  max  +68   r vs speed -0.58  vs 0x412 torque -0.15  vs 0x410 b4 -0.20
+   gear 4:  1300 samples  min   -4  mean   +7.9  max  +48   r vs speed -0.24  vs 0x412 torque -0.07  vs 0x410 b4 -0.09
+
+Around gear changes (0x420 byte 1, settled gear to settled gear), byte 6 signed:
+   19:32:32.312  1->2    9.9 mph   b6: -1 s  +38   at  +27   +1 s  +22
+   19:32:40.192  1->2   13.2 mph   b6: -1 s  +28   at  +26   +1 s  +33
+   19:32:49.890  2->1   14.7 mph   b6: -1 s  +19   at  +29   +1 s  +33
+   19:32:54.670  1->2   18.8 mph   b6: -1 s  +23   at  +14   +1 s  +23
+   19:33:38.425  2->3   24.2 mph   b6: -1 s  +25   at  +15   +1 s  +19
+   19:33:43.825  3->4   30.0 mph   b6: -1 s  +21   at  +15   +1 s  +13
+   19:33:47.744  4->3   24.9 mph   b6: -1 s   +6   at  +25   +1 s  +49
+   19:33:49.564  3->2   14.1 mph   b6: -1 s  +46   at  +68   +1 s  +67
+   19:34:14.721  1->2   12.7 mph   b6: -1 s  +46   at  +29   +1 s  +34
+   19:34:19.601  2->3   24.6 mph   b6: -1 s  +16   at  +14   +1 s  +19
+   19:34:24.780  3->4   35.1 mph   b6: -1 s  +13   at   +4   +1 s   +2
+   19:34:51.418  4->3   22.4 mph   b6: -1 s  +12   at  +31   +1 s  +45
+   19:34:55.037  3->2   10.1 mph   b6: -1 s  +42   at  +38   +1 s  +35
+   19:35:02.676  1->2   13.8 mph   b6: -1 s  +43   at  +17   +1 s  +29
+   19:35:07.415  2->3   38.6 mph   b6: -1 s  +24   at   +9   +1 s   +6
+   19:35:11.535  3->4   59.0 mph   b6: -1 s   +3   at   -3   +1 s   -1
+   19:35:37.793  4->3   24.8 mph   b6: -1 s  +27   at  +21   +1 s  +15
+   19:35:43.572  3->2   10.6 mph   b6: -1 s  +27   at  +28   +1 s  +28
+   19:35:53.531  2->3   39.4 mph   b6: -1 s  +24   at   +5   +1 s  +11
+   19:35:55.411  3->4   43.6 mph   b6: -1 s  +11   at   +3   +1 s   +3
+   up-shifts 26, mean change (+1 s minus -1 s) -6.9;  down-shifts 22, mean change +2.4

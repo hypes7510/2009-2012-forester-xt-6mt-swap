@@ -1,0 +1,27 @@
+MIRROR MODE - laptop gateway (written 2026-12-19, plan step d). NOT yet run on the car.
+
+What it does
+  Car -> TCM: forwarded exactly as in FORWARD.
+  TCM -> car: everything except 0x420/0x421/0x422 forwarded as in FORWARD. Those three are built
+  by the laptop, the way the Pico stand-in will build them:
+    - own 10 ms clock, order 420, 421, 422 (100/s each)
+    - own counters: 0x421 byte 3 starts 01 and counts up; 0x422 byte 4 top bits 3F 7F BF ...
+    - all other bytes copied from the TCM's latest frame (nothing invented)
+    - torque change (0x420 b0, 0x421 b0/b1): sent as soon as the TCM's set is complete (max 2 ms)
+    - starts when all three have been heard; stops if the TCM's data is >50 ms old (car then sees
+      "TCM gone", same as stock without a TCM); restarts at counter 01
+    - the constant bytes the stand-in would build are compared to the TCM's and counted (never sent)
+
+Run (same switch rules as FORWARD: key OFF, switch on LAPTOP, start, then key on)
+  cd ~/car/tools/laptop_gateway_linux
+  python3 gateway.py mirror --duration 600          (type MIRROR)
+  python3 gateway.py check logs/gw-...-mirror       (PASS + IDLE_READY needed before the next rung)
+  Live viewer banner shows "LAPTOP MODE - MIRROR OK" when it works.
+
+Ladder for mirror (each rung with the owner's OK)
+  1. engine off, key on, 10 min       2. idle parked        3. P-R-N-D parked
+  4. short low-speed drive            (fix the RAM first for long sessions)
+
+Tests (no hardware): test_mirror.py (7 checks), test_socketcan.py S5 (kernel vcan, real-time).
+  2026-12-19 results: all pass. Recorded 1-2 pull: 35 torque changes, slowest reached the car in
+  2.2 ms; counters 0 errors; data mismatches 0; max gap 12.7 ms on vcan at real-time priority.

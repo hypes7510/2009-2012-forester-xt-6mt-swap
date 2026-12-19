@@ -1,0 +1,375 @@
+E. START AND END OF THE CAPTURE - candump-20261209-192901_datalog
+   info: # CAN capture 2026-12-09 19:29:01 -0800 | file candump-20261209-192901_datalog.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: ON (ECU+TCU)
+   info: # session: datalog
+   info: # Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+   info: (1796873341.479732) MARK AUTO range P
+   info: (1796873531.329335) MARK AUTO range R (was P)
+   info: (1796873545.814932) MARK AUTO range D (was R)
+   info: (1796873646.421530) MARK AUTO range N (was D)
+   info: (1796873650.818953) MARK AUTO range D (was N)
+   info: (1796873934.917924) MARK AUTO range R (was D)
+   info: (1796873936.464620) MARK AUTO range N (was R)
+   info: (1796873942.161467) MARK AUTO range R (was N)
+   info: (1796873942.681177) MARK AUTO range P (was R)
+   info: (1796873948.352808) MARK AUTO range R (was P)
+   info: (1796873951.708789) MARK AUTO range N (was R)
+   info: (1796873952.226289) MARK AUTO range D (was N)
+   info: (1796874091.761585) MARK AUTO range N (was D)
+   info: (1796874092.270363) MARK AUTO range R (was N)
+   info: (1796874100.284517) MARK AUTO range N (was R)
+   info: (1796874100.543456) MARK AUTO range D (was N)
+   info: (1796874113.218089) MARK AUTO range N (was D)
+   info: (1796874113.477938) MARK AUTO range R (was N)
+   info: (1796874122.279472) MARK AUTO range N (was R)
+   info: (1796874122.539381) MARK AUTO range D (was N)
+   info: (1796874126.422153) MARK AUTO range N (was D)
+   info: (1796874126.677173) MARK AUTO range R (was N)
+   info: (1796874134.173001) MARK AUTO range N (was R)
+   info: (1796874134.433939) MARK AUTO range D (was N)
+   info: (1796874139.333446) MARK AUTO range N (was D)
+   info: (1796874139.592655) MARK AUTO range R (was N)
+   info: (1796874139.852638) MARK AUTO range P (was R)
+   info: (1796874213.842259) MARK AUTO stop: key off (CAN bus silent for 15 s)
+   info: # end 2026-12-09 19:43:33 -0800 | frames 1088449, error frames 2, overflows 0, marks 28 | SSM polling during capture: YES (4 on/off changes)
+
+   First and last frame of every ID:
+   0x002  first 19:29:01.286 (+0.001 s)  0C80730000000001    last 19:43:18.181 (-0.188 s before the end)  EEFF110000000001
+   0x070  first 19:29:01.288 (+0.003 s)  258000FFAF7E07B6    last 19:43:18.177 (-0.191 s before the end)  2A8000FFB97E06EA
+   0x075  first 19:29:01.287 (+0.002 s)  0000000000000759    last 19:43:18.177 (-0.192 s before the end)  0000000000090652
+   0x410  first 19:29:01.285 (+0.000 s)  3600571400D105E0    last 19:43:18.368 (-0.001 s before the end)  0B000012006802C0
+   0x411  first 19:29:01.285 (+0.000 s)  04FF7F0000001004    last 19:43:18.368 (-0.000 s before the end)  84FFBF0000001024
+   0x412  first 19:29:01.285 (+0.000 s)  0033043304180F07    last 19:43:18.369 (-0.000 s before the end)  00D300D300050F08
+   0x420  first 19:29:01.286 (+0.001 s)  00880140B440FA80    last 19:43:18.185 (-0.184 s before the end)  008841405A40FA80
+   0x421  first 19:29:01.286 (+0.001 s)  FF00FF5000800000    last 19:43:18.185 (-0.184 s before the end)  FF00FF1300B00000
+   0x422  first 19:29:01.286 (+0.001 s)  000007FF3F4F007D    last 19:43:18.185 (-0.184 s before the end)  000007FF7F6A007D
+   0x501  first 19:29:01.288 (+0.003 s)  000000FF00A80000    last 19:43:18.178 (-0.191 s before the end)  000000FF00070000
+   0x511  first 19:29:01.288 (+0.003 s)  0000000000000000    last 19:43:18.178 (-0.191 s before the end)  0200000000000008
+   0x512  first 19:29:01.287 (+0.002 s)  00F0000090A74700    last 19:43:18.177 (-0.192 s before the end)  00F0000080064700
+   0x513  first 19:29:01.287 (+0.002 s)  0000000000000000    last 19:43:18.177 (-0.192 s before the end)  0000000000000000
+   0x514  first 19:29:01.291 (+0.006 s)  08006900CAA30F00    last 19:43:18.193 (-0.175 s before the end)  000065064AAD0B00
+   0x576  first 19:29:01.288 (+0.004 s)  0000000016001789    last 19:43:18.179 (-0.190 s before the end)  00000000182916FE
+   0x600  first 19:29:01.316 (+0.031 s)  00EC044ADD0A0100    last 19:43:18.349 (-0.020 s before the end)  00000075D30A0100
+   0x601  first 19:29:01.287 (+0.002 s)  08DE005D00640000    last 19:43:18.369 (-0.000 s before the end)  08DE003800640000
+   0x620  first 19:29:01.291 (+0.006 s)  1800050000000000    last 19:43:18.194 (-0.175 s before the end)  1800050000000000
+
+   Every TCM payload change in the first 5 s:
+   0x420 starts 00880140B440FA80 at 19:29:01.286
+      19:29:01.316  00880140B340FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:01.346  00880140B240FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:01.446  00880140B140FA80   rng P  g420 88    0.0 mph  1462 rpm  pedal   0%  BRAKE
+      19:29:01.456  00880140B240FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:01.466  00880140B140FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:01.496  00880140B240FA80   rng P  g420 88    0.0 mph  1475 rpm  pedal   0%  BRAKE
+      19:29:01.586  00880140B340FA80   rng P  g420 88    0.0 mph  1481 rpm  pedal   0%  BRAKE
+      19:29:01.656  00880140B240FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:01.666  00880140B340FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:01.676  00880140B240FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:01.716  00880140B140FA80   rng P  g420 88    0.0 mph  1464 rpm  pedal   0%  BRAKE
+      19:29:01.826  00880140B040FA80   rng P  g420 88    0.0 mph  1459 rpm  pedal   0%  BRAKE
+      19:29:01.866  00880140AF40FA80   rng P  g420 88    0.0 mph  1446 rpm  pedal   0%  BRAKE
+      19:29:01.916  00880140B040FA80   rng P  g420 88    0.0 mph  1459 rpm  pedal   0%  BRAKE
+      19:29:01.966  00880140B140FA80   rng P  g420 88    0.0 mph  1456 rpm  pedal   0%  BRAKE
+      19:29:02.036  00880140B040FA80   rng P  g420 88    0.0 mph  1454 rpm  pedal   0%  BRAKE
+      19:29:02.086  00880140AF40FA80   rng P  g420 88    0.0 mph  1445 rpm  pedal   0%  BRAKE
+      19:29:02.136  00880140B040FA80   rng P  g420 88    0.0 mph  1451 rpm  pedal   0%  BRAKE
+      19:29:02.246  00880140AF40FA80   rng P  g420 88    0.0 mph  1455 rpm  pedal   0%  BRAKE
+      19:29:02.306  00880140B040FA80   rng P  g420 88    0.0 mph  1451 rpm  pedal   0%  BRAKE
+      19:29:02.326  00880140B140FA80   rng P  g420 88    0.0 mph  1473 rpm  pedal   0%  BRAKE
+      19:29:02.346  00880140B240FA80   rng P  g420 88    0.0 mph  1470 rpm  pedal   0%  BRAKE
+      19:29:02.366  00880140B340FA80   rng P  g420 88    0.0 mph  1484 rpm  pedal   0%  BRAKE
+      19:29:02.376  00880140B240FA80   rng P  g420 88    0.0 mph  1464 rpm  pedal   0%  BRAKE
+      19:29:02.386  00880140B340FA80   rng P  g420 88    0.0 mph  1464 rpm  pedal   0%  BRAKE
+      19:29:02.396  00880140B240FA80   rng P  g420 88    0.0 mph  1475 rpm  pedal   0%  BRAKE
+      19:29:02.406  00880140B340FA80   rng P  g420 88    0.0 mph  1475 rpm  pedal   0%  BRAKE
+      19:29:02.416  00880140B240FA80   rng P  g420 88    0.0 mph  1473 rpm  pedal   0%  BRAKE
+      19:29:02.426  00880140B340FA80   rng P  g420 88    0.0 mph  1473 rpm  pedal   0%  BRAKE
+      19:29:02.466  00880140B440FA80   rng P  g420 88    0.0 mph  1486 rpm  pedal   0%  BRAKE
+      19:29:02.486  00880140B540FA80   rng P  g420 88    0.0 mph  1500 rpm  pedal   0%  BRAKE
+      19:29:02.516  00880140B640FA80   rng P  g420 88    0.0 mph  1503 rpm  pedal   0%  BRAKE
+      19:29:02.576  00880140B540FA80   rng P  g420 88    0.0 mph  1486 rpm  pedal   0%  BRAKE
+      19:29:02.626  00880140B440FA80   rng P  g420 88    0.0 mph  1485 rpm  pedal   0%  BRAKE
+      19:29:02.636  00880140B540FA80   rng P  g420 88    0.0 mph  1496 rpm  pedal   0%  BRAKE
+      19:29:02.666  00880140B440FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:02.686  00880140B340FA80   rng P  g420 88    0.0 mph  1481 rpm  pedal   0%  BRAKE
+      19:29:02.706  00880140B240FA80   rng P  g420 88    0.0 mph  1455 rpm  pedal   0%  BRAKE
+      19:29:02.726  00880140B140FA80   rng P  g420 88    0.0 mph  1458 rpm  pedal   0%  BRAKE
+      19:29:02.786  00880140B240FA80   rng P  g420 88    0.0 mph  1475 rpm  pedal   0%  BRAKE
+      19:29:02.806  00880140B340FA80   rng P  g420 88    0.0 mph  1486 rpm  pedal   0%  BRAKE
+      19:29:02.846  00880140B440FA80   rng P  g420 88    0.0 mph  1490 rpm  pedal   0%  BRAKE
+      19:29:02.856  00880140B340FA80   rng P  g420 88    0.0 mph  1490 rpm  pedal   0%  BRAKE
+      19:29:02.866  00880140B440FA80   rng P  g420 88    0.0 mph  1469 rpm  pedal   0%  BRAKE
+      19:29:02.876  00880140B340FA80   rng P  g420 88    0.0 mph  1469 rpm  pedal   0%  BRAKE
+      19:29:02.906  00880140B240FA80   rng P  g420 88    0.0 mph  1457 rpm  pedal   0%  BRAKE
+      19:29:02.936  00880140B140FA80   rng P  g420 88    0.0 mph  1462 rpm  pedal   0%  BRAKE
+      19:29:02.956  00880140B040FA80   rng P  g420 88    0.0 mph  1453 rpm  pedal   0%  BRAKE
+      19:29:03.006  00880140AF40FA80   rng P  g420 88    0.0 mph  1456 rpm  pedal   0%  BRAKE
+      19:29:03.016  00880140B040FA80   rng P  g420 88    0.0 mph  1456 rpm  pedal   0%  BRAKE
+      19:29:03.026  00880140AF40FA80   rng P  g420 88    0.0 mph  1439 rpm  pedal   0%  BRAKE
+      19:29:03.076  00880140B040FA80   rng P  g420 88    0.0 mph  1458 rpm  pedal   0%  BRAKE
+      19:29:03.096  00880140B140FA80   rng P  g420 88    0.0 mph  1473 rpm  pedal   0%  BRAKE
+      19:29:03.116  00880140B240FA80   rng P  g420 88    0.0 mph  1472 rpm  pedal   0%  BRAKE
+      19:29:03.166  00880140B140FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:03.186  00880140B240FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:03.246  00880140B340FA80   rng P  g420 88    0.0 mph  1472 rpm  pedal   0%  BRAKE
+      19:29:03.256  00880140B240FA80   rng P  g420 88    0.0 mph  1482 rpm  pedal   0%  BRAKE
+      19:29:03.266  00880140B340FA80   rng P  g420 88    0.0 mph  1482 rpm  pedal   0%  BRAKE
+      19:29:03.416  00880140B440FA80   rng P  g420 88    0.0 mph  1495 rpm  pedal   0%  BRAKE
+      19:29:03.446  00880140B540FA80   rng P  g420 88    0.0 mph  1491 rpm  pedal   0%  BRAKE
+      19:29:03.476  00880140B640FA80   rng P  g420 88    0.0 mph  1496 rpm  pedal   0%  BRAKE
+      19:29:03.486  00880140B540FA80   rng P  g420 88    0.0 mph  1496 rpm  pedal   0%  BRAKE
+      19:29:03.496  00880140B640FA80   rng P  g420 88    0.0 mph  1504 rpm  pedal   0%  BRAKE
+      19:29:03.566  00880140B540FA80   rng P  g420 88    0.0 mph  1482 rpm  pedal   0%  BRAKE
+      19:29:03.586  00880140B440FA80   rng P  g420 88    0.0 mph  1490 rpm  pedal   0%  BRAKE
+      19:29:03.626  00880140B340FA80   rng P  g420 88    0.0 mph  1477 rpm  pedal   0%  BRAKE
+      19:29:03.646  00880140B240FA80   rng P  g420 88    0.0 mph  1462 rpm  pedal   0%  BRAKE
+      19:29:03.686  00880140B340FA80   rng P  g420 88    0.0 mph  1477 rpm  pedal   0%  BRAKE
+      19:29:03.726  00880140B440FA80   rng P  g420 88    0.0 mph  1481 rpm  pedal   0%  BRAKE
+      19:29:03.736  00880140B340FA80   rng P  g420 88    0.0 mph  1487 rpm  pedal   0%  BRAKE
+      19:29:03.746  00880140B440FA80   rng P  g420 88    0.0 mph  1487 rpm  pedal   0%  BRAKE
+      19:29:03.756  00880140B340FA80   rng P  g420 88    0.0 mph  1476 rpm  pedal   0%  BRAKE
+      19:29:03.766  00880140B440FA80   rng P  g420 88    0.0 mph  1476 rpm  pedal   0%  BRAKE
+      19:29:03.776  00880140B340FA80   rng P  g420 88    0.0 mph  1466 rpm  pedal   0%  BRAKE
+      19:29:03.796  00880140B240FA80   rng P  g420 88    0.0 mph  1447 rpm  pedal   0%  BRAKE
+      19:29:03.806  00880140B140FA80   rng P  g420 88    0.0 mph  1447 rpm  pedal   0%  BRAKE
+      19:29:03.826  00880140B040FA80   rng P  g420 88    0.0 mph  1450 rpm  pedal   0%  BRAKE
+      19:29:03.846  00880140AF40FA80   rng P  g420 88    0.0 mph  1443 rpm  pedal   0%  BRAKE
+      19:29:03.866  00880140B040FA80   rng P  g420 88    0.0 mph  1464 rpm  pedal   0%  BRAKE
+      19:29:03.886  00880140AF40FA80   rng P  g420 88    0.0 mph  1449 rpm  pedal   0%  BRAKE
+      19:29:03.896  00880140B040FA80   rng P  g420 88    0.0 mph  1449 rpm  pedal   0%  BRAKE
+      19:29:04.066  00880140B140FA80   rng P  g420 88    0.0 mph  1466 rpm  pedal   0%  BRAKE
+      19:29:04.125  00880140B240FA80   rng P  g420 88    0.0 mph  1454 rpm  pedal   0%  BRAKE
+      19:29:04.136  00880140B140FA80   rng P  g420 88    0.0 mph  1454 rpm  pedal   0%  BRAKE
+      19:29:04.175  00880140B040FA80   rng P  g420 88    0.0 mph  1452 rpm  pedal   0%  BRAKE
+      19:29:04.186  00880140B140FA80   rng P  g420 88    0.0 mph  1472 rpm  pedal   0%  BRAKE
+      19:29:04.226  00880140B240FA80   rng P  g420 88    0.0 mph  1478 rpm  pedal   0%  BRAKE
+      19:29:04.276  00880140B340FA80   rng P  g420 88    0.0 mph  1477 rpm  pedal   0%  BRAKE
+      19:29:04.286  00880140B240FA80   rng P  g420 88    0.0 mph  1477 rpm  pedal   0%  BRAKE
+      19:29:04.296  00880140B340FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:04.305  00880140B240FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:04.315  00880140B340FA80   rng P  g420 88    0.0 mph  1481 rpm  pedal   0%  BRAKE
+      19:29:04.346  00880140B240FA80   rng P  g420 88    0.0 mph  1465 rpm  pedal   0%  BRAKE
+      19:29:04.385  00880140B140FA80   rng P  g420 88    0.0 mph  1454 rpm  pedal   0%  BRAKE
+      19:29:04.436  00880140B040FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:04.446  00880140B140FA80   rng P  g420 88    0.0 mph  1467 rpm  pedal   0%  BRAKE
+      19:29:04.516  00880140B040FA80   rng P  g420 88    0.0 mph  1472 rpm  pedal   0%  BRAKE
+      19:29:04.526  00880140B140FA80   rng P  g420 88    0.0 mph  1472 rpm  pedal   0%  BRAKE
+      19:29:04.555  00880140B240FA80   rng P  g420 88    0.0 mph  1478 rpm  pedal   0%  BRAKE
+      19:29:04.655  00880140B340FA80   rng P  g420 88    0.0 mph  1484 rpm  pedal   0%  BRAKE
+      19:29:04.676  00880140B440FA80   rng P  g420 88    0.0 mph  1495 rpm  pedal   0%  BRAKE
+      19:29:04.736  00880140B340FA80   rng P  g420 88    0.0 mph  1457 rpm  pedal   0%  BRAKE
+      19:29:04.755  00880140B240FA80   rng P  g420 88    0.0 mph  1470 rpm  pedal   0%  BRAKE
+      19:29:04.816  00880140B340FA80   rng P  g420 88    0.0 mph  1490 rpm  pedal   0%  BRAKE
+      19:29:04.836  00880140B440FA80   rng P  g420 88    0.0 mph  1489 rpm  pedal   0%  BRAKE
+      19:29:04.875  00880140B340FA80   rng P  g420 88    0.0 mph  1471 rpm  pedal   0%  BRAKE
+      19:29:04.945  00880140B440FA80   rng P  g420 88    0.0 mph  1489 rpm  pedal   0%  BRAKE
+      19:29:04.966  00880140B540FA80   rng P  g420 88    0.0 mph  1503 rpm  pedal   0%  BRAKE
+      19:29:04.995  00880140B440FA80   rng P  g420 88    0.0 mph  1480 rpm  pedal   0%  BRAKE
+      19:29:05.016  00880140B340FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:05.035  00880140B240FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:05.076  00880140B140FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:05.116  00880140B240FA80   rng P  g420 88    0.0 mph  1469 rpm  pedal   0%  BRAKE
+      19:29:05.135  00880140B340FA80   rng P  g420 88    0.0 mph  1488 rpm  pedal   0%  BRAKE
+      19:29:05.155  00880140B440FA80   rng P  g420 88    0.0 mph  1487 rpm  pedal   0%  BRAKE
+      19:29:05.205  00880140B340FA80   rng P  g420 88    0.0 mph  1477 rpm  pedal   0%  BRAKE
+      19:29:05.246  00880140B240FA80   rng P  g420 88    0.0 mph  1476 rpm  pedal   0%  BRAKE
+      19:29:05.325  00880140B340FA80   rng P  g420 88    0.0 mph  1484 rpm  pedal   0%  BRAKE
+      19:29:05.375  00880140B440FA80   rng P  g420 88    0.0 mph  1494 rpm  pedal   0%  BRAKE
+      19:29:05.405  00880140B540FA80   rng P  g420 88    0.0 mph  1495 rpm  pedal   0%  BRAKE
+      19:29:05.415  00880140B440FA80   rng P  g420 88    0.0 mph  1495 rpm  pedal   0%  BRAKE
+      19:29:05.425  00880140B540FA80   rng P  g420 88    0.0 mph  1490 rpm  pedal   0%  BRAKE
+      19:29:05.485  00880140B640FA80   rng P  g420 88    0.0 mph  1503 rpm  pedal   0%  BRAKE
+      19:29:05.555  00880140B540FA80   rng P  g420 88    0.0 mph  1490 rpm  pedal   0%  BRAKE
+      19:29:05.645  00880140B440FA80   rng P  g420 88    0.0 mph  1491 rpm  pedal   0%  BRAKE
+      19:29:05.655  00880140B540FA80   rng P  g420 88    0.0 mph  1491 rpm  pedal   0%  BRAKE
+      19:29:05.666  00880140B440FA80   rng P  g420 88    0.0 mph  1468 rpm  pedal   0%  BRAKE
+      19:29:05.685  00880140B340FA80   rng P  g420 88    0.0 mph  1469 rpm  pedal   0%  BRAKE
+      19:29:05.705  00880140B240FA80   rng P  g420 88    0.0 mph  1469 rpm  pedal   0%  BRAKE
+      19:29:05.725  00880140B140FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:05.736  00880140B240FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:05.745  00880140B140FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:05.776  00880140B240FA80   rng P  g420 88    0.0 mph  1474 rpm  pedal   0%  BRAKE
+      19:29:05.795  00880140B140FA80   rng P  g420 88    0.0 mph  1462 rpm  pedal   0%  BRAKE
+      19:29:05.836  00880140B040FA80   rng P  g420 88    0.0 mph  1445 rpm  pedal   0%  BRAKE
+      19:29:05.905  00880140B140FA80   rng P  g420 88    0.0 mph  1479 rpm  pedal   0%  BRAKE
+      19:29:05.926  00880140B240FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:05.935  00880140B140FA80   rng P  g420 88    0.0 mph  1466 rpm  pedal   0%  BRAKE
+      19:29:05.965  00880140B240FA80   rng P  g420 88    0.0 mph  1470 rpm  pedal   0%  BRAKE
+      19:29:05.995  00880140B140FA80   rng P  g420 88    0.0 mph  1454 rpm  pedal   0%  BRAKE
+      19:29:06.116  00880140B240FA80   rng P  g420 88    0.0 mph  1466 rpm  pedal   0%  BRAKE
+      19:29:06.165  00880140B140FA80   rng P  g420 88    0.0 mph  1449 rpm  pedal   0%  BRAKE
+      19:29:06.185  00880140B040FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:06.195  00880140B140FA80   rng P  g420 88    0.0 mph  1460 rpm  pedal   0%  BRAKE
+      19:29:06.205  00880140B040FA80   rng P  g420 88    0.0 mph  1433 rpm  pedal   0%  BRAKE
+      19:29:06.216  00880140AF40FA80   rng P  g420 88    0.0 mph  1433 rpm  pedal   0%  BRAKE
+      19:29:06.226  00880140AE40FA80   rng P  g420 88    0.0 mph  1427 rpm  pedal   0%  BRAKE
+      19:29:06.236  00880140AD40FA80   rng P  g420 88    0.0 mph  1427 rpm  pedal   0%  BRAKE
+      19:29:06.245  00880140AE40FA80   rng P  g420 88    0.0 mph  1438 rpm  pedal   0%  BRAKE
+      ... more
+   0x421 starts FF00FF5000800000 at 19:29:01.286
+   0x422 starts 000007FF3F4F007D at 19:29:01.286
+
+   Every TCM payload change in the last 40 s (counter bytes hidden):
+   0x420 starts 008841405A40FA80 at 19:42:38.369
+      19:42:38.399  008841405B40FA80   rng P  g420 88    0.0 mph   755 rpm  pedal   0%       
+      19:42:38.479  008841405C40FA80   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:38.499  008841405B40FA80   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:38.509  008841405C40FA80   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:38.559  008841405D40FA80   rng P  g420 88    0.0 mph   771 rpm  pedal   0%       
+      19:42:38.639  008841405E40FA80   rng P  g420 88    0.0 mph   778 rpm  pedal   0%       
+      19:42:38.739  008841405D40FA80   rng P  g420 88    0.0 mph   775 rpm  pedal   0%       
+      19:42:38.769  008841405C40FA80   rng P  g420 88    0.0 mph   756 rpm  pedal   0%       
+      19:42:38.789  008841405B40FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:38.829  008841405A40FA80   rng P  g420 88    0.0 mph   754 rpm  pedal   0%       
+      19:42:38.839  008841405B40FA80   rng P  g420 88    0.0 mph   754 rpm  pedal   0%       
+      19:42:38.849  008841405A40FA80   rng P  g420 88    0.0 mph   754 rpm  pedal   0%       
+      19:42:38.869  008841405B40FA80   rng P  g420 88    0.0 mph   756 rpm  pedal   0%       
+      19:42:38.889  008841405A40FA80   rng P  g420 88    0.0 mph   756 rpm  pedal   0%       
+      19:42:38.969  008841405940FA80   rng P  g420 88    0.0 mph   739 rpm  pedal   0%       
+      19:42:39.349  008841405A40FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:39.359  008841405940FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:39.369  008841405A40FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:39.479  008841405B40FA80   rng P  g420 88    0.0 mph   757 rpm  pedal   0%       
+      19:42:39.489  008841405A40FA80   rng P  g420 88    0.0 mph   757 rpm  pedal   0%       
+      19:42:39.499  008841405B40FA80   rng P  g420 88    0.0 mph   757 rpm  pedal   0%       
+      19:42:39.619  008841405A40FA80   rng P  g420 88    0.0 mph   746 rpm  pedal   0%       
+      19:42:39.629  008841405B40FA80   rng P  g420 88    0.0 mph   755 rpm  pedal   0%       
+      19:42:39.639  008841405A40FA80   rng P  g420 88    0.0 mph   755 rpm  pedal   0%       
+      19:42:39.679  008841405B40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:39.689  008841405A40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:39.699  008841405B40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:39.739  008841405A40FA80   rng P  g420 88    0.0 mph   757 rpm  pedal   0%       
+      19:42:39.759  008841405B40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:39.879  008841405C40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:39.929  008841405D40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:39.939  008841405C40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:39.949  008841405D40FA80   rng P  g420 88    0.0 mph   772 rpm  pedal   0%       
+      19:42:39.979  008841405C40FA80   rng P  g420 88    0.0 mph   772 rpm  pedal   0%       
+      19:42:39.989  008841405D40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:40.189  008841405C40FA80   rng P  g420 88    0.0 mph   765 rpm  pedal   0%       
+      19:42:40.229  008841405B40FA80   rng P  g420 88    0.0 mph   747 rpm  pedal   0%       
+      19:42:40.469  008841405A40FA80   rng P  g420 88    0.0 mph   748 rpm  pedal   0%       
+      19:42:40.559  008841405940FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:40.569  008841405A40FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:40.599  008841405940FA80   rng P  g420 88    0.0 mph   747 rpm  pedal   0%       
+      19:42:40.609  008841405A40FA80   rng P  g420 88    0.0 mph   747 rpm  pedal   0%       
+      19:42:40.938  008841405B40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:40.969  008841405A40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:40.978  008841405B40FA80   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:41.058  008841405C40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:41.139  008841405D40FA80   rng P  g420 88    0.0 mph   772 rpm  pedal   0%       
+      19:42:41.169  008841405C40FA80   rng P  g420 88    0.0 mph   768 rpm  pedal   0%       
+      19:42:41.179  008841405D40FA80   rng P  g420 88    0.0 mph   768 rpm  pedal   0%       
+      19:42:41.288  008841405C40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:41.308  008841405D40FA80   rng P  g420 88    0.0 mph   770 rpm  pedal   0%       
+      19:42:41.329  008841405C40FA80   rng P  g420 88    0.0 mph   769 rpm  pedal   0%       
+      19:42:41.339  008841405D40FA80   rng P  g420 88    0.0 mph   769 rpm  pedal   0%       
+      19:42:41.369  008841405C40FA80   rng P  g420 88    0.0 mph   775 rpm  pedal   0%       
+      19:42:41.379  008841405D40FA80   rng P  g420 88    0.0 mph   775 rpm  pedal   0%       
+      19:42:41.449  008841405C40FA80   rng P  g420 88    0.0 mph   771 rpm  pedal   0%       
+      19:42:41.619  008841405B40FA80   rng P  g420 88    0.0 mph   762 rpm  pedal   0%       
+      19:42:41.808  008841405A40FA80   rng P  g420 88    0.0 mph   746 rpm  pedal   0%       
+      19:42:41.988  008841405B40FA80   rng P  g420 88    0.0 mph   753 rpm  pedal   0%       
+      19:42:42.108  008841405A40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:42.178  008841405940FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:42.378  008841405A40FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:42.388  008841405940FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:42.548  008841405A40FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:42.558  008841405940FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:42.569  008841405A40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:42.608  008841405940FA80   rng P  g420 88    0.0 mph   738 rpm  pedal   0%       
+      19:42:42.629  008841405A40FA80   rng P  g420 88    0.0 mph   738 rpm  pedal   0%       
+      19:42:42.638  008841405940FA80   rng P  g420 88    0.0 mph   738 rpm  pedal   0%       
+      19:42:42.708  008841405A40FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:42.728  008841405940FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:42.858  008841405840FA80   rng P  g420 88    0.0 mph   736 rpm  pedal   0%       
+      19:42:42.878  008841405940FA80   rng P  g420 88    0.0 mph   736 rpm  pedal   0%       
+      19:42:42.898  008841405840FA80   rng P  g420 88    0.0 mph   735 rpm  pedal   0%       
+      19:42:42.948  008841405740FA80   rng P  g420 88    0.0 mph   725 rpm  pedal   0%       
+      19:42:42.968  008841405840FA80   rng P  g420 88    0.0 mph   732 rpm  pedal   0%       
+      19:42:42.978  008841405740FA80   rng P  g420 88    0.0 mph   732 rpm  pedal   0%       
+      19:42:43.018  008841405840FA80   rng P  g420 88    0.0 mph   731 rpm  pedal   0%       
+      19:42:43.028  008841405740FA80   rng P  g420 88    0.0 mph   731 rpm  pedal   0%       
+      19:42:43.038  008841405840FA80   rng P  g420 88    0.0 mph   731 rpm  pedal   0%       
+      19:42:43.178  008841405940FA80   rng P  g420 88    0.0 mph   740 rpm  pedal   0%       
+      19:42:43.258  008841405A40FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:43.268  008841405940FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:43.278  008841405A40FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:43.288  008841405940FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:43.298  008841405A40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:43.378  008841405B40FA80   rng P  g420 88    0.0 mph   760 rpm  pedal   0%       
+      19:42:43.608  008841405A40FA80   rng P  g420 88    0.0 mph   761 rpm  pedal   0%       
+      19:42:43.618  008841405B40FA80   rng P  g420 88    0.0 mph   761 rpm  pedal   0%       
+      19:42:43.668  008841405C40FA80   rng P  g420 88    0.0 mph   764 rpm  pedal   0%       
+      19:42:43.728  008841405D40FA80   rng P  g420 88    0.0 mph   773 rpm  pedal   0%       
+      19:42:43.878  008841405C40FA80   rng P  g420 88    0.0 mph   767 rpm  pedal   0%       
+      19:42:44.118  008841405D40FA80   rng P  g420 88    0.0 mph   768 rpm  pedal   0%       
+      19:42:44.178  008841405C40FA80   rng P  g420 88    0.0 mph   771 rpm  pedal   0%       
+      19:42:44.338  008841405B40FA80   rng P  g420 88    0.0 mph   760 rpm  pedal   0%       
+      19:42:44.548  008841405A40FA80   rng P  g420 88    0.0 mph   748 rpm  pedal   0%       
+      19:42:44.588  008841405940FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:44.668  008841405840FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:44.678  008841405940FA80   rng P  g420 88    0.0 mph   737 rpm  pedal   0%       
+      19:42:44.708  008841405840FA80   rng P  g420 88    0.0 mph   737 rpm  pedal   0%       
+      19:42:44.718  008841405940FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:44.798  008841405840FA80   rng P  g420 88    0.0 mph   731 rpm  pedal   0%       
+      19:42:44.848  008841405740FA80   rng P  g420 88    0.0 mph   723 rpm  pedal   0%       
+      19:42:44.858  008841405840FA80   rng P  g420 88    0.0 mph   723 rpm  pedal   0%       
+      19:42:44.878  008841405740FA80   rng P  g420 88    0.0 mph   732 rpm  pedal   0%       
+      19:42:44.898  008841405840FA80   rng P  g420 88    0.0 mph   732 rpm  pedal   0%       
+      19:42:44.908  008841405740FA80   rng P  g420 88    0.0 mph   732 rpm  pedal   0%       
+      19:42:44.928  008841405840FA80   rng P  g420 88    0.0 mph   732 rpm  pedal   0%       
+      19:42:44.998  008841405940FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:45.038  008841405A40FA80   rng P  g420 88    0.0 mph   758 rpm  pedal   0%       
+      19:42:45.088  008841405B40FA80   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:45.118  008841405C40FA80   rng P  g420 88    0.0 mph   771 rpm  pedal   0%       
+      19:42:45.268  008841405B40FA80   rng P  g420 88    0.0 mph   757 rpm  pedal   0%       
+      19:42:45.278  008841405C40FA80   rng P  g420 88    0.0 mph   758 rpm  pedal   0%       
+      19:42:45.288  008841405B40FA80   rng P  g420 88    0.0 mph   758 rpm  pedal   0%       
+      19:42:45.588  008841405A40FA80   rng P  g420 88    0.0 mph   752 rpm  pedal   0%       
+      19:42:45.628  008841405940FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:45.638  008841405A40FA80   rng P  g420 88    0.0 mph   736 rpm  pedal   0%       
+      19:42:45.648  008841405940FA80   rng P  g420 88    0.0 mph   736 rpm  pedal   0%       
+      19:42:45.768  008841405A40FA80   rng P  g420 88    0.0 mph   753 rpm  pedal   0%       
+      19:42:45.788  008841405940FA80   rng P  g420 88    0.0 mph   753 rpm  pedal   0%       
+      19:42:45.798  008841405A40FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:45.828  008841405940FA80   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:45.848  008841405A40FA80   rng P  g420 88    0.0 mph   750 rpm  pedal   0%       
+      19:42:45.878  008841405940FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:45.888  008841405A40FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:45.908  008841405940FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:45.938  008841405A40FA80   rng P  g420 88    0.0 mph   749 rpm  pedal   0%       
+      19:42:45.948  008841405940FA80   rng P  g420 88    0.0 mph   749 rpm  pedal   0%       
+      19:42:45.968  008841405A40FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:45.978  008841405940FA80   rng P  g420 88    0.0 mph   742 rpm  pedal   0%       
+      19:42:46.018  008841405A40FA80   rng P  g420 88    0.0 mph   747 rpm  pedal   0%       
+      19:42:46.038  008841405940FA80   rng P  g420 88    0.0 mph   746 rpm  pedal   0%       
+      19:42:46.048  008841405A40FA80   rng P  g420 88    0.0 mph   746 rpm  pedal   0%       
+      19:42:46.078  008841405940FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:46.098  008841405A40FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:46.108  008841405940FA80   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:42:46.268  008841405A40FA80   rng P  g420 88    0.0 mph   749 rpm  pedal   0%       
+      19:42:46.288  008841405940FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:46.308  008841405A40FA80   rng P  g420 88    0.0 mph   741 rpm  pedal   0%       
+      19:42:46.328  008841405940FA80   rng P  g420 88    0.0 mph   753 rpm  pedal   0%       
+      19:42:46.338  008841405A40FA80   rng P  g420 88    0.0 mph   753 rpm  pedal   0%       
+      19:42:46.388  008841405B40FA80   rng P  g420 88    0.0 mph   755 rpm  pedal   0%       
+      19:42:46.518  008841405C40FA80   rng P  g420 88    0.0 mph   760 rpm  pedal   0%       
+      19:42:46.528  008841405B40FA80   rng P  g420 88    0.0 mph   760 rpm  pedal   0%       
+      19:42:46.538  008841405C40FA80   rng P  g420 88    0.0 mph   760 rpm  pedal   0%       
+      19:42:46.568  008841405B40FA80   rng P  g420 88    0.0 mph   761 rpm  pedal   0%       
+      19:42:46.598  008841405C40FA80   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:46.728  008841405B40FA80   rng P  g420 88    0.0 mph   761 rpm  pedal   0%       
+      19:42:47.008  008841405C40FA80   rng P  g420 88    0.0 mph   758 rpm  pedal   0%       
+      ... more
+   0x421 starts FF00FF8400B00000 at 19:42:38.359
+   0x422 starts 000007FFBF69007D at 19:42:38.359
+      19:42:38.379  000007FF7F6A007D   rng P  g420 88    0.0 mph   757 rpm  pedal   0%       
+      19:42:38.419  000007FFBF69007D   rng P  g420 88    0.0 mph   755 rpm  pedal   0%       
+      19:42:38.499  000007FF7F6A007D   rng P  g420 88    0.0 mph   759 rpm  pedal   0%       
+      19:42:39.219  000007FF7F6B007D   rng P  g420 88    0.0 mph   740 rpm  pedal   0%       
+      19:42:39.259  000007FFBF6A007D   rng P  g420 88    0.0 mph   744 rpm  pedal   0%       
+      19:42:39.299  000007FF3F6B007D   rng P  g420 88    0.0 mph   739 rpm  pedal   0%       
+      19:43:08.576  000007FF3F6A007D   rng P  g420 88    0.0 mph   754 rpm  pedal   0%       
+      19:43:08.616  000007FF7F6B007D   rng P  g420 88    0.0 mph   745 rpm  pedal   0%       
+      19:43:08.736  000007FF7F6A007D   rng P  g420 88    0.0 mph   753 rpm  pedal   0%       
+

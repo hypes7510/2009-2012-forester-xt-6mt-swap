@@ -1,0 +1,317 @@
+FORESTER XT - CAN CAPTURE STEPS  (laptop, updated 2026-12-09 for v2)
+====================================================================
+Desktop launchers (use these, not the normal RomRaider):
+  "1 CAN only.bat"               sessions 01-06 (candleLight only)
+  "2 ECU logging.bat"            normal ECU logging with the Tactrix
+  "3 ECU+TCU+CAN combined.bat"   session 07 (Tactrix + candleLight)
+  "4 Decode CAN logs.bat"        re-run the CAN decoder on all captures (offline)
+  "RomRaider v1 (fallback).bat"  the old version, only if v2 misbehaves
+Close RomRaider before starting a different launcher (otherwise the
+mode doesn't change).
+Logs go to Desktop\car\logs  (CAN captures in Desktop\car\logs\can)
+
+BEFORE ANYTHING, AT THE CAR
+---------------------------
+[ ] Key OFF. Meter OBD pin 6 to pin 14. It should read about 60 ohm.
+    About 120 ohm = a terminator is missing. STOP and report back.
+[ ] CAN adapter (candleLight) 120 ohm terminator jumper/solder bridge = OFF.
+[ ] TACTRIX UNPLUGGED for sessions 01-06. Only the candleLight on the OBD port.
+[ ] Bitrate stays 500k. Never try another bitrate on the car.
+
+SESSIONS 01-06: CAN ONLY  ("1 CAN only.bat", Tactrix unplugged)
+---------------------------------------------------------------
+The "CAN capture session" window opens by itself.
+  1. Pick the session in the drop-down (01_key_on_P ... 06_...).
+  2. START. "Frames per second" should jump to hundreds or thousands.
+     0 frames after a few seconds = CAN-H/CAN-L swapped or a loose ground.
+  3. Press a MARK button at each event (P R N D 3 2 1, engine start,
+     kick-down, key off...) or type your own label and press MARK / F2.
+     The time is saved for you - no need to write clock times down.
+     !! Sessions 01-06 have NO automatic marks (no Tactrix = no TCU
+     data). The PASSENGER must press the matching MARK button at EVERY
+     selector change (P, R, N, D, 3, 2, 1) - the decoder finds the
+     range byte from these marks.
+  4. STOP at the end. The drop-down moves to the next session.
+
+  01 key on, engine off, in P
+  02 selector walk P-R-N-D-3-2-1 (MARK each position)
+  03 idle in P and N
+  04 drive. A PASSENGER handles the laptop (MARK buttons), or leave it
+     running untouched. The driver never touches the laptop while driving.
+  05 key off
+  06 key on with the TCM unplugged (connectors B54/B55)
+     - Unplug and reconnect ONLY with the ignition OFF.
+     - NEVER start or drive the car with the TCM unplugged.
+After each session: each candump-*.log in Desktop\car\logs\can has a
+candump-*.info.txt next to it with the MARKs, ending in
+"NO - CAN-only capture".
+
+KEYS
+----
+MARK = F2 by default. To change keys (MARK, START, STOP, or one key per
+quick label such as P or D): "Keys..." button in the capture window, or
+Settings menu > "CAN capture keys". Keys RomRaider already uses (F1, F5-F9,
+F11, F12, Ctrl+letters) are refused. Letter keys don't fire while you are
+typing in a text box.
+
+SESSION 07: COMBINED (ECU + TCU + CAN), PARKED ONLY
+---------------------------------------------------
+[ ] Needs an OBD Y-splitter (or a back-probe on pins 6/14/5):
+    Tactrix on one leg, candleLight on the other.
+  "3 ECU+TCU+CAN combined.bat" turns on "Log ECU + TCU Together" itself.
+  EASY WAY - one button starts all 3:
+  1. Session 07 (and drives): load TCU focus profile, not Select ALL.
+     File > Load Profile > Desktop\car\profiles\TCU_focus.xml
+     (rpm, speed, throttle, pedal, MAP, coolant, gear + turbine speed,
+     front/rear speed, ATF temp, lock-up/line/transfer/clutch duties and
+     the P R N D 3 2 1 range switches - fast enough to see shifts.)
+     "Select ALL" (left edge of the Data tab) ticks every ECU and TCU
+     parameter. It works now (the list is sent as 8-9 small requests
+     instead of one the ECU cannot answer), but each value then updates
+     only about every 3 s - fine parked, too slow to see shifts.
+  2. Leave the "ECU+TCU+CAN" box ticked (next to "Start file log").
+  3. "Start file log" = ECU+TCU file log AND CAN capture start together.
+     "Stop file log" stops both. CAN file name ends in _datalog.
+     (Only if NOTHING is ticked on the Data, Graph and Dashboard tabs does
+     it tick ALL; it always ticks the range switches.)
+  4. KEY OFF STOPS THE LOG BY ITSELF: when the CAN bus has been silent
+     for 15 s the file log and the CAN capture stop, a MARK "AUTO stop:
+     key off" is written, the PC beeps and the capture is decoded. So:
+     park, key off, wait for the beep, close the lid. (ECU-only logging
+     stops after 30 s without an ECU answer. A pulled USB plug is NOT
+     taken for key off - that reconnects. "Start CAN log" and the
+     capture window's START are never stopped automatically.)
+  MISSED ANSWERS: with the engine running a module skips about one
+  answer a minute. The logger now just asks again (about half a second)
+  instead of reconnecting (3.6 s hole). rr_system.log counts them:
+  "SSM link: TCU missed an answer ... [requests N, missed answers: ECU
+  x, TCU y, reconnects z]".
+  AUTOMATIC: the TCU range (P R N D 3 2 1), gear and lock-up are read
+  over K-line and every change is written as an "AUTO" MARK into the CAN
+  capture. Your own MARKs (F2) still work. The capture window shows the
+  current range.
+  Combined mode uses K-line (ISO9141), so the ECU/TCU polling never puts
+  anything on the CAN bus - the CAN capture stays clean.
+
+NEXT TWO TESTS FOR THE TCM MAP (added 2026-12-09)
+-------------------------------------------------
+BOTH DONE 2026-12-10 (Test 1 00:18-00:32, Test 2 00:35-00:45). Results are in
+Desktop\car\decoded\TCU-MAP\TCU-BYTE-MAP.txt. Kept here as a record of how they
+were run. Next steps: "DATA TO COLLECT BEFORE BUILDING THE TCM STAND-IN" below.
+
+What is already known about the TCM's three messages is in
+Desktop\car\decoded\TCU-MAP\TCU-BYTE-MAP.txt. These two tests fill the gaps.
+Nothing is sent to the car in either test.
+
+TEST 1: KEY-ON CAPTURE (5 minutes, nothing to unplug)
+  1. Key OFF for at least 5 minutes first (so the ECM is asleep).
+  2. Press "Start CAN log" (or tell Claude to press it). 0 frames is right
+     while the key is off.
+  3. Key ON, engine OFF. Touch nothing for 2 minutes 30 seconds.
+  4. Start the engine. Let it idle 30 seconds in P.
+  5. Key OFF. Press "Stop CAN log" (this one does not stop by itself).
+
+TEST 2: TCM UNPLUGGED = session 06 (about 10 minutes)
+  1. Car in P, parking brake on. Ignition OFF, key out.
+  2. Unplug the TCM connectors (B54/B55).
+  3. Press "Start CAN log". Key ON. DO NOT START THE ENGINE.
+  4. Leave it 3 minutes. Write down or photograph every warning light and
+     what the gear display on the dash shows.
+  5. Key OFF, key out. Press "Stop CAN log".
+  6. Plug the TCM back in (ignition still OFF). Key on once to check the
+     dash is back to normal.
+  NEVER start or move the car with the TCM unplugged. Fault codes may be
+  stored; that is expected.
+
+DATA TO COLLECT BEFORE BUILDING THE TCM STAND-IN (added 2026-12-10)
+-------------------------------------------------------------------
+GOAL (owner, 2026-12-10): after the 6MT swap the car keeps the stock software
+plus the existing tune - no custom ECU software. The stand-in makes every
+module believe the TCM is present and working normally at all times, so the
+ECU does not change behaviour and the car keeps ABS/VDC and vehicle speed.
+(Vehicle speed on CAN comes from the VDC, 0x512, not from the TCM.)
+
+In order of how much each one changes the design. Nothing is sent to the car
+in any of these. The laptop only listens.
+NEVER start or drive the car with the TCM unplugged. That stays off this list:
+the first engine-running test without the real TCM is with the stand-in fitted,
+parked.
+
+STEP 1: READ STORED CODES FROM EVERY MODULE (5 minutes, do this first)
+  1. Key ON, engine OFF. Scan tool on the OBD port.
+  2. Read stored AND pending codes from every module the tool can reach:
+     engine (ECM), ABS/VDC, body (BIU), instrument cluster, airbag, and the
+     TCM itself.
+  3. Photograph or write down every code, with the module it came from.
+  4. Do NOT clear anything yet. Key OFF.
+  Why: Test 2 (TCM unplugged) may have left "lost communication with TCM"
+  codes even with no light on. A module that stored one is a module that
+  watches the TCM's messages, so the stand-in has to satisfy it.
+  Codes to look for (factory manual, via the other session):
+    engine  U0101 (lost TCM), U0402 (TCM data bad), P0700 (TCM asks for light)
+    BIU     U1222 (no TCM data), U1212 (bad data), U1201 (counter bad)
+    ABS/VDC C0044 (no CAN from TCM), C0045 (TCM fault), C0057 (ECM
+            cooperation off) - these switch ABS and VDC OFF.
+  The engine computer only arms U0101 with the engine running, so Test 2
+  (engine off) may have left none. That is expected, not a pass.
+
+STEP 2: TEST 2 AGAIN, CONTROLLED (about 15 minutes)
+  Same as TEST 2 above, run TWICE back to back with the car in the same state:
+  doors shut, seat belt fastened, headlights and wipers off, nothing touched.
+    a) TCM PLUGGED IN:  Start CAN log, key ON (engine off) 3 minutes, key OFF,
+       Stop CAN log.
+    b) TCM UNPLUGGED:   ignition OFF, unplug B54/B55, Start CAN log, key ON
+       (engine off) 3 minutes, key OFF, Stop CAN log, plug back in (ignition
+       OFF).
+  Why: confirms the two "TCM missing" flags (VDC 0x512, BIU 0x514 byte 1) and
+  shows what the BIU bit that stayed set (0x514 byte 7) really is.
+
+STEP 3: WIRING FACTS FOR THE HARDWARE (meter, key OFF, about 20 minutes)
+  1. Key OFF, key out, wait 1 minute. Meter on ohms between OBD pin 6 (CAN-H)
+     and pin 14 (CAN-L). Expect about 60 ohms. Write it down.
+     (120 ohms would mean one end of the bus is not terminated.)
+  2. At the TCM plugs B54/B55, find from the service manual and confirm on the
+     car: CAN-H pin, CAN-L pin, ignition-switched 12 V, battery 12 V (if any),
+     ground. Write down pin numbers AND wire colours.
+  3. Key ON (engine off): measure the ignition 12 V pin to ground. Key OFF:
+     check it drops to 0 V.
+  Why: this is where the stand-in plugs in and gets its power.
+
+STEP 4: DROPPED - no manual reference car. The 2009-2010 Forester XT was
+  never sold as a manual, and no same-platform manual car is available. Not
+  needed for the goal above: the stand-in copies the real TCM instead.
+
+STEP 5: ENGINE COMPUTER QUESTIONS (no car needed) - SENT 2026-12-10
+  Sent to the "2010 Forester XT" Claude session: does the AT ROM (stock + tune)
+  read 0x420-0x422 and what does it do with them; does it behave differently
+  in P/N vs D (rev limit, idle, torque); what happens with the TCM messages
+  missing and the engine running; what the VDC and cluster need; the wired
+  AT signals (inhibitor P/N, starter cut, BIU P input, reverse lamp).
+  ANSWERED the same night (details in TCU-BYTE-MAP.txt, "ANSWERS FROM THE
+  2010 FORESTER XT SESSION"):
+  - Without the TCM, with the engine running, ABS and VDC switch OFF
+    (C0044/C0045) and cruise cancels. So the stand-in is required for ABS.
+  - The engine computer obeys the TCM's torque-down request (checked in our
+    own drive log). The stand-in sends "no reduction".
+  - The engine computer has neutral vs in-gear idle tables and per-gear
+    tables. Report N when the 6MT is in neutral, D with a gear when driving.
+  - Frames must change like the real ones; fixed frames failed after 5-15
+    minutes in another car. Every car test of the stand-in: 15+ minutes.
+
+STEP 5b: CLUTCH AND GEAR CHECK (add to the next logged drive, STEP 7)
+  In RomRaider tick these ECU parameters as well: "Gear Position",
+  "Neutral Position Switch", "Clutch Switch", "Auto Transmission Neutral
+  Status", "Manual Transmission Neutral Status".
+  Why: shows whether the engine computer takes the gear from the TCM's
+  message or works it out itself, and whether this AT program reads the
+  clutch switch input at all.
+
+STEP 6 (nice to have): COLD START CAPTURE (5 minutes, morning)
+  Car parked overnight. Open "3 ECU+TCU+CAN combined.bat", tick the battery
+  voltage parameter, press START (CAN capture) BEFORE key-on. Key ON 30 s,
+  start, idle 2 minutes in P. Then, still idling in P: A/C ON 30 s, A/C OFF;
+  headlights ON 30 s, OFF. Key OFF, STOP.
+  Why: ATF temperature scale below 25 C, the battery voltage dip while
+  cranking (sizes the stand-in's power supply), and whether 0x422 byte 7
+  (always 7D so far, maybe an idle-speed target) moves when cold or with
+  A/C and lights on.
+
+STEP 7 (nice to have): ONE MORE LOGGED DRIVE (about 20 minutes)
+  Normal combined ECU+TCU+CAN drive log, mostly in D, some sport and manual
+  mode. Check values are coming in after key-on before driving off.
+  Include the STEP 5b parameters, and once on a quiet road, only when it is
+  safe: set cruise control, hold it about 10 s, then cancel it with the
+  BRAKE pedal. Set the laptop up and start logging before driving off; do
+  not touch the laptop while driving.
+  Why: to catch the unexplained 0x421 byte 5 = 00 again with TCU readings,
+  and to see which engine-computer bits mark cruise on/off (needed for the
+  plan to cancel cruise with the clutch after the swap).
+
+CAN LOG ONLY
+------------
+"Start CAN log" button (next to the ECU+TCU+CAN box): CAN capture only,
+no ECU/TCU file log. Same listen-only capture as the capture window.
+
+WHICH WINDOWS TO BOOT: THE C: ONE (this one)
+--------------------------------------------
+This laptop is dual boot. Boot the Windows where this file is on the
+Desktop (user "owner", drive C:). Proof from the logs:
+  C: Windows  RomRaider reached the car through the Tactrix:
+              ECU ID = 6C12506007 and TCU ID = 98FE603000. The Tactrix
+              driver and v2 are installed here.
+  E: Windows  (user "<user2>") RomRaider's log has only errors, never an
+              ECU/TCU ID, and the Tactrix driver file is not installed.
+              v2 is not on that Windows either.
+
+USB STATUS + AUTO-RECONNECT
+---------------------------
+Top bar of the logger:  USB: CAN OK   Tactrix OK   (checked every second)
+  OK              plugged in and its driver is running
+  unplugged       Windows does not see it - check the plug / try another port
+  DRIVER PROBLEM  plugged in but Windows cannot run it (hover the text for
+                  the Device Manager code). Unplug, use another USB port.
+  NO J2534 DRIVER the Tactrix driver is not installed in THIS Windows
+                  (this laptop is dual boot - each Windows needs its own)
+If the CAN adapter drops out during a capture: the PC beeps, the button
+shows "CAN LOST - retrying", and the capture restarts BY ITSELF in a NEW
+file as soon as the adapter is back (the first file is closed and kept).
+Press STOP / "Stop CAN log" to give up. A capture you started is no
+longer stopped by unticking parameters or "Un-select ALL".
+If the Tactrix drops out: ECU/TCU logging reconnects by itself when it
+is plugged back in. Plugging it in also connects by itself (not in
+CAN-only mode, and not after you pressed the red Disconnect button).
+Starting the ECU+TCU+CAN log without the CAN adapter or the Tactrix now
+pops up a warning instead of a small line in the status bar.
+While capturing, the laptop is kept awake. Do NOT close the lid.
+
+ONE DATA LOG WITH EVERYTHING
+----------------------------
+Every capture also writes  logs\can\candump-....datalog.csv  LIVE,
+10 rows a second: every CAN signal already in can-signals.txt
+(decoded as it arrives), every ECU/TCU value RomRaider reads, the
+auto range and your MARKs. A few seconds after STOP it is rewritten
+from the raw capture with any NEW signals the decoder just found,
+filled in from the start of the drive. Open it in MegaLogViewer or
+Excel. Columns marked [candidate] are not confirmed yet.
+(Until signals are found, a CAN-only log has just time + MARK.)
+
+AUTOMATIC DECODING
+------------------
+Every capture is decoded by itself when it stops (CAN data is not
+encrypted, just undocumented - the decoder works out which bytes mean
+what). It:
+  - lists every CAN ID, its rate and which bytes change,
+  - matches CAN bytes to the ECU/TCU values read at the same time
+    (combined mode) and works out the scale, e.g. rpm = bytes 0-1 x 0.25,
+  - finds the byte that follows P R N D from the MARKs,
+  - lists which bytes changed at each MARK (engine start, kick-down...),
+  - adds what it finds to the CAN signal library Desktop\car\can-signals.txt
+    as status=candidate (a WEAK match - the value only drifted one way -
+    is listed in the report as "NOT imported" and is added only when a
+    second capture gives the same scale and offset),
+  - puts everything in Desktop\car\decoded (one folder per capture, plus
+    summary-all-captures.txt and library-all-signals.dbc for SavvyCAN).
+Tools > "Decoded CAN signals..." shows every library signal with its
+live value and every CAN ID seen. Give the Desktop\car\decoded folder to
+Claude to decode further. Change status=candidate to status=confirmed in
+can-signals.txt once two captures agree (the summary lists those).
+RULE: candidate signals are NEVER used for anything that transmits on
+the car (e.g. the Pico CAN node). Only signals you confirm against
+several captures get promoted.
+  If it fails, close the logger and send rr_system.log
+  (C:\Users\<user>\.RomRaider\rr_system.log).
+Logging only: nothing is written to the ECU or TCU. Any flashing is done
+by you, separately. (In the v2 launchers Reset ECU / Global Adjustment
+have no F-key shortcut, so a stray key press can't reach them.)
+
+AFTERWARDS
+----------
+Copy the WHOLE set to the desktop PC: N:\subie 6speed\captures
+(USB stick is fine):
+  - Desktop\car\logs\can   (every candump .log, .info.txt, .ssm.csv,
+                            .datalog.csv)
+  - Desktop\car\decoded    (the whole folder)
+  - Desktop\car\can-signals.txt
+  - Desktop\car\logs\*.csv (ECU/TCU file logs, session 07 / drives)
+The desktop Claude does its own analysis from the raw files and
+compares it with the decoder's.

@@ -1,0 +1,4 @@
+# Candidate CAN signals from candump-20261210-234621_datalog.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Neutral Position Switch 0x412,0x412,5.0,1b,big,1,0,,status=candidate,note=switch score 0.999 lag 0 ms from candump-20261210-234621_datalog.log - NOT for transmitting until confirmed

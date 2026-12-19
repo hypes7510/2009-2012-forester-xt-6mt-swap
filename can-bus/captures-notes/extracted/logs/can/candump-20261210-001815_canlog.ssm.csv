@@ -1,0 +1,31 @@
+# SSM values read by RomRaider (K-line) during CAN capture candump-20261210-001815_canlog.log. epoch_s uses the same clock as the candump file.
+epoch_s,id,name,units,value
+1796890767.744948,P8,Engine Speed,rpm,0
+1796890767.744948,S89,D Range Signal,On/Off,0
+1796890767.744948,P106,High Clutch Duty,%,0
+1796890767.744948,S83,Front Wheel Drive (FWD) Switch,On/Off,0
+1796890767.744948,P100,Brake Clutch Duty Ratio,%,0
+1796890767.744948,P99,Turbine Revolution Speed,rpm,0
+1796890767.744948,P93,Front Wheel Speed,mph,0
+1796890767.744948,S110,P Range,On/Off,1
+1796890767.744948,P241,Engine Idle Speed User Adjustment (A/C on),rpm,0
+1796890767.744948,S80,Stop Light Switch,On/Off,0
+1796890767.744948,P101,Rear Wheel Speed,mph,0
+1796890767.744948,P105,Low Clutch Duty,%,0
+1796890767.744948,S104,Diagnosis Lamp,On/Off,1
+1796890767.744948,P17,Battery Voltage,V,12
+1796890767.744948,S90,R Range Signal,On/Off,0
+1796890767.744948,S78,ABS Signal,On/Off,0
+1796890767.744948,S106,ATF Temperature Lamp,On/Off,1
+1796890767.744948,P104,ATF Temperature,F,66.2000
+1796890767.744948,S115,N Range,On/Off,0
+1796890767.744948,P107,Load and Reverse Brake (L and RB) Duty,%,100
+1796890767.744948,S76,Tiptronic Mode Switch,On/Off,0
+1796890767.744948,P96,Lock Up Duty Ratio,%,0
+1796890767.744948,P240,Engine Idle Speed User Adjustment (A/C off),rpm,0
+1796890767.744948,S77,Cruise Control Signal,On/Off,0
+1796890767.744948,S81,Upshift Switch,On/Off,0
+1796890767.744948,P239,Global Timing User Adjustment Value,degrees,0
+1796890767.744948,P95,Line Pressure Duty Ratio,%,26
+1796890767.744948,S79,Downshift Switch,On/Off,0
+1796890767.744948,P97,Transfer Duty Ratio,%,5

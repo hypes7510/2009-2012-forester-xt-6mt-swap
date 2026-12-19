@@ -1,0 +1,11 @@
+Gateway carrier v1 - assembly notes
+
+1. Assemble the TOP side SMD parts only: 121 placements, the 28 BOM lines in gateway_carrier_BOM_MPN.csv.
+2. Do NOT fit any through-hole parts (J1-J7, K1, SW1-SW5, F1, F2, U1-U4 sockets). The customer hand-solders them.
+3. Do NOT fit Q2, R16, R17 or R18 (DNP). They are not in the BOM or the centroid file.
+4. U10-U13 must be Microchip MCP2518FDT-E/SL (SOIC-14), and U20-U23 NXP TJA1051T/3 (SO8; the /3 version with
+   VIO on pin 5). Do not substitute them.
+   Pin 1 orientation is per the centroid file and silkscreen.
+5. Y1-Y4 must be Abracon ABM8G-40.000MHZ-18-D2Y-T (40 MHz, CL 18 pF).
+6. Centroid file units are mm with the KiCad origin (Y values negative). Rotation is in degrees, KiCad convention.
+7. Surface finish: HASL lead free.

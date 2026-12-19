@@ -1,0 +1,14 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1041 ID_411: 8 Vector__XXX
+ SG_ Load_and_Reverse_Brake_L_RB_Duty : 0|16@1+ (-0.78,51022) [0|0] "%" Vector__XXX
+ SG_ Line_Pressure_Duty_Ratio : 0|16@1+ (0.38,-24782) [0|0] "%" Vector__XXX
+ SG_ ATF_Temperature_Lamp : 7|1@1+ (-1,1) [0|0] "" Vector__XXX
+ SG_ Diagnosis_Lamp : 7|1@1+ (-1,1) [0|0] "" Vector__XXX
+

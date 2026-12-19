@@ -1,0 +1,35 @@
+# CAN capture 2026-12-10 00:18:15 -0800 | file candump-20261210-001815_canlog.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: OFF
+# session: canlog
+# Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+(1796890696.650578) SSM polling ON (ECU init)
+(1796890696.147000) SSM polling OFF
+(1796890701.664808) SSM polling ON (ECU init)
+(1796890701.218000) SSM polling OFF
+(1796890706.678002) SSM polling ON (ECU init)
+(1796890706.278000) SSM polling OFF
+(1796890711.690549) SSM polling ON (ECU init)
+(1796890711.340000) SSM polling OFF
+(1796890716.703965) SSM polling ON (ECU init)
+(1796890716.398000) SSM polling OFF
+(1796890721.716450) SSM polling ON (ECU init)
+(1796890721.464000) SSM polling OFF
+(1796890726.730174) SSM polling ON (ECU init)
+(1796890726.540000) SSM polling OFF
+(1796890731.742834) SSM polling ON (ECU init)
+(1796890731.600000) SSM polling OFF
+(1796890736.756832) SSM polling ON (ECU init)
+(1796890736.672000) SSM polling OFF
+(1796890741.775419) SSM polling ON (ECU init)
+(1796890741.733000) SSM polling OFF
+(1796890747.789560) SSM polling ON (ECU init)
+(1796890746.796000) SSM polling OFF
+(1796890752.801250) SSM polling ON (ECU init)
+(1796890751.863000) SSM polling OFF
+(1796890757.812051) SSM polling ON (ECU init)
+(1796890756.935000) SSM polling OFF
+(1796890762.829068) SSM polling ON (ECU init)
+(1796890762.008000) SSM polling OFF
+(1796890767.745905) MARK AUTO range P
+(1796890767.838736) SSM polling ON (ECU+TCU)
+(1796890767.487000) SSM polling OFF
+# end 2026-12-10 00:32:09 -0800 | frames 944497, error frames 0, overflows 0, marks 1 | SSM polling during capture: YES (30 on/off changes)

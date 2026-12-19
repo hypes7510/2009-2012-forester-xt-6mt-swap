@@ -1,0 +1,614 @@
+
+FORWARD MODE - the laptop will SEND every frame it receives to the other side.
+Before typing FORWARD, check:
+  [ ] The bench test passed on these two adapters (python3 gateway.py bench ...).
+  [ ] Bypass switch is on STOCK right now (flip it to LAPTOP after this starts).
+  [ ] TCM-side adapter 120 ohm terminator ON; car-side adapter terminator OFF.
+  [ ] Laptop on mains or charged, lid open; RomRaider and candump closed (they would hold the adapters).
+  [ ] Key on, ENGINE OFF. Engine runs only with the owner's go-ahead and a hand on the switch.
+  [ ] Any beep: flip the switch to STOCK first, then stop the program.
+
+Type FORWARD to start: Running in FORWARD mode. Log: /home/<user>/car/tools/laptop_gateway_linux/logs/gw-20261219-055025-forward.log
+>>> Now flip the bypass switch to LAPTOP. <<<
+05:50:26  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:27  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:28  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:29  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:30  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:31  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:32  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:33  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:34  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:35  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:36  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:37  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:38  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:39  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:40  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:41  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:42  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:43  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:44  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:45  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:46  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:47  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:48  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:49  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:50  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:51  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:52  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:53  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:54  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:55  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:56  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:57  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:58  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:50:59  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:00  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:01  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:02  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:03  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:04  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:05  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:06  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:07  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:08  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:09  CAR->TCM    0/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 0  held 0   [OK]
+05:51:10  CAR->TCM  308/s  TCM->CAR   96/s  delay avg 0.43 p99 0.82 max 19.71 ms  lost 0  stale 0  held 22   [OK]
+05:51:11  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.40 p99 1.10 max 1.41 ms  lost 0  stale 0  held 22   [OK]
+05:51:12  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.51 p99 1.40 max 1.65 ms  lost 0  stale 0  held 22   [OK]
+05:51:13  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.08 max 1.57 ms  lost 0  stale 0  held 22   [OK]
+05:51:14  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.43 p99 1.14 max 1.39 ms  lost 0  stale 0  held 22   [OK]
+05:51:15  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.48 p99 1.48 max 2.53 ms  lost 0  stale 0  held 22   [OK]
+05:51:16  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.61 p99 1.63 max 2.09 ms  lost 0  stale 0  held 22   [OK]
+05:51:17  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.41 p99 1.36 max 1.80 ms  lost 0  stale 0  held 22   [OK]
+05:51:18  CAR->TCM  978/s  TCM->CAR  303/s  delay avg 0.54 p99 1.69 max 2.57 ms  lost 0  stale 0  held 22   [OK]
+05:51:19  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.40 p99 1.46 max 2.09 ms  lost 0  stale 0  held 22   [OK]
+05:51:20  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.56 p99 2.03 max 3.60 ms  lost 0  stale 0  held 22   [OK]
+05:51:21  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.41 p99 1.58 max 2.14 ms  lost 0  stale 0  held 22   [OK]
+05:51:22  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.55 p99 1.75 max 2.47 ms  lost 0  stale 0  held 22   [OK]
+05:51:23  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.42 p99 1.37 max 1.99 ms  lost 0  stale 0  held 22   [OK]
+05:51:24  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.56 p99 2.10 max 2.59 ms  lost 0  stale 0  held 22   [OK]
+05:51:25  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.42 max 1.98 ms  lost 0  stale 0  held 22   [OK]
+05:51:26  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.55 p99 1.68 max 2.64 ms  lost 0  stale 0  held 22   [OK]
+05:51:27  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.65 p99 1.65 max 1.97 ms  lost 0  stale 0  held 22   [OK]
+05:51:28  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.50 p99 1.62 max 1.93 ms  lost 0  stale 0  held 22   [OK]
+05:51:29  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.55 p99 1.49 max 1.97 ms  lost 0  stale 0  held 22   [OK]
+05:51:30  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.57 p99 2.02 max 2.93 ms  lost 0  stale 0  held 22   [OK]
+05:51:31  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.54 p99 2.03 max 3.02 ms  lost 0  stale 0  held 22   [OK]
+05:51:32  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.58 p99 2.05 max 3.13 ms  lost 0  stale 0  held 22   [OK]
+05:51:33  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.70 p99 2.05 max 3.40 ms  lost 0  stale 0  held 22   [OK]
+05:51:34  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.85 p99 3.11 max 3.72 ms  lost 0  stale 0  held 22   [OK]
+05:51:35  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.88 p99 2.76 max 3.34 ms  lost 0  stale 0  held 22   [OK]
+05:51:36  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.70 p99 2.15 max 3.50 ms  lost 0  stale 0  held 22   [OK]
+05:51:37  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.67 p99 2.09 max 3.43 ms  lost 0  stale 0  held 22   [OK]
+05:51:38  CAR->TCM  983/s  TCM->CAR  301/s  delay avg 0.67 p99 2.16 max 3.08 ms  lost 0  stale 0  held 22   [OK]
+05:51:39  CAR->TCM  971/s  TCM->CAR  302/s  delay avg 0.82 p99 2.06 max 2.89 ms  lost 0  stale 0  held 22   [OK]
+05:51:40  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.74 p99 2.37 max 2.87 ms  lost 0  stale 0  held 22   [OK]
+05:51:41  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.76 p99 2.65 max 3.30 ms  lost 0  stale 0  held 22   [OK]
+05:51:42  CAR->TCM  975/s  TCM->CAR  302/s  delay avg 0.68 p99 2.33 max 2.74 ms  lost 0  stale 0  held 22   [OK]
+05:51:43  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.73 p99 2.35 max 2.83 ms  lost 0  stale 0  held 22   [OK]
+05:51:44  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.71 p99 2.09 max 3.00 ms  lost 0  stale 0  held 22   [OK]
+05:51:45  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.72 p99 2.55 max 3.90 ms  lost 0  stale 0  held 22   [OK]
+05:51:46  CAR->TCM  980/s  TCM->CAR  301/s  delay avg 0.66 p99 2.16 max 3.09 ms  lost 0  stale 0  held 22   [OK]
+05:51:47  CAR->TCM  974/s  TCM->CAR  302/s  delay avg 0.57 p99 1.97 max 2.80 ms  lost 0  stale 0  held 22   [OK]
+05:51:48  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.56 p99 1.85 max 2.21 ms  lost 0  stale 0  held 22   [OK]
+05:51:49  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.63 p99 1.76 max 4.07 ms  lost 0  stale 0  held 22   [OK]
+05:51:50  CAR->TCM  975/s  TCM->CAR  303/s  delay avg 0.62 p99 1.66 max 2.42 ms  lost 0  stale 0  held 22   [OK]
+05:51:51  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.65 p99 1.95 max 2.57 ms  lost 0  stale 0  held 22   [OK]
+05:51:52  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.61 p99 1.85 max 2.42 ms  lost 0  stale 0  held 22   [OK]
+05:51:53  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.69 p99 1.94 max 2.62 ms  lost 0  stale 0  held 22   [OK]
+05:51:54  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.71 p99 2.04 max 3.15 ms  lost 0  stale 0  held 22   [OK]
+05:51:55  CAR->TCM  978/s  TCM->CAR  300/s  delay avg 0.67 p99 1.99 max 2.93 ms  lost 0  stale 0  held 22   [OK]
+05:51:56  CAR->TCM  975/s  TCM->CAR  303/s  delay avg 0.68 p99 2.31 max 4.47 ms  lost 0  stale 0  held 22   [OK]
+05:51:57  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.58 p99 1.93 max 3.04 ms  lost 0  stale 0  held 22   [OK]
+05:51:58  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.70 p99 2.17 max 2.61 ms  lost 0  stale 0  held 22   [OK]
+05:51:59  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.67 p99 1.85 max 2.34 ms  lost 0  stale 0  held 22   [OK]
+05:52:00  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.76 p99 2.37 max 2.91 ms  lost 0  stale 0  held 22   [OK]
+05:52:01  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.72 p99 2.14 max 2.76 ms  lost 0  stale 0  held 22   [OK]
+05:52:03  CAR->TCM  981/s  TCM->CAR  303/s  delay avg 0.65 p99 1.93 max 2.41 ms  lost 0  stale 0  held 22   [OK]
+05:52:04  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.68 p99 2.30 max 2.71 ms  lost 0  stale 0  held 22   [OK]
+05:52:05  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.69 p99 2.18 max 2.85 ms  lost 0  stale 0  held 22   [OK]
+05:52:06  CAR->TCM  975/s  TCM->CAR  301/s  delay avg 0.67 p99 2.17 max 2.65 ms  lost 0  stale 0  held 22   [OK]
+05:52:07  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.64 p99 1.97 max 4.19 ms  lost 0  stale 0  held 22   [OK]
+05:52:08  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.59 p99 2.00 max 2.48 ms  lost 0  stale 0  held 22   [OK]
+05:52:09  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.54 p99 2.14 max 3.05 ms  lost 0  stale 0  held 22   [OK]
+05:52:10  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.58 p99 1.66 max 2.34 ms  lost 0  stale 0  held 22   [OK]
+05:52:11  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.60 p99 1.83 max 2.48 ms  lost 0  stale 0  held 22   [OK]
+05:52:12  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.62 p99 1.63 max 2.02 ms  lost 0  stale 0  held 22   [OK]
+05:52:13  CAR->TCM  976/s  TCM->CAR  303/s  delay avg 0.60 p99 1.88 max 4.02 ms  lost 0  stale 0  held 22   [OK]
+05:52:14  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.57 p99 1.58 max 2.39 ms  lost 0  stale 0  held 22   [OK]
+05:52:15  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.53 p99 1.55 max 2.60 ms  lost 0  stale 0  held 22   [OK]
+05:52:16  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.59 p99 1.62 max 2.39 ms  lost 0  stale 0  held 22   [OK]
+05:52:17  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.62 p99 1.64 max 1.94 ms  lost 0  stale 0  held 22   [OK]
+05:52:18  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.65 p99 2.01 max 2.53 ms  lost 0  stale 0  held 22   [OK]
+05:52:19  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.49 p99 1.82 max 3.09 ms  lost 0  stale 0  held 22   [OK]
+05:52:20  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.52 p99 1.29 max 2.03 ms  lost 0  stale 0  held 22   [OK]
+05:52:21  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.55 p99 1.32 max 1.77 ms  lost 0  stale 0  held 22   [OK]
+05:52:22  CAR->TCM  975/s  TCM->CAR  303/s  delay avg 0.54 p99 1.28 max 1.77 ms  lost 0  stale 0  held 22   [OK]
+05:52:23  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.48 p99 1.05 max 1.26 ms  lost 0  stale 0  held 22   [OK]
+05:52:24  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.47 p99 1.48 max 2.52 ms  lost 0  stale 0  held 22   [OK]
+05:52:25  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.52 p99 1.74 max 2.65 ms  lost 0  stale 0  held 22   [OK]
+05:52:26  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.42 p99 1.21 max 2.09 ms  lost 0  stale 0  held 22   [OK]
+05:52:27  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.45 p99 1.22 max 2.04 ms  lost 0  stale 0  held 22   [OK]
+05:52:28  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.47 max 1.88 ms  lost 0  stale 0  held 22   [OK]
+05:52:29  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.53 p99 1.56 max 2.06 ms  lost 0  stale 0  held 22   [OK]
+05:52:30  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.52 p99 1.37 max 1.65 ms  lost 0  stale 0  held 22   [OK]
+05:52:31  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.56 p99 1.27 max 1.66 ms  lost 0  stale 0  held 22   [OK]
+05:52:32  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.58 p99 1.76 max 2.46 ms  lost 0  stale 0  held 22   [OK]
+05:52:33  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.65 p99 1.64 max 2.25 ms  lost 0  stale 0  held 22   [OK]
+05:52:34  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.58 p99 1.60 max 2.93 ms  lost 0  stale 0  held 22   [OK]
+05:52:35  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.63 p99 1.60 max 2.21 ms  lost 0  stale 0  held 22   [OK]
+05:52:36  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.64 p99 1.70 max 2.05 ms  lost 0  stale 0  held 22   [OK]
+05:52:37  CAR->TCM  981/s  TCM->CAR  303/s  delay avg 0.63 p99 1.69 max 2.03 ms  lost 0  stale 0  held 22   [OK]
+05:52:38  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.71 p99 1.90 max 2.30 ms  lost 0  stale 0  held 22   [OK]
+05:52:39  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.71 p99 1.65 max 2.25 ms  lost 0  stale 0  held 22   [OK]
+05:52:40  CAR->TCM  976/s  TCM->CAR  303/s  delay avg 0.76 p99 1.88 max 2.30 ms  lost 0  stale 0  held 22   [OK]
+05:52:41  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.71 p99 1.93 max 2.95 ms  lost 0  stale 0  held 22   [OK]
+05:52:42  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.72 p99 1.95 max 3.57 ms  lost 0  stale 0  held 22   [OK]
+05:52:43  CAR->TCM  979/s  TCM->CAR  303/s  delay avg 0.70 p99 1.80 max 1.98 ms  lost 0  stale 0  held 22   [OK]
+05:52:44  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.79 p99 1.88 max 2.38 ms  lost 0  stale 0  held 22   [OK]
+05:52:45  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.83 p99 2.29 max 3.63 ms  lost 0  stale 0  held 22   [OK]
+05:52:46  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.88 p99 2.07 max 2.52 ms  lost 0  stale 0  held 22   [OK]
+05:52:47  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.71 p99 1.74 max 2.02 ms  lost 0  stale 0  held 22   [OK]
+05:52:48  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.68 p99 1.60 max 1.91 ms  lost 0  stale 0  held 22   [OK]
+05:52:49  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.64 p99 1.68 max 2.10 ms  lost 0  stale 0  held 22   [OK]
+05:52:50  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.73 p99 1.84 max 2.24 ms  lost 0  stale 0  held 22   [OK]
+05:52:51  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.76 p99 2.00 max 2.78 ms  lost 0  stale 0  held 22   [OK]
+05:52:52  CAR->TCM  982/s  TCM->CAR  303/s  delay avg 0.75 p99 2.02 max 2.42 ms  lost 0  stale 0  held 22   [OK]
+05:52:53  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.74 p99 2.07 max 2.47 ms  lost 0  stale 0  held 22   [OK]
+05:52:54  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.80 p99 2.01 max 2.93 ms  lost 0  stale 0  held 22   [OK]
+05:52:55  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.93 p99 2.09 max 2.72 ms  lost 0  stale 0  held 22   [OK]
+05:52:56  CAR->TCM  978/s  TCM->CAR  303/s  delay avg 0.74 p99 2.09 max 2.54 ms  lost 0  stale 0  held 22   [OK]
+05:52:57  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.67 p99 1.68 max 1.98 ms  lost 0  stale 0  held 22   [OK]
+05:52:58  CAR->TCM  973/s  TCM->CAR  303/s  delay avg 0.50 p99 1.77 max 2.12 ms  lost 0  stale 0  held 22   [OK]
+05:52:59  CAR->TCM  979/s  TCM->CAR  300/s  delay avg 0.59 p99 1.62 max 2.17 ms  lost 0  stale 0  held 22   [OK]
+05:53:00  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.79 p99 1.91 max 2.32 ms  lost 0  stale 0  held 22   [OK]
+05:53:01  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.67 p99 1.88 max 2.40 ms  lost 0  stale 0  held 22   [OK]
+05:53:02  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.55 p99 1.79 max 2.20 ms  lost 0  stale 0  held 22   [OK]
+05:53:03  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.60 p99 1.69 max 2.12 ms  lost 0  stale 0  held 22   [OK]
+05:53:04  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.68 p99 2.06 max 2.66 ms  lost 0  stale 0  held 22   [OK]
+05:53:05  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.60 p99 1.74 max 2.38 ms  lost 0  stale 0  held 22   [OK]
+05:53:06  CAR->TCM  974/s  TCM->CAR  303/s  delay avg 0.52 p99 1.52 max 3.90 ms  lost 0  stale 0  held 22   [OK]
+05:53:07  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.44 p99 1.29 max 1.94 ms  lost 0  stale 0  held 22   [OK]
+05:53:08  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.58 p99 1.32 max 1.93 ms  lost 0  stale 0  held 22   [OK]
+05:53:09  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.57 p99 1.39 max 1.74 ms  lost 0  stale 0  held 22   [OK]
+05:53:10  CAR->TCM  976/s  TCM->CAR  303/s  delay avg 0.55 p99 1.54 max 2.84 ms  lost 0  stale 0  held 22   [OK]
+05:53:11  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.57 p99 1.31 max 1.72 ms  lost 0  stale 0  held 22   [OK]
+05:53:12  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.54 p99 1.33 max 1.63 ms  lost 0  stale 0  held 22   [OK]
+05:53:13  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.57 p99 1.35 max 1.59 ms  lost 0  stale 0  held 22   [OK]
+05:53:14  CAR->TCM  971/s  TCM->CAR  303/s  delay avg 0.49 p99 1.21 max 1.65 ms  lost 0  stale 0  held 22   [OK]
+05:53:15  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.44 p99 1.84 max 4.92 ms  lost 0  stale 0  held 22   [OK]
+05:53:16  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.53 p99 1.26 max 1.82 ms  lost 0  stale 0  held 22   [OK]
+05:53:17  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.50 p99 1.23 max 2.41 ms  lost 0  stale 0  held 22   [OK]
+05:53:18  CAR->TCM  974/s  TCM->CAR  303/s  delay avg 0.44 p99 1.03 max 1.90 ms  lost 0  stale 0  held 22   [OK]
+05:53:19  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.42 p99 1.02 max 1.93 ms  lost 0  stale 0  held 22   [OK]
+05:53:20  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.46 p99 1.02 max 1.26 ms  lost 0  stale 0  held 22   [OK]
+05:53:21  CAR->TCM  974/s  TCM->CAR  303/s  delay avg 0.43 p99 1.01 max 2.39 ms  lost 0  stale 0  held 22   [OK]
+05:53:22  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.44 p99 0.99 max 1.38 ms  lost 0  stale 0  held 22   [OK]
+05:53:23  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.48 p99 1.10 max 1.56 ms  lost 0  stale 0  held 22   [OK]
+05:53:24  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.51 p99 1.22 max 1.47 ms  lost 0  stale 0  held 22   [OK]
+05:53:25  CAR->TCM  975/s  TCM->CAR  303/s  delay avg 0.46 p99 1.11 max 1.63 ms  lost 0  stale 0  held 22   [OK]
+05:53:26  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.41 p99 0.93 max 1.20 ms  lost 0  stale 0  held 22   [OK]
+05:53:27  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.15 max 1.94 ms  lost 0  stale 0  held 22   [OK]
+05:53:28  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.51 p99 1.18 max 1.59 ms  lost 0  stale 0  held 22   [OK]
+05:53:29  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.47 p99 1.34 max 1.59 ms  lost 0  stale 0  held 22   [OK]
+05:53:30  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.50 p99 1.30 max 1.82 ms  lost 0  stale 0  held 22   [OK]
+05:53:31  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.50 p99 1.31 max 3.20 ms  lost 0  stale 0  held 22   [OK]
+05:53:32  CAR->TCM  978/s  TCM->CAR  300/s  delay avg 0.51 p99 1.27 max 1.55 ms  lost 0  stale 0  held 22   [OK]
+05:53:33  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.45 p99 1.11 max 1.32 ms  lost 0  stale 0  held 22   [OK]
+05:53:34  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.43 p99 1.02 max 1.86 ms  lost 0  stale 0  held 22   [OK]
+05:53:35  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.20 max 1.67 ms  lost 0  stale 0  held 22   [OK]
+05:53:36  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.50 p99 1.23 max 1.61 ms  lost 0  stale 0  held 22   [OK]
+05:53:37  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.51 p99 1.09 max 1.61 ms  lost 0  stale 0  held 22   [OK]
+05:53:38  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.49 p99 1.21 max 1.70 ms  lost 0  stale 0  held 22   [OK]
+05:53:39  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.46 p99 1.07 max 1.31 ms  lost 0  stale 0  held 22   [OK]
+05:53:40  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.51 p99 1.29 max 2.61 ms  lost 0  stale 0  held 22   [OK]
+05:53:41  CAR->TCM  974/s  TCM->CAR  303/s  delay avg 0.43 p99 1.01 max 1.29 ms  lost 0  stale 0  held 22   [OK]
+05:53:42  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.51 p99 1.21 max 1.50 ms  lost 0  stale 0  held 22   [OK]
+05:53:43  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.49 p99 1.18 max 1.48 ms  lost 0  stale 0  held 22   [OK]
+05:53:44  CAR->TCM  975/s  TCM->CAR  302/s  delay avg 0.49 p99 1.21 max 1.73 ms  lost 0  stale 0  held 22   [OK]
+05:53:45  CAR->TCM  971/s  TCM->CAR  301/s  delay avg 0.44 p99 0.99 max 1.33 ms  lost 0  stale 0  held 22   [OK]
+05:53:46  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.47 p99 1.05 max 1.36 ms  lost 0  stale 0  held 22   [OK]
+05:53:47  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.35 max 1.76 ms  lost 0  stale 0  held 22   [OK]
+05:53:48  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.11 max 1.41 ms  lost 0  stale 0  held 22   [OK]
+05:53:49  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.48 p99 0.98 max 1.55 ms  lost 0  stale 0  held 22   [OK]
+05:53:50  CAR->TCM  974/s  TCM->CAR  303/s  delay avg 0.44 p99 0.92 max 1.38 ms  lost 0  stale 0  held 22   [OK]
+05:53:51  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.46 p99 0.89 max 1.48 ms  lost 0  stale 0  held 22   [OK]
+05:53:52  CAR->TCM  980/s  TCM->CAR  300/s  delay avg 0.50 p99 1.09 max 3.01 ms  lost 0  stale 0  held 22   [OK]
+05:53:53  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.48 p99 1.04 max 1.23 ms  lost 0  stale 0  held 22   [OK]
+05:53:54  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.48 p99 1.02 max 1.33 ms  lost 0  stale 0  held 22   [OK]
+05:53:55  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.45 p99 0.94 max 1.15 ms  lost 0  stale 0  held 22   [OK]
+05:53:56  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.46 p99 0.99 max 1.29 ms  lost 0  stale 0  held 22   [OK]
+05:53:57  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.46 p99 1.14 max 1.54 ms  lost 0  stale 0  held 22   [OK]
+05:53:58  CAR->TCM  972/s  TCM->CAR  303/s  delay avg 0.45 p99 1.08 max 1.61 ms  lost 0  stale 0  held 22   [OK]
+05:53:59  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.46 p99 1.08 max 1.52 ms  lost 0  stale 0  held 22   [OK]
+05:54:00  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.47 p99 0.98 max 1.39 ms  lost 0  stale 0  held 22   [OK]
+05:54:01  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.44 p99 1.02 max 1.22 ms  lost 0  stale 0  held 22   [OK]
+05:54:02  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.48 p99 0.99 max 1.16 ms  lost 0  stale 0  held 22   [OK]
+05:54:03  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.48 p99 0.95 max 1.22 ms  lost 0  stale 0  held 22   [OK]
+05:54:04  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.03 max 1.27 ms  lost 0  stale 0  held 22   [OK]
+05:54:05  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.46 p99 0.95 max 1.38 ms  lost 0  stale 0  held 22   [OK]
+05:54:06  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.49 p99 1.10 max 1.49 ms  lost 0  stale 0  held 22   [OK]
+05:54:07  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.50 p99 1.07 max 1.52 ms  lost 0  stale 0  held 22   [OK]
+05:54:08  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.47 p99 1.04 max 1.40 ms  lost 0  stale 0  held 22   [OK]
+05:54:09  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.49 p99 1.13 max 1.67 ms  lost 0  stale 0  held 22   [OK]
+05:54:10  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.50 p99 1.04 max 1.35 ms  lost 0  stale 0  held 22   [OK]
+05:54:11  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.10 max 1.48 ms  lost 0  stale 0  held 22   [OK]
+05:54:12  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.52 p99 1.15 max 1.39 ms  lost 0  stale 0  held 22   [OK]
+05:54:13  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.45 p99 1.08 max 1.30 ms  lost 0  stale 0  held 22   [OK]
+05:54:14  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.50 p99 1.18 max 1.60 ms  lost 0  stale 0  held 22   [OK]
+05:54:15  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.48 p99 1.08 max 1.45 ms  lost 0  stale 0  held 22   [OK]
+05:54:16  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.47 p99 1.15 max 1.57 ms  lost 0  stale 0  held 22   [OK]
+05:54:17  CAR->TCM  978/s  TCM->CAR  300/s  delay avg 0.53 p99 1.21 max 1.58 ms  lost 0  stale 0  held 22   [OK]
+05:54:18  CAR->TCM  974/s  TCM->CAR  303/s  delay avg 0.53 p99 1.26 max 2.37 ms  lost 0  stale 0  held 22   [OK]
+05:54:19  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.48 p99 1.18 max 2.98 ms  lost 0  stale 0  held 22   [OK]
+05:54:20  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.00 max 2.59 ms  lost 0  stale 0  held 22   [OK]
+05:54:21  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.12 max 1.56 ms  lost 0  stale 0  held 22   [OK]
+05:54:22  CAR->TCM  976/s  TCM->CAR  303/s  delay avg 0.42 p99 0.98 max 1.47 ms  lost 0  stale 0  held 22   [OK]
+05:54:23  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 0.99 max 1.44 ms  lost 0  stale 0  held 22   [OK]
+05:54:24  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.38 p99 0.94 max 1.37 ms  lost 0  stale 0  held 22   [OK]
+05:54:25  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.43 p99 1.01 max 1.43 ms  lost 0  stale 0  held 22   [OK]
+05:54:26  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.43 p99 1.08 max 1.42 ms  lost 0  stale 0  held 22   [OK]
+05:54:27  CAR->TCM  971/s  TCM->CAR  303/s  delay avg 0.49 p99 1.16 max 2.85 ms  lost 0  stale 0  held 22   [OK]
+05:54:28  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.38 p99 1.05 max 1.90 ms  lost 0  stale 0  held 22   [OK]
+05:54:29  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.42 p99 0.94 max 1.14 ms  lost 0  stale 0  held 22   [OK]
+05:54:30  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.41 p99 0.96 max 1.38 ms  lost 0  stale 0  held 22   [OK]
+05:54:31  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.44 p99 1.09 max 1.36 ms  lost 0  stale 0  held 22   [OK]
+05:54:32  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.40 p99 1.02 max 1.98 ms  lost 0  stale 0  held 22   [OK]
+05:54:33  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.48 p99 1.01 max 2.08 ms  lost 0  stale 0  held 22   [OK]
+05:54:34  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.41 p99 1.04 max 1.33 ms  lost 0  stale 0  held 22   [OK]
+05:54:35  CAR->TCM  977/s  TCM->CAR  302/s  delay avg 0.43 p99 1.24 max 1.93 ms  lost 0  stale 0  held 22   [OK]
+05:54:36  CAR->TCM  973/s  TCM->CAR  301/s  delay avg 0.41 p99 1.16 max 2.32 ms  lost 0  stale 0  held 22   [OK]
+05:54:37  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.54 p99 1.28 max 1.80 ms  lost 0  stale 0  held 22   [OK]
+05:54:38  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.52 p99 1.15 max 1.62 ms  lost 0  stale 0  held 22   [OK]
+05:54:39  CAR->TCM  972/s  TCM->CAR  303/s  delay avg 0.53 p99 1.25 max 1.63 ms  lost 0  stale 0  held 22   [OK]
+05:54:40  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.50 p99 1.26 max 1.63 ms  lost 0  stale 0  held 22   [OK]
+05:54:41  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.49 p99 1.23 max 1.81 ms  lost 0  stale 0  held 22   [OK]
+05:54:42  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.12 max 1.36 ms  lost 0  stale 0  held 22   [OK]
+05:54:43  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.51 p99 1.14 max 1.43 ms  lost 0  stale 0  held 22   [OK]
+05:54:44  CAR->TCM  978/s  TCM->CAR  301/s  delay avg 0.55 p99 1.27 max 2.22 ms  lost 0  stale 0  held 22   [OK]
+05:54:45  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.48 p99 1.40 max 1.89 ms  lost 0  stale 0  held 22   [OK]
+05:54:46  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.50 p99 1.46 max 1.79 ms  lost 0  stale 0  held 22   [OK]
+05:54:47  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.48 p99 1.35 max 1.98 ms  lost 0  stale 0  held 22   [OK]
+05:54:48  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.48 p99 1.39 max 2.21 ms  lost 0  stale 0  held 22   [OK]
+05:54:49  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.50 p99 1.53 max 1.85 ms  lost 0  stale 0  held 22   [OK]
+05:54:50  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.53 p99 1.51 max 1.89 ms  lost 0  stale 0  held 22   [OK]
+05:54:51  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.56 p99 1.70 max 2.42 ms  lost 0  stale 0  held 22   [OK]
+05:54:52  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.56 p99 1.57 max 1.92 ms  lost 0  stale 0  held 22   [OK]
+05:54:53  CAR->TCM  982/s  TCM->CAR  303/s  delay avg 0.49 p99 1.48 max 4.38 ms  lost 0  stale 0  held 22   [OK]
+05:54:54  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.55 p99 1.55 max 2.02 ms  lost 0  stale 0  held 22   [OK]
+05:54:55  CAR->TCM  973/s  TCM->CAR  302/s  delay avg 0.63 p99 1.78 max 3.06 ms  lost 0  stale 0  held 22   [OK]
+05:54:56  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.60 p99 1.67 max 2.22 ms  lost 0  stale 0  held 22   [OK]
+05:54:57  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.43 p99 1.40 max 2.20 ms  lost 0  stale 0  held 22   [OK]
+05:54:58  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.65 p99 1.85 max 2.59 ms  lost 0  stale 0  held 22   [OK]
+05:54:59  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.59 p99 1.76 max 2.42 ms  lost 0  stale 0  held 22   [OK]
+05:55:00  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.63 p99 1.78 max 2.44 ms  lost 0  stale 0  held 22   [OK]
+05:55:01  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.61 p99 1.93 max 3.02 ms  lost 0  stale 0  held 22   [OK]
+05:55:02  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.59 p99 1.53 max 2.09 ms  lost 0  stale 0  held 22   [OK]
+05:55:03  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.55 p99 1.76 max 2.10 ms  lost 0  stale 0  held 22   [OK]
+05:55:04  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.62 p99 1.98 max 2.28 ms  lost 0  stale 0  held 22   [OK]
+05:55:05  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.49 p99 1.66 max 2.14 ms  lost 0  stale 0  held 22   [OK]
+05:55:06  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.45 p99 1.50 max 2.12 ms  lost 0  stale 0  held 22   [OK]
+05:55:07  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.54 p99 1.56 max 1.93 ms  lost 0  stale 0  held 22   [OK]
+05:55:08  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.35 p99 1.38 max 1.97 ms  lost 0  stale 0  held 22   [OK]
+05:55:09  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.43 p99 1.61 max 1.94 ms  lost 0  stale 0  held 22   [OK]
+05:55:10  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.49 p99 1.75 max 2.25 ms  lost 0  stale 0  held 22   [OK]
+05:55:11  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.39 p99 1.46 max 1.99 ms  lost 0  stale 0  held 22   [OK]
+05:55:12  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.56 p99 1.59 max 1.95 ms  lost 0  stale 0  held 22   [OK]
+05:55:13  CAR->TCM  977/s  TCM->CAR  303/s  delay avg 0.58 p99 1.78 max 2.05 ms  lost 0  stale 0  held 22   [OK]
+05:55:14  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.63 max 2.02 ms  lost 0  stale 0  held 22   [OK]
+05:55:15  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.39 p99 1.37 max 2.00 ms  lost 0  stale 0  held 22   [OK]
+05:55:16  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.47 p99 1.63 max 2.01 ms  lost 0  stale 0  held 22   [OK]
+05:55:17  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.45 p99 1.40 max 2.02 ms  lost 0  stale 0  held 22   [OK]
+05:55:18  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.37 p99 1.38 max 2.01 ms  lost 0  stale 0  held 22   [OK]
+05:55:19  CAR->TCM  971/s  TCM->CAR  301/s  delay avg 0.47 p99 1.50 max 1.86 ms  lost 0  stale 0  held 22   [OK]
+05:55:20  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.53 p99 1.54 max 2.50 ms  lost 0  stale 0  held 22   [OK]
+05:55:21  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.51 p99 1.35 max 1.89 ms  lost 0  stale 0  held 22   [OK]
+05:55:22  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.49 p99 1.27 max 1.75 ms  lost 0  stale 0  held 22   [OK]
+05:55:23  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.38 p99 1.01 max 1.51 ms  lost 0  stale 0  held 22   [OK]
+05:55:24  CAR->TCM  979/s  TCM->CAR  303/s  delay avg 0.40 p99 1.01 max 1.41 ms  lost 0  stale 0  held 22   [OK]
+05:55:25  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.39 p99 1.32 max 2.06 ms  lost 0  stale 0  held 22   [OK]
+05:55:26  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.45 p99 1.19 max 1.99 ms  lost 0  stale 0  held 22   [OK]
+05:55:27  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.35 max 2.34 ms  lost 0  stale 0  held 22   [OK]
+05:55:28  CAR->TCM  971/s  TCM->CAR  303/s  delay avg 0.59 p99 1.41 max 2.06 ms  lost 0  stale 0  held 22   [OK]
+05:55:29  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.53 p99 1.35 max 2.21 ms  lost 0  stale 0  held 22   [OK]
+05:55:30  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.52 p99 1.60 max 2.41 ms  lost 0  stale 0  held 22   [OK]
+05:55:31  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.46 p99 1.35 max 2.62 ms  lost 0  stale 0  held 22   [OK]
+05:55:32  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.57 p99 1.51 max 2.46 ms  lost 0  stale 0  held 22   [OK]
+05:55:33  CAR->TCM  971/s  TCM->CAR  303/s  delay avg 0.59 p99 1.46 max 1.94 ms  lost 0  stale 0  held 22   [OK]
+05:55:34  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.46 p99 1.19 max 1.92 ms  lost 0  stale 0  held 22   [OK]
+05:55:35  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.59 p99 1.23 max 1.83 ms  lost 0  stale 0  held 22   [OK]
+05:55:36  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.58 p99 1.30 max 2.00 ms  lost 0  stale 0  held 22   [OK]
+05:55:37  CAR->TCM  978/s  TCM->CAR  306/s  delay avg 0.43 p99 1.38 max 3.09 ms  lost 0  stale 0  held 22   [OK]
+05:55:38  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.36 p99 0.95 max 1.51 ms  lost 0  stale 0  held 22   [OK]
+05:55:39  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.46 p99 1.13 max 1.69 ms  lost 0  stale 0  held 22   [OK]
+05:55:40  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.36 p99 1.08 max 1.38 ms  lost 0  stale 0  held 22   [OK]
+05:55:41  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.32 p99 0.85 max 1.06 ms  lost 0  stale 0  held 22   [OK]
+05:55:42  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.42 p99 1.75 max 5.32 ms  lost 0  stale 0  held 22   [OK]
+05:55:43  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.37 max 1.91 ms  lost 0  stale 0  held 22   [OK]
+05:55:44  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.38 p99 0.97 max 1.45 ms  lost 0  stale 0  held 22   [OK]
+05:55:45  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.41 p99 1.08 max 1.53 ms  lost 0  stale 0  held 22   [OK]
+05:55:46  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.43 p99 0.95 max 1.61 ms  lost 0  stale 0  held 22   [OK]
+05:55:47  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.34 p99 1.01 max 1.41 ms  lost 0  stale 0  held 22   [OK]
+05:55:48  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.33 p99 0.81 max 1.33 ms  lost 0  stale 0  held 22   [OK]
+05:55:49  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.39 p99 0.96 max 1.42 ms  lost 0  stale 0  held 22   [OK]
+05:55:50  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.20 max 1.52 ms  lost 0  stale 0  held 22   [OK]
+05:55:51  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.41 p99 1.01 max 1.14 ms  lost 0  stale 0  held 22   [OK]
+05:55:52  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.35 p99 0.88 max 1.24 ms  lost 0  stale 0  held 22   [OK]
+05:55:53  CAR->TCM  980/s  TCM->CAR  300/s  delay avg 0.40 p99 1.15 max 2.01 ms  lost 0  stale 0  held 22   [OK]
+05:55:54  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.37 p99 1.12 max 1.80 ms  lost 0  stale 0  held 22   [OK]
+05:55:55  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.41 p99 1.15 max 1.74 ms  lost 0  stale 0  held 22   [OK]
+05:55:56  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.28 p99 0.77 max 1.12 ms  lost 0  stale 0  held 22   [OK]
+05:55:57  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.35 p99 1.19 max 1.55 ms  lost 0  stale 0  held 22   [OK]
+05:55:58  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.35 p99 1.07 max 1.69 ms  lost 0  stale 0  held 22   [OK]
+05:55:59  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.38 p99 0.92 max 1.25 ms  lost 0  stale 0  held 22   [OK]
+05:56:00  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.38 p99 1.04 max 1.86 ms  lost 0  stale 0  held 22   [OK]
+05:56:01  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.33 p99 0.78 max 1.55 ms  lost 0  stale 0  held 22   [OK]
+05:56:02  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.37 p99 1.44 max 2.83 ms  lost 0  stale 0  held 22   [OK]
+05:56:03  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.35 p99 0.76 max 1.23 ms  lost 0  stale 0  held 22   [OK]
+05:56:04  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.36 p99 0.78 max 1.59 ms  lost 0  stale 0  held 22   [OK]
+05:56:05  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.37 p99 0.96 max 1.45 ms  lost 0  stale 0  held 22   [OK]
+05:56:06  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.38 p99 0.84 max 1.19 ms  lost 0  stale 0  held 22   [OK]
+05:56:07  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.39 p99 0.90 max 1.33 ms  lost 0  stale 0  held 22   [OK]
+05:56:08  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.46 p99 1.09 max 1.72 ms  lost 0  stale 0  held 22   [OK]
+05:56:09  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.39 p99 0.91 max 1.72 ms  lost 0  stale 0  held 22   [OK]
+05:56:10  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.39 p99 0.93 max 1.27 ms  lost 0  stale 0  held 22   [OK]
+05:56:11  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.36 p99 0.73 max 1.39 ms  lost 0  stale 0  held 22   [OK]
+05:56:12  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.36 p99 1.06 max 3.11 ms  lost 0  stale 0  held 22   [OK]
+05:56:13  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.42 p99 1.07 max 2.26 ms  lost 0  stale 0  held 22   [OK]
+05:56:14  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.30 p99 0.71 max 0.93 ms  lost 0  stale 0  held 22   [OK]
+05:56:15  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.43 p99 1.03 max 1.63 ms  lost 0  stale 0  held 22   [OK]
+05:56:16  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.41 p99 1.13 max 1.40 ms  lost 0  stale 0  held 22   [OK]
+05:56:17  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.46 p99 1.19 max 1.45 ms  lost 0  stale 0  held 22   [OK]
+05:56:18  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.09 max 1.65 ms  lost 0  stale 0  held 22   [OK]
+05:56:19  CAR->TCM  972/s  TCM->CAR  303/s  delay avg 0.48 p99 1.20 max 1.44 ms  lost 0  stale 0  held 22   [OK]
+05:56:20  CAR->TCM  978/s  TCM->CAR  300/s  delay avg 0.46 p99 1.17 max 1.46 ms  lost 0  stale 0  held 22   [OK]
+05:56:21  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.35 p99 1.01 max 1.37 ms  lost 0  stale 0  held 22   [OK]
+05:56:22  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.49 p99 1.18 max 1.63 ms  lost 0  stale 0  held 22   [OK]
+05:56:23  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.40 p99 0.98 max 2.03 ms  lost 0  stale 0  held 22   [OK]
+05:56:24  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.39 p99 0.91 max 1.40 ms  lost 0  stale 0  held 22   [OK]
+05:56:25  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.42 p99 1.15 max 2.34 ms  lost 0  stale 0  held 22   [OK]
+05:56:26  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.45 p99 0.98 max 1.38 ms  lost 0  stale 0  held 22   [OK]
+05:56:27  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.39 p99 0.84 max 1.09 ms  lost 0  stale 0  held 22   [OK]
+05:56:28  CAR->TCM  972/s  TCM->CAR  303/s  delay avg 0.39 p99 0.99 max 1.68 ms  lost 0  stale 0  held 22   [OK]
+05:56:29  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.39 p99 0.85 max 1.44 ms  lost 0  stale 0  held 22   [OK]
+05:56:30  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.40 p99 0.97 max 1.67 ms  lost 0  stale 0  held 22   [OK]
+05:56:31  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.42 p99 1.13 max 1.42 ms  lost 0  stale 0  held 22   [OK]
+05:56:32  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.39 p99 1.16 max 1.87 ms  lost 0  stale 0  held 22   [OK]
+05:56:33  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.35 p99 1.09 max 1.93 ms  lost 0  stale 0  held 22   [OK]
+05:56:34  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.40 p99 1.00 max 1.36 ms  lost 0  stale 0  held 22   [OK]
+05:56:35  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.38 p99 0.90 max 1.36 ms  lost 0  stale 0  held 22   [OK]
+05:56:36  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.40 p99 0.99 max 1.87 ms  lost 0  stale 0  held 22   [OK]
+05:56:37  CAR->TCM  974/s  TCM->CAR  300/s  delay avg 0.34 p99 0.85 max 1.19 ms  lost 0  stale 0  held 22   [OK]
+05:56:38  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.36 p99 1.11 max 1.47 ms  lost 0  stale 0  held 22   [OK]
+05:56:39  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.43 p99 1.05 max 1.30 ms  lost 0  stale 0  held 22   [OK]
+05:56:40  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.42 p99 1.25 max 3.92 ms  lost 0  stale 0  held 22   [OK]
+05:56:41  CAR->TCM  977/s  TCM->CAR  300/s  delay avg 0.51 p99 1.22 max 1.97 ms  lost 0  stale 0  held 22   [OK]
+05:56:42  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.45 p99 1.21 max 1.69 ms  lost 0  stale 0  held 22   [OK]
+05:56:43  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.39 p99 1.11 max 1.45 ms  lost 0  stale 0  held 22   [OK]
+05:56:44  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.38 p99 1.11 max 1.44 ms  lost 0  stale 0  held 22   [OK]
+05:56:45  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.37 p99 1.12 max 1.61 ms  lost 0  stale 0  held 22   [OK]
+05:56:46  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.45 p99 1.10 max 1.87 ms  lost 0  stale 0  held 22   [OK]
+05:56:47  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.49 p99 1.24 max 1.69 ms  lost 0  stale 0  held 22   [OK]
+05:56:48  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.37 p99 0.99 max 1.40 ms  lost 0  stale 0  held 22   [OK]
+05:56:49  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.51 p99 1.30 max 1.65 ms  lost 0  stale 0  held 22   [OK]
+05:56:50  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.47 p99 1.40 max 1.87 ms  lost 0  stale 0  held 22   [OK]
+05:56:51  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.31 max 1.83 ms  lost 0  stale 0  held 22   [OK]
+05:56:52  CAR->TCM  971/s  TCM->CAR  300/s  delay avg 0.45 p99 1.36 max 2.27 ms  lost 0  stale 0  held 22   [OK]
+05:56:53  CAR->TCM  982/s  TCM->CAR  300/s  delay avg 0.54 p99 1.46 max 2.27 ms  lost 0  stale 0  held 22   [OK]
+05:56:54  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.46 p99 1.25 max 1.85 ms  lost 0  stale 0  held 22   [OK]
+05:56:55  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.38 p99 1.33 max 2.61 ms  lost 0  stale 0  held 22   [OK]
+05:56:56  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.50 p99 1.42 max 2.04 ms  lost 0  stale 0  held 22   [OK]
+05:56:57  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.11 max 1.34 ms  lost 0  stale 0  held 22   [OK]
+05:56:58  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.43 p99 1.56 max 2.36 ms  lost 0  stale 0  held 22   [OK]
+05:56:59  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.40 p99 1.45 max 2.57 ms  lost 0  stale 0  held 22   [OK]
+05:57:00  CAR->TCM  970/s  TCM->CAR  302/s  delay avg 0.44 p99 1.45 max 1.92 ms  lost 0  stale 0  held 22   [OK]
+05:57:01  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.40 p99 1.10 max 1.55 ms  lost 0  stale 0  held 22   [OK]
+05:57:02  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.47 p99 1.16 max 1.76 ms  lost 0  stale 0  held 22   [OK]
+05:57:03  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.44 p99 1.20 max 1.58 ms  lost 0  stale 0  held 22   [OK]
+05:57:04  CAR->TCM  972/s  TCM->CAR  300/s  delay avg 0.48 p99 1.09 max 1.33 ms  lost 0  stale 0  held 22   [OK]
+05:57:05  CAR->TCM  980/s  TCM->CAR  300/s  delay avg 0.44 p99 1.24 max 1.86 ms  lost 0  stale 0  held 22   [OK]
+05:57:06  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.44 p99 1.25 max 1.72 ms  lost 0  stale 0  held 22   [OK]
+05:57:07  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.46 p99 1.10 max 1.47 ms  lost 0  stale 0  held 22   [OK]
+05:57:08  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.51 p99 1.57 max 1.91 ms  lost 0  stale 0  held 22   [OK]
+05:57:09  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.53 p99 1.47 max 2.06 ms  lost 0  stale 0  held 22   [OK]
+05:57:10  CAR->TCM  972/s  TCM->CAR  302/s  delay avg 0.52 p99 1.54 max 2.61 ms  lost 0  stale 0  held 22   [OK]
+05:57:11  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.48 p99 1.30 max 1.86 ms  lost 0  stale 0  held 22   [OK]
+05:57:12  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.39 p99 0.95 max 1.26 ms  lost 0  stale 0  held 22   [OK]
+05:57:13  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.43 p99 1.47 max 1.78 ms  lost 0  stale 0  held 22   [OK]
+05:57:14  CAR->TCM  976/s  TCM->CAR  300/s  delay avg 0.45 p99 1.24 max 1.57 ms  lost 0  stale 0  held 22   [OK]
+05:57:15  CAR->TCM  976/s  TCM->CAR  302/s  delay avg 0.48 p99 1.46 max 2.19 ms  lost 0  stale 0  held 22   [OK]
+05:57:16  CAR->TCM  970/s  TCM->CAR  301/s  delay avg 0.52 p99 1.39 max 1.74 ms  lost 0  stale 0  held 22   [OK]
+05:57:17  CAR->TCM  973/s  TCM->CAR  300/s  delay avg 0.54 p99 1.65 max 2.78 ms  lost 0  stale 0  held 22   [OK]
+05:57:18  CAR->TCM  975/s  TCM->CAR  300/s  delay avg 0.47 p99 1.81 max 2.77 ms  lost 0  stale 0  held 22   [OK]
+05:57:19  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.56 p99 1.44 max 1.75 ms  lost 0  stale 0  held 22   [OK]
+05:57:20  CAR->TCM  982/s  TCM->CAR  300/s  delay avg 0.52 p99 1.42 max 3.20 ms  lost 0  stale 0  held 22   [OK]
+05:57:21  CAR->TCM  970/s  TCM->CAR  303/s  delay avg 0.49 p99 1.35 max 1.78 ms  lost 0  stale 0  held 22   [OK]
+05:57:22  CAR->TCM  970/s  TCM->CAR  300/s  delay avg 0.43 p99 1.11 max 2.08 ms  lost 0  stale 0  held 22   [OK]
+05:57:23  CAR->TCM  993/s  TCM->CAR  279/s  delay avg 0.42 p99 1.28 max 2.07 ms  lost 0  stale 0  held 22
+   !!! TCM adapter error-passive
+05:57:24  CAR->TCM 1272/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 1261
+   !!! TCM side did not acknowledge 10 frames
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:25  CAR->TCM 1276/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 2537
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:26  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 3807
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:27  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 5077
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:28  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 6347
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:29  CAR->TCM 1284/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 7631
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:30  CAR->TCM 1271/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 8902
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:31  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 10172
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:32  CAR->TCM 1274/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 11446
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:33  CAR->TCM 1273/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 12719
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:34  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 13989
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:35  CAR->TCM 1272/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 15261
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:36  CAR->TCM 1271/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 16532
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:37  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 17802
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:38  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 19072
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:39  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 20342
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:40  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 21612
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:41  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 22882
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:42  CAR->TCM 1286/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 24168
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:43  CAR->TCM 1272/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 25440
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:44  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 26710
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:45  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 27980
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:46  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 29250
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:47  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 30520
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:48  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 31790
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:49  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 33060
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:50  CAR->TCM 1271/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 34331
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:51  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 35601
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:52  CAR->TCM 1272/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 36873
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:53  CAR->TCM 1272/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 38145
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:54  CAR->TCM 1273/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 39418
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:55  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 40688
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:56  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 41958
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:57  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 43228
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:58  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 44498
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:57:59  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 45768
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:00  CAR->TCM 1273/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 47041
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:01  CAR->TCM 1284/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 48325
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:02  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 49595
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:03  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 50865
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:04  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 52135
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:05  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 53405
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:06  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 54675
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:07  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 55945
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:08  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 57215
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:09  CAR->TCM 1278/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 58493
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:10  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 59763
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:11  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 61033
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:12  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 62303
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:13  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 63573
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:14  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 64843
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:15  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 66113
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+05:58:16  CAR->TCM 1270/s  TCM->CAR    0/s  delay avg 0.00 p99 0.00 max 0.00 ms  lost 0  stale 10  held 67383
+   !!! TCM adapter error-passive
+   !!! TCM side silent (switch position? TCM awake? wiring?)
+
+Stopped with Ctrl+C.
+!!! FORWARDING STOPPED - FLIP THE SWITCH TO STOCK NOW !!!
+{
+  "car_rx": 430185,
+  "tcm_rx": 111921,
+  "into_tcm": 361859,
+  "into_car": 111921,
+  "lost": 0,
+  "overflows": 0,
+  "stale": 10,
+  "held": 68219,
+  "flushes": 3,
+  "tx_queue_full_retries": 0,
+  "err_car": 0,
+  "err_tcm": 127987,
+  "delay_avg_ms": 0.51,
+  "delay_p99_ms": 1.658,
+  "delay_max_ms": 19.705,
+  "fatal": null,
+  "alarms": 108
+}
+Forwarding stopped. The TCM only reaches the car with the switch on STOCK.
+Check the run:  python3 gateway.py check /home/<user>/car/tools/laptop_gateway_linux/logs/gw-20261219-055025-forward

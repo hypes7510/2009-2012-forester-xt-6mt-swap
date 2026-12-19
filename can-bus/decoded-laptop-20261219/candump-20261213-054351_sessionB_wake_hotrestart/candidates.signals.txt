@@ -1,0 +1,3 @@
+# Candidate CAN signals from candump-20261213-054351_sessionB_wake_hotrestart.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.

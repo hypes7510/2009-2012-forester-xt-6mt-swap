@@ -1,0 +1,2 @@
+﻿00:07:40.857  epoch 1796976460.857  NORMAL START, TCM plugged in. Owner: noise NOT there (but owner adjusted something that could have been rattling). NO dash lights - ABS/traction went out by themselves, CEL off after the clear.
+00:10:09  owner: key off 00:08:42, TCM UNPLUGGED for round 2, in P

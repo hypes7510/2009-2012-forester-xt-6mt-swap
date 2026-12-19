@@ -1,0 +1,56 @@
+E. START AND END OF THE CAPTURE - candump-20261210-012603_01_key_on_P
+   info: # CAN capture 2026-12-10 01:26:03 -0800 | file candump-20261210-012603_01_key_on_P.log | adapter candleLight USB 1D50:606F serial 0019002F5246570D20313833 | 500000 bit/s, sample point 87.5% | LISTEN-ONLY (mode 0x11) | SSM polling at start: OFF
+   info: # session: 01_key_on_P
+   info: # Lines below: (epoch_seconds) SSM polling ON/OFF and MARK <label> events - same clock as the candump timestamps. While SSM is ON, RomRaider's diagnostic requests/replies (0x7E0-0x7EF on CAN) are in the capture.
+   info: (1796894776.258092) MARK AUTO range P
+   info: # end 2026-12-10 01:29:40 -0800 | frames 192006, error frames 20, overflows 0, marks 1 | SSM polling during capture: YES (15 on/off changes)
+
+   First and last frame of every ID:
+   0x002  first 01:26:14.228 (+0.015 s)  0C80400000000001    last 01:29:40.339 (-0.006 s before the end)  0C80510000000001
+   0x070  first 01:26:14.264 (+0.051 s)  000040FF0000413D    last 01:29:40.341 (-0.004 s before the end)  278000FFB67E068A
+   0x075  first 01:26:14.303 (+0.090 s)  000001000000017D    last 01:29:40.340 (-0.005 s before the end)  000000000008061E
+   0x410  first 01:26:14.289 (+0.076 s)  0F002412000000C0    last 01:29:40.339 (-0.006 s before the end)  0F002412000000C0
+   0x411  first 01:26:14.289 (+0.076 s)  0500001600000000    last 01:29:40.340 (-0.005 s before the end)  05FFBF0000000004
+   0x412  first 01:26:14.289 (+0.076 s)  0023012301151108    last 01:29:40.340 (-0.005 s before the end)  0026012601131108
+   0x420  first 01:26:14.272 (+0.059 s)  0088414000400080    last 01:29:40.341 (-0.004 s before the end)  008841400040FA80
+   0x421  first 01:26:14.272 (+0.060 s)  FF00FF0100B00000    last 01:29:40.341 (-0.004 s before the end)  FF00FF8E00B00000
+   0x422  first 01:26:14.272 (+0.060 s)  450007FF3F45007D    last 01:29:40.341 (-0.004 s before the end)  450007FF3F45007D
+   0x501  first 01:26:14.304 (+0.091 s)  000000FF00020000    last 01:29:40.342 (-0.003 s before the end)  000000FF00C70000
+   0x511  first 01:26:14.304 (+0.091 s)  0000000000000000    last 01:29:40.342 (-0.003 s before the end)  0000000000010000
+   0x512  first 01:26:14.303 (+0.091 s)  F0F000008001FF3F    last 01:29:40.342 (-0.003 s before the end)  80E0000080C64540
+   0x513  first 01:26:14.303 (+0.090 s)  0000000000000000    last 01:29:40.340 (-0.004 s before the end)  0000000000000000
+   0x514  first 01:26:14.213 (+0.000 s)  0000FE0008800D80    last 01:29:40.345 (-0.000 s before the end)  00006100C8AE0780
+   0x576  first 01:26:14.264 (+0.051 s)  0000000002221134    last 01:29:40.342 (-0.003 s before the end)  00000000180816C7
+   0x600  first 01:26:14.329 (+0.117 s)  00000055010A0000    last 01:29:40.340 (-0.005 s before the end)  000000541C0A0000
+   0x601  first 01:26:14.289 (+0.077 s)  08DE00DE00640000    last 01:29:40.343 (-0.002 s before the end)  08DD00DF00640000
+   0x620  first 01:26:14.213 (+0.000 s)  3000070000000000    last 01:29:40.325 (-0.020 s before the end)  3000070000000000
+
+   Every TCM payload change in the first 5 s:
+   0x420 starts 0088414000400080 at 01:26:14.272
+      01:26:16.362  0088414000400180   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:16.961  0088414000400080   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:17.202  008841400040FF80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:17.402  008841400040FE80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:17.642  008841400040FD80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:17.922  008841400040FC80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:18.322  008841400040FB80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:26:18.961  008841400040FA80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   0x421 starts FF00FF0100B00000 at 01:26:14.272
+   0x422 starts 450007FF3F45007D at 01:26:14.272
+
+   Every TCM payload change in the last 40 s (counter bytes hidden):
+   0x420 starts 008841400040FA80 at 01:28:20.105
+      01:29:00.536  0088414000400080   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:02.625  0088414000400180   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:02.785  0088414000400280   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:02.985  0088414000400180   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:03.305  0088414000400080   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:03.505  008841400040FF80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:03.745  008841400040FE80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:03.985  008841400040FD80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:04.265  008841400040FC80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:04.625  008841400040FB80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+      01:29:05.265  008841400040FA80   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   0x421 starts FF00FF4B00B00000 at 01:28:20.105
+   0x422 starts 450007FF3F45007D at 01:28:20.105
+

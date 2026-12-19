@@ -1,0 +1,31 @@
+File B1-U3-BENCH-ONLY.uf2 family ID 'rp2350-arm-s':
+
+Program Information
+ binary start:        0x10000000
+ binary end:          0x10001c90
+ target chip:         RP2350
+ image type:          ARM Secure
+
+Fixed Pin Information
+ none
+
+Build Information
+ sdk version:         2.2.0
+ pico_board:          pico2
+ boot2_name:          boot2_w25q080
+ build date:          Dec 16 2026
+ build attributes:    Release
+
+Metadata Block 1
+ address:             0x10000138
+ next block address:  0x10001c7c
+ block type:          image def
+ target chip:         RP2350
+ image type:          ARM Secure
+ extra security:      not enabled
+
+Metadata Block 2
+ address:             0x10001c7c
+ next block address:  0x10000138
+ block type:          ignored
+UF2 SHA-256 F8E49FE9D77AC5ED79F3693B6F2230FE944E4826722B4A6CDDD74D0ACFB48126

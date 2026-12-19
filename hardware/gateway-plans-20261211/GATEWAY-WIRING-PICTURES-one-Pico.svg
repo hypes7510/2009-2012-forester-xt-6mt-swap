@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13">
+<style>
+ .t{fill:#111} .s{fill:#222;font-size:12.5px} .b{font-weight:700} .wt{fill:#fff}
+ .hd{font-weight:700;font-size:17px;fill:#111}
+ .fr{fill:#fbfcfd;stroke:#334155;stroke-width:1.3}
+ .w{fill:none;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+ .H{stroke:#d97706} .L{stroke:#15803d} .P12{stroke:#7f1d1d} .P5{stroke:#ef4444} .G{stroke:#111} .C{stroke:#7c3aed}
+ .lead{fill:none;stroke:#9ca3af;stroke-width:3}
+ .mid{text-anchor:middle} .end{text-anchor:end}
+ .tag{fill:#fff;stroke:#2563eb;stroke-width:2} .tagA{fill:#fff;stroke:#6b7280;stroke-width:2}
+ .tn{font-weight:700;font-size:12px;fill:#1e3a8a;text-anchor:middle}
+</style>
+<defs>
+ <pattern id="p10" width="10" height="4" patternUnits="userSpaceOnUse"><rect x="2.5" y="0" width="5" height="4" fill="#d4af37"/></pattern>
+ <pattern id="p20" width="20" height="4" patternUnits="userSpaceOnUse"><rect x="5" y="0" width="10" height="4" fill="#d4af37"/></pattern>
+</defs>
+<rect width="1400" height="1300" fill="#fff"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#111">Gateway box wiring, picture version, ONE Pico, no backup</text>
+<text x="20" y="60" class="s">Three panels, parts drawn as they look. Cut-down copy of draft 2 with the backup Pico (panel D) and its tees removed.</text>
+
+<!-- ================= PANEL A ================= -->
+<rect class="fr" x="20" y="80" width="1360" height="370" rx="8"/>
+<text class="hd" x="36" y="108">A. CAN wires: car, relay and the two CAN boards</text>
+
+<text x="40" y="150" class="t b" font-size="12.5">FROM THE CAR</text>
+<text x="40" y="164" class="s">CAN-H</text><path class="w H" d="M40,170 H215"/>
+<text x="40" y="199" class="s">CAN-L</text><path class="w L" d="M40,205 H215"/>
+<text x="40" y="246" class="t b" font-size="12.5">FROM THE TRANSMISSION</text><text x="40" y="262" class="t b" font-size="12.5">COMPUTER (TCM)</text>
+<text x="40" y="279" class="s">CAN-H</text><path class="w H" d="M40,285 H215"/>
+<text x="40" y="339" class="s">CAN-L</text><path class="w L" d="M40,345 H215"/>
+
+<!-- wires right of X1 -->
+<path class="w H" d="M265,170 H996"/>
+<path class="w L" d="M265,205 H996"/>
+<path class="w H" d="M265,285 H552"/>
+<path class="w L" d="M265,345 H552"/>
+
+<!-- X1 -->
+<rect x="212" y="140" width="58" height="235" rx="8" fill="#9ca3af" stroke="#4b5563" stroke-width="1.5"/>
+<circle cx="241" cy="170" r="12" fill="#fff" stroke="#374151"/><text x="241" y="175" class="t b mid">1</text>
+<circle cx="241" cy="205" r="12" fill="#fff" stroke="#374151"/><text x="241" y="210" class="t b mid">2</text>
+<circle cx="241" cy="285" r="12" fill="#fff" stroke="#374151"/><text x="241" y="290" class="t b mid">3</text>
+<circle cx="241" cy="345" r="12" fill="#fff" stroke="#374151"/><text x="241" y="350" class="t b mid">4</text>
+<text x="241" y="132" class="t b mid">X1 connector</text>
+
+<!-- relay -->
+<rect x="520" y="248" width="180" height="130" rx="6" fill="#f5f0dc" stroke="#8a8468" stroke-width="1.5"/>
+<text x="610" y="238" class="t b mid">K1 relay (TQ2-5V), shown with no power</text>
+<path class="w H" d="M668,272 H700"/><path class="w H" d="M668,298 H700"/>
+<path class="w L" d="M668,332 H700"/><path class="w L" d="M668,358 H700"/>
+<line x1="552" y1="285" x2="662" y2="273" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="552" y1="345" x2="662" y2="333" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="552" cy="285" r="5" fill="#111"/><circle cx="668" cy="272" r="5" fill="#111"/><circle cx="668" cy="298" r="5" fill="#111"/>
+<circle cx="552" cy="345" r="5" fill="#111"/><circle cx="668" cy="332" r="5" fill="#111"/><circle cx="668" cy="358" r="5" fill="#111"/>
+<text x="552" y="305" class="s mid" font-size="11.5">COM</text><text x="552" y="365" class="s mid" font-size="11.5">COM</text>
+<text x="646" y="266" class="s end" font-size="11.5">NC</text><text x="646" y="308" class="s end" font-size="11.5">NO</text>
+<text x="646" y="326" class="s end" font-size="11.5">NC</text><text x="646" y="368" class="s end" font-size="11.5">NO</text>
+
+<!-- NC up to the car wires -->
+<path class="w H" d="M700,272 H740 V212 a7,7 0 0 1 0,-14 V170"/><circle cx="740" cy="170" r="6" fill="#d97706"/>
+<path class="w L" d="M700,332 H770 V305 a7,7 0 0 1 0,-14 V205"/><circle cx="770" cy="205" r="6" fill="#15803d"/>
+<!-- NO to board B -->
+<path class="w H" d="M700,298 H996"/>
+<path class="w L" d="M700,358 H996"/>
+
+<!-- board A -->
+<rect x="1000" y="142" width="250" height="92" rx="4" fill="#111827" stroke="#000" stroke-width="1.5"/>
+<rect x="1030" y="144" width="220" height="4" fill="url(#p10)"/><rect x="1030" y="228" width="220" height="4" fill="url(#p10)"/>
+<rect x="984" y="154" width="36" height="68" fill="#2563eb" stroke="#1e3a8a"/>
+<circle cx="1002" cy="170" r="6.5" fill="#cbd5e1" stroke="#475569"/><circle cx="1002" cy="187.5" r="6.5" fill="#cbd5e1" stroke="#475569"/><circle cx="1002" cy="205" r="6.5" fill="#cbd5e1" stroke="#475569"/>
+<text x="1028" y="175" class="wt b">H</text><text x="1028" y="192" class="wt b">−</text><text x="1028" y="210" class="wt b">L</text>
+<text x="1150" y="184" class="wt b mid" font-size="15">CAN board A</text><text x="1150" y="203" class="wt mid">car side</text>
+
+<!-- board B -->
+<rect x="1000" y="280" width="250" height="96" rx="4" fill="#111827" stroke="#000" stroke-width="1.5"/>
+<rect x="1030" y="282" width="220" height="4" fill="url(#p10)"/><rect x="1030" y="370" width="220" height="4" fill="url(#p10)"/>
+<rect x="984" y="284" width="36" height="88" fill="#2563eb" stroke="#1e3a8a"/>
+<circle cx="1002" cy="298" r="6.5" fill="#cbd5e1" stroke="#475569"/><circle cx="1002" cy="328" r="6.5" fill="#cbd5e1" stroke="#475569"/><circle cx="1002" cy="358" r="6.5" fill="#cbd5e1" stroke="#475569"/>
+<text x="1028" y="303" class="wt b">H</text><text x="1028" y="333" class="wt b">−</text><text x="1028" y="363" class="wt b">L</text>
+<text x="1150" y="324" class="wt b mid" font-size="15">CAN board B</text><text x="1150" y="343" class="wt mid">transmission computer side</text>
+
+<text x="40" y="408" class="s">With no power, each COM rests on its NC contact: the transmission computer is wired straight to the car (stock).</text>
+<text x="40" y="426" class="s">When the Pico switches the relay on, COM moves to NO: the transmission computer talks to board B, and the car talks to board A.</text>
+<text x="40" y="444" class="s">The middle "−" screw on each board stays empty. Twist each CAN-H / CAN-L pair together.</text>
+
+<!-- ================= PANEL B ================= -->
+<rect class="fr" x="20" y="465" width="1360" height="400" rx="8"/>
+<text class="hd" x="36" y="493">B. Main Pico: power, the FORCE BYPASS switch, the relay coil and light LED 1</text>
+
+<text x="40" y="522" class="t b">+12 V, live only with the key on</text>
+<text x="40" y="539" class="s">(transmission computer's ignition feed)</text>
+<path class="w P12" d="M40,565 H150 M250,565 H364"/>
+<rect x="150" y="549" width="100" height="32" rx="10" fill="#1f2937"/><text x="200" y="570" class="wt b mid">FUSE F1 1 A</text>
+<circle cx="305" cy="565" r="6" fill="#7f1d1d"/>
+
+<!-- TVS -->
+<path class="lead" d="M305,565 V605 M305,655 V820" stroke-width="4"/>
+<rect x="291" y="605" width="28" height="50" rx="4" fill="#111827"/><rect x="291" y="609" width="28" height="9" fill="#d1d5db"/>
+<text x="283" y="628" class="s end">TVS 1.5KE27A</text><text x="283" y="644" class="s end">band toward +12 V</text>
+
+<!-- regulator -->
+<rect x="364" y="520" width="100" height="96" rx="4" fill="#166534" stroke="#14532d" stroke-width="1.5"/>
+<rect x="394" y="532" width="40" height="38" rx="3" fill="#4b5563"/>
+<circle cx="374" cy="565" r="5" fill="#d4af37"/><circle cx="454" cy="565" r="5" fill="#d4af37"/><circle cx="414" cy="604" r="5" fill="#d4af37"/>
+<text x="372" y="588" class="wt" font-size="10.5">VIN</text><text x="456" y="588" class="wt end" font-size="10.5">VOUT</text><text x="424" y="608" class="wt" font-size="10.5">GND</text>
+<text x="414" y="512" class="t b mid">Regulator U1 (Pololu D36V28F5)</text>
+<path class="w G" d="M414,609 V820"/>
+
+<!-- +5 V -->
+<path class="w P5" d="M459,565 H1002 M1088,565 H1155 V602"/>
+<circle cx="525" cy="565" r="6" fill="#ef4444"/>
+<text x="492" y="556" class="s mid">5 V</text>
+<path class="w P5" d="M525,565 V685 H548 M602,685 H640"/>
+<!-- 1N5817 -->
+<rect x="1002" y="555" width="86" height="20" rx="3" fill="#111827"/><rect x="1072" y="555" width="9" height="20" fill="#d1d5db"/>
+<text x="1045" y="545" class="s mid">1N5817, band toward the Pico</text>
+
+<!-- switch -->
+<rect x="548" y="670" width="54" height="30" rx="3" fill="#cbd5e1" stroke="#64748b"/>
+<path d="M575,670 L590,642" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+<text x="545" y="718" class="t b mid">FORCE BYPASS switch</text><text x="545" y="734" class="s mid">off = relay can't pull in</text>
+
+<!-- relay coil -->
+<rect x="640" y="658" width="140" height="54" rx="5" fill="#f5f0dc" stroke="#8a8468" stroke-width="1.5"/>
+<text x="710" y="682" class="t b mid">K1 relay coil</text>
+<text x="652" y="702" class="t b">+</text><text x="762" y="702" class="t b">−</text>
+<!-- LED 1 across the coil -->
+<path class="lead" d="M622,685 V752 H667 M687,752 H710 M780,752 H800 V685" stroke-width="2.5"/>
+<circle cx="677" cy="752" r="10" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<rect x="710" y="743" width="70" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/>
+<rect x="722" y="743.5" width="6" height="17" fill="#7c4a1e"/><rect x="733" y="743.5" width="6" height="17" fill="#111"/><rect x="744" y="743.5" width="6" height="17" fill="#dc2626"/><rect x="764" y="743.5" width="6" height="17" fill="#d4af37"/>
+<text x="711" y="782" class="s mid">LED 1 (green) + 1 kΩ (brown black red gold)</text>
+<text x="711" y="798" class="s mid">lit = main Pico in charge. Long LED leg toward +</text>
+<!-- 1N4148 across the coil -->
+<path class="lead" d="M622,685 V622 H680 M744,622 H800 V685" stroke-width="2.5"/>
+<rect x="680" y="615" width="64" height="14" rx="6" fill="#f59e0b" stroke="#b45309"/><rect x="686" y="615" width="7" height="14" fill="#111"/>
+<circle cx="622" cy="685" r="5" fill="#ef4444"/><circle cx="800" cy="685" r="5" fill="#111"/>
+<text x="712" y="606" class="s mid">1N4148, band toward coil +</text>
+
+<!-- coil minus to transistor collector -->
+<path class="w G" d="M780,685 H840 V628 H942 V722 H905"/>
+<!-- transistor -->
+<path class="lead" d="M879,676 V722 M892,676 V722 M905,676 V722"/>
+<path d="M874,640 H910 a4,4 0 0 1 4,4 V678 H870 V644 a4,4 0 0 1 4,-4 Z" fill="#111827"/>
+<text x="892" y="657" fill="#e5e7eb" font-size="9" text-anchor="middle">2N</text><text x="892" y="669" fill="#e5e7eb" font-size="9" text-anchor="middle">3904</text>
+<text x="872" y="738" class="t b end" font-size="11">E</text><text x="914" y="740" class="t b" font-size="11">C</text>
+<text x="954" y="652" class="t b">2N3904</text><text x="954" y="668" class="s">flat side facing you,</text><text x="954" y="684" class="s">legs: E, B, C</text>
+<!-- emitter to ground -->
+<path class="w G" d="M879,722 V820"/>
+<!-- base -->
+<path class="w C" d="M892,722 V768 H1000 M1100,768 H1336 V684"/>
+<circle cx="972" cy="768" r="5.5" fill="#7c3aed"/>
+<text x="898" y="750" class="t b" font-size="11">B</text>
+<!-- 680 -->
+<rect x="1000" y="759" width="100" height="18" rx="8" fill="#e7d3a1" stroke="#b49b5d"/>
+<rect x="1016" y="759.5" width="7" height="17" fill="#1d4ed8"/><rect x="1030" y="759.5" width="7" height="17" fill="#6b7280"/><rect x="1044" y="759.5" width="7" height="17" fill="#7c4a1e"/><rect x="1074" y="759.5" width="7" height="17" fill="#d4af37"/>
+<text x="1050" y="750" class="s mid">680 Ω (blue grey brown gold)</text>
+<!-- 2.2k -->
+<path class="lead" d="M972,768 V780 M972,806 V820"/>
+<rect x="963" y="778" width="18" height="30" rx="7" fill="#e7d3a1" stroke="#b49b5d"/>
+<rect x="963.5" y="783" width="17" height="4" fill="#dc2626"/><rect x="963.5" y="789" width="17" height="4" fill="#dc2626"/><rect x="963.5" y="795" width="17" height="4" fill="#dc2626"/><rect x="963.5" y="802" width="17" height="3" fill="#d4af37"/>
+<text x="990" y="798" class="s">2.2 kΩ (red red red gold)</text>
+
+<!-- Pico small -->
+<rect x="1140" y="602" width="200" height="82" rx="4" fill="#2e7d32" stroke="#14532d" stroke-width="1.5"/>
+<rect x="1140" y="604" width="200" height="4" fill="url(#p10)"/><rect x="1140" y="678" width="200" height="4" fill="url(#p10)"/>
+<rect x="1128" y="630" width="24" height="26" rx="2" fill="#cfd8dc" stroke="#607d8b"/>
+<text x="1245" y="640" class="wt b mid" font-size="15">Main Pico 2</text><text x="1245" y="658" class="wt mid" font-size="11.5">USB end on the left</text>
+<circle cx="1155" cy="606" r="5" fill="#ef4444"/><circle cx="1165" cy="606" r="5" fill="#111"/><circle cx="1335" cy="680" r="5" fill="#7c3aed"/>
+<text x="1150" y="592" class="s end">VSYS (pin 39)</text>
+<!-- Pico ground -->
+<path class="w G" d="M1165,602 V584 H1362 V820"/>
+<text x="1176" y="574" class="s">GND (pin 38)</text>
+<text x="1328" y="760" class="s end">GP15 (pin 20)</text>
+
+<!-- ground wire -->
+<path class="w G" d="M40,820 H1362"/>
+<circle cx="305" cy="820" r="5" fill="#111"/><circle cx="414" cy="820" r="5" fill="#111"/><circle cx="879" cy="820" r="5" fill="#111"/><circle cx="972" cy="820" r="5" fill="#111"/>
+<text x="40" y="846" class="t b">Ground wire</text><text x="126" y="846" class="s">(transmission computer's ground)</text>
+
+<!-- ================= PANEL C ================= -->
+<rect class="fr" x="20" y="880" width="1360" height="405" rx="8"/>
+<text class="hd" x="36" y="908">C. Main Pico 2 to CAN boards A and B: join the matching numbers</text>
+
+<!-- Pico big -->
+<rect x="60" y="1010" width="400" height="100" rx="5" fill="#2e7d32" stroke="#14532d" stroke-width="1.5"/>
+<rect x="60" y="1013" width="400" height="6" fill="url(#p20)"/><rect x="60" y="1101" width="400" height="6" fill="url(#p20)"/>
+<rect x="44" y="1042" width="34" height="36" rx="3" fill="#cfd8dc" stroke="#607d8b"/>
+<rect x="240" y="1040" width="40" height="40" fill="#1f2937"/>
+<text x="150" y="1066" class="wt b mid" font-size="15">Main Pico 2</text><text x="370" y="1066" class="wt mid">pins 40 → 21 along this edge</text>
+<text x="52" y="1128" class="s">USB end</text>
+<!-- tags on the Pico (top edge: pin 40 at x=70, pin 21 at x=450) -->
+<g stroke="#2563eb" stroke-width="1.5"><path d="M150,1012 V994 M290,1012 V994 M370,1012 V994 M390,1012 V968 M410,1012 V994 M430,1012 V968 M450,1012 V994"/></g>
+<g stroke="#6b7280" stroke-width="1.5"><path d="M330,1012 V968 M350,1012 V942"/></g>
+<circle class="tag" cx="150" cy="984" r="10"/><text class="tn" x="150" y="988">1</text>
+<circle class="tag" cx="290" cy="984" r="10"/><text class="tn" x="290" y="988">7</text>
+<circle class="tagA" cx="330" cy="958" r="10"/><text class="tn" x="330" y="962" fill="#374151">A</text>
+<circle class="tagA" cx="350" cy="932" r="10"/><text class="tn" x="350" y="936" fill="#374151">A</text>
+<circle class="tag" cx="370" cy="984" r="10"/><text class="tn" x="370" y="988">4</text>
+<circle class="tag" cx="390" cy="958" r="10"/><text class="tn" x="390" y="962">3</text>
+<circle class="tag" cx="410" cy="984" r="10"/><text class="tn" x="410" y="988">2</text>
+<circle class="tag" cx="430" cy="958" r="10"/><text class="tn" x="430" y="962">6</text>
+<circle class="tag" cx="450" cy="984" r="10"/><text class="tn" x="450" y="988">5</text>
+
+<!-- Board B big -->
+<rect x="760" y="1010" width="400" height="100" rx="5" fill="#111827" stroke="#000" stroke-width="1.5"/>
+<rect x="760" y="1013" width="400" height="6" fill="url(#p20)"/><rect x="760" y="1101" width="400" height="6" fill="url(#p20)"/>
+<rect x="1146" y="1024" width="40" height="72" fill="#2563eb" stroke="#1e3a8a"/>
+<circle cx="1166" cy="1038" r="7" fill="#cbd5e1" stroke="#475569"/><circle cx="1166" cy="1060" r="7" fill="#cbd5e1" stroke="#475569"/><circle cx="1166" cy="1082" r="7" fill="#cbd5e1" stroke="#475569"/>
+<text x="1010" y="1052" class="wt b mid" font-size="15">CAN board B</text><text x="1010" y="1070" class="wt mid">same hole positions as the Pico</text>
+<circle cx="850" cy="1078" r="6" fill="#d4af37"/><circle cx="900" cy="1078" r="6" fill="#d4af37"/>
+<text x="850" y="1064" class="wt b mid" font-size="11.5">CS</text><text x="900" y="1064" class="wt b mid" font-size="11.5">INT</text>
+<g stroke="#2563eb" stroke-width="1.5"><path d="M850,1012 V994 M1070,1012 V994 M1090,1012 V968 M1110,1012 V994 M1150,1012 V994 M850,1084 V1126 M900,1084 V1126"/></g>
+<circle class="tag" cx="850" cy="984" r="10"/><text class="tn" x="850" y="988">1</text>
+<circle class="tag" cx="1070" cy="984" r="10"/><text class="tn" x="1070" y="988">4</text>
+<circle class="tag" cx="1090" cy="958" r="10"/><text class="tn" x="1090" y="962">3</text>
+<circle class="tag" cx="1110" cy="984" r="10"/><text class="tn" x="1110" y="988">2</text>
+<circle class="tag" cx="1150" cy="984" r="10"/><text class="tn" x="1150" y="988">5</text>
+<circle class="tag" cx="850" cy="1136" r="10"/><text class="tn" x="850" y="1140">6</text>
+<circle class="tag" cx="900" cy="1136" r="10"/><text class="tn" x="900" y="1140">7</text>
+<text x="920" y="1136" class="s">CS and INT pads, used after cutting the two jumpers on the back.</text>
+<text x="920" y="1153" class="s">Their place here is not exact: find the pads printed CS and INT.</text>
+
+<!-- table -->
+<g class="s">
+<text x="60" y="1172"><tspan class="b">1</tspan>  Pico pin 36 (3V3)  →  the same hole on board B</text>
+<text x="60" y="1192"><tspan class="b">2</tspan>  Pico pin 23 (GND)  →  the same hole on board B</text>
+<text x="60" y="1212"><tspan class="b">3</tspan>  Pico pin 24 (GP18, SCK)  →  the same hole on board B</text>
+<text x="60" y="1232"><tspan class="b">4</tspan>  Pico pin 25 (GP19, MOSI)  →  the same hole on board B</text>
+<text x="60" y="1252"><tspan class="b">5</tspan>  Pico pin 21 (GP16, MISO)  →  the same hole on board B</text>
+<text x="560" y="1172"><tspan class="b">6</tspan>  Pico pin 22 (GP17)  →  board B's CS pad</text>
+<text x="560" y="1192"><tspan class="b">7</tspan>  Pico pin 29 (GP22)  →  board B's INT pad</text>
+<text x="560" y="1222"><tspan class="b">A</tspan>  CAN board A needs no wires: it plugs straight onto the Pico's pins.</text>
+<text x="574" y="1240">It uses the same five (1 to 5) plus pin 26 (GP20) and pin 27 (GP21),</text>
+<text x="574" y="1258">which are already joined on the board as supplied.</text>
+</g>
+
+</svg>

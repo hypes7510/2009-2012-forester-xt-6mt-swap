@@ -1,0 +1,122 @@
+C. TIMELINES OF THE SLOW TCM BYTES - candump-20261210-010017_canlog
+   Each line: when the byte changed, old -> new, how long the old value lasted, and what the car was doing.
+
+0x420 byte 0: constant 00
+
+0x420 byte 1: constant 88
+
+0x420 byte 2: 3 changes, starts 01
+   01:01:07.203  01 -> 41  (41 = 01000001 after   43.00 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:01:07.633  41 -> 01  (01 = 00000001 after    0.43 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:02:27.173  01 -> 41  (41 = 01000001 after   79.54 s)   rng P  g420 88    0.0 mph  1546 rpm  pedal   0%       
+
+0x420 byte 3: constant 40
+
+0x420 byte 4: 3757 changes (analog or counter, see sections A and B)
+
+0x420 byte 5: constant 40
+
+0x420 byte 6: 10 changes, starts 00
+   01:00:26.248  00 -> 01  (01 = 00000001 after    2.05 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:26.368  01 -> 02  (02 = 00000010 after    0.12 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:26.848  02 -> 01  (01 = 00000001 after    0.48 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:27.048  01 -> 00  (00 = 00000000 after    0.20 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:27.248  00 -> FF  (FF = 11111111 after    0.20 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:27.488  FF -> FE  (FE = 11111110 after    0.24 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:27.728  FE -> FD  (FD = 11111101 after    0.24 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:28.007  FD -> FC  (FC = 11111100 after    0.28 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:28.368  FC -> FB  (FB = 11111011 after    0.36 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:00:29.007  FB -> FA  (FA = 11111010 after    0.64 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+
+0x420 byte 7: constant 80
+
+0x421 byte 0: constant FF
+
+0x421 byte 1: constant 00
+
+0x421 byte 2: constant FF
+
+0x421 byte 3: 19811 changes (analog or counter, see sections A and B)
+
+0x421 byte 4: constant 00
+
+0x421 byte 5: 4 changes, starts B0
+   01:00:24.228  B0 -> 80  (80 = 10000000 after    0.03 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:01:07.203  80 -> B0  (B0 = 10110000 after   42.97 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:01:07.633  B0 -> 80  (80 = 10000000 after    0.43 s)   rng P  g420 88    0.0 mph     0 rpm  pedal   0%       
+   01:02:27.174  80 -> B0  (B0 = 10110000 after   79.54 s)   rng P  g420 88    0.0 mph  1546 rpm  pedal   0%       
+
+0x421 byte 6: constant 00
+
+0x421 byte 7: constant 00
+
+0x422 byte 0: 1 changes, starts 45
+   01:01:09.943  45 -> 00  (00 = 00000000 after   45.74 s)   rng P  g420 88    0.0 mph  1348 rpm  pedal   0%       
+
+0x422 byte 1: constant 00
+
+0x422 byte 2: constant 07
+
+0x422 byte 3: constant FF
+
+0x422 byte 4: 19811 changes (analog or counter, see sections A and B)
+
+0x422 byte 5: 49 changes, starts 45
+   01:01:41.519  45 -> 46  (46 = 01000110 after   77.32 s)   rng P  g420 88    0.0 mph  1512 rpm  pedal   0%       
+   01:01:54.957  46 -> 47  (47 = 01000111 after   13.44 s)   rng P  g420 88    0.0 mph  1502 rpm  pedal   0%       
+   01:01:54.997  47 -> 46  (46 = 01000110 after    0.04 s)   rng P  g420 88    0.0 mph  1513 rpm  pedal   0%       
+   01:01:55.117  46 -> 47  (47 = 01000111 after    0.12 s)   rng P  g420 88    0.0 mph  1505 rpm  pedal   0%       
+   01:01:55.238  47 -> 46  (46 = 01000110 after    0.12 s)   rng P  g420 88    0.0 mph  1518 rpm  pedal   0%       
+   01:01:55.317  46 -> 47  (47 = 01000111 after    0.08 s)   rng P  g420 88    0.0 mph  1518 rpm  pedal   0%       
+   01:01:55.437  47 -> 46  (46 = 01000110 after    0.12 s)   rng P  g420 88    0.0 mph  1519 rpm  pedal   0%       
+   01:01:55.478  46 -> 47  (47 = 01000111 after    0.04 s)   rng P  g420 88    0.0 mph  1514 rpm  pedal   0%       
+   01:02:11.116  47 -> 48  (48 = 01001000 after   15.64 s)   rng P  g420 88    0.0 mph  1533 rpm  pedal   0%       
+   01:02:11.156  48 -> 47  (47 = 01000111 after    0.04 s)   rng P  g420 88    0.0 mph  1526 rpm  pedal   0%       
+   01:02:11.236  47 -> 48  (48 = 01001000 after    0.08 s)   rng P  g420 88    0.0 mph  1537 rpm  pedal   0%       
+   01:02:11.276  48 -> 47  (47 = 01000111 after    0.04 s)   rng P  g420 88    0.0 mph  1534 rpm  pedal   0%       
+   01:02:11.356  47 -> 48  (48 = 01001000 after    0.08 s)   rng P  g420 88    0.0 mph  1534 rpm  pedal   0%       
+   01:02:11.436  48 -> 47  (47 = 01000111 after    0.08 s)   rng P  g420 88    0.0 mph  1524 rpm  pedal   0%       
+   01:02:11.476  47 -> 48  (48 = 01001000 after    0.04 s)   rng P  g420 88    0.0 mph  1531 rpm  pedal   0%       
+   01:02:11.516  48 -> 47  (47 = 01000111 after    0.04 s)   rng P  g420 88    0.0 mph  1528 rpm  pedal   0%       
+   01:02:11.556  47 -> 48  (48 = 01001000 after    0.04 s)   rng P  g420 88    0.0 mph  1535 rpm  pedal   0%       
+   01:02:33.313  48 -> 49  (49 = 01001001 after   21.76 s)   rng P  g420 88    0.0 mph  1502 rpm  pedal   0%       
+   01:02:33.353  49 -> 48  (48 = 01001000 after    0.04 s)   rng P  g420 88    0.0 mph  1498 rpm  pedal   0%       
+   01:02:33.553  48 -> 49  (49 = 01001001 after    0.20 s)   rng P  g420 88    0.0 mph  1505 rpm  pedal   0%       
+   01:02:33.633  49 -> 48  (48 = 01001000 after    0.08 s)   rng P  g420 88    0.0 mph  1500 rpm  pedal   0%       
+   01:02:33.673  48 -> 49  (49 = 01001001 after    0.04 s)   rng P  g420 88    0.0 mph  1501 rpm  pedal   0%       
+   01:02:33.713  49 -> 48  (48 = 01001000 after    0.04 s)   rng P  g420 88    0.0 mph  1501 rpm  pedal   0%       
+   01:02:33.753  48 -> 49  (49 = 01001001 after    0.04 s)   rng P  g420 88    0.0 mph  1500 rpm  pedal   0%       
+   01:02:33.873  49 -> 48  (48 = 01001000 after    0.12 s)   rng P  g420 88    0.0 mph  1512 rpm  pedal   0%       
+   01:02:33.913  48 -> 49  (49 = 01001001 after    0.04 s)   rng P  g420 88    0.0 mph  1498 rpm  pedal   0%       
+   01:02:34.113  49 -> 48  (48 = 01001000 after    0.20 s)   rng P  g420 88    0.0 mph  1511 rpm  pedal   0%       
+   01:02:34.153  48 -> 49  (49 = 01001001 after    0.04 s)   rng P  g420 88    0.0 mph  1515 rpm  pedal   0%       
+   01:02:34.353  49 -> 48  (48 = 01001000 after    0.20 s)   rng P  g420 88    0.0 mph  1521 rpm  pedal   0%       
+   01:02:34.393  48 -> 49  (49 = 01001001 after    0.04 s)   rng P  g420 88    0.0 mph  1517 rpm  pedal   0%       
+   01:02:50.871  49 -> 4A  (4A = 01001010 after   16.48 s)   rng P  g420 88    0.0 mph  1513 rpm  pedal   0%       
+   01:03:01.470  4A -> 4B  (4B = 01001011 after   10.60 s)   rng P  g420 88    0.0 mph  1487 rpm  pedal   0%       
+   01:03:01.510  4B -> 4A  (4A = 01001010 after    0.04 s)   rng P  g420 88    0.0 mph  1481 rpm  pedal   0%       
+   01:03:01.630  4A -> 4B  (4B = 01001011 after    0.12 s)   rng P  g420 88    0.0 mph  1477 rpm  pedal   0%       
+   01:03:01.710  4B -> 4A  (4A = 01001010 after    0.08 s)   rng P  g420 88    0.0 mph  1488 rpm  pedal   0%       
+   01:03:01.750  4A -> 4B  (4B = 01001011 after    0.04 s)   rng P  g420 88    0.0 mph  1488 rpm  pedal   0%       
+   01:03:01.870  4B -> 4A  (4A = 01001010 after    0.12 s)   rng P  g420 88    0.0 mph  1498 rpm  pedal   0%       
+   01:03:01.910  4A -> 4B  (4B = 01001011 after    0.04 s)   rng P  g420 88    0.0 mph  1491 rpm  pedal   0%       
+   01:03:01.990  4B -> 4A  (4A = 01001010 after    0.08 s)   rng P  g420 88    0.0 mph  1471 rpm  pedal   0%       
+   01:03:02.030  4A -> 4B  (4B = 01001011 after    0.04 s)   rng P  g420 88    0.0 mph  1473 rpm  pedal   0%       
+   01:03:02.150  4B -> 4A  (4A = 01001010 after    0.12 s)   rng P  g420 88    0.0 mph  1484 rpm  pedal   0%       
+   01:03:02.230  4A -> 4B  (4B = 01001011 after    0.08 s)   rng P  g420 88    0.0 mph  1479 rpm  pedal   0%       
+   01:03:02.510  4B -> 4A  (4A = 01001010 after    0.28 s)   rng P  g420 88    0.0 mph  1505 rpm  pedal   0%       
+   01:03:02.550  4A -> 4B  (4B = 01001011 after    0.04 s)   rng P  g420 88    0.0 mph  1512 rpm  pedal   0%       
+   01:03:26.307  4B -> 4C  (4C = 01001100 after   23.76 s)   rng P  g420 88    0.0 mph  1491 rpm  pedal   0%       
+   01:03:26.347  4C -> 4B  (4B = 01001011 after    0.04 s)   rng P  g420 88    0.0 mph  1491 rpm  pedal   0%       
+   01:03:26.787  4B -> 4C  (4C = 01001100 after    0.44 s)   rng P  g420 88    0.0 mph  1511 rpm  pedal   0%       
+   01:03:27.307  4C -> 4B  (4B = 01001011 after    0.52 s)   rng P  g420 88    0.0 mph  1501 rpm  pedal   0%       
+   01:03:27.347  4B -> 4C  (4C = 01001100 after    0.04 s)   rng P  g420 88    0.0 mph  1499 rpm  pedal   0%       
+
+0x422 byte 6: constant 00
+
+0x422 byte 7: constant 7D
+
+G. GEAR: engine rpm per mph, grouped by the two halves of 0x420 byte 1 - candump-20261210-010017_canlog
+   engine rpm / mph (above 8 mph):
+   turbine rpm (read from the TCU) / mph:
+

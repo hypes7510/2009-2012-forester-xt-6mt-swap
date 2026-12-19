@@ -1,0 +1,69 @@
+CAN DECODER REPORT - candump-20261209-153026_02_selector_walk.log
+==========================================================================
+CAN data is not encrypted - this report works out which bytes mean what.
+Everything here is a CANDIDATE until a second capture agrees. Candidates must never feed
+anything that transmits on the car; only user-confirmed signals get promoted.
+
+Frames: 730708   IDs: 18   Duration: 575.3 s   MARKs: 14   SSM values: none (CAN-only capture)
+
+1. IDs ON THE BUS
+----------------
+ID          Hz     DLC  changing bytes (C = rolling counter, X = checksum-like)   note
+0x002        100.0  8    ..C.....                                                     
+0x070         50.0  8    X...X.CX                                                     
+0x075         50.0  8    .....5CX                                                     
+0x410        100.0  8    .......7                                                     hint: ECM
+0x411        100.0  8    ..2...6.                                                     hint: ECM
+0x412        100.0  8    .1.3.5..                                                     hint: ECM
+0x420        100.0  8    .123..6.                                                     hint: TCM
+0x421        100.0  8    ...C.5..                                                     hint: TCM, counter byte 3, torque reduction
+0x422        100.0  8    .12.4...                                                     hint: TCM, shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+0x501         50.0  8    .....C..                                                     hint: VDC
+0x511         50.0  8    ....4...                                                     hint: VDC
+0x512         50.0  8    ....4C67                                                     hint: VDC
+0x513         50.0  8    ........                                                     hint: VDC
+0x514         50.0  8    0...456.                                                     hint: BIU
+0x576         50.0  8    ....XXCX                                                     
+0x600         20.0  8    ....C...                                                     hint: ECM, byte 5 bit 5 = MT/AT
+0x601        100.0  8    ...3....                                                     hint: ECM
+0x620         50.0  8    ..2.....                                                     
+
+2. MATCHES WITH SSM VALUES (numbers)  value = raw * scale + offset
+-----------------------------------
+(needs a combined capture: candump-*.ssm.csv is written in combined mode)
+
+3. MATCHES WITH SSM SWITCHES (on/off bits)
+------------------------------------------
+(none)
+
+4. SELECTOR RANGE (from MARKs P R N D 3 2 1 / AUTO range)
+---------------------------------------------------------
+Community hint (UNCONFIRMED on an SH Forester): 0x422 shift position D=4 N=5 R=6 P=7 manual=8 (warning lamps in the same message)
+  0x422 in this capture: yes
+(needs at least 2 different range MARKs in the capture)
+
+5. WHAT CHANGED AT EACH MARK (steady before -> steady after, bytes only)
+------------------------------------------------------------------------
+MARK P                            15:31:21.593  (no steady byte changed)
+MARK R                            15:32:05.808  (no steady byte changed)
+MARK N                            15:32:51.846  (no steady byte changed)
+MARK D                            15:33:43.202  (no steady byte changed)
+MARK manual                       15:34:14.255  (no steady byte changed)
+MARK next: manual plus x3, pause, minus x3 15:34:30.873  (no steady byte changed)
+MARK sport: lever in side gate, no plus or minus pressed 15:35:01.007  3 byte(s) changed:
+      0x411 byte 6: 0x10 -> 0x00
+      0x512 byte 4: 0x90 -> 0x80
+      0x514 byte 0: 0x08 -> 0x00
+MARK manual mode 1st gear selected 15:35:44.156  (no steady byte changed)
+MARK taps start after this: plus x3, pause 5s, minus x3 15:35:58.988  (no steady byte changed)
+MARK done before this: plus x3 (went 1 to 2, refused 3 and 4), pause, plus x3 again (stayed 2). Now manual 2nd, minus taps come next 15:37:25.120  (no steady byte changed)
+MARK done before this: plus x3 a third time, stayed in 2nd. Minus taps still to come 15:38:09.003  (no steady byte changed)
+MARK done before this: minus x3, first tap went 2 to 1, then stayed 1. Now manual 1st 15:38:39.837  (no steady byte changed)
+MARK D                            15:39:09.472  (no steady byte changed)
+MARK P                            15:39:49.382  (no steady byte changed)
+
+6. BEST CANDIDATES (also in candump-20261209-153026_02_selector_walk.decode.signals.txt)
+-----------------------------------------------------------------
+(none yet)
+
+Open the .decode.dbc in SavvyCAN (File > Load DBC) to see these signals on the capture.

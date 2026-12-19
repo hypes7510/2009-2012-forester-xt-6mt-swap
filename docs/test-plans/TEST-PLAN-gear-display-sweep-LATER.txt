@@ -1,0 +1,50 @@
+TEST PLAN - GEAR DISPLAY SWEEP  (POTENTIAL TEST FOR LATER - owner must say GO before it runs)
+Written by desktop Claude, 2026-12-19. For the laptop chat (LINUS LAPTOP CAR).
+
+QUESTION
+After the 6MT swap, can the dash's gear letter (the segment display by the odometer that
+shows P/R/N/D) show the manual gear 1-6? The cluster gets the gear over CAN from the
+TCM's messages and has its own table of values -> segment patterns. The 4EAT's manual
+mode already shows numbers 1-4. We need to know which byte the cluster reads, and
+whether its table also has 5 and 6 (the gear field is 3 bits, so 0-7 fit).
+
+CANDIDATE BYTES (from TCU-BYTE-MAP.txt)
+  0x422 byte 2  LEVER        07 P, 06 R, 05 N, 04 D/sport, 08 manual mode
+  0x422 byte 1  MANUAL GEAR  bits 0-2 = gear 1..4, bit 3 (08) up allowed, bit 4 (10) down allowed
+  0x421 byte 5  SHIFT MODE   40 = manual mode (+/-)
+  0x420 byte 1  GEAR halves  88 P, 77 R, 00 N, 11 22 33 44 = 1st-4th
+
+HOW (new gateway command, e.g. "gateway.py sweep", built on MIRROR)
+  - Mirror runs as normal (own 10 ms clock and counters, data from the real TCM), but a
+    scripted list overrides the bytes above in the frames sent to the car.
+  - Each step is held for 4 s, then the next. Every override change is written to
+    events.txt with a timestamp. At the end it goes back to plain mirror for 10 s.
+  - Owner films the dash (phone, with the laptop clock in frame or a clap at the start)
+    so each step can be matched to what the cluster showed.
+
+SETUP / SAFETY
+  - ENGINE OFF, key on, parking brake on, real lever in P, real TCM wired in.
+  - Start order as learned: key OFF + switch LAPTOP -> start gateway -> key on.
+  - End: key OFF first, then switch to STOCK.
+  - Anything odd (lights, chimes, shift-lock clicking, noise): key off, then STOCK.
+  - Read codes after (no clear). Laptop RAM risk is accepted by the owner for engine-off.
+
+STEPS
+  Phase A - which byte drives the letter (lever stays in P):
+    A1  0x422 b2 = 05 (N) only
+    A2  0x420 b1 = 00 (N) only
+    A3  both (05 + 00)
+    A4  0x422 b2 = 04 (D) + 0x420 b1 = 11
+    A5  back to mirror (should show P again)
+  Phase B - manual numbers: 0x422 b2 = 08, 0x421 b5 = 40, then 0x422 b1 = 01, 02, 03, 04,
+    05, 06, 07, 00 (up/down bits clear). Then repeat with 0x420 b1 = 11,22,33,44,55,66,77,00
+    alongside. Then 0x422 b1 = 0B, 13, 1B (check whether up/down arrows appear).
+  Phase C - only if B shows nothing for 5/6: 0x422 b2 sweep 00..0F with b1 = 00, to find
+    any other symbols the cluster knows.
+
+RESULT TO POST
+  A table: step -> what the dash showed (from the video), codes after, any lights/chimes.
+  Post as "CAR-MAILBOX laptop-reply" + the events.txt and the video file name.
+
+NOT IN THIS TEST
+  No engine running, no driving. The stand-in's real gear logic (speed/rpm -> gear) comes later.

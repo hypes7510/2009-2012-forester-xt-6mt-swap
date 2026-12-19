@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forester XT · v2f pad finder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f2;color:#112e36;font:15px/1.45 "Segoe UI",sans-serif}main{max-width:1450px;margin:auto;padding:22px}
+header,.row,button{display:flex;align-items:center;justify-content:space-between;gap:12px}header{margin:0 0 14px}h1,h2,p{margin:0}h1{font-size:clamp(21px,3vw,30px);letter-spacing:-.8px}h2{font:700 22px Consolas,monospace}
+small,footer{font-size:13px;color:#435f68}header a{background:#075c5a;color:white;text-decoration:none;white-space:nowrap;padding:9px 14px;border-radius:8px}
+.grid{display:grid;grid-template-columns:245px 1.8fr 1fr;gap:14px;align-items:start}section,aside{background:white;border:1px solid #d3dfe0;border-radius:12px;min-width:0;padding:14px}
+aside{padding:10px}input,select{border:1px solid #aabec0;background:white;border-radius:7px;padding:9px;font:inherit;color:inherit;width:100%}
+#list{margin-top:10px;max-height:60vh;overflow:auto}button{cursor:pointer;border:0;width:100%;padding:10px 7px;background:white;border-radius:6px;text-align:left;font:600 14px Consolas,monospace;color:#223f47;gap:5px}
+button:hover{background:#ecf6f4}button.active{background:#d3f3ea;color:#08504d}button small{font:12px Consolas,monospace;color:#536e75}button b{flex:1}
+.tag{font-size:11px;letter-spacing:1.3px;font-weight:700;text-transform:uppercase;color:#206a69}svg{display:block;width:100%;border-radius:7px;margin:12px 0;background:#102d34}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}.metrics div{background:#eef4f4;padding:8px;border-radius:6px}.metrics b{display:block;font:700 16px Consolas,monospace}
+.flag{background:#fff3d3;color:#624511;border-radius:8px;padding:10px 14px;margin-bottom:14px;font-size:14px}footer{margin-top:13px}code{overflow-wrap:anywhere}.pick{cursor:pointer}.pick:hover{stroke:white}
+@media(max-width:1050px){.grid{grid-template-columns:220px 1fr}aside{grid-row:span 2}#detail{display:grid;grid-template-columns:1fr 1fr;gap:12px}#detail svg{margin:0}}
+@media(max-width:720px){main{padding:10px}.grid{display:block}section{margin-top:10px}#list{max-height:135px}button{padding:8px}#detail{grid-template-columns:1fr}#detail svg{max-height:290px}header a{padding:7px}}
+</style>
+<main>
+<header><div><div class="tag">2010 Forester XT &nbsp; / &nbsp; Gateway v2f &nbsp; / &nbsp; Original board</div><h1>Front pad finder</h1></div><a href="meter.csv" download>CSV ↓</a></header>
+<div class="flag"><strong>Isolated desk reference only.</strong> A multimeter cannot establish pulse timing, relay bounce, or whether transmitters went silent before contact movement. Coil command and gate voltage do not prove contact position.</div>
+<div class="grid">
+<aside><input id="search" type="search" placeholder="Find net, part, or ID" aria-label="Search all targets"><div id="list"></div></aside>
+<section><div class="row"><span class="tag">Front copper &nbsp; / &nbsp; 180 × 104 mm</span><small>Origin at upper left</small></div>
+<svg id="board" viewBox="-3 -3 186 110" aria-label="Front view of landing pads"></svg>
+<div class="row"><small><b style="color:#975100">● Amber</b> selected &nbsp; <b style="color:#006b60">● Teal</b> other targets</small><small>+X right · +Y down</small></div>
+<div class="metrics" aria-live="polite"><div><small>Existing pad</small><b id="pin"></b></div><div><small>X · mm</small><b id="x"></b></div><div><small>Y · mm</small><b id="y"></b></div></div>
+</section>
+<section id="detail"><div><div class="row"><span id="key" class="tag"></span><select style="width:auto;padding:4px" aria-label="Close-up width" id="zoom"><option value="20">20 mm</option><option selected value="10">10 mm</option><option value="5">5 mm</option></select></div>
+<h2 id="net"></h2><p id="label"></p><small id="size"></small></div>
+<svg id="local" viewBox="0 0 10 10" aria-label="Selected pad close-up"></svg>
+<small id="legend"></small></section>
+</div>
+<footer>TP01–TP14 are B2 cross-references by signal. All IDs identify existing v2f lands. No dedicated pads are added. Pad positions and dimensions come from KiCad, with simplified pad shapes. Parts, solder and sockets can obscure copper on an assembled board. Coordinates refer to pad centers.<br>Board SHA-256 &nbsp; <code>__HASH__</code></footer>
+</main>
+<script>
+const pads=__PADS__, targets=__TARGETS__, $=id=>document.getElementById(id);
+let current=0;
+function rect(p,fill){
+ return '<rect x="'+(p.x-p.w/2)+'" y="'+(p.y-p.h/2)+'" width="'+p.w+'" height="'+p.h+'" rx="'+p.radius+'" fill="'+fill+'"><title>'+p.pin+' '+p.net+'</title></rect>';
+}
+const base='<rect width="180" height="104" fill="#164547" stroke="#77a89a" stroke-width=".25"/>'+pads.map(p=>rect(p,p.kind==='hole'?'#061519':'#789695')).join('');
+function show(i){
+ current=i;
+ const t=targets[i],w=Number($('zoom').value);
+ for(const id of ['pin','net','key','label'])$(id).textContent=t[id];
+ for(const id of ['x','y'])$(id).textContent=t[id].toFixed(3);
+ $('size').textContent=t.kind+' · '+t.w+' × '+t.h+' mm';
+ $('board').innerHTML=base+targets.map((p,j)=>'<circle class="pick" data-index="'+j+'" cx="'+p.x+'" cy="'+p.y+'" r="1.25" fill="#57ead6" stroke="#0d4545" stroke-width=".25"><title>'+p.key+' '+p.net+' · '+p.pin+'</title></circle>').join('')+
+ '<g pointer-events="none" stroke="#ffcf68" stroke-width=".5" fill="none" transform="translate('+t.x+' '+t.y+')"><circle r="3"/><path d="M-6 0H-3M3 0H6M0 -6V-3M0 3V6"/><circle r="1.3" fill="#ffcf68"/></g>';
+ const near=pads.filter(p=>Math.abs(p.x-t.x)<w/2+p.w/2 && Math.abs(p.y-t.y)<w/2+p.h/2);
+ $('local').setAttribute('viewBox',[t.x-w/2,t.y-w/2,w,w].join(' '));
+ $('local').innerHTML='<rect width="180" height="104" fill="#164547"/>'+near.map(p=>rect(p,p.pin===t.pin?'#ffcf68':p.ref===t.ref?'#66e2d6':p.kind==='hole'?'#071b25':'#709290')).join('')+
+ near.filter(p=>p.ref===t.ref).map(p=>'<text text-anchor="middle" dominant-baseline="central" font-family="monospace" font-weight="bold" font-size="'+Math.min(w/16,p.w*.75,p.h*.72)+'" x="'+p.x+'" y="'+p.y+'">'+p.pin.split('.')[1]+'</text>').join('')+
+ '<circle cx="'+t.x+'" cy="'+t.y+'" r="'+(Math.max(t.w,t.h)*.8)+'" stroke="#ffcf68" stroke-width="'+w*.007+'" fill="none"/>';
+ $('legend').textContent='Numbers show '+t.ref+' pad IDs. Nearby parts include '+[...new Set(near.map(p=>p.ref).filter(r=>r!==t.ref))].slice(0,9).join(', ')+'.';
+ if(!near.some(p=>p.ref!==t.ref))$('legend').textContent='Numbers show '+t.ref+' pad IDs. Only this component is visible at this scale.';
+ document.querySelectorAll('#list button').forEach(b=>{b.classList.toggle('active',+b.dataset.index===i);b.setAttribute('aria-pressed',+b.dataset.index===i)});
+}
+function list(){
+ const q=$('search').value.trim().toLowerCase();
+ $('list').innerHTML=targets.map((p,i)=>[p.key,p.net,p.pin,p.label].join(' ').toLowerCase().includes(q)?'<button data-index="'+i+'"><small>'+p.key+'</small><b>'+p.net+'</b><small>'+p.pin+'</small></button>':'').join('')||'No matching targets.';
+ const first=$('list').querySelector('button');
+ if(first)show(q?+first.dataset.index:current);
+}
+$('list').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.index)};
+$('board').onclick=e=>{if(e.target.dataset.index!==undefined){current=+e.target.dataset.index;$('search').value='';list();$('list').querySelector('.active').scrollIntoView({block:'nearest'})}};
+$('zoom').onchange=()=>show(current);
+$('search').oninput=list;
+list();
+</script></html>

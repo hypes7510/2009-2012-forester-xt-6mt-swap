@@ -1,0 +1,1 @@
+PASS. Arm guard and main-loop tests with simulated GPIO, stall, countdown and reboot. No physical timing or silicon verified.

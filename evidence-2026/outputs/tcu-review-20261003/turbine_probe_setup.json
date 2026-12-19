@@ -1,0 +1,15 @@
+{
+  "sensor": "turbine",
+  "pair": [1, 2],
+  "source": "User found prior setup: turbine pin 1, red, showed the waveform; pin 2, green, was mostly flat with some spikes; measured relative to chassis",
+  "evidence_status": "Direct user report; not independently physically traced",
+  "pin_1_user_wire_color": "red",
+  "pin_1_trace": "changing waveform",
+  "pin_2_user_wire_color": "green",
+  "pin_2_trace": "mostly flat with some spikes",
+  "scope_reference": "chassis",
+  "historical_channel_assignments": "Not explicitly supplied in this clarification; do not derive from front socket positions",
+  "differential_waveform": "Not directly established by individual lead-to-chassis statistics",
+  "wire_color_provenance_note": "Preserve user-observed green for pin 2. Recovered Subaru WI-74 lists B55-2 as L/blue at TCM end; earlier green claim was not supported there. Exact connector/loom location of observed green wire remains unverified. Do not resolve by overwriting user color or changing pin number.",
+  "measurement_association": "Existing reported turbine voltage/frequency set remains source-separated; this setup clarification does not establish exact timing or turbine RPM"
+}

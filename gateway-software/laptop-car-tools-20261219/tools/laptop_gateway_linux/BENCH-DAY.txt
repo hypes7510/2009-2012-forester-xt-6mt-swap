@@ -1,0 +1,41 @@
+BENCH TEST DAY - Forester Laptop Gateway (Linux)          written 2026-12-13
+=====================================================================
+
+IMPORTANT: the bench test is NOT plugged into the car. The two adapters are wired
+ONLY to each other. The app refuses to run it if it hears a real bus.
+
+YOU NEED
+  - candleLight #1 ("car" adapter, serial ...20313833) + candleLight #2 (arrives ~Dec 14)
+  - 3 short wires: H-H, L-L, GND-GND.  Both 120 ohm terminators ON.
+  - Laptop on mains. RomRaider and candump closed.
+
+STEPS
+  1. Plug both adapters into the laptop USB. Nothing else connected to them.
+  2. Double-click "Forester Laptop Gateway" on the desktop.
+  3. Adapters box: pick CAR = the adapter ending ...20313833, TCM = the new one.
+     Press "Save sides".   (No password is asked any more.)
+  4. Press "1. LISTEN" for ~10 s, then STOP.  Both sides should show 0/s and no errors
+     (nothing is talking yet - this proves the adapters open).
+  5. Press "2. BENCH TEST", tick the 3 boxes, Start.  Takes 10 minutes.
+  6. PASS = status bar says "bench finished" and the log shows
+        "PASS": true, car_to_tcm_exact true, tcm_to_car_exact true, errors [].
+     Tell Claude either way - it reads the log in logs/.
+
+AFTER A PASS - car ladder (separate days/steps, owner's go-ahead each time)
+  Step 1  fit pigtail, switch on STOCK, key on: car normal
+  Step 2  LISTEN in the car, key on, engine off: CAR side ~1,270/s with STOCK
+  Step 3+ FORWARD only with the checklist, switch in hand, engine OFF.
+  Engine idle (1 min) only with the owner's OK, a hand on the switch and IDLE_READY.
+  ANY beep -> flip switch to STOCK FIRST, then press STOP.
+
+WHAT WAS TESTED ON 2026-12-13 (no real second adapter yet)
+  - test_gateway.py   11/11 PASS  (in-memory bus, incl. 2 min of today's drive)
+  - test_socketcan.py  4/4  PASS  (real Linux CAN code on vcan; p99 delay ~2 ms)
+  - test_cli.py        3/3  PASS  (bench refuses live bus; forward+check; listen sends nothing)
+  - test_app.py        5/5  PASS  (app buttons: FORWARD lock, BENCH, FORWARD+STOP+check,
+                                   LISTEN+STOP, Check last run)
+  - forester-can helper refuses every non-CAN interface and unknown action.
+  NOT yet tested: the real candleLight adapters (none plugged in today).
+
+PASSWORDS: owner chose no passwords (sudo + auto-login + no screen lock).
+  Undo: sudo sh ~/car/tools/laptop_gateway_linux/undo-nopassword.sh

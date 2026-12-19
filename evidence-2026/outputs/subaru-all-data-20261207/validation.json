@@ -1,0 +1,35 @@
+{
+  "master_rows": 5409,
+  "master_columns": 82,
+  "record_roles": {
+    "turbine_observation": 3,
+    "instrument_observation": 128,
+    "legacy_frame_overlap": 39,
+    "legacy_observation": 50,
+    "logger_context": 5189
+  },
+  "sensor_labels": {
+    "turbine": 3,
+    "front": 217,
+    "logger_context": 5189
+  },
+  "unique_record_ids": 5409,
+  "resolved_logger_links": 139,
+  "workbook_sheets": [
+    "Overview",
+    "Video Points",
+    "Logger Samples",
+    "Existing Points"
+  ],
+  "workbook_chart_count": 4,
+  "missing_original_source_filenames": [
+    "IMG_5297.Mp4",
+    "IMG_5298.mp4",
+    "IMG_5306.Mp4",
+    "romraiderlog_20261002_193704.csv",
+    "romraiderlog_hhhh_20261005_060915.csv"
+  ],
+  "master_copy_sha256_matches": true,
+  "workbook_copy_sha256_matches": true,
+  "spreadsheet_values_modified": false
+}

@@ -1,0 +1,5 @@
+﻿Engine computer (ECU ID 6C12506007) trouble codes, read 2026-12-10 16:45
+How: logger toolbar "Read codes" (RomRaider read of the ECU's diagnostic codes over SSM, read only)
+Car state: key ON, engine OFF, TCM plugged in, key had been off since about 16:37
+Result: "No diagnostic codes set"
+Nothing was cleared.

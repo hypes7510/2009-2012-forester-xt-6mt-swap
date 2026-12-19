@@ -1,0 +1,9 @@
+﻿23:46:34.594  epoch 1796975194.594  TEST 2b (TCM UNPLUGGED): key on about 23:45:15, engine off, P, parking brake on. First file 234529 had the wrong list (logger reset it with no TCU) - this file is the real 2b.
+23:49:30.311  epoch 1796975370.311  owner: lever in R, dash shows NOTHING (no gear letter)
+23:49:46.015  epoch 1796975386.015  owner: lever in N, dash shows nothing
+23:49:56.212  epoch 1796975396.212  owner: lever in D, dash shows nothing
+23:50:49.846  epoch 1796975449.846  owner: lever went D -> N; it will NOT go into P or R (shift lock stays locked with the TCM unplugged). Now in N. Owner will use the shift-lock release override to get to P.
+23:51:02.457  epoch 1796975462.457  owner: IN R (with the shift-lock release)
+23:51:12.112  epoch 1796975472.112  owner: lever in P, dash shows nothing
+23:52:33.338  epoch 1796975553.338  owner: KEY OFF, TCM PLUGGED BACK IN (end of test 2b)
+23:53:40.313  owner: key off after the code read (none)

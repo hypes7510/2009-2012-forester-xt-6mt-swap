@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13">
+<style>
+ .t{fill:#111} .s{fill:#222;font-size:12px} .b{font-weight:700} .wt{fill:#fff} .mid{text-anchor:middle} .end{text-anchor:end}
+ .sec{font-weight:700;font-size:13px;fill:#475569;letter-spacing:1px}
+ .w{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ .H{stroke:#d97706} .L{stroke:#15803d} .P12{stroke:#7f1d1d} .P5{stroke:#ef4444} .P3{stroke:#f59e0b} .S{stroke:#2563eb} .C{stroke:#7c3aed} .HB{stroke:#0891b2;stroke-dasharray:6 4}
+</style>
+<defs><pattern id="p20" width="20" height="4" patternUnits="userSpaceOnUse"><rect x="5" y="0" width="10" height="4" fill="#d4af37"/></pattern></defs>
+<rect width="1500" height="1000" fill="#fff"/>
+<text x="20" y="36" font-size="22" font-weight="700" fill="#111">Gateway carrier board v1: placement concept (top view, not to exact scale)</text>
+<text x="20" y="58" class="s">Two drop-in Pico 2 sockets, CAN channels A/B/D (main) and C (backup), bypass relay K1, two independent power paths. Details: CARRIER-BOARD-SPEC.md. Draft, nothing ordered.</text>
+
+<!-- board outline -->
+<rect x="60" y="90" width="1180" height="760" rx="18" fill="#0f5132" stroke="#0b3d26" stroke-width="3"/>
+<circle cx="90" cy="120" r="9" fill="#fff"/><circle cx="1210" cy="120" r="9" fill="#fff"/><circle cx="90" cy="820" r="9" fill="#fff"/><circle cx="1210" cy="820" r="9" fill="#fff"/>
+<text x="650" y="840" class="mid" fill="#9ae6b4" font-size="12">2-layer, ground pour both sides · M3 holes in the corners · about 120 × 90 mm (final size from layout)</text>
+
+<!-- ===== POWER (left) ===== -->
+<rect x="80" y="150" width="250" height="560" rx="8" fill="#14532d" stroke="#86efac" stroke-dasharray="6 4"/>
+<text x="205" y="172" class="mid b" fill="#bbf7d0">POWER (two separate paths)</text>
+<!-- J1 -->
+<rect x="40" y="380" width="56" height="70" rx="4" fill="#16a34a" stroke="#14532d"/>
+<text x="68" y="400" class="wt b mid" font-size="11">J1</text><text x="68" y="418" class="wt mid" font-size="10">+12 V</text><text x="68" y="436" class="wt mid" font-size="10">GND</text>
+<!-- main path -->
+<rect x="110" y="200" width="70" height="40" rx="8" fill="#1f2937"/><text x="145" y="224" class="wt b mid" font-size="11">F1 1 A</text>
+<rect x="110" y="255" width="70" height="30" rx="4" fill="#111827"/><text x="145" y="275" class="wt mid" font-size="10">D1 SMCJ24A</text>
+<rect x="195" y="200" width="120" height="100" rx="5" fill="#166534" stroke="#86efac"/><text x="255" y="232" class="wt b mid" font-size="12">U1</text><text x="255" y="250" class="wt mid" font-size="10">Pololu D36V28F5</text><text x="255" y="266" class="wt mid" font-size="10">socket (drop-in)</text><text x="255" y="286" class="wt mid" font-size="10">→ 5V_MAIN</text>
+<!-- backup path -->
+<rect x="110" y="520" width="70" height="40" rx="8" fill="#1f2937"/><text x="145" y="539" class="wt b mid" font-size="11">F2 1 A</text><text x="145" y="553" class="mid" font-size="9" fill="#fca5a5">REMOVABLE</text>
+<rect x="110" y="575" width="70" height="30" rx="4" fill="#111827"/><text x="145" y="595" class="wt mid" font-size="10">D4 SMCJ24A</text>
+<rect x="195" y="520" width="120" height="100" rx="5" fill="#166534" stroke="#86efac"/><text x="255" y="552" class="wt b mid" font-size="12">U2</text><text x="255" y="570" class="wt mid" font-size="10">Pololu D36V28F5</text><text x="255" y="586" class="wt mid" font-size="10">socket (drop-in)</text><text x="255" y="606" class="wt mid" font-size="10">→ 5V_BACKUP</text>
+<path class="w P12" d="M96,400 H100 V220 H110 M100,400 V540 H110"/>
+<text x="205" y="660" class="mid" font-size="11" fill="#bbf7d0">"F2 OUT until the backup</text><text x="205" y="676" class="mid" font-size="11" fill="#bbf7d0">is proven on the bench"</text>
+
+<!-- ===== MAIN PICO ===== -->
+<rect x="390" y="150" width="140" height="330" rx="6" fill="#2e7d32" stroke="#14532d" stroke-width="2"/>
+<rect x="393" y="152" width="4" height="326" fill="#d4af37"/><rect x="523" y="152" width="4" height="326" fill="#d4af37"/>
+<rect x="430" y="132" width="60" height="26" rx="3" fill="#cfd8dc" stroke="#607d8b"/><text x="460" y="150" class="mid" font-size="10" fill="#37474f">USB</text>
+<text x="460" y="300" class="wt b mid" font-size="15">MAIN</text><text x="460" y="318" class="wt b mid" font-size="15">Pico 2</text><text x="460" y="338" class="wt mid" font-size="10">U3: 2×20 socket</text>
+<text x="460" y="356" class="wt mid" font-size="10">SPI0 → A, D</text><text x="460" y="372" class="wt mid" font-size="10">SPI1 → B</text><text x="460" y="388" class="wt mid" font-size="10">GP2 → relay</text>
+<!-- ===== BACKUP PICO ===== -->
+<rect x="390" y="520" width="140" height="300" rx="6" fill="#2e7d32" stroke="#14532d" stroke-width="2"/>
+<rect x="393" y="522" width="4" height="296" fill="#d4af37"/><rect x="523" y="522" width="4" height="296" fill="#d4af37"/>
+<rect x="430" y="502" width="60" height="26" rx="3" fill="#cfd8dc" stroke="#607d8b"/><text x="460" y="520" class="mid" font-size="10" fill="#37474f">USB</text>
+<text x="460" y="650" class="wt b mid" font-size="15">BACKUP</text><text x="460" y="668" class="wt b mid" font-size="15">Pico 2</text><text x="460" y="688" class="wt mid" font-size="10">U4: 2×20 socket</text><text x="460" y="706" class="wt mid" font-size="10">SPI0 → C</text>
+<!-- power to picos -->
+<path class="w P5" d="M315,250 H360 V420 H390"/><text x="352" y="440" class="end" font-size="10" fill="#fecaca">VSYS via Schottky</text>
+<path class="w P5" d="M315,570 H360 V760 H390"/>
+<!-- heartbeat -->
+<path class="w HB" d="M545,470 V530"/><text x="555" y="505" font-size="10" fill="#a5f3fc">heartbeat UART + ALIVE + RELAY_CMD (4.7 kΩ series each)</text>
+
+<!-- ===== CAN CHIPS ===== -->
+<g font-size="10">
+ <!-- A -->
+ <rect x="600" y="160" width="160" height="80" rx="5" fill="#111827" stroke="#60a5fa"/>
+ <text x="680" y="182" class="wt b mid" font-size="13">CAN A (car)</text><text x="680" y="198" class="wt mid">MCP251863 + 40 MHz xtal</text><text x="680" y="212" class="wt mid">ESD PESD2CAN24LT-Q</text><text x="680" y="228" class="mid" fill="#fde68a">TERM jumper: OFF</text>
+ <!-- B -->
+ <rect x="600" y="270" width="160" height="80" rx="5" fill="#111827" stroke="#60a5fa"/>
+ <text x="680" y="292" class="wt b mid" font-size="13">CAN B (TCM side)</text><text x="680" y="308" class="wt mid">MCP251863 + 40 MHz xtal</text><text x="680" y="322" class="wt mid">ESD PESD2CAN24LT-Q</text><text x="680" y="338" class="mid" fill="#fde68a">TERM jumper: ON</text>
+ <!-- D -->
+ <rect x="600" y="380" width="160" height="80" rx="5" fill="#111827" stroke="#a78bfa"/>
+ <text x="680" y="402" class="wt b mid" font-size="13">CAN D (SPARE)</text><text x="680" y="418" class="wt mid">MCP251863 + 40 MHz xtal</text><text x="680" y="432" class="wt mid">ESD PESD2CAN24LT-Q</text><text x="680" y="448" class="mid" fill="#fde68a">TERM jumper: your choice</text>
+ <!-- C -->
+ <rect x="600" y="600" width="160" height="80" rx="5" fill="#111827" stroke="#f472b6"/>
+ <text x="680" y="622" class="wt b mid" font-size="13">CAN C (backup)</text><text x="680" y="638" class="wt mid">MCP251863 + 40 MHz xtal</text><text x="680" y="652" class="wt mid">ESD PESD2CAN24LT-Q</text><text x="680" y="668" class="mid" fill="#fde68a">TERM jumper: OFF</text>
+</g>
+<!-- SPI links -->
+<path class="w S" d="M530,200 H600 M530,420 H600 M530,310 H600"/>
+<path class="w S" d="M530,640 H600"/>
+<text x="565" y="193" class="mid" font-size="10" fill="#bfdbfe">SPI0</text><text x="565" y="303" class="mid" font-size="10" fill="#bfdbfe">SPI1</text><text x="565" y="413" class="mid" font-size="10" fill="#bfdbfe">SPI0</text><text x="565" y="633" class="mid" font-size="10" fill="#bfdbfe">SPI0</text>
+
+<!-- ===== RELAY + CONNECTORS (right) ===== -->
+<rect x="830" y="230" width="120" height="90" rx="6" fill="#1c2230" stroke="#000"/>
+<rect x="834" y="234" width="7" height="82" fill="#e5e7eb"/>
+<text x="893" y="262" class="wt b mid" font-size="13">K1</text><text x="893" y="280" class="wt mid" font-size="11">TQ2-4.5V</text><text x="893" y="296" class="mid" font-size="9" fill="#cbd5e1">7.62 mm rows</text><text x="893" y="309" class="mid" font-size="9" fill="#cbd5e1">mirror the bottom view</text>
+<rect x="830" y="340" width="120" height="60" rx="5" fill="#111827" stroke="#7c3aed"/><text x="890" y="362" class="wt b mid" font-size="11">relay drive</text><text x="890" y="378" class="wt mid" font-size="9">Q1 MMBT3904, R1 680, R2 2.2k</text><text x="890" y="391" class="wt mid" font-size="9">D2 1N4148, LED1 + 1k</text>
+<path class="w C" d="M530,380 H580 V470 H800 V370 H830"/>
+<!-- X1 connector J2 -->
+<rect x="1180" y="190" width="80" height="170" rx="5" fill="#16a34a" stroke="#14532d"/>
+<text x="1220" y="212" class="wt b mid">J2 → X1</text>
+<g font-size="10" class="wt"><text x="1192" y="236">1 CAR H</text><text x="1192" y="260">2 CAR L</text><text x="1192" y="284">3 TCM H</text><text x="1192" y="308">4 TCM L</text><text x="1192" y="332">5 shield</text></g>
+<!-- CAN routing -->
+<path class="w H" d="M1180,232 H1100 V170 H770 V190 H760"/><path class="w L" d="M1180,256 H1090 V182 H780 V210 H760"/>
+<path class="w H" d="M1100,232 V252 H950"/><path class="w L" d="M1090,256 V270 H950"/>
+<path class="w H" d="M1180,280 H990 V290 H950"/><path class="w L" d="M1180,304 H1000 V305 H950"/>
+<path class="w H" d="M830,265 H790 V300 H760"/><path class="w L" d="M830,285 H795 V320 H760"/>
+<path class="w H" d="M990,290 V620 H760"/><path class="w L" d="M1000,305 V640 H760"/>
+<text x="1012" y="470" font-size="10" fill="#fed7aa">TCM pair tee → CAN C</text>
+<text x="958" y="246" font-size="9" fill="#fed7aa">car → NC 2/9</text><text x="958" y="300" font-size="9" fill="#fed7aa">TCM → COM 3/8</text><text x="775" y="292" font-size="9" fill="#fed7aa">NO 4/7 → B</text>
+<!-- J4 CAN D -->
+<rect x="1180" y="390" width="80" height="80" rx="5" fill="#16a34a" stroke="#14532d"/>
+<text x="1220" y="412" class="wt b mid">J4 CAN D</text><text x="1220" y="430" class="wt mid" font-size="10">H · L · GND</text><text x="1220" y="448" class="wt mid" font-size="10">(expansion)</text>
+<path class="w H" d="M760,415 H1180"/><path class="w L" d="M760,435 H1180"/>
+<!-- J3 bypass, J5 LEDs, J6 GPIO -->
+<rect x="1180" y="500" width="80" height="50" rx="5" fill="#16a34a" stroke="#14532d"/><text x="1220" y="522" class="wt b mid" font-size="11">J3</text><text x="1220" y="538" class="wt mid" font-size="9">FORCE BYPASS</text>
+<rect x="1180" y="565" width="80" height="50" rx="5" fill="#16a34a" stroke="#14532d"/><text x="1220" y="587" class="wt b mid" font-size="11">J5</text><text x="1220" y="603" class="wt mid" font-size="9">panel LEDs</text>
+<rect x="830" y="720" width="240" height="40" rx="5" fill="#16a34a" stroke="#14532d"/><text x="950" y="745" class="wt b mid" font-size="11">J6 spare GPIO (main GP5-GP9, 3V3, GND)</text>
+<!-- LEDs -->
+<circle cx="860" cy="470" r="9" fill="#22c55e"/><text x="876" y="474" font-size="10" fill="#bbf7d0">LED1 relay on</text>
+<circle cx="860" cy="560" r="9" fill="#22c55e"/><text x="876" y="564" font-size="10" fill="#bbf7d0">LED2 backup alive</text>
+<!-- sense -->
+<text x="565" y="770" font-size="10" fill="#bbf7d0">each Pico: 12 V sense 100k/15k + BAT54S on GP26</text>
+
+<!-- ===== legend / notes ===== -->
+<g class="s">
+<path class="w P12" d="M60,890 H90"/><text x="96" y="894">+12 V key-on</text>
+<path class="w P5" d="M200,890 H230"/><text x="236" y="894">5 V</text>
+<path class="w S" d="M290,890 H320"/><text x="326" y="894">SPI</text>
+<path class="w H" d="M380,890 H410"/><text x="416" y="894">CAN-H</text>
+<path class="w L" d="M480,890 H510"/><text x="516" y="894">CAN-L</text>
+<path class="w C" d="M580,890 H610"/><text x="616" y="894">relay drive</text>
+<path class="w HB" d="M720,890 H750"/><text x="756" y="894">Pico ↔ Pico link</text>
+</g>
+<text x="60" y="930" class="s">Every part on this board was checked against the maker's own datasheet (see CARRIER-BOARD-SPEC.md). Pin-level wiring comes in the KiCad schematic; this picture shows placement and which section talks to which (lines here may cross without joining).</text>
+<text x="60" y="950" class="s">CAN chips on both SPI buses (A on SPI0, B on SPI1) so car and TCM traffic never wait on each other. Each Pico powers its own CAN chips: a Pico that is off = its chips go passive on the bus.</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1010" viewBox="0 0 1100 1010" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="1010" fill="#ffffff"/>
+  <text x="550" y="34" font-size="24" font-weight="700" text-anchor="middle" fill="#111">TCM CAN tap: B55 plug, cut + DT plug, DPDT switch</text>
+  <text x="550" y="58" font-size="14" text-anchor="middle" fill="#555">2010 Forester XT 4EAT. Only TWO wires are involved: B55-18 CAN-H and B55-17 CAN-L. Prove both with a meter before cutting.</text>
+
+  <!-- ============ A: B55 plug ============ -->
+  <text x="40" y="100" font-size="18" font-weight="700" fill="#111">1. B55 plug (the TCM plug with 6 BIG cavities): which cavities</text>
+  <text x="40" y="122" font-size="13" fill="#444">Drawn like factory manual 4AT(diag)-12 (TCM face). Looking at the harness plug from its WIRE side (back) gives the same layout;</text>
+  <text x="40" y="139" font-size="13" fill="#444">looking into the plug's open face (unplugged) it is MIRRORED left-right. So: meter-check, don't trust position alone.</text>
+  <g font-size="13" text-anchor="middle" fill="#222">
+    <!-- row 1 big -->
+    <g fill="#f2f2f2" stroke="#333">
+      <rect x="60" y="160" width="45" height="30"/><rect x="105" y="160" width="45" height="30"/>
+      <rect x="180" y="160" width="45" height="30"/><rect x="225" y="160" width="45" height="30"/>
+      <rect x="270" y="160" width="45" height="30"/><rect x="315" y="160" width="45" height="30"/>
+    </g>
+    <text x="82" y="180">6</text><text x="127" y="180">5</text><text x="202" y="180">4</text><text x="247" y="180">3</text><text x="292" y="180">2</text><text x="337" y="180">1</text>
+    <!-- row 2: 16..7 -->
+    <g fill="#fafafa" stroke="#333">
+      <rect x="60" y="190" width="30" height="26"/><rect x="90" y="190" width="30" height="26"/><rect x="120" y="190" width="30" height="26"/><rect x="150" y="190" width="30" height="26"/><rect x="180" y="190" width="30" height="26"/>
+      <rect x="210" y="190" width="30" height="26"/><rect x="240" y="190" width="30" height="26"/><rect x="270" y="190" width="30" height="26"/><rect x="300" y="190" width="30" height="26"/><rect x="330" y="190" width="30" height="26"/>
+    </g>
+    <text x="75" y="208">16</text><text x="105" y="208">15</text><text x="135" y="208">14</text><text x="165" y="208">13</text><text x="195" y="208">12</text><text x="225" y="208">11</text><text x="255" y="208">10</text><text x="285" y="208">9</text><text x="315" y="208">8</text><text x="345" y="208">7</text>
+    <!-- row 3: 27..17 (17 sticks out) -->
+    <g fill="#fafafa" stroke="#333">
+      <rect x="60" y="216" width="30" height="26"/><rect x="90" y="216" width="30" height="26"/><rect x="120" y="216" width="30" height="26"/><rect x="150" y="216" width="30" height="26"/><rect x="180" y="216" width="30" height="26"/>
+      <rect x="210" y="216" width="30" height="26"/><rect x="240" y="216" width="30" height="26"/><rect x="270" y="216" width="30" height="26"/><rect x="300" y="216" width="30" height="26"/>
+    </g>
+    <rect x="330" y="216" width="30" height="26" fill="#e53935" stroke="#000" stroke-width="2"/>
+    <rect x="360" y="216" width="30" height="26" fill="#1e63d6" stroke="#000" stroke-width="2"/>
+    <text x="75" y="234">27</text><text x="105" y="234">26</text><text x="135" y="234">25</text><text x="165" y="234">24</text><text x="195" y="234">23</text><text x="225" y="234">22</text><text x="255" y="234">21</text><text x="285" y="234">20</text><text x="315" y="234">19</text>
+    <text x="345" y="234" fill="#fff" font-weight="700">18</text><text x="375" y="234" fill="#fff" font-weight="700">17</text>
+    <!-- row 4 -->
+    <g fill="#fafafa" stroke="#333">
+      <rect x="60" y="242" width="30" height="26"/><rect x="90" y="242" width="30" height="26"/><rect x="120" y="242" width="30" height="26"/><rect x="150" y="242" width="30" height="26"/><rect x="180" y="242" width="30" height="26"/>
+      <rect x="300" y="242" width="30" height="26"/><rect x="330" y="242" width="30" height="26"/><rect x="360" y="242" width="30" height="26"/>
+    </g>
+    <text x="75" y="260">35</text><text x="105" y="260">34</text><text x="135" y="260">33</text><text x="165" y="260">32</text><text x="195" y="260">31</text><text x="315" y="260">30</text><text x="345" y="260">29</text><text x="375" y="260">28</text>
+  </g>
+  <g font-size="14">
+    <line x1="352" y1="229" x2="440" y2="300" stroke="#e53935" stroke-width="2"/>
+    <line x1="388" y1="229" x2="440" y2="335" stroke="#1e63d6" stroke-width="2"/>
+    <text x="445" y="305" fill="#e53935" font-weight="700">B55-18 = CAN-H, RED wire</text>
+    <text x="445" y="340" fill="#1e63d6" font-weight="700">B55-17 = CAN-L, BLUE wire (the corner cell)</text>
+  </g>
+  <rect x="640" y="150" width="420" height="140" rx="8" fill="#fff8e1" stroke="#f0b400"/>
+  <text x="655" y="175" font-size="15" font-weight="700" fill="#7a5a00">PROVE IT FIRST (key off and out)</text>
+  <text x="655" y="200" font-size="13" fill="#333">• OBD pin 6 ↔ pin 14 ≈ 60 Ω (bus baseline)</text>
+  <text x="655" y="222" font-size="13" fill="#333">• OBD pin 6 ↔ B55-18 ≈ 0 Ω  → that wire is CAN-H</text>
+  <text x="655" y="244" font-size="13" fill="#333">• OBD pin 14 ↔ B55-17 ≈ 0 Ω → that wire is CAN-L</text>
+  <text x="655" y="266" font-size="13" fill="#333">• Other red/blue wires exist; go by cavity + meter.</text>
+  <text x="655" y="284" font-size="12" fill="#777">Colours are at the TCM end (FSM). Twisted pair.</text>
+
+  <!-- ============ B: the cut + DT ============ -->
+  <text x="40" y="400" font-size="18" font-weight="700" fill="#111">2. The cut (10–15 cm from B55, cuts staggered) and the 4-pin Deutsch DT joint</text>
+  <rect x="40" y="430" width="150" height="70" rx="8" fill="#eef3ff" stroke="#355"/>
+  <text x="115" y="460" font-size="14" text-anchor="middle" font-weight="700">CAR side</text>
+  <text x="115" y="480" font-size="12" text-anchor="middle">ECM · VDC · OBD</text>
+  <rect x="900" y="430" width="160" height="70" rx="8" fill="#eef3ff" stroke="#355"/>
+  <text x="980" y="460" font-size="14" text-anchor="middle" font-weight="700">B55 plug → TCM</text>
+  <text x="980" y="480" font-size="12" text-anchor="middle">(TCM side of the cut)</text>
+  <!-- DT04-4P receptacle in harness -->
+  <rect x="440" y="420" width="190" height="95" rx="8" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+  <text x="535" y="440" font-size="13" text-anchor="middle" font-weight="700">DT04-4P (in the car harness)</text>
+  <g font-size="13">
+    <circle cx="470" cy="465" r="11" fill="#e53935"/><text x="470" y="470" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+    <circle cx="470" cy="497" r="11" fill="#1e63d6"/><text x="470" y="502" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+    <circle cx="600" cy="465" r="11" fill="#e53935"/><text x="600" y="470" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+    <circle cx="600" cy="497" r="11" fill="#1e63d6"/><text x="600" y="502" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+  </g>
+  <line x1="190" y1="455" x2="459" y2="465" stroke="#e53935" stroke-width="3"/>
+  <line x1="190" y1="480" x2="459" y2="497" stroke="#1e63d6" stroke-width="3"/>
+  <line x1="611" y1="465" x2="900" y2="455" stroke="#e53935" stroke-width="3"/>
+  <line x1="611" y1="497" x2="900" y2="480" stroke="#1e63d6" stroke-width="3"/>
+  <text x="210" y="447" font-size="12" fill="#e53935">CAN-H (harness side)</text>
+  <text x="210" y="503" font-size="12" fill="#1e63d6">CAN-L (harness side)</text>
+  <text x="700" y="447" font-size="12" fill="#e53935">CAN-H (from B55-18)</text>
+  <text x="700" y="503" font-size="12" fill="#1e63d6">CAN-L (from B55-17)</text>
+  <g font-size="13" fill="#222">
+    <text x="40" y="545"><tspan font-weight="700">DT pin 1</tspan> = CAN-H, car side     <tspan font-weight="700" dx="18">DT pin 2</tspan> = CAN-L, car side     <tspan font-weight="700" dx="18">DT pin 3</tspan> = CAN-H, TCM side     <tspan font-weight="700" dx="18">DT pin 4</tspan> = CAN-L, TCM side</text>
+    <text x="40" y="568"><tspan font-weight="700">"STOCK" loop-back plug</tspan> (DT06-4S + W4S): jumpers <tspan font-weight="700">1↔3 and 2↔4</tspan>. Plug it in and the car is exactly stock (no rig).</text>
+    <text x="40" y="589"><tspan font-weight="700">Rig pigtail</tspan> (DT06-4S + W4S): 4 short twisted wires to the DPDT switch below. Keep it under ~0.5 m; on STOCK it is part of the TCM's wiring.</text>
+  </g>
+
+  <!-- ============ C: DPDT switch ============ -->
+  <text x="40" y="640" font-size="18" font-weight="700" fill="#111">3. DPDT on-on toggle (C&amp;K 7201, break-before-make): 6 terminals, back view</text>
+  <g font-size="12" text-anchor="middle">
+    <text x="250" y="668" font-weight="700" fill="#2e7d32">STOCK side</text>
+    <text x="420" y="668" font-weight="700" fill="#333">COMMON (middle)</text>
+    <text x="590" y="668" font-weight="700" fill="#c62828">LAPTOP side</text>
+  </g>
+  <g>
+    <rect x="175" y="680" width="150" height="56" rx="6" fill="#e8f5e9" stroke="#2e7d32"/>
+    <rect x="345" y="680" width="150" height="56" rx="6" fill="#f5f5f5" stroke="#333"/>
+    <rect x="515" y="680" width="150" height="56" rx="6" fill="#ffebee" stroke="#c62828"/>
+    <rect x="175" y="750" width="150" height="56" rx="6" fill="#e8f5e9" stroke="#2e7d32"/>
+    <rect x="345" y="750" width="150" height="56" rx="6" fill="#f5f5f5" stroke="#333"/>
+    <rect x="515" y="750" width="150" height="56" rx="6" fill="#ffebee" stroke="#c62828"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <text x="250" y="703" font-weight="700" fill="#e53935">DT pin 1</text><text x="250" y="723">car CAN-H</text>
+    <text x="420" y="703" font-weight="700" fill="#e53935">DT pin 3</text><text x="420" y="723">TCM CAN-H</text>
+    <text x="590" y="703" font-weight="700" fill="#e53935">adapter "tcm" H</text><text x="590" y="723">2nd candleLight</text>
+    <text x="250" y="773" font-weight="700" fill="#1e63d6">DT pin 2</text><text x="250" y="793">car CAN-L</text>
+    <text x="420" y="773" font-weight="700" fill="#1e63d6">DT pin 4</text><text x="420" y="793">TCM CAN-L</text>
+    <text x="590" y="773" font-weight="700" fill="#1e63d6">adapter "tcm" L</text><text x="590" y="793">2nd candleLight</text>
+  </g>
+  <text x="100" y="713" font-size="13" font-weight="700" text-anchor="middle">pole 1</text>
+  <text x="100" y="783" font-size="13" font-weight="700" text-anchor="middle">pole 2</text>
+  <g font-size="13" fill="#222">
+    <text x="700" y="695"><tspan font-weight="700" fill="#2e7d32">STOCK</tspan>: 3↔1 and 4↔2 = same as the</text>
+    <text x="700" y="713">loop-back plug. Car is stock.</text>
+    <text x="700" y="740"><tspan font-weight="700" fill="#c62828">LAPTOP</tspan>: TCM goes ONLY to adapter "tcm";</text>
+    <text x="700" y="758">the laptop bridges it to the car.</text>
+    <text x="700" y="785">A toggle connects the middle to the side</text>
+    <text x="700" y="803">OPPOSITE the lever. Meter it and LABEL it.</text>
+  </g>
+
+  <!-- ============ D: adapters ============ -->
+  <rect x="40" y="835" width="1020" height="150" rx="8" fill="#f7f7f7" stroke="#999"/>
+  <text x="58" y="862" font-size="16" font-weight="700" fill="#111">4. The two candleLight adapters</text>
+  <g font-size="13" fill="#222">
+    <text x="58" y="888">• <tspan font-weight="700">Adapter "car"</tspan> (serial …20313833): on the <tspan font-weight="700">OBD port</tspan>, pin 6 = CAN-H, pin 14 = CAN-L, pin 5 = ground. <tspan font-weight="700">Terminator OFF</tspan> (the car bus already has its two).</text>
+    <text x="58" y="912">• <tspan font-weight="700">Adapter "tcm"</tspan> (the new one): H/L to the switch's LAPTOP terminals above, its GND to a <tspan font-weight="700">car ground</tspan>. <tspan font-weight="700">Terminator ON</tspan> (TCM is alone on its side).</text>
+    <text x="58" y="936">• Bench test FIRST: the two adapters wired only to each other (H-H, L-L, GND-GND), both terminators ON, no car.</text>
+    <text x="58" y="960">• In the car: start with the switch on STOCK. <tspan font-weight="700" fill="#c62828">Any beep or odd light → flip to STOCK first</tspan>, then stop the program. Engine OFF; never drive on the rig.</text>
+  </g>
+</svg>

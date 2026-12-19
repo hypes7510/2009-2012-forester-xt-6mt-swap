@@ -1,0 +1,7 @@
+# Candidate CAN signals from candump-20261211-000703_datalog.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Coolant Temperature 0x600,0x600,3,1,big,1.8,-39.5,F,status=candidate,note=numeric score 1.000 lag -300 ms from candump-20261211-000703_datalog.log - NOT for transmitting until confirmed
+Engine Speed 0x002,0x002,3,1,big,-206,1442,rpm,status=candidate,note=numeric score 0.997 lag 0 ms from candump-20261211-000703_datalog.log - NOT for transmitting until confirmed
+Engine Speed Delta* 0x411,0x411,0,1,big,-0.69,2.75,rpm,status=candidate,note=numeric score 0.958 lag 0 ms from candump-20261211-000703_datalog.log - NOT for transmitting until confirmed
+Throttle Motor Voltage 0x410,0x410,3,1,big,1.25,-10,V,status=candidate,note=numeric score 0.981 lag 0 ms from candump-20261211-000703_datalog.log - NOT for transmitting until confirmed

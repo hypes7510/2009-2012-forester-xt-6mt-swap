@@ -1,0 +1,7 @@
+﻿00:00:23.423  epoch 1796976023.423  ENGINE-RUNNING RUN WITH THE TCM UNPLUGGED (owner's decision, controlled: P, parking brake, foot on brake, no lever moves). Key on 23:59:00, door open. All parameters + Neutral Position Switch from about 00:00:10.
+00:01:37.294  epoch 1796976097.294  owner: RUNNING. Lights on: check engine, ABS, traction (VDC). No gear letter.
+00:01:49.157  epoch 1796976109.157  owner: CRUISE light FLASHING too
+00:02:47.987  epoch 1796976167.987  owner: car making a SLIGHTLY WEIRD NOISE; owner turning it off now
+00:03:22.840  owner: noise hard to describe - 'like something was moving along in there', didn't sound good; maybe a random rattle. Test stopped.
+00:04:05.912  owner: TCM PLUGGED BACK IN, key off
+00:06:18.748  owner: key off after reading (U0101 stored) and clearing codes

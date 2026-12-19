@@ -1,0 +1,16 @@
+# Candidate CAN signals from candump-20261213-050816_datalog.log (CAN decoder). Import into the
+# signal library (Decoded CAN signals window > Import...) and set status=confirmed
+# once another capture agrees.
+Accelerator Pedal Angle 0x410,0x410,4,1,big,0.39,0,%,status=candidate,note=numeric score 1.000 lag -200 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Throttle Opening Angle 0x412,0x412,4,2,little,0.001562,0.27,%,status=candidate,note=numeric score 0.999 lag -200 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Manifold Absolute Pressure 0x412,0x412,4,2,big,0.005354,4,psi,status=candidate,note=numeric score 0.964 lag -150 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Front Wheel Speed 0x512,0x512,2,2,little,0.03361,0.03361,mph,status=candidate,note=numeric score 1.000 lag -50 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Coolant Temperature 0x600,0x600,3,1,big,1.85,-46,F,status=candidate,note=numeric score 0.994 lag -150 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Engine Speed 0x410,0x410,5,2,little,1,0,rpm,status=candidate,note=numeric score 1.000 lag -150 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Vehicle Speed 0x512,0x512,2,2,little,0.035,-0.035,mph,status=candidate,note=numeric score 1.000 lag -200 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+ATF Temperature 0x422,0x422,5,1,big,1.8,-58,F,status=candidate,note=numeric score 0.999 lag 0 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Rear Wheel Speed 0x512,0x512,2,2,little,0.0336,0.0336,mph,status=candidate,note=numeric score 1.000 lag 0 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Neutral Position Switch 0x420,0x420,2.7,1b,big,-1,1,,status=candidate,note=switch score 1.000 lag -100 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+R Range Signal 0x422,0x422,2.1,1b,big,1,0,,status=candidate,note=switch score 0.999 lag -50 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+N Range 0x422,0x422,2.0,1b,big,1,0,,status=candidate,note=switch score 0.999 lag -100 ms from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed
+Selector Range 0x422,0x422,2.0,4b,big,1,0,,enum=4:D|5:N|6:R|7:P,status=candidate,note=range score 0.913 from candump-20261213-050816_datalog.log - NOT for transmitting until confirmed

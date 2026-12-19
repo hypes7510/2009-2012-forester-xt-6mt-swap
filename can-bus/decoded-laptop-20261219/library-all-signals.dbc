@@ -1,0 +1,139 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 2 ID_2: 8 Vector__XXX
+ SG_ Engine_Speed_0x002 : 31|8@0+ (-206,1442) [0|0] "rpm" Vector__XXX
+ SG_ Selector_Range_0x002 : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1040 ID_410: 8 Vector__XXX
+ SG_ Turbine_Revolution_Speed_0x410 : 55|16@0+ (1.05,-271) [0|0] "rpm" Vector__XXX
+ SG_ Engine_Speed_0x410 : 40|16@1+ (1,0) [0|0] "rpm" Vector__XXX
+ SG_ Engine_Load_Relative_0x410 : 23|16@0+ (0.003712,-0.48) [0|0] "%" Vector__XXX
+ SG_ Mass_Airflow_Sensor_Volt_e_0x410 : 40|16@1+ (0.000572,0.86) [0|0] "V" Vector__XXX
+ SG_ Battery_Voltage_0x410 : 16|16@1+ (0.004413,-8.5) [0|0] "V" Vector__XXX
+ SG_ Final_Fueling_Base_4_byte_0x410 : 31|8@0+ (0.44,-7.875) [0|0] "lambda" Vector__XXX
+ SG_ Final_Fueling_Base_2_byte_0x410 : 31|8@0+ (0.44,-7.875) [0|0] "lambda" Vector__XXX
+ SG_ Ignition_Total_Timing_0x410 : 40|16@1+ (0.01539,0) [0|0] "degrees" Vector__XXX
+ SG_ Manifold_Relative_Pressu_d_0x410 : 31|8@0+ (-4.375,79) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le_e_0x410 : 31|8@0+ (-4.375,79) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Relative_Pressu_e_0x410 : 31|8@0+ (-4.375,79) [0|0] "psi relative" Vector__XXX
+ SG_ Manifold_Relative_Pressure_0x410 : 31|8@0+ (-4.4,79) [0|0] "psi" Vector__XXX
+ SG_ Boost_Error_0x410 : 31|8@0+ (4.375,-92) [0|0] "psi" Vector__XXX
+ SG_ Fuel_Injector_1_Latency__e_0x410 : 31|8@0+ (-0.11,2.875) [0|0] "ms" Vector__XXX
+ SG_ Throttle_Motor_Voltage_0x410 : 31|8@0+ (1.23,-9.75) [0|0] "V" Vector__XXX
+ SG_ Target_Boost_Relative_4__e_0x410 : 16|16@1+ (-0.000875,-7.5) [0|0] "psi relative" Vector__XXX
+ SG_ Target_Boost_4_byte_0x410 : 40|16@1+ (-0.000189,-11.5) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Target_Boost_2_byte_0x410 : 40|16@1+ (-0.00019,-11.5) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Absolute_Pressu_e_0x410 : 31|8@0+ (-9.125,182) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Absolute_Pressu_e_0x410_2 : 31|8@0+ (-9.25,185) [0|0] "psi absolute" Vector__XXX
+ SG_ Volumetric_Efficiency_2__d_0x410 : 31|8@0+ (104,-1872) [0|0] "%" Vector__XXX
+ SG_ Accelerator_Pedal_Angle_0x410 : 24|16@1+ (0.001555,-0.02954) [0|0] "%" Vector__XXX
+ SG_ Primary_Wastegate_Duty_C_e_0x410 : 63|8@0+ (-0.143,27.5) [0|0] "%" Vector__XXX
+ SG_ Manifold_Absolute_Pressure_0x410 : 7|8@0+ (0.114,3.5) [0|0] "psi" Vector__XXX
+
+BO_ 1041 ID_411: 8 Vector__XXX
+ SG_ Cruise_Control_Signal_0x411 : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Load_and_Reverse_Brake_L_y_0x411 : 0|16@1+ (-0.78,51022) [0|0] "%" Vector__XXX
+ SG_ Line_Pressure_Duty_Ratio_0x411 : 0|16@1+ (0.38,-24782) [0|0] "%" Vector__XXX
+ SG_ ATF_Temperature_Lamp_0x411 : 7|1@1+ (-1,1) [0|0] "" Vector__XXX
+ SG_ Diagnosis_Lamp_0x411 : 7|1@1+ (-1,1) [0|0] "" Vector__XXX
+ SG_ Engine_Speed_0x411 : 63|8@0+ (1533,-6132) [0|0] "rpm" Vector__XXX
+ SG_ Closed_Loop_Fueling_Targ_e_0x411 : 63|8@0+ (-0.046,1.2) [0|0] "lambda" Vector__XXX
+ SG_ Mass_Airflow_Sensor_Volt_e_0x411 : 63|8@0+ (0.93,-2.8) [0|0] "V" Vector__XXX
+ SG_ Engine_Load_Relative_0x411 : 63|8@0+ (42,-168) [0|0] "%" Vector__XXX
+ SG_ Mass_Airflow_0x411 : 63|8@0+ (13.75,-55) [0|0] "g/s" Vector__XXX
+ SG_ Closed_Loop_Fueling_Targ_e_0x411_2 : 63|8@0+ (-0.67,17.5) [0|0] "estimated AFR" Vector__XXX
+ SG_ Manifold_Absolute_Pressu_e_0x411 : 63|8@0+ (-8.75,52) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Absolute_Pressu_e_0x411_2 : 63|8@0+ (-8.75,52) [0|0] "psi absolute" Vector__XXX
+ SG_ Engine_Load_Calculated_0x411 : 63|8@0+ (0.65,-2.625) [0|0] "g/rev" Vector__XXX
+ SG_ Volumetric_Efficiency_2__d_0x411 : 63|8@0+ (129,-516) [0|0] "%" Vector__XXX
+ SG_ Engine_Speed_Delta_0x411 : 7|8@0+ (-0.69,2.75) [0|0] "rpm" Vector__XXX
+ SG_ Intake_OCV_Current_Left_0x411 : 7|8@0+ (-0.5,66) [0|0] "mA" Vector__XXX
+ SG_ Manifold_Relative_Pressu_e_0x411 : 63|8@0+ (-9,36) [0|0] "psi relative" Vector__XXX
+
+BO_ 1042 ID_412: 8 Vector__XXX
+ SG_ Accelerator_Pedal_Angle_0x412 : 7|8@0+ (0.39,0) [0|0] "%" Vector__XXX
+ SG_ Throttle_Opening_Angle_0x412 : 32|16@1+ (0.001537,0.33) [0|0] "%" Vector__XXX
+ SG_ Battery_Voltage_0x412 : 40|16@1+ (0.01033,-33.5) [0|0] "V" Vector__XXX
+ SG_ Manifold_Absolute_Pressure_0x412 : 55|8@0+ (-9.125,173) [0|0] "psi" Vector__XXX
+ SG_ Ignition_Total_Timing_0x412 : 55|16@0+ (0.066,-305) [0|0] "degrees" Vector__XXX
+ SG_ Volumetric_Efficiency_2__d_0x412 : 40|16@1+ (0.37,-1713) [0|0] "%" Vector__XXX
+ SG_ Fuel_Injector_1_Latency__e_0x412 : 40|16@1+ (-0.000795,4.625) [0|0] "ms" Vector__XXX
+ SG_ Final_Fueling_Base_2_byte_0x412 : 55|8@0+ (1,-18) [0|0] "lambda" Vector__XXX
+ SG_ Line_Pressure_Duty_Ratio_0x412 : 55|8@0+ (13.5,-216) [0|0] "%" Vector__XXX
+ SG_ Final_Fueling_Base_4_byte_0x412 : 55|8@0+ (1,-18) [0|0] "lambda" Vector__XXX
+ SG_ Volumetric_Efficiency_2__d_0x412_2 : 40|16@1+ (0.29,-1342) [0|0] "%" Vector__XXX
+ SG_ Engine_Load_1_byte_0x412 : 8|16@1+ (0.00054,0.21) [0|0] "g/rev" Vector__XXX
+ SG_ Throttle_Plate_Opening_A_e_0x412 : 47|8@0+ (0.4,0) [0|0] "%" Vector__XXX
+ SG_ Throttle_Motor_Voltage_0x412 : 40|16@1+ (0.008558,-27.5) [0|0] "V" Vector__XXX
+ SG_ Throttle_Plate_Opening_A_e_0x412_2 : 47|8@0+ (0.4,0) [0|0] "%" Vector__XXX
+ SG_ Fuel_Injector_1_Pulse_Wi_h_0x412 : 40|16@1+ (0.006864,-32) [0|0] "ms" Vector__XXX
+ SG_ Engine_Load_4_Byte_0x412 : 8|16@1+ (0.000546,0.206) [0|0] "g/rev" Vector__XXX
+ SG_ Neutral_Position_Switch_0x412 : 40|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Primary_Wastegate_Duty_M_e_0x412 : 47|8@0+ (0.186,42) [0|0] "%" Vector__XXX
+
+BO_ 1056 ID_420: 8 Vector__XXX
+ SG_ Turbine_Revolution_Speed_0x420 : 39|8@0+ (8.75,-70) [0|0] "rpm" Vector__XXX
+ SG_ P_Range_0x420 : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Selector_Range_0x420 : 8|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Transfer_Duty_Ratio_0x420 : 31|8@0+ (-1.75,117) [0|0] "%" Vector__XXX
+ SG_ Target_Boost_4_byte_0x420 : 24|16@1+ (-0.000008,-11.25) [0|0] "psi relative sea level" Vector__XXX
+ SG_ D_Range_Signal_0x420 : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ A_F_Learning_1_A_Stored_0x420 : 55|8@0+ (-0.69,163) [0|0] "%" Vector__XXX
+ SG_ R_Range_Signal_0x420 : 9|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Neutral_Position_Switch_0x420 : 23|1@1+ (-1,1) [0|0] "" Vector__XXX
+
+BO_ 1057 ID_421: 8 Vector__XXX
+ SG_ Tiptronic_Mode_Switch_0x421 : 47|1@1+ (-1,1) [0|0] "" Vector__XXX
+
+BO_ 1058 ID_422: 8 Vector__XXX
+ SG_ D_Range_Signal_0x422 : 17|1@1+ (-1,1) [0|0] "" Vector__XXX
+ SG_ A_F_Learning_1_4_byte_0x422 : 47|8@0+ (-2.25,176) [0|0] "%" Vector__XXX
+ SG_ A_F_Learning_1_A_Stored_0x422 : 47|8@0+ (-2.25,176) [0|0] "%" Vector__XXX
+ SG_ A_F_Learning_1_2_byte_0x422 : 47|8@0+ (-2.3,179) [0|0] "%" Vector__XXX
+ SG_ Neutral_Position_Switch_0x422 : 16|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ ATF_Temperature_0x422 : 47|8@0+ (1.65,-46) [0|0] "F" Vector__XXX
+ SG_ R_Range_Signal_0x422 : 17|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ N_Range_0x422 : 16|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Selector_Range_0x422 : 16|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Battery_Voltage_0x422 : 7|8@0+ (-0.037,14.25) [0|0] "V" Vector__XXX
+ SG_ P_Range_0x422 : 16|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1298 ID_512: 8 Vector__XXX
+ SG_ Rear_Wheel_Speed_0x512 : 16|16@1+ (0.0336,0.0336) [0|0] "mph" Vector__XXX
+ SG_ Front_Wheel_Speed_0x512 : 16|16@1+ (0.03361,0.03361) [0|0] "mph" Vector__XXX
+ SG_ Vehicle_Speed_0x512 : 16|16@1+ (0.035,0) [0|0] "mph" Vector__XXX
+ SG_ Stop_Light_Switch_0x512 : 36|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1536 ID_600: 8 Vector__XXX
+ SG_ Coolant_Temperature_0x600 : 31|8@0+ (1.8,-39.5) [0|0] "F" Vector__XXX
+ SG_ Fuel_Injector_1_Pulse_Wi_h_0x600 : 23|8@0+ (0.85,0) [0|0] "ms" Vector__XXX
+ SG_ Injector_Duty_Cycle_0x600 : 23|8@0+ (1.07,0) [0|0] "%" Vector__XXX
+ SG_ Mass_Airflow_0x600 : 8|16@1+ (0.017,4) [0|0] "g/s" Vector__XXX
+
+BO_ 1537 ID_601: 8 Vector__XXX
+ SG_ Manifold_Absolute_Pressure_0x601 : 31|16@0+ (0.000252,1.48) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le_e_0x601 : 31|8@0+ (0.058,-12.75) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Manifold_Absolute_Pressu_e_0x601 : 31|8@0+ (0.058,1.97) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Relative_Sea_Le_e_0x601_2 : 31|8@0+ (0.058,-12.75) [0|0] "psi relative sea level" Vector__XXX
+ SG_ Boost_Error_0x601 : 31|8@0+ (-0.057,1.08) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Pressu_e_0x601 : 31|8@0+ (0.057,-12.75) [0|0] "psi relative" Vector__XXX
+ SG_ Manifold_Absolute_Pressu_e_0x601_2 : 31|8@0+ (0.058,1.97) [0|0] "psi absolute" Vector__XXX
+ SG_ Manifold_Relative_Pressure_0x601 : 31|8@0+ (0.058,-12.75) [0|0] "psi" Vector__XXX
+ SG_ Manifold_Relative_Pressu_d_0x601 : 31|8@0+ (0.058,-12.75) [0|0] "psi" Vector__XXX
+ SG_ Ignition_Base_Timing_0x601 : 7|8@0+ (-2.45,19.5) [0|0] "degrees" Vector__XXX
+ SG_ Volumetric_Efficiency_2__d_0x601 : 7|8@0+ (-12.75,102) [0|0] "%" Vector__XXX
+ SG_ Final_Fueling_Base_4_byte_0x601 : 7|8@0+ (-0.122,0.98) [0|0] "lambda" Vector__XXX
+ SG_ Accelerator_Pedal_Angle_0x601 : 39|8@0+ (0.39,0) [0|0] "%" Vector__XXX
+
+BO_ 1568 ID_620: 8 Vector__XXX
+ SG_ P_Range_0x620 : 18|1@1+ (1,0) [0|0] "" Vector__XXX
+
+VAL_ 2 Selector_Range_0x002 0 "P" 1 "D" ;
+VAL_ 1056 Selector_Range_0x420 0 "N" 1 "D" 7 "R" 8 "P" ;
+VAL_ 1058 Selector_Range_0x422 4 "D" 5 "N" 6 "R" 7 "P" ;

@@ -1,0 +1,161 @@
+STAND-IN vs REAL TCM - byte match (exact) per byte, all captures
+byte         name                       ALL  eng-off    idle  moving   top mismatches real->model (count)
+0x420 b0      torque-down level       99.75%   100.0%  100.0%   99.1%   04->00(3533), 07->00(530), 02->00(313), 03->00(75)
+0x420 b1      gear                    89.44%    97.8%   99.6%   66.6%   22->11(33927), 33->22(33038), 44->33(30941), 21->11(14127), 32->22(11173)
+0x420 b2      flags/lock-up           89.23%    99.9%   99.8%   63.6%   C4->C1(46662), 84->81(44277), 81->89(23468), C2->C1(18900), 81->C1(17437)
+0x420 b3      b3 (transfer?)          85.90%   100.0%   92.1%   63.1%   40->32(51264), 37->32(29338), 35->32(29024), 34->32(27235), 38->32(18889)
+0x420 b4      turbine                 46.67%    99.7%   26.3%   22.7%   B5->BC(12426), B6->BD(9587), B6->BE(9228), B7->BE(8028), B4->BB(7657)  mean|err|=7.51
+0x420 b5      const 40               100.00%   100.0%  100.0%  100.0%   
+0x420 b6      b6 (road load?)         54.96%    91.7%   66.5%    1.9%   F9->FA(142268), F8->FA(51737), F7->FA(33359), F6->FA(30784), 04->FA(29392)
+0x420 b7      const 80               100.00%   100.0%  100.0%  100.0%   
+0x421 b0      torque limit            99.98%   100.0%  100.0%   99.9%   E8->FF(16), E5->FF(16), E7->FF(15), E3->FF(14), E4->FF(14)
+0x421 b1      torque-down amount      99.75%   100.0%  100.0%   99.1%   0F->00(3533), 80->00(530), 05->00(313), 0A->00(75)
+0x421 b2      const FF               100.00%   100.0%  100.0%  100.0%   
+0x421 b3      counter                100.00%   100.0%  100.0%  100.0%   05->04(1)
+0x421 b4      const 00               100.00%   100.0%  100.0%  100.0%   
+0x421 b5      shift mode              98.80%    99.9%  100.0%   96.0%   00->B0(18097), D0->10(2743), B0->10(110), B0->80(100), 10->B0(33)
+0x421 b6      const 00               100.00%   100.0%  100.0%  100.0%   
+0x421 b7      const 00               100.00%   100.0%  100.0%  100.0%   
+0x422 b0      lamps                   99.88%   100.0%   99.9%   99.7%   00->01(1521), 01->45(222), 00->45(216), 45->00(87), 01->00(31)
+0x422 b1      manual display          98.02%    97.8%   99.8%   95.7%   12->09(14274), 12->1A(6875), 0A->1A(2252), 1B->1A(1689), 12->1B(1390)
+0x422 b2      lever                   99.95%   100.0%   99.9%  100.0%   08->04(504), 08->05(64), 06->04(53), 05->04(47), 08->06(35)
+0x422 b3      const FF               100.00%   100.0%  100.0%  100.0%   
+0x422 b4      counter                100.00%   100.0%  100.0%  100.0%   7F->3F(1)
+0x422 b5      ATF temp                 1.10%     2.1%    1.0%    0.2%   3F->46(173508), 45->46(83110), 3E->46(29376), 6D->60(23684), 53->47(21401)  mean|err|=16.04
+0x422 b6      const 00               100.00%   100.0%  100.0%  100.0%   
+0x422 b7      const 7D               100.00%   100.0%  100.0%  100.0%   
+
+frames compared: 1768166
+
+0x420 bytes matching per file:
+   98.24%      3559 frames  candump-20261209-152757_00_key_out.log
+   95.17%     57537 frames  candump-20261209-153026_02_selector_walk.log
+   81.92%    165097 frames  candump-20261209-154324_datalog.log
+  100.00%      8012 frames  candump-20261209-182021_datalog.log
+   73.48%     85700 frames  candump-20261209-192901_datalog.log
+   99.21%     74364 frames  candump-20261210-001815_canlog.log
+   89.92%     19812 frames  candump-20261210-010017_canlog.log
+   98.83%     15105 frames  candump-20261210-012603_01_key_on_P.log
+   86.82%    105532 frames  candump-20261210-150324_canlog_cold_start.log
+   89.36%     79948 frames  candump-20261210-164655_datalog.log
+   97.89%     30892 frames  candump-20261210-181920_datalog.log
+   87.50%      9947 frames  candump-20261211-000703_datalog.log
+   87.16%     54948 frames  candump-20261213-045307_datalog.log
+   61.10%     29234 frames  candump-20261213-050323_bridge_after_unplug.log
+   74.26%    201098 frames  candump-20261213-050816_datalog.log
+   91.67%     17022 frames  candump-20261213-054351_sessionB_wake_hotrestart.log
+  100.00%     10299 frames  candump-20261217-215338_sessionC.log
+   74.41%    166789 frames  candump-20261217-215521_datalog.log
+   77.78%    128493 frames  candump-20261217-225856_datalog.log
+   83.08%     58596 frames  candump-20261217-232601_datalog.log
+   76.05%     81218 frames  candump-20261217-233623_datalog.log
+   99.81%     29990 frames  candump-20261217-235048_doorwake.log
+   99.91%     70526 frames  gw-20261219-042638-forward.log
+   78.09%     40236 frames  gw-20261219-044257-forward.log
+   83.96%       879 frames  gw-20261219-050229-forward.log
+   87.50%      2000 frames  gw-20261219-052459-forward.log
+   87.50%      2500 frames  gw-20261219-052608-forward.log
+   72.45%     37307 frames  gw-20261219-055025-forward.log
+   87.50%      2000 frames  gw-20261219-062227-forward.log
+   87.50%      2500 frames  gw-20261219-062335-forward.log
+   99.90%     57942 frames  gw-20261219-064101-mirror.log
+   78.88%      9030 frames  gw-20261219-065730-mirror.log
+   86.60%     72302 frames  gw-20261219-071441-mirror.log
+   74.97%     37752 frames  gw-20261219-073157-mirror.log
+
+first mismatches per byte:
+  0x420 b0 torque-down level:
+      candump-20261209-154324_datalog.log +783.5s moving rpm=1710 mph=9.7
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1710 mph=9.7
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1719 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1707 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1707 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1702 mph=9.8
+  0x420 b1 gear:
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+  0x420 b2 flags/lock-up:
+      candump-20261209-153026_02_selector_walk.log +235.4s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +235.4s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +241.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +241.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +241.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +242.0s engine-off rpm=0 mph=0.0
+  0x420 b3 b3 (transfer?):
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+  0x420 b4 turbine:
+      candump-20261209-154324_datalog.log +349.2s idle rpm=397 mph=0.0
+      candump-20261209-154324_datalog.log +349.2s idle rpm=397 mph=0.0
+      candump-20261209-154324_datalog.log +349.2s idle rpm=397 mph=0.0
+      candump-20261209-154324_datalog.log +349.2s idle rpm=397 mph=0.0
+      candump-20261209-154324_datalog.log +349.2s idle rpm=741 mph=0.0
+      candump-20261209-154324_datalog.log +349.2s idle rpm=741 mph=0.0
+  0x420 b6 b6 (road load?):
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=None mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=None mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=0.0
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=0.0
+  0x421 b0 torque limit:
+      candump-20261209-154324_datalog.log +1459.0s moving rpm=2397 mph=40.67
+      candump-20261209-154324_datalog.log +1459.0s moving rpm=2388 mph=40.71
+      candump-20261209-154324_datalog.log +1459.0s moving rpm=2398 mph=40.74
+      candump-20261209-154324_datalog.log +1459.0s moving rpm=2397 mph=40.78
+      candump-20261209-154324_datalog.log +1459.1s moving rpm=2419 mph=40.81
+      candump-20261209-154324_datalog.log +1459.1s moving rpm=2440 mph=40.85
+  0x421 b1 torque-down amount:
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1710 mph=9.7
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1719 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1707 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1707 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1702 mph=9.8
+      candump-20261209-154324_datalog.log +783.6s moving rpm=1702 mph=9.84
+  0x421 b3 counter:
+      gw-20261219-044257-forward.log +0.1s engine-off rpm=0 mph=0.0
+  0x421 b5 shift mode:
+      candump-20261209-153026_02_selector_walk.log +235.4s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +241.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +241.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +242.0s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +242.0s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +242.0s engine-off rpm=0 mph=0.0
+  0x422 b0 lamps:
+      candump-20261209-154324_datalog.log +351.3s idle rpm=1430 mph=0.0
+      candump-20261209-154324_datalog.log +351.3s idle rpm=1430 mph=0.0
+      candump-20261209-154324_datalog.log +351.3s idle rpm=1441 mph=0.0
+      candump-20261209-154324_datalog.log +351.3s idle rpm=1441 mph=0.0
+      candump-20261209-154324_datalog.log +351.3s idle rpm=1441 mph=0.0
+      candump-20261209-154324_datalog.log +351.3s idle rpm=1436 mph=0.0
+  0x422 b1 manual display:
+      candump-20261209-153026_02_selector_walk.log +251.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +251.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +251.9s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +307.6s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +373.2s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +373.2s engine-off rpm=0 mph=0.0
+  0x422 b2 lever:
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+      candump-20261209-153026_02_selector_walk.log +86.5s engine-off rpm=0 mph=0.0
+  0x422 b4 counter:
+      gw-20261219-044257-forward.log +0.1s engine-off rpm=0 mph=0.0
+  0x422 b5 ATF temp:
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=None mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=None
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=0.0
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=0.0
+      candump-20261209-152757_00_key_out.log +0.1s engine-off rpm=0 mph=0.0

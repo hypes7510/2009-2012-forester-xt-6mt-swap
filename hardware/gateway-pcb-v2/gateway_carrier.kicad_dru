@@ -1,0 +1,9 @@
+(version 1)
+# Hand-solder board: a GND pad on the pour is fine with one thermal spoke when tracks block the others.
+(rule "one spoke ok"
+  (constraint min_resolved_spokes 1))
+# Final review 2026-12-17: H5-H12 are hold-down holes for M2 standoffs UNDER each socketed Pico, by design.
+(rule "Pico hold-down holes under the Pico"
+  (condition "A.Reference == 'H*' && (B.Reference == 'U3' || B.Reference == 'U4')")
+  (constraint courtyard_clearance)
+  (severity ignore))

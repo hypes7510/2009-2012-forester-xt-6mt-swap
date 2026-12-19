@@ -1,0 +1,8 @@
+﻿18:19:31.613  epoch 1796955571.613  TEST 2a (TCM PLUGGED IN): key on at about 18:18:25 (logger connected 18:18:29), engine off, P, parking brake on; short list logged
+18:23:20.234  epoch 1796955800.234  owner back in seat, door shut (left the car briefly after 18:22, key stayed on)
+18:23:49.499  epoch 1796955829.499  owner: lever in R, dash shows R (foot on brake)
+18:24:01.374  epoch 1796955841.374  owner: lever in N, dash shows N
+18:24:13.458  epoch 1796955853.458  owner: lever in D, dash shows D
+18:24:23.871  epoch 1796955863.871  owner: lever back in P, dash shows P
+18:24:33.785  epoch 1796955873.785  owner: KEY OFF, key out (end of test 2a)
+18:26:31.482  owner: TCM UNPLUGGED, key off (between 2a and 2b)

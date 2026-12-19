@@ -1,0 +1,93 @@
+CAN DECODER SUMMARY - C:\Users\<user>\Desktop\car\logs\can
+==========================================================================
+18 capture(s). Per-capture details: candump-*.decode.txt
+
+[1] candump-20261209-152757_00_key_out.log                  45199 frames   18 IDs     36 s  0 candidates
+[2] candump-20261209-153026_02_selector_walk.log           730708 frames   18 IDs    575 s  1 candidates
+[3] candump-20261209-154324_datalog.log                   2096695 frames   18 IDs   1651 s  11 candidates
+[4] candump-20261209-182021_datalog.log                    101842 frames   18 IDs     80 s  0 candidates
+[5] candump-20261209-192901_datalog.log                   1088447 frames   18 IDs    857 s  10 candidates
+[6] candump-20261210-001815_canlog.log                     944497 frames   18 IDs    744 s  0 candidates
+[7] candump-20261210-003543_canlog.log                     518041 frames   15 IDs    534 s  0 candidates
+[8] candump-20261210-010017_canlog.log                     251723 frames   18 IDs    198 s  0 candidates
+[9] candump-20261210-012603_01_key_on_P.log                191986 frames   18 IDs    206 s  4 candidates
+[10] candump-20261210-150324_canlog_cold_start.log         1340331 frames   18 IDs   1055 s  14 candidates
+[11] candump-20261210-164601_datalog.log                     16646 frames   18 IDs     13 s  0 candidates
+[12] candump-20261210-164655_datalog.log                   1015402 frames   18 IDs    800 s  30 candidates
+[13] candump-20261210-181920_datalog.log                    392396 frames   18 IDs    309 s  2 candidates
+[14] candump-20261210-234529_datalog.log                     24355 frames   15 IDs     25 s  0 candidates
+[15] candump-20261210-234621_datalog.log                    308165 frames   15 IDs    317 s  1 candidates
+[16] candump-20261210-235955_datalog.log                    171659 frames   15 IDs    176 s  27 candidates
+[17] candump-20261211-000703_datalog.log                    126411 frames   18 IDs    100 s  4 candidates
+[18] candump-20261211-001502_datalog.log                     96594 frames   15 IDs     99 s  21 candidates
+
+ID PRESENCE (Hz per capture, - = absent)
+ID              [1]     [2]     [3]     [4]     [5]     [6]     [7]     [8]     [9]    [10]    [11]    [12]    [13]    [14]    [15]    [16]    [17]    [18]
+0x002         100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0    73.3   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0  
+0x070          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.7    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  
+0x075          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.6    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  
+0x410         100.0   100.0   100.0   100.0   100.0   100.0   101.1   100.0    73.5   100.0   100.0   100.0   100.0   100.0   102.0   103.4   100.0   106.3  hint: ECM
+0x411         100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0    73.5   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0  hint: ECM
+0x412         100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0    73.5   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0  hint: ECM
+0x420         100.0   100.0   100.0   100.0   100.0   100.0       -   100.0    73.3   100.0   100.0   100.0   100.0       -       -       -   100.0       -  hint: TCM
+0x421         100.0   100.0   100.0   100.0   100.0   100.0       -   100.0    73.3   100.0   100.0   100.0   100.0       -       -       -   100.0       -  hint: TCM, counter byte 3, torque reduction
+0x422         100.0   100.0   100.0   100.0   100.0   100.0       -   100.0    73.3   100.0   100.0   100.0   100.0       -       -       -   100.0       -  hint: TCM, shift position D=4 N=5 R=6 P=7; 8 = manual mode after a +/- tap, and also for 10-140 ms between detents; the sport gate without a tap reads 4 like D and shows only as 0x421 b5=10 / 0x420 b2=09 (seen in the 2026-12-09/10 captures; warning lamps in the same message)
+0x501          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.6    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  hint: VDC
+0x511          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.6    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  hint: VDC
+0x512          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.6    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  hint: VDC
+0x513          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.6    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  hint: VDC
+0x514          50.1    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.7    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  hint: BIU
+0x576          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.7    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  
+0x600          20.0    20.0    20.0    20.0    20.0    20.0    20.0    20.0    14.7    20.0    20.0    20.0    20.0    20.0    20.0    20.0    20.0    20.0  hint: ECM, byte 5 bit 5 = MT/AT
+0x601         100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0    73.5   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0   100.0  hint: ECM
+0x620          50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    36.7    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0    50.0  
+
+EXPECTED IDs (community hints for Subaru, UNCONFIRMED on this SH Forester):
+  0x410  seen     hint: ECM
+  0x411  seen     hint: ECM
+  0x412  seen     hint: ECM
+  0x600  seen     hint: ECM, byte 5 bit 5 = MT/AT
+  0x601  seen     hint: ECM
+  0x420  seen     hint: TCM
+  0x421  seen     hint: TCM, counter byte 3, torque reduction
+  0x422  seen     hint: TCM, shift position D=4 N=5 R=6 P=7; 8 = manual mode after a +/- tap, and also for 10-140 ms between detents; the sport gate without a tap reads 4 like D and shows only as 0x421 b5=10 / 0x420 b2=09 (seen in the 2026-12-09/10 captures; warning lamps in the same message)
+  0x501  seen     hint: VDC
+  0x511  seen     hint: VDC
+  0x512  seen     hint: VDC
+  0x513  seen     hint: VDC
+  0x514  seen     hint: BIU
+
+CANDIDATES SEEN IN MORE THAN ONE CAPTURE (same ID + field + meaning = strong)
+  Battery Voltage | 0x412 bytes 5-6 little   in [[10], [12]]
+  Coolant Temperature | 0x600 byte 3   in [[3], [10], [12], [17]]
+  D Range Signal | 0x422 byte 2 bit 1   in [[3], [5]]
+  Engine Speed | 0x410 bytes 5-6 little   in [[3], [5], [12]]
+  Final Fueling Base (2-byte)* | 0x410 byte 3   in [[16], [18]]
+  Front Wheel Speed | 0x512 bytes 2-3 little   in [[3], [5]]
+  Fuel Injector #1 Latency (4-byte)* | 0x410 byte 3   in [[16], [18]]
+  Manifold Relative Sea Level Pressure (2-byte)** | 0x601 byte 3   in [[12], [16], [18]]
+  Manifold Relative Sea Level Pressure (4-byte)* | 0x410 byte 3   in [[16], [18]]
+  Neutral Position Switch | 0x422 byte 2 bit 0   in [[10], [13]]
+  P Range | 0x420 byte 1 bit 3   in [[5], [10]]
+  Rear Wheel Speed | 0x512 bytes 2-3 little   in [[3], [5]]
+  Selector Range | 0x420 byte 1 bits 0-3   in [[2], [3], [5], [10], [13]]
+  Throttle Motor Voltage | 0x410 byte 3   in [[16], [17], [18]]
+  Throttle Opening Angle | 0x412 bytes 4-5 little   in [[3], [12]]
+  Throttle Plate Opening Angle (2-byte)** | 0x412 byte 5   in [[12], [18]]
+  Throttle Plate Opening Angle (4-byte)* | 0x412 byte 5   in [[12], [16]]
+  Transfer Duty Ratio | 0x420 byte 3   in [[10], [12]]
+  Volumetric Efficiency 2.5L (Calculated) | 0x601 byte 0   in [[16], [18]]
+
+WEAK MATCHES THAT REPEAT (too weak alone, but the same scale + offset in several captures)
+  Coolant Temperature | 0x600 bytes 2-3 little scale 0.007 offset -39   in 3 captures
+  Coolant Temperature | 0x600 bytes 2-3 little scale 0.007 offset -39.5   in 2 captures
+  Intake OCV Current Left | 0x411 byte 0 scale -0.5 offset 66   in 2 captures
+  Manifold Absolute Pressure (2-byte)** | 0x601 byte 3 scale 0.058 offset 1.9   in 2 captures
+  Manifold Absolute Pressure (4-byte)* | 0x601 byte 3 scale 0.058 offset 1.9   in 2 captures
+  Manifold Absolute Pressure | 0x601 byte 3 scale 0.058 offset 1.9   in 2 captures
+  P Range | 0x420 byte 1 bit 3 scale 1 offset 0   in 3 captures
+  P Range | 0x420 byte 1 bit 7 scale 1 offset 0   in 2 captures
+  P Range | 0x620 byte 2 bit 2 scale 1 offset 0   in 2 captures
+  R Range Signal | 0x420 byte 1 bit 1 scale 1 offset 0   in 2 captures
+  R Range Signal | 0x420 byte 1 bit 2 scale 1 offset 0   in 2 captures
+  R Range Signal | 0x420 byte 1 bit 5 scale 1 offset 0   in 2 captures
