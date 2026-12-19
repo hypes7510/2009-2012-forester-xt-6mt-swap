@@ -69,6 +69,7 @@ Everything here is a work in progress, written up as we went: status files, test
 The subaruforester.org thread **[2009 - 6 Speed Transmission swap details](https://www.subaruforester.org/threads/2009-6-speed-transmission-swap-details.441969/)**, and member **Superacerc's** step-by-step write-up of the 4EAT to STI 6MT swap on an SH Forester XT. Read it first. Our summary is in the swap guide.
 
 **Start here:**
+- **[docs/CONCLUSIONS.md](docs/CONCLUSIONS.md):** what we figured out. How the TCM's CAN messages work, what each byte and fault code means, what the car does without the TCM, the gateway lessons and the hardware findings.
 - **[docs/6MT-SWAP-GUIDE.md](docs/6MT-SWAP-GUIDE.md):** parts, ratios, a step-by-step SH swap, and our own notes.
 - **[docs/LINKS.md](docs/LINKS.md):** curated parts-catalog, wiring, vendor and forum links.
 - **[FOR-AI-ASSISTANTS.md](FOR-AI-ASSISTANTS.md):** hand this repo to an AI assistant and it'll know how to help you plan your own build.
